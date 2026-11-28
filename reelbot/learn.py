@@ -101,7 +101,8 @@ def next_plan(cfg, lang, slot=0, today=None):
             counts[p["topic"]] += 1
             last_used[p["topic"]] = p["posted_at"]
     today_topics = {p["topic"] for p in posts if store.local_date(p["posted_at"]) == today}
-    stats = arm_stats(posts, "topic")
+    # only real tools compete: hand-made reels (topic "general") must never be picked as the next tool
+    stats = {t: v for t, v in arm_stats(posts, "topic").items() if t in counts}
     first = min((store.local_date(p["posted_at"]) for p in posts), default=today)
     week = (today - first).days // 7
 

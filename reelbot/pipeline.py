@@ -1,5 +1,6 @@
 """One full cycle: measure -> learn -> research -> then, per language: write -> voice -> render -> post."""
 import shutil
+import traceback
 from datetime import timedelta
 
 from . import analyze, broll, learn, notify, render, render2d, render3d, research, script, store, voice
@@ -189,8 +190,9 @@ def run(cfg):
         posts.append(post)
         store.save_posts(posts)
     except Exception as e:
-        failures.append(f"{lang}: {e}")
-        print(f"[{lang}] FAILED: {e}")
+        failures.append(f"{lang}: {type(e).__name__}: {e}")
+        print(f"[{lang}] FAILED: {type(e).__name__}: {e}")
+        traceback.print_exc()
     analyze.report(cfg)
     if failures:
         raise SystemExit("; ".join(failures))

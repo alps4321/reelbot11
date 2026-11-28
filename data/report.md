@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-11-28T11:00:11+00:00
+Updated 2026-11-28T13:15:07+00:00
 
-Reels made: 52. Posted: 42. Measured: 38.
+Reels made: 52. Posted: 42. Measured: 41.
 
 ## english: results by topic
 
@@ -170,13 +170,13 @@ Reels made: 52. Posted: 42. Measured: 38.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgSCW0BvYwF/) |
+| 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! | 466 | 8.3 | 7 | 1 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgSCW0BvYwF/) |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hai? |  |  |  |  |  |  |  | dry run |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hota |  |  |  |  |  |  |  | dry run |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN ka password PAN number nahi hai |  |  |  |  |  |  |  | dry run |
-| 2026-11-28 | english | convert_image | did_you_know | Your iPhone photo is secretly not a JPG. |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgRoCPAgezW/) |
-| 2026-11-28 | hinglish | id_card_print | secret_answer | Aadhaar ka print out original jitna valid hai? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgRaeCMhwbc/) |
-| 2026-11-27 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password, Aadhaar number nahi hota. | 601 | 7.4 | 10 | 0 | 4 | 12 |  | [open](https://www.instagram.com/reel/DgPsFnATBVV/) |
+| 2026-11-28 | english | convert_image | did_you_know | Your iPhone photo is secretly not a JPG. | 163 | 7.2 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgRoCPAgezW/) |
+| 2026-11-28 | hinglish | id_card_print | secret_answer | Aadhaar ka print out original jitna valid hai? | 137 | 4.8 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgRaeCMhwbc/) |
+| 2026-11-27 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password, Aadhaar number nahi hota. | 1211 | 7.5 | 17 | 0 | 9 | 21 |  | [open](https://www.instagram.com/reel/DgPsFnATBVV/) |
 | 2026-11-27 | english | pdf_to_word | story | Priya's interview call came at 6 PM. | 120 | 7.1 | 1 | 0 | 0 | 0 | 94 | [open](https://www.instagram.com/reel/DgPDPs1MmXt/) |
 | 2026-11-27 | hinglish | id_card_print | secret_answer | Masked Aadhaar kya hota hai? | 145 | 3.0 | 1 | 0 | 0 | 0 | 91 | [open](https://www.instagram.com/reel/DgO1I2mudzS/) |
 | 2026-11-26 | hinglish | bank_statement_excel | secret_answer | HDFC bank statement PDF ka password kya hai? | 137 | 5.0 | 1 | 0 | 0 | 1 | 97 | [open](https://www.instagram.com/reel/DgNHnVtxwdX/) |
@@ -206,7 +206,7 @@ Reels made: 52. Posted: 42. Measured: 38.
 | 2026-11-18 | english | resize_image_kb | discovery | Do you know your phone's secret number? |  |  |  |  |  |  |  | dry run |
 | 2026-11-18 | hinglish | resize_image_kb | discovery | Photo ka size 200 KB kaise hota hai? |  |  |  |  |  |  |  | dry run |
 | 2026-11-18 | hinglish | resize_image_kb | explainer | Form bola 100 KB. Photo hai 1.8 MB. |  |  |  |  |  |  |  | dry run |
-| 2026-11-18 | hinglish | compress_pdf_kb | what_if | What if your PDF is too big? | 1323 | 8.8 | 16 | 1 | 0 | 4 | 1293 | [open](https://www.instagram.com/reel/Df4hglbgBie/) |
+| 2026-11-18 | hinglish | compress_pdf_kb | what_if | What if your PDF is too big? | 1324 | 8.8 | 17 | 1 | 0 | 4 | 1293 | [open](https://www.instagram.com/reel/Df4hglbgBie/) |
 | 2026-11-18 | english | remove_background | same_task_before_after | Can one selfie become an ID photo? | 449 | 6.2 | 3 | 0 | 0 | 2 | 359 | [open](https://www.instagram.com/reel/Df34jo3pcP6/) |
 | 2026-11-18 | hinglish | pdf_to_word | secret_answer | PDF ko edit kaise karein? | 1332 | 9.2 | 7 | 2 | 0 | 13 | 1237 | [open](https://www.instagram.com/reel/Df3sRygisaf/) |
 | 2026-11-17 | english | cheat_sheet_5_tools | cheat_sheet | Stop paying the cyber cafe for these 5 things | 147 | 4.1 | 1 | 0 | 0 | 2 | 99 | [open](https://www.instagram.com/reel/Df2KxDjjwSe/) |

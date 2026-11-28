@@ -13128,5 +13128,276 @@
     "seconds": 43.7,
     "caption": "Docu ka magic trick 🎩✨\nPhone dekhe bina battery % aur exact umar! Calculator kholo, 5 steps karo aur apna number comment mein likho 👇\nYahi trick dost pe try karo 😄 (ye trick sirf 2026 mein chalti hai 😉)\n\nPDF aur photo ke free tools: ilovedocuments.ai\n\n#magictrick #mathtrick #calculatortrick #mindblown #ilovedocuments",
     "queued": true
+  },
+  {
+    "id": "20261128-155440-hinglish",
+    "created_at": "2026-11-28T16:07:24+00:00",
+    "language": "hinglish",
+    "topic": "bank_statement_excel",
+    "hook_style": "problem",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "hdfc_statement_password",
+    "idea": "This looks like a messy photo, but one tap gives it a clean white background.",
+    "plan_reason": "proven tool (top 5, rotating); proven formula slot; hook style: best so far; format: new test; pace: best so far; idea from the niche scout",
+    "title": "HDFC statement PDF ka password aur Excel",
+    "hook": "HDFC PDF ka password kya hai?",
+    "seconds": 19.4,
+    "script": {
+      "title": "HDFC statement PDF ka password aur Excel",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "HDFC PDF ka password kya hai?",
+          "emphasis": [
+            "password"
+          ],
+          "voice": "HDFC स्टेटमेंट PDF का पासवर्ड क्या है?...",
+          "say": "HDFC statement PDF ka password kya hai?",
+          "label": "11:40 PM",
+          "set": "night",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Wrong password",
+          "emphasis": [
+            "Wrong"
+          ],
+          "voice": "पप्पू ने बर्थडे डाला। गलत।",
+          "say": "Pappu ne birthday daala. Galat.",
+          "label": null,
+          "set": "night",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": -0.6,
+              "look": "right",
+              "float": {
+                "text": "15081990?",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "statement.pdf",
+              "size": "310 KB",
+              "message": "Wrong password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Answer end mein hai",
+          "emphasis": [
+            "end mein"
+          ],
+          "voice": "अंकल को Excel अभी चाहिए! जवाब end में है।",
+          "say": "Uncle ko Excel abhi chahiye! Jawab end mein hai.",
+          "label": "NEXT MORNING",
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.7,
+              "look": "left",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.7,
+              "look": "right"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Password = Customer ID",
+          "emphasis": [
+            "Customer ID"
+          ],
+          "voice": "चिंकी बोली... पासवर्ड है तुम्हारी Customer ID।",
+          "say": "Chinki boli password hai tumhari Customer ID.",
+          "label": null,
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": -0.2,
+              "look": "left"
+            },
+            {
+              "color": "orange",
+              "pose": "stand",
+              "x": -1.05,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Password = Customer ID"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "NetBanking / app download",
+          "emphasis": [
+            "NetBanking"
+          ],
+          "voice": "NetBanking या app से डाउनलोड वाले का।",
+          "say": "NetBanking ya app se download wale ka.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.6,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "NetBanking numeric User "
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Bank Statement Converter",
+          "emphasis": [
+            "Excel"
+          ],
+          "voice": "अब Excel चाहिए? Docu, help!",
+          "say": "Ab Excel chahiye? Docu, help!",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.7,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "statement.xlsx",
+              "size": "",
+              "message": "Converted"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Browser mein. Upload nahi.",
+          "emphasis": [
+            "Upload nahi"
+          ],
+          "voice": "Bank Statement Converter, आपके browser में।",
+          "say": "Bank Statement Converter, aapke browser mein.",
+          "label": null,
+          "set": "office",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": 0.6,
+              "look": "left",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.6,
+              "look": "right"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो। आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo. ilovedocuments.ai",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "HDFC NetBanking/app wale statement ka password = aapki numeric Customer ID. Credit card ya e-mail statement mein alag format ho sakta hai.\nPhir PDF ko Excel mein badlo, free, no sign-up, no watermark.\nComment karo: kaunsa bank ka statement chahiye? 👇\nilovedocuments.ai",
+      "hashtags": [
+        "#HDFC",
+        "#BankStatement",
+        "#PDFtoExcel",
+        "#ilovedocuments",
+        "#SaveKarLo"
+      ]
+    },
+    "caption": "HDFC NetBanking/app wale statement ka password = aapki numeric Customer ID. Credit card ya e-mail statement mein alag format ho sakta hai.\nPhir PDF ko Excel mein badlo, free, no sign-up, no watermark.\nComment karo: kaunsa bank ka statement chahiye? 👇\nilovedocuments.ai\n\n#HDFC #BankStatement #PDFtoExcel #ilovedocuments #SaveKarLo",
+    "video": "20261128-155440-hinglish.mp4",
+    "media_id": "18034316162919835",
+    "permalink": "https://www.instagram.com/reel/DgSpaAShQjX/",
+    "posted_at": "2026-11-28T17:00:10+00:00",
+    "checked": [],
+    "slot": "22:30"
   }
 ]

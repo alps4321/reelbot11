@@ -23,26 +23,26 @@
     ]
   },
   "english": {
-    "measured": 13,
-    "updated": "2026-11-28T06:29:40+00:00",
+    "measured": 14,
+    "updated": "2026-11-28T18:53:10+00:00",
     "keep": [
-      "Story-style openers with a named person and a concrete situation (e.g. \"Meena signed on paper at 10 PM.\", \"Why did Rohan miss his own interview?\") held attention reasonably well: 6.7–8.2s average watch, versus 3.3–4.8s for the weakest reels. This is a small sample, so treat it as a lead and not a rule.",
-      "Reels with a visible, relatable transformation or outcome (\"Can one selfie become an ID photo?\", before/after) got the most views and saves (449 views, 2 saves) among the tool-specific reels.",
-      "Hooks that state a specific, concrete pain with real numbers (\"Your PDF is 5 MB. The form says 200 KB.\", \"2 MB vs 20 KB\") are clear. They have not yet shown better retention (4.1–5.8s) than the story hooks, so they are unproven.",
-      "Short, direct calls to action that point to the website (the manual reels) drove all the shares (18 and 7). Those reels were also 0s long, so shares may come from the format, not the topic. They also may reflect existing followers, not new reach.",
-      "Keep videos around 21–30s. Every reel in the data falls in that range, so length has not been tested and is not shown to matter."
+      "Hooks that name a concrete person or a concrete, relatable pain (\"Meena signed on paper at 10 PM.\", \"Why did Rohan miss his own interview?\") gave 6.7–8.2s average watch, well above the cheat-sheet, myth-buster and discovery formats at 3.3–4.1s. Story hooks alone are not enough, though: view counts for these were only 115–143.",
+      "The top organic result was the photo/ID use case with a curiosity hook (\"Can one selfie become an ID photo?\"). It got 449 views, the most of any reel, with 6.2s average watch and 2 saves. The same_task_before_after format may be worth repeating, but this is one post.",
+      "Reels that make the viewer want to pass them on got the shares: #ilovedocuments had 18 shares and the signature story had 7. A relatable, everyday-document angle seems to drive sending the reel to others, but the evidence is thin.",
+      "Hooks that state a specific, relatable problem in the first line (\"How do you send 4 photos as one PDF?\", \"Ravi's signature was 2 MB. The form wanted 20 KB.\") reached 129–140 views with 5.8–7.0s average watch. That is average reach with decent retention, so treat it as a baseline, not a winner.",
+      "Many of the best-scoring reels are 0s manual posts. They are not comparable to the generated reels, so don't copy their style. Their 8–9s average watch on 0s of video suggests watch time there is inflated by looping or autoplay."
     ],
     "avoid": [
-      "Abstract or generic hooks with no person or scenario (\"1 forward is all it takes.\", \"Stop paying the cyber cafe for these 5 things\"). They had the lowest watch times (3.3s and 4.1s) and almost no engagement.",
-      "Myth-buster and cheat-sheet formats. Both are weak, but there is only one reel of each, so this is a weak signal.",
-      "Hooks that set up a problem without a payoff. \"Your PDF is 5 MB…\" and \"How do you send 4 photos as one PDF?\" got 0 likes, 0 comments, 0 shares and 0 saves.",
-      "Generic \"any PDF or photo job\" messaging. It got 1.7s average watch, the lowest of all reels, so it gives viewers no specific reason to stay.",
-      "Expecting comments or saves from the current style. Across 12 reels there is 1 comment and 6 saves in total, so engagement prompts are not working yet."
+      "Cheat-sheet, myth-buster and discovery formats with a generic or abstract claim (\"Stop paying the cyber cafe for these 5 things\", \"1 forward is all it takes.\", \"Your PDF is 5 MB. The form says 200 KB.\"). They got 3.3–4.1s average watch and almost no engagement, and the protect_pdf reel had the lowest views (81).",
+      "Hooks that don't say what the reel is about (\"Meera did everything right. Except one thing.\", \"1 forward is all it takes.\"). Few viewers stay to find out, and there is no topic keyword to attract search or Explore traffic.",
+      "Generic catch-all promo hooks (\"Any PDF or photo job – one free website 👇\"). This one had the lowest average watch (1.7s) and only 134 views.",
+      "Long reels of 29–32s with a slow reveal (cheat_sheet 32s, jpg_to_pdf 31s, resize_signature 29s). Their retention was a small share of the runtime. Shorter cuts have not been tested, so this is a hypothesis, not a finding.",
+      "Judging a topic from a single reel. Every topic has one post and all counts are small (81–449 views, 0–2 saves, 0–1 comments), so differences between topics are mostly noise."
     ],
     "next_tests": [
-      "Take the same topic (e.g. compress_pdf_kb or protect_pdf) and make one version with a named-character story opener and one with the current hook. Keep length and format the same, so the difference in avg_watch_s and shares is attributable to the hook.",
-      "Repeat the selfie-to-ID-photo before/after format on a second topic (e.g. compress_image or resize_signature_kb). This checks whether the 449-view result comes from the format or from that one topic.",
-      "Add one explicit, specific call to action in the last 3 seconds of a story reel (e.g. \"Save this for your next form\" or \"Send this to someone filling a form\"). Compare saves and shares with the same story format without it."
+      "Rerun the best generated format (same_task_before_after) on 2–3 other tasks, such as the signature, a PDF merge and a photo resize. Keep the hook a short curiosity question, as in the selfie ID photo reel. See whether the 400+ views repeat or the selfie result was a one-off.",
+      "Hold the topic fixed and change only the hook. Post the same story as a person-and-time hook (\"Priya's interview call came at 6 PM.\") and as a direct problem hook. Cut both to about 15s to test whether shorter reels hold average watch above 7s.",
+      "Add a clear share trigger to a story reel, such as an end line \"send this to someone filling a form tonight\" or an on-screen caption. Compare shares per 100 views against the 0–7 shares of current story reels."
     ]
   }
 }

@@ -13100,18 +13100,34 @@
     "media_id": "18119280749111681",
     "permalink": "https://www.instagram.com/reel/DgSCW0BvYwF/",
     "posted_at": "2026-11-28T11:00:11+00:00",
-    "checked": [],
+    "checked": [
+      6
+    ],
     "slot": "16:30",
     "metrics": {
-      "views": 466,
-      "reach": 340,
-      "likes": 7,
+      "views": 724,
+      "reach": 562,
+      "likes": 9,
       "comments": 1,
       "shares": 0,
-      "saved": 0,
-      "avg_watch_s": 8.3,
-      "views_last_hour": 0
-    }
+      "saved": 3,
+      "total_interactions": 13,
+      "avg_watch_s": 8.3
+    },
+    "history": [
+      {
+        "at": "2026-11-28T18:52:58+00:00",
+        "hours": 6,
+        "views": 724,
+        "reach": 562,
+        "likes": 9,
+        "comments": 1,
+        "shares": 0,
+        "saved": 3,
+        "total_interactions": 13,
+        "avg_watch_s": 8.3
+      }
+    ]
   },
   {
     "id": "docu_magic_trick",

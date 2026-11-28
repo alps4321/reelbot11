@@ -1,11 +1,5 @@
 {
   "learned": {
-    "aspirant_pride_moment": {
-      "description": "Tell a tiny emotional story of an aspirant who is close to their dream and is stopped by a small file problem, then solved by the tool, with the narrator keeping a warm, steady tone.",
-      "from": "https://www.instagram.com/reel/DfzAdLTMCCD/",
-      "hook_pattern": "[Identity line] is in our blood",
-      "added": "2026-11-24T04:29:50+00:00"
-    },
     "struggle_to_win_story": {
       "description": "Narrate a short two-struggle story where the character is under pressure from a deadline and a problem, and the tool is the quiet turning point that lets them submit the form.",
       "from": "https://www.instagram.com/reel/Df36hwyBVcp/",
@@ -59,6 +53,12 @@
       "from": "https://www.instagram.com/reel/Df6fppGjy6i/",
       "hook_pattern": "Pro tip: there's an easy way, but here's the fun way",
       "added": "2026-11-27T13:03:47+00:00"
+    },
+    "looks_basic_hidden_power": {
+      "description": "Show a plain-looking file or tool and have the narrator claim it can do what the fancy option cannot. Then pivot with 'that's the easy part' and reveal two or three hidden abilities in quick panels.",
+      "from": "https://www.instagram.com/reel/DgSK2aCBHYw/",
+      "hook_pattern": "This looks like a basic [thing] but it can do what even a [premium thing] cannot",
+      "added": "2026-11-28T12:17:14+00:00"
     }
   }
 }

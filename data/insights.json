@@ -1,21 +1,6 @@
 [
   {
     "at": "2026-11-22T12:00:19+00:00",
-    "permalink": "https://www.instagram.com/reel/DfXRUwZPHdg/",
-    "why": "It is an 'honest review' that sets out the catch: three conditions have to be met, and it says who the offer suits and who it doesn't. The honest verdict ('smart add-on, not a game changer') builds trust.",
-    "hook_pattern": "[Hyped offer] honest review: what the headline hides",
-    "structure": [
-      "Headline offer that sounds too good",
-      "Catch: it is not what it seems",
-      "The three conditions you need",
-      "Who it is for and who it isn't",
-      "Verdict in one line"
-    ],
-    "visual": "I couldn't view these frames, so this is inferred from the caption and speech. Probably a talking creator with on-screen text.",
-    "speaking": "Fairly quick, about 3.4 words a second, with almost no pauses. Plain and sceptical, then a clear verdict."
-  },
-  {
-    "at": "2026-11-22T12:00:19+00:00",
     "permalink": "https://www.instagram.com/reel/Df7NsrfPzI2/",
     "why": "It promises hidden features and then lists them fast, so the viewer gets one surprise after another. Each item is a single concrete thing you can picture.",
     "hook_pattern": "[Thing you use] has hidden features you didn't know about",
@@ -833,5 +818,21 @@
     ],
     "visual": "Not available.",
     "speaking": "Not available."
+  },
+  {
+    "at": "2026-11-28T12:17:14+00:00",
+    "permalink": "https://www.instagram.com/reel/DgSK2aCBHYw/",
+    "why": "It opens with a bold claim that a basic-looking phone beats a Pro Max. A hands-on object then keeps changing, with a visible swap of the keypad, so every few seconds there is something new to see. The 'easy part' pivot adds a second surprise partway through.",
+    "hook_pattern": "This looks like a basic [thing] but it can do what even a [premium thing] cannot",
+    "structure": [
+      "Contrarian claim: it looks basic but beats the premium option",
+      "Quick proof of the basics (size, apps, games)",
+      "Pivot: 'but that's the easy part' and the hidden trick",
+      "Reveal of the swap or transformation",
+      "Three variants, each with one benefit",
+      "Closing line aimed at a specific type of person"
+    ],
+    "visual": "Close hand-held shots of the product on a clean desk. Short bold captions with one highlighted word, and a presenter cutaway at the pivot.",
+    "speaking": "Fast at about 4.3 words per second, with few pauses. Upbeat and confident, and the stress lands on the key noun of each sentence."
   }
 ]

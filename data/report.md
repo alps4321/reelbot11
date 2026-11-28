@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-11-28T13:15:07+00:00
+Updated 2026-11-28T14:15:29+00:00
 
-Reels made: 52. Posted: 42. Measured: 41.
+Reels made: 53. Posted: 43. Measured: 41.
 
 ## english: results by topic
 
@@ -93,7 +93,7 @@ Reels made: 52. Posted: 42. Measured: 41.
 | compress_pdf_kb | 1 | 1293.0 |
 | pdf_to_word | 1 | 1237.0 |
 | passport_photo | 1 | 971.0 |
-| unlock_aadhaar | 3 | 838.7 |
+| unlock_aadhaar | 4 | 915.5 |
 | resize_image_kb | 1 | 348.0 |
 | resize_photo_kb | 1 | 325.0 |
 | id_card_print | 5 | 218.6 |
@@ -107,10 +107,10 @@ Reels made: 52. Posted: 42. Measured: 41.
 
 | hook_style | reels | avg score |
 |---|---|---|
+| contrarian | 2 | 747.0 |
 | manual | 2 | 648.0 |
 | question | 10 | 475.7 |
 | problem | 6 | 352.7 |
-| contrarian | 1 | 348.0 |
 | story_open | 1 | 200.0 |
 | how_to | 1 | 170.0 |
 | bold_claim | 1 | 157.0 |
@@ -122,8 +122,8 @@ Reels made: 52. Posted: 42. Measured: 41.
 |---|---|---|
 | what_if | 1 | 1293.0 |
 | manual | 2 | 648.0 |
+| secret_answer | 18 | 391.1 |
 | discovery | 1 | 348.0 |
-| secret_answer | 17 | 346.7 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
 
@@ -131,8 +131,8 @@ Reels made: 52. Posted: 42. Measured: 41.
 
 | pace | reels | avg score |
 |---|---|---|
+| natural | 10 | 356.3 |
 | brisk | 9 | 306.8 |
-| natural | 9 | 268.6 |
 | calm | 2 | 214.0 |
 
 ## hinglish: results by distance
@@ -140,7 +140,7 @@ Reels made: 52. Posted: 42. Measured: 41.
 | distance | reels | avg score |
 |---|---|---|
 | far | 2 | 274.0 |
-| near | 16 | 158.0 |
+| near | 17 | 216.1 |
 
 ## hinglish: what the bot has learned
 
@@ -170,13 +170,14 @@ Reels made: 52. Posted: 42. Measured: 41.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-28 | hinglish | general | magic_trick | Phone dekhe bina battery % aur exact umar? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgSchH5BYeA/) |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! | 466 | 8.3 | 7 | 1 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgSCW0BvYwF/) |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hai? |  |  |  |  |  |  |  | dry run |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hota |  |  |  |  |  |  |  | dry run |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN ka password PAN number nahi hai |  |  |  |  |  |  |  | dry run |
 | 2026-11-28 | english | convert_image | did_you_know | Your iPhone photo is secretly not a JPG. | 163 | 7.2 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgRoCPAgezW/) |
 | 2026-11-28 | hinglish | id_card_print | secret_answer | Aadhaar ka print out original jitna valid hai? | 137 | 4.8 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgRaeCMhwbc/) |
-| 2026-11-27 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password, Aadhaar number nahi hota. | 1211 | 7.5 | 17 | 0 | 9 | 21 |  | [open](https://www.instagram.com/reel/DgPsFnATBVV/) |
+| 2026-11-27 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password, Aadhaar number nahi hota. | 1211 | 7.5 | 17 | 0 | 9 | 21 | 1146 | [open](https://www.instagram.com/reel/DgPsFnATBVV/) |
 | 2026-11-27 | english | pdf_to_word | story | Priya's interview call came at 6 PM. | 120 | 7.1 | 1 | 0 | 0 | 0 | 94 | [open](https://www.instagram.com/reel/DgPDPs1MmXt/) |
 | 2026-11-27 | hinglish | id_card_print | secret_answer | Masked Aadhaar kya hota hai? | 145 | 3.0 | 1 | 0 | 0 | 0 | 91 | [open](https://www.instagram.com/reel/DgO1I2mudzS/) |
 | 2026-11-26 | hinglish | bank_statement_excel | secret_answer | HDFC bank statement PDF ka password kya hai? | 137 | 5.0 | 1 | 0 | 0 | 1 | 97 | [open](https://www.instagram.com/reel/DgNHnVtxwdX/) |

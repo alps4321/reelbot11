@@ -1,12 +1,15 @@
 # Live reel stats
 
-Updated 28 Nov 2026, 09:56 AM India time (refreshed about every 5 minutes)
+Updated 28 Nov 2026, 06:22 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-11-27 | Aadhaar PDF ka password number nahi, naam ke 4 CAP | 601 | +134 | 7.4 | 10 | 0 | 4 | 12 | [open](https://www.instagram.com/reel/DgPsFnATBVV/) |
-| 2026-11-27 | Priya had a PDF resume, one wrong phone number and | 120 | +11 | 7.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgPDPs1MmXt/) |
-| 2026-11-27 | Masked Aadhaar mein sirf last 4 digit dikhte hain, | 145 | +4 | 3.0 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgO1I2mudzS/) |
+| 2026-11-28 | e-PAN ka password PAN number nahi hota. Birthday D | 466 | +0 | 8.3 | 7 | 1 | 0 | 0 | [open](https://www.instagram.com/reel/DgSCW0BvYwF/) |
+| 2026-11-28 | Your iPhone photo opens fine, but the form says wr | 163 | +0 | 7.2 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgRoCPAgezW/) |
+| 2026-11-28 | Aadhaar ka print out lene se pehle doubt tha? UIDA | 137 | +0 | 4.8 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgRaeCMhwbc/) |
+| 2026-11-27 | Aadhaar PDF ka password number nahi, naam ke 4 CAP | 1211 | +610 | 7.5 | 17 | 0 | 9 | 21 | [open](https://www.instagram.com/reel/DgPsFnATBVV/) |
+| 2026-11-27 | Priya had a PDF resume, one wrong phone number and | 120 | +0 | 7.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgPDPs1MmXt/) |
+| 2026-11-27 | Masked Aadhaar mein sirf last 4 digit dikhte hain, | 145 | +0 | 3.0 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgO1I2mudzS/) |
 | 2026-11-26 | HDFC statement PDF khul nahi raha? NetBanking ya a | 137 | +0 | 5.0 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgNHnVtxwdX/) |
 | 2026-11-26 | Meera cropped her photo three times before she lea | 115 | +0 | 8.0 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgMeYcXzcfb/) |
 | 2026-11-26 | e-PAN ka password aapki date of birth hai, DDMMYYY | 211 | +0 | 4.1 | 3 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgMQ4HUB-s5/) |
@@ -31,7 +34,7 @@ Updated 28 Nov 2026, 09:56 AM India time (refreshed about every 5 minutes)
 | 2026-11-19 | Rohan learned it the hard way: important mails can | 143 | +0 | 8.2 | 2 | 1 | 0 | 0 | [open](https://www.instagram.com/reel/Df6etz3jcm7/) |
 | 2026-11-19 | Screenshot lena shortcut lagta hai, par form mein  | 187 | +0 | 8.8 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Df6PCtYDKsH/) |
 | 2026-11-19 | Phone ki battery ko 100% tak charge karna zaroori  | 436 | +0 | 6.8 | 8 | 0 | 1 | 2 | [open](https://www.instagram.com/reel/Df5Yvw8Eckp/) |
-| 2026-11-18 | Rohan ki 6 MB PDF 180 KB ban gayi, aur form time p | 1323 | +0 | 8.8 | 16 | 1 | 0 | 4 | [open](https://www.instagram.com/reel/Df4hglbgBie/) |
+| 2026-11-18 | Rohan ki 6 MB PDF 180 KB ban gayi, aur form time p | 1324 | +1 | 8.8 | 17 | 1 | 0 | 4 | [open](https://www.instagram.com/reel/Df4hglbgBie/) |
 | 2026-11-18 | One hour of erasing vs 10 seconds. Same selfie, cl | 449 | +0 | 6.2 | 3 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Df34jo3pcP6/) |
 | 2026-11-18 | PDF mein ek line badalni thi, aur Rohan resume dob | 1332 | +0 | 9.2 | 7 | 2 | 0 | 13 | [open](https://www.instagram.com/reel/Df3sRygisaf/) |
 | 2026-11-17 | Stop paying the cyber cafe for these 5 things 👇 | 147 | +0 | 4.1 | 1 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Df2KxDjjwSe/) |

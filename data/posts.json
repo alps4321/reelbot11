@@ -13415,5 +13415,296 @@
     "posted_at": "2026-11-28T17:00:10+00:00",
     "checked": [],
     "slot": "22:30"
+  },
+  {
+    "id": "20261128-190338-english",
+    "created_at": "2026-11-28T19:14:13+00:00",
+    "language": "english",
+    "topic": "remove_background",
+    "hook_style": "how_to",
+    "format": "what_if",
+    "pace": "natural",
+    "distance": null,
+    "answer": null,
+    "idea": "What if your passport photo had a clean white background in 5 seconds?",
+    "plan_reason": "proven tool (top 5, rotating); hook style: best so far; format: new test; pace: best so far; idea from the niche scout",
+    "title": "Pappu's passport photo gets a white background",
+    "hook": "What if your photo background was white in 5 seconds?",
+    "seconds": 22.4,
+    "script": {
+      "title": "Pappu's passport photo gets a white background",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "What if your photo background was white in 5 seconds?",
+          "emphasis": [
+            "white",
+            "5 seconds"
+          ],
+          "voice": "What if your passport photo got a clean white background... in five seconds?",
+          "say": "What if your passport photo got a clean white background in 5 seconds?",
+          "label": "PHOTO STUDIO QUEUE",
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.6,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Rejected! Messy background.",
+          "emphasis": [
+            "Rejected"
+          ],
+          "voice": "Pappu's photo had a messy background.",
+          "say": "Pappu's photo had a messy background.",
+          "label": "DAY 1",
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.6,
+              "look": "right"
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "passport.jpg",
+              "size": "1.1 MB",
+              "message": "Background not white"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Pappu's fix: a bedsheet",
+          "emphasis": [
+            "bedsheet"
+          ],
+          "voice": "So Pappu hung a white bedsheet.",
+          "say": "So Pappu hung a white bedsheet.",
+          "label": "DAY 2",
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "point",
+              "x": 0.0,
+              "look": "camera",
+              "float": {
+                "text": "Perfect!",
+                "color": "#ffb02e"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Still rejected. Again.",
+          "emphasis": [
+            "rejected"
+          ],
+          "voice": "Sharma Uncle said, rejected again!",
+          "say": "Sharma Uncle said, rejected again!",
+          "label": "DAY 3",
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.7,
+              "look": "right"
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true,
+              "float": {
+                "text": "REJECTED",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Chinki: Remove Background.",
+          "emphasis": [
+            "Remove Background"
+          ],
+          "voice": "Chinki said, use Remove Background... on I love documents dot A I.",
+          "say": "Chinki: use Remove Background on ilovedocuments.ai",
+          "label": "WEEK 2",
+          "set": "park",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 1.05,
+              "look": "left"
+            },
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": 0.2,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Remove Background"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Clean white. Free. No upload.",
+          "emphasis": [
+            "Clean white"
+          ],
+          "voice": "Docu, help! ... Clean white background. Free, in your browser.",
+          "say": "Docu, help! Clean white background. Free, in your browser.",
+          "label": null,
+          "set": "park",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.7,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "passport.jpg",
+              "size": "180 KB",
+              "message": "Background removed"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Sharma Uncle: Accepted.",
+          "emphasis": [
+            "Accepted"
+          ],
+          "voice": "Sharma Uncle quietly asked, how did you do it?",
+          "say": "Sharma Uncle quietly asked, how did you do it?",
+          "label": "NEXT MORNING",
+          "set": "office",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": 0.7,
+              "look": "left",
+              "tie": true,
+              "float": {
+                "text": "Accepted",
+                "color": "#34c759"
+              }
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.7,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Save this for your next form.",
+          "say": "Save this for your next form.",
+          "label": null,
+          "set": "sunset",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Pappu tried a bedsheet. Chinki tried Remove Background. Guess who got accepted? 😄\nFree, no sign-up, no watermark, and files stay on your device.\nComment 'photo' and send this to someone filling a form tonight.\nilovedocuments.ai",
+      "hashtags": [
+        "#passportphoto",
+        "#idphoto",
+        "#removebackground",
+        "#onlineform",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "Pappu tried a bedsheet. Chinki tried Remove Background. Guess who got accepted? 😄\nFree, no sign-up, no watermark, and files stay on your device.\nComment 'photo' and send this to someone filling a form tonight.\nilovedocuments.ai\n\n#passportphoto #idphoto #removebackground #onlineform #ilovedocuments",
+    "video": "20261128-190338-english.mp4",
+    "media_id": "18134737705744929",
+    "permalink": "https://www.instagram.com/reel/DgS-yO3BUgl/",
+    "posted_at": "2026-11-28T20:00:09+00:00",
+    "checked": [],
+    "slot": "01:30"
   }
 ]

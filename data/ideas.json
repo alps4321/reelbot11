@@ -1,65 +1,5 @@
 [
   {
-    "tool": "protect_pdf",
-    "format": "disguise_reveal_then_objections",
-    "hook_en": "This plain PDF is secretly a locked safe, and nobody can peek inside.",
-    "hook_hinglish": "Ye simple PDF asal mein ek locked tijori hai, andar koi jhaank nahi sakta.",
-    "angle": "A character shares a resume PDF with personal details. Narration adds a password and answers 'what if someone forwards it?' and 'what if I forget the password?'.",
-    "from": "https://www.instagram.com/reel/DgFT6_whi4Z/",
-    "added": "2026-11-23T13:42:19+00:00",
-    "used": 1
-  },
-  {
-    "tool": "redact_pdf",
-    "format": "fine_print_reveal",
-    "hook_en": "Your bank statement is hiding your private details in plain sight. Hide them before you share it.",
-    "hook_hinglish": "Aapke bank statement mein private details saaf dikh rahi hain. Share karne se pehle chhupa lo.",
-    "angle": "A character sends a statement to a landlord. A panel zooms in on the account number and balance, then blacks them out.",
-    "from": "https://www.instagram.com/reel/DgFT6_whi4Z/",
-    "added": "2026-11-23T13:42:19+00:00",
-    "used": 1
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "live_alert_urgency",
-    "hook_en": "Big update for form fillers: your PDF doesn't have to be rejected for size anymore.",
-    "hook_hinglish": "Form bharne walon ke liye badi update: ab PDF size ki wajah se reject nahi hogi.",
-    "angle": "A character's 4 MB PDF gets 'file too large' an hour before the deadline. A panel shows it shrinking under the limit and the upload succeeding.",
-    "from": "https://www.instagram.com/reel/DfjzYxouc_v/",
-    "added": "2026-11-23T13:42:19+00:00",
-    "used": 1
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "relatable_roast_reassure",
-    "hook_en": "A photo upload that won't reject you on the last day of the form? Rare.",
-    "hook_hinglish": "Last date par photo upload reject na ho? Bohot rare hai.",
-    "angle": "Two characters joke about a portal that always says 'photo must be 20-50 KB'. Then the photo gets resized and accepted.",
-    "from": "https://www.instagram.com/reel/Df3EISelhJ6/",
-    "added": "2026-11-23T13:42:19+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "hidden_features_rapid_list",
-    "hook_en": "One file, five documents: this free trick puts all your certificates into a single PDF.",
-    "hook_hinglish": "Ek file, paanch documents: ye free trick saare certificates ek hi PDF mein daal deti hai.",
-    "angle": "A character holds a pile of scattered marksheets, ID and photo. Panels show them joining into one tidy PDF, with a quick rundown of what goes in.",
-    "from": "https://www.instagram.com/reel/DgFT6_whi4Z/",
-    "added": "2026-11-23T13:42:19+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "proof_shots_showcase",
-    "hook_en": "This photo was 3 MB. The form wanted 50 KB. Watch.",
-    "hook_hinglish": "Photo 3 MB ki thi, form ko chahiye sirf 50 KB. Dekho kya hua.",
-    "angle": "A character's photo keeps getting rejected by the exam portal; the tool brings it to 20-50 KB and the green success panel shows the size.",
-    "from": "https://www.instagram.com/reel/DgFtl6tMhGQ/",
-    "added": "2026-11-24T04:29:50+00:00",
-    "used": 0
-  },
-  {
     "tool": "resize_signature_kb",
     "format": "hot_take_problem_callout",
     "hook_en": "Why does every form reject your signature? It is not you, it is the size.",
@@ -797,6 +737,66 @@
     "angle": "A tangled statement PDF becomes tidy rows and columns, and the narrator shows the hidden power of sorting and totals.",
     "from": "https://www.instagram.com/reel/DgT3SERR4h-/",
     "added": "2026-11-29T04:32:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "guess_the_number_reveal",
+    "hook_en": "This photo was 4 MB. The form wanted under 50 KB. Guess what it became.",
+    "hook_hinglish": "Photo 4 MB ki thi. Form ko chahiye tha 50 KB se kam. Guess karo kitni hui?",
+    "angle": "A student's photo is rejected by a government form; the narrator teases the size, then reveals the tiny number on a big panel.",
+    "from": "https://www.instagram.com/reel/DfcGpp7O6ap/",
+    "added": "2026-11-29T12:31:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "best_under_limit_picks",
+    "hook_en": "Best way to get a PDF under 200 KB without it going blurry?",
+    "hook_hinglish": "PDF ko 200 KB ke neeche kaise laaye bina blur kiye?",
+    "angle": "A job seeker tries three ways to shrink a scanned PDF; only one fits under the portal limit and stays readable.",
+    "from": "https://www.instagram.com/reel/Dfbb0lQIWUE/",
+    "added": "2026-11-29T12:31:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "inner_voice_skit",
+    "hook_en": "The voice in your head at 11:50 PM: 'Why are there five separate PDFs?'",
+    "hook_hinglish": "Raat 11:50 pe dimaag ki awaaz: 'Ye paanch alag PDF kyun hain?'",
+    "angle": "A candidate panics before a midnight deadline while the inner voice spirals, then merges five files into one calmly.",
+    "from": "https://www.instagram.com/reel/Dfz_CpvFNOr/",
+    "added": "2026-11-29T12:31:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "signature_bg_remover",
+    "format": "wait_or_do_it_now_verdict",
+    "hook_en": "Reviewing the most awkward way to add your signature to a form: the verdict is in.",
+    "hook_hinglish": "Form pe signature lagane ka sabse ajeeb tareeka review kiya: verdict ye raha.",
+    "angle": "A character tries printing, signing and rescanning; the narrator gives a deadpan verdict, then shows the instant cleaned signature.",
+    "from": "https://www.instagram.com/reel/Df7TKADhjVv/",
+    "added": "2026-11-29T12:31:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "two_friends",
+    "hook_en": "Two friends downloaded Aadhaar. Only one could open it.",
+    "hook_hinglish": "Do doston ne Aadhaar download kiya. Khula sirf ek ka.",
+    "angle": "One friend is stuck on the password prompt while the other shows the fix, so the viewer saves it for a friend.",
+    "from": "https://www.instagram.com/reel/Df4gPn2Rl3e/",
+    "added": "2026-11-29T12:31:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "inner_voice_skit",
+    "hook_en": "He almost skipped the photo studio line, and then found this.",
+    "hook_hinglish": "Wo photo studio ki line se bhaagne wala tha, phir ye mila.",
+    "angle": "A tired student's inner coach talks them out of paying for a studio and into making the passport photo at home.",
+    "from": "https://www.instagram.com/reel/Df5EsZfnIiy/",
+    "added": "2026-11-29T12:31:03+00:00",
     "used": 0
   }
 ]

@@ -1,89 +1,5 @@
 [
   {
-    "at": "2026-11-23T04:28:33+00:00",
-    "permalink": "https://www.instagram.com/reel/DftXLfuBVRI/",
-    "why": "A sale announcement for government-exam students, with urgency from the live sale and a code. It works because the audience is clearly targeted, but it is a promotion, so it is not a good model for us.",
-    "hook_pattern": "'Sale is live' + urgency + discount.",
-    "structure": [
-      "Urgent alert",
-      "Offer details",
-      "Code"
-    ],
-    "visual": "Promotional graphics with price text.",
-    "speaking": "No speech is available. The tone is urgent."
-  },
-  {
-    "at": "2026-11-23T13:42:19+00:00",
-    "permalink": "https://www.instagram.com/reel/DgFT6_whi4Z/",
-    "why": "It opens with a curiosity claim ('hides your deep dark secret, nobody can break in'). It then shows an ordinary-looking object that turns out to be something else, and each feature answers a doubt the viewer would have (what if someone walks off with it, what if they force it open). The close is a s",
-    "hook_pattern": "This [ordinary-looking thing] hides [something valuable] and nobody can get in",
-    "structure": [
-      "Bold claim about a hidden secret, with an on-screen title",
-      "Show it looking completely normal (clock, charger)",
-      "Reveal: 'press here and the plot thickens', it is actually a safe",
-      "List the unlock methods and the instant lock on a wrong try",
-      "Answer the objections one by one: the cable, the steel, the impact test",
-      "Quick note on power options",
-      "Verdict line, then share it with a specific friend"
-    ],
-    "visual": "Presenter in a bold-colored studio alternating with close-up product shots. Large white word-by-word captions with a highlighted word, and a short title overlay on top.",
-    "speaking": "Fast (about 3.9 words/s) with almost no pauses. Confident, playful tone, with a personal proof line ('Trust me, I tried') and a punchy verdict."
-  },
-  {
-    "at": "2026-11-23T13:42:19+00:00",
-    "permalink": "https://www.instagram.com/reel/DfjzYxouc_v/",
-    "why": "A 'big updates' headline promises several new things at once, and the caption asks viewers to share it in DMs and groups. That gives it a strong share motive and a news-alert urgency, which explains the 1.6M views.",
-    "hook_pattern": "Big [platform] updates just dropped: here's what changed for you",
-    "structure": [
-      "Urgent headline about new updates",
-      "Rapid run through the changes",
-      "Prompt to share with friends and groups"
-    ],
-    "visual": "Not visible (no video or speech). Likely screen recordings of the app with headline text.",
-    "speaking": "Not available; the caption points to a fast, energetic news tone."
-  },
-  {
-    "at": "2026-11-23T13:42:19+00:00",
-    "permalink": "https://www.instagram.com/reel/Df3EISelhJ6/",
-    "why": "It personifies the tool as a study partner that won't ghost you, which is relatable and funny. It names a deadline pressure point (finals) and makes a clear 'free' promise.",
-    "hook_pattern": "A [helper] that won't ghost you during [stressful period]? Rare.",
-    "structure": [
-      "Relatable quip about unreliable study partners",
-      "Name the tool as the fix",
-      "Say it's free"
-    ],
-    "visual": "Not visible (no video or speech). Likely app screen recordings.",
-    "speaking": "Not available; the caption is dry and witty."
-  },
-  {
-    "at": "2026-11-24T04:29:50+00:00",
-    "permalink": "https://www.instagram.com/reel/DgFtl6tMhGQ/",
-    "why": "It shows the result first (real wildlife photos) and ties it to an upcoming launch date, so viewers watch for the proof. The creator is on screen in the field with the product, which builds trust, and the clean full-frame photos are the payoff.",
-    "hook_pattern": "Watch what [product] can capture, then the proof shots roll",
-    "structure": [
-      "Creator announces the thing and what he is about to show",
-      "Behind-the-scenes shots of the creator using it in the field",
-      "Rapid cuts of the finished results, each in a clean frame",
-      "Launch date stated as the closer"
-    ],
-    "visual": "Handheld outdoor footage, then framed result photos on a blurred background, with a creator cameo at the start",
-    "speaking": "Fast, excited, about 3.4 words/s with no pauses, one breathless sentence that promises the outputs"
-  },
-  {
-    "at": "2026-11-24T04:29:50+00:00",
-    "permalink": "https://www.instagram.com/reel/Df7PMbfvefK/",
-    "why": "A bold topic, a short complaint ('needs bug fixes') and a direct-to-camera creator get a comment-friendly reaction. Game footage cut in above the speaker keeps the eye moving.",
-    "hook_pattern": "[Famous thing] needs fixing, here is the problem",
-    "structure": [
-      "Strong opinion in the caption and the first line",
-      "Game clip shown above the speaker",
-      "Creator explains the glitch with hand gestures",
-      "Short, punchy ending"
-    ],
-    "visual": "Split screen: game footage on top, orange-shirted creator talking to camera below, with a small title tag",
-    "speaking": "Conversational, gestures, about 3.4 words/s, a casual 'bhai' tone"
-  },
-  {
     "at": "2026-11-24T04:29:50+00:00",
     "permalink": "https://www.instagram.com/reel/Df7PCokPZUL/",
     "why": "It turns game stats into a lesson about real life ('what you eat changes your whole path'), which is relatable and funny. The stats screen is shown as proof, and the creator explains the cause and effect slowly.",
@@ -842,5 +758,90 @@
     ],
     "visual": "Split screen or alternating A and B outputs with big labels.",
     "speaking": "Short and neutral, so the viewer judges for themselves."
+  },
+  {
+    "at": "2026-11-29T12:31:03+00:00",
+    "permalink": "https://www.instagram.com/reel/DfcGpp7O6ap/",
+    "why": "A trusted tech personality turns a boring utility (a recharge plan) into a clear, concrete promise: unlimited data at a stated price tier. The price-tier hashtags show a number-led offer that viewers instantly compare with what they pay now.",
+    "hook_pattern": "Here is the exact thing you pay for, now at a number so low you will check your own bill",
+    "structure": [
+      "Name the everyday cost the viewer already pays",
+      "Show the new number big on screen",
+      "Show what is included in plain words",
+      "Make the viewer compare with their own situation",
+      "Close on a simple next step"
+    ],
+    "visual": "Presenter-led, bold price numbers, short punchy cuts, brand colours",
+    "speaking": "Fast, confident, upbeat; the number is stressed and followed by a short pause"
+  },
+  {
+    "at": "2026-11-29T12:31:03+00:00",
+    "permalink": "https://www.instagram.com/reel/Df7TKADhjVv/",
+    "why": "It borrows the most hyped topic of the moment (GTA 6) and attaches a playful, joke-style twist ('phone review'), so curiosity and humour both pull the viewer in. A familiar cultural hook needs no explanation, which is why it earned high likes and shares.",
+    "hook_pattern": "Reviewing [hyped thing everyone is waiting for] but with a surprising twist",
+    "structure": [
+      "Name the hyped thing with a wink",
+      "Set up a mock-serious review",
+      "Land the twist or joke",
+      "Quick verdict"
+    ],
+    "visual": "Fast comedic cuts, gaming-style visuals, meme energy",
+    "speaking": "Deadpan then excited, short sentences, a beat before the punchline"
+  },
+  {
+    "at": "2026-11-29T12:31:03+00:00",
+    "permalink": "https://www.instagram.com/reel/Df4gPn2Rl3e/",
+    "why": "It reacts to a shared event and explicitly asks viewers to send it to the friends they will share the experience with, which drives shares. The emotional reaction is the content.",
+    "hook_pattern": "Reacting to [big shared moment], send this to the people you will go through it with",
+    "structure": [
+      "Show the big moment",
+      "Show a big reaction",
+      "Name who should see this",
+      "Short wrap"
+    ],
+    "visual": "Screen footage of the event with a reaction face and emoji-heavy captions",
+    "speaking": "Excited, high energy, rising pitch"
+  },
+  {
+    "at": "2026-11-29T12:31:03+00:00",
+    "permalink": "https://www.instagram.com/reel/Dfz_CpvFNOr/",
+    "why": "It dramatises a relatable inner monologue, the feeling of not knowing what to do next, with a character voicing the self-doubt. Relatable comedy brings views even without a hard sell.",
+    "hook_pattern": "The voice in your head when [relatable stuck moment]",
+    "structure": [
+      "Person stuck on a task",
+      "Inner voice gives silly advice",
+      "Escalation",
+      "Light resolution"
+    ],
+    "visual": "Skit with a person and a voiceover for the inner voice",
+    "speaking": "Dry, comedic, two distinct voices"
+  },
+  {
+    "at": "2026-11-29T12:31:03+00:00",
+    "permalink": "https://www.instagram.com/reel/Dfbb0lQIWUE/",
+    "why": "A superlative question plus an explicit price ceiling ('under 1 lakh') makes the viewer curious about whether it is worth it. The limit frames a clear decision.",
+    "hook_pattern": "Best [thing] ever? Under [budget or limit]",
+    "structure": [
+      "Superlative question",
+      "Show the standout feature",
+      "Price or limit check",
+      "Who should buy"
+    ],
+    "visual": "Product close-ups, spec overlays, clean cuts",
+    "speaking": "Enthusiastic, clear, spec words stressed"
+  },
+  {
+    "at": "2026-11-29T12:31:03+00:00",
+    "permalink": "https://www.instagram.com/reel/Df5EsZfnIiy/",
+    "why": "It frames a person as a hero who did not quit, with an inner coach voice pushing them. The underdog emotional arc keeps people watching to the end.",
+    "hook_pattern": "He almost quit, but the voice in his head would not let him",
+    "structure": [
+      "Struggle",
+      "Doubt",
+      "Inner coach pushes",
+      "Win"
+    ],
+    "visual": "Cinematic story clips with voiceover",
+    "speaking": "Warm, encouraging, slower, with emotional emphasis"
   }
 ]

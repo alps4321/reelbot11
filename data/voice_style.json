@@ -241,8 +241,8 @@
       "per_k": 0.1
     }
   ],
-  "notes": "The strongest speakers (Reels 1 and 3) keep a steady, conversational pace of about 3 words per second with very few pauses, and they put the stakes or the price limit in the first sentence. Weak ones (Reel 2) go flat with long dead pauses, so we should keep energy up, stress the numbers (KB, rupees, deadline), and pause only right before a reveal.",
-  "updated": "2026-11-29T04:32:35+00:00",
+  "notes": "The strongest speakers keep short sentences, stress the key number or twist, and drop a short pause right before the reveal or punchline. They match energy to the moment: fast and upbeat for offers and reactions, slower and warmer for emotional beats.",
+  "updated": "2026-11-29T12:31:03+00:00",
   "words_per_second": 3.23,
   "pause_s": 0.34
 }

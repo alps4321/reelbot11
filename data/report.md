@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-11-28T20:05:30+00:00
+Updated 2026-11-29T05:00:12+00:00
 
-Reels made: 55. Posted: 45. Measured: 41.
+Reels made: 56. Posted: 46. Measured: 44.
 
 ## english: results by topic
 
@@ -170,9 +170,10 @@ Reels made: 55. Posted: 45. Measured: 41.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-28 | english | remove_background | what_if | What if your photo background was white in 5 seconds? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |
-| 2026-11-28 | hinglish | bank_statement_excel | secret_answer | HDFC PDF ka password kya hai? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgSpaAShQjX/) |
-| 2026-11-28 | hinglish | general | magic_trick | Phone dekhe bina battery % aur exact umar? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgSchH5BYeA/) |
+| 2026-11-29 | hinglish | id_card_print | secret_answer | Masked Aadhaar full number nahi hota |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgT_htcTRWq/) |
+| 2026-11-28 | english | remove_background | what_if | What if your photo background was white in 5 seconds? | 129 | 6.5 | 1 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |
+| 2026-11-28 | hinglish | bank_statement_excel | secret_answer | HDFC PDF ka password kya hai? | 195 | 9.4 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgSpaAShQjX/) |
+| 2026-11-28 | hinglish | general | magic_trick | Phone dekhe bina battery % aur exact umar? | 169 | 8.2 | 3 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgSchH5BYeA/) |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! | 724 | 8.3 | 9 | 1 | 0 | 3 |  | [open](https://www.instagram.com/reel/DgSCW0BvYwF/) |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hai? |  |  |  |  |  |  |  | dry run |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hota |  |  |  |  |  |  |  | dry run |

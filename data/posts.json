@@ -13135,7 +13135,9 @@
     "posted_at": "2026-11-28T14:15:28+00:00",
     "media_id": "17955832842342888",
     "permalink": "https://www.instagram.com/reel/DgSchH5BYeA/",
-    "checked": [],
+    "checked": [
+      6
+    ],
     "language": "hinglish",
     "topic": "general",
     "hook_style": "challenge",
@@ -13143,7 +13145,31 @@
     "hook": "Phone dekhe bina battery % aur exact umar?",
     "seconds": 43.7,
     "caption": "Docu ka magic trick 🎩✨\nPhone dekhe bina battery % aur exact umar! Calculator kholo, 5 steps karo aur apna number comment mein likho 👇\nYahi trick dost pe try karo 😄 (ye trick sirf 2026 mein chalti hai 😉)\n\nPDF aur photo ke free tools: ilovedocuments.ai\n\n#magictrick #mathtrick #calculatortrick #mindblown #ilovedocuments",
-    "queued": true
+    "queued": true,
+    "metrics": {
+      "views": 169,
+      "reach": 138,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 3,
+      "avg_watch_s": 8.2
+    },
+    "history": [
+      {
+        "at": "2026-11-29T04:28:46+00:00",
+        "hours": 6,
+        "views": 169,
+        "reach": 138,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 3,
+        "avg_watch_s": 8.2
+      }
+    ]
   },
   {
     "id": "20261128-155440-hinglish",
@@ -13413,8 +13439,34 @@
     "media_id": "18034316162919835",
     "permalink": "https://www.instagram.com/reel/DgSpaAShQjX/",
     "posted_at": "2026-11-28T17:00:10+00:00",
-    "checked": [],
-    "slot": "22:30"
+    "checked": [
+      6
+    ],
+    "slot": "22:30",
+    "metrics": {
+      "views": 195,
+      "reach": 159,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 2,
+      "avg_watch_s": 9.4
+    },
+    "history": [
+      {
+        "at": "2026-11-29T04:28:47+00:00",
+        "hours": 6,
+        "views": 195,
+        "reach": 159,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "avg_watch_s": 9.4
+      }
+    ]
   },
   {
     "id": "20261128-190338-english",
@@ -13704,7 +13756,274 @@
     "media_id": "18134737705744929",
     "permalink": "https://www.instagram.com/reel/DgS-yO3BUgl/",
     "posted_at": "2026-11-28T20:00:09+00:00",
+    "checked": [
+      6
+    ],
+    "slot": "01:30",
+    "metrics": {
+      "views": 129,
+      "reach": 107,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 2,
+      "avg_watch_s": 6.5
+    },
+    "history": [
+      {
+        "at": "2026-11-29T04:28:48+00:00",
+        "hours": 6,
+        "views": 129,
+        "reach": 107,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 2,
+        "avg_watch_s": 6.5
+      }
+    ]
+  },
+  {
+    "id": "20261129-042859-hinglish",
+    "created_at": "2026-11-29T04:38:52+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "masked_aadhaar",
+    "idea": "",
+    "plan_reason": "testing a less-tried tool; proven formula slot; hook style: best so far; format: new test; pace: best so far",
+    "title": "Masked Aadhaar: last 4 digits hi dikhte hain",
+    "hook": "Masked Aadhaar full number nahi hota",
+    "seconds": 20.8,
+    "script": {
+      "title": "Masked Aadhaar: last 4 digits hi dikhte hain",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Masked Aadhaar full number nahi hota",
+          "emphasis": [
+            "Masked",
+            "nahi"
+          ],
+          "voice": "मास्क्ड आधार में पूरा नंबर नहीं दिखता... पता है क्यों?",
+          "say": "Masked Aadhaar mein poora number nahi dikhta pata hai kyun?",
+          "label": "11:58 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera",
+              "float": {
+                "text": "Aadhaar?!",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "11:58 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "पप्पू ने पूरा आधार फॉर्म वाले अंकल को भेज दिया।",
+          "say": "Pappu ne poora Aadhaar form wale uncle ko bhej diya.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": -0.8,
+              "look": "right"
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true,
+              "float": {
+                "text": "POORA?!",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "शर्मा अंकल बोले, इतना रिस्क क्यों लिया?",
+          "say": "Sharma Uncle bole, itna risk kyun liya?",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": -0.6,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "aadhaar.pdf",
+              "size": "1.2 MB",
+              "message": "Full number visible"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "चिंकी बोली, जवाब ये है...",
+          "say": "Chinki boli, jawab ye hai",
+          "label": null,
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "xxxx-xxxx-1998",
+          "emphasis": [
+            "xxxx-xxxx"
+          ],
+          "voice": "पहले 8 अंक xxxx हो जाते हैं। सिर्फ आखिरी 4 दिखते हैं।",
+          "say": "Pehle 8 digits xxxx ho jaate hain. Sirf aakhri 4 dikhte hain.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": -0.35,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "xxxx-xxxx-1998"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Download time pe choose karo",
+          "emphasis": [
+            "choose"
+          ],
+          "voice": "e-Aadhaar डाउनलोड करते वक्त चुनो। शेयर करना सेफ रहता है।",
+          "say": "e-Aadhaar download karte waqt chuno. Share karna safe rehta hai.",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": -0.8,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "aadhaar.pdf",
+              "size": "",
+              "message": "Safer to share"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो। आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo. ilovedocuments.ai",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Masked Aadhaar = pehle 8 digits xxxx, sirf aakhri 4 visible. Download time pe choose karo. Aapne kabhi masked Aadhaar use kiya? Comment karo 👇\nilovedocuments.ai",
+      "hashtags": [
+        "#Aadhaar",
+        "#MaskedAadhaar",
+        "#eAadhaar",
+        "#DocumentTips",
+        "#Hinglish"
+      ]
+    },
+    "caption": "Masked Aadhaar = pehle 8 digits xxxx, sirf aakhri 4 visible. Download time pe choose karo. Aapne kabhi masked Aadhaar use kiya? Comment karo 👇\nilovedocuments.ai\n\n#Aadhaar #MaskedAadhaar #eAadhaar #DocumentTips #Hinglish",
+    "video": "20261129-042859-hinglish.mp4",
+    "media_id": "18082799513742014",
+    "permalink": "https://www.instagram.com/reel/DgT_htcTRWq/",
+    "posted_at": "2026-11-29T05:00:12+00:00",
     "checked": [],
-    "slot": "01:30"
+    "slot": "10:30"
   }
 ]

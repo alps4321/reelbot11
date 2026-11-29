@@ -1,25 +1,25 @@
 {
   "hinglish": {
-    "measured": 24,
-    "updated": "2026-11-28T15:54:21+00:00",
+    "measured": 26,
+    "updated": "2026-11-29T12:53:57+00:00",
     "keep": [
-      "Lead with a direct 'password kya hota hai?' question on Aadhaar PDFs, in the exact wording 'Aadhaar PDF ka password kya hota hai? 🔐'. It is the top reel at 1971 views, 24 saves and 18 shares. The same topic's contrarian hook ('Aadhaar PDF ka password, Aadhaar number nahi hota.') also did well with 1211 views, 21 saves and 9 shares, and 610 of those views came in the last hour.",
-      "Pick topics where the viewer has a pressing document problem: Aadhaar PDF unlock, compress PDF to KB, PDF to Word edit. These got the most views, and the saves and shares suggest people want to keep the answer.",
-      "Keep hooks short and plain, 5 to 9 words, with one clear promise (e.g. 'PDF ko edit kaise karein?', 'What if your PDF is too big?'). The top 5 all follow this.",
-      "Aim for average watch time of about 8 seconds or more. All top-5 reels averaged 7.5 to 9.2s, and weaker reels sat at 2 to 5s. The reels with the longest watch times were also the ones with the most views.",
-      "Make one broad, utility-style 'one website for all PDF and photo jobs' reel. The 'PDF ya photo ka koi bhi kaam ho – ek hi website kaafi hai 👇' reel got 920 views with no hook style or format variety, so the broad promise alone may work."
+      "Use the Aadhaar-password angle: the top reel, 'Aadhaar PDF ka password kya hota hai? 🔐' (score 2286, 1971 views, 18 shares, 24 saves), and the contrarian version 'Aadhaar PDF ka password, Aadhaar number nahi hota.' (score 1146, 610 views in its last hour) both did well. Both name a specific document and a specific password pain point.",
+      "Keep the secret_answer format with a hook that names a concrete document or problem in Hinglish. Of the top 6 reels, 4 are secret_answer, and the best of them got saves and shares (21-24 saves on the two Aadhaar reels).",
+      "Contrarian or myth-busting hooks that correct a common mistake worked: 'Aadhaar number nahi hota' (score 1146) and 'e-PAN password PAN number nahi!' (score 914). The e-PAN one beat its question-style twin 'e-PAN PDF ka password kya hota hai?' (score 263) at 928 vs 293 views.",
+      "Use hooks with a clear utility payoff, such as editing a PDF, shrinking a too-big PDF, or unlocking one. 'PDF ko edit kaise karein?' (1332 views, 13 saves) and 'What if your PDF is too big?' (1324 views) both got over 1,300 views with watch time of 8.8-9.2s, which is longer than most.",
+      "Watch time of 8s or more goes with the top results. The top 6 reels average 7.5-9.2s, and the bottom reels sit at 2-5s. Lead with the payoff and the pain point in the first second."
     ],
     "avoid": [
-      "Narrow ID-variant topics such as 'Masked Aadhaar kya hota hai?', 'Masked Aadhaar download kaise karte hain?' and 'Aadhaar print out valid hai?'. All got 145 to 463 views, 0 to 4 saves, and watch times of 3 to 7s.",
-      "Bank- and PAN-specific password hooks ('HDFC statement PDF ka password...', 'PAN card PDF ka password kya hai?'). These got 137 to 211 views, almost no engagement, and 2.2 to 5.1s watch time. The Aadhaar version of the same format worked better, so the weak result is likely about topic demand rather than the format.",
-      "Off-topic or abstract hooks that do not name a document problem, such as the Egypt honey story ('Egypt ke tomb mein 3000 saal purana shahad mila.') and 'Charging 100% tak mat karo.' (a resize_image_kb reel). They got 222 and 436 views, and the charging hook does not match its topic.",
-      "Generic how-to hooks with no urgency, such as 'Photos ko ek PDF kaise banayein?' and 'PDF ka table Excel mein kaise layein?'. They got 116 and 123 views and watch times of 3.4 to 3.5s.",
-      "Do not conclude much from repeated Aadhaar-password reels. The same text did 1971 views once but only 184 and 145 views in two repeats (4.0 to 4.4s watch time), so the first result may owe a lot to timing, posting slot or the hook's 0s opening (rather than the wording)."
+      "Avoid the weak ID-card and masked-Aadhaar hooks. 'Masked Aadhaar kya hota hai?' (146-203 views, 3.1-4.6s watch) and 'Masked Aadhaar download kaise karte hain?' (3.9s watch, 0 saves) drew little attention, and the 'Aadhaar print out valid hai?' variants got 104-384 views.",
+      "Avoid HDFC bank-statement password hooks. Across the three reels, views were 137-197 and watch time was 2.2-5.0s, with nearly no engagement. The 31s version had the lowest watch time (2.2s) and 0 interactions.",
+      "Avoid generic how-to or 'kaise banayein' hooks for niche conversions. 'PDF ka table Excel mein kaise layein?' (123 views, 3.4s) and 'Photos ko ek PDF kaise banayein?' (116 views, 3.5s, 0 likes) were the two lowest-scoring reels.",
+      "Avoid off-topic or unrelated hooks. 'Egypt ke tomb mein 3000 saal purana shahad mila.' (222 views) and 'Charging 100% tak mat karo.' (436 views) have no link to the PDF value you offer. Neither earned meaningful saves or shares.",
+      "Do not post the same hook again and again. 'Aadhaar PDF ka password kya hota hai?' got 1971, 184, and 145 views across three posts, and the PAN password hook got 186 and 212. Repeats get much less than the original, so the hook alone is not the driver."
     ],
     "next_tests": [
-      "Re-post the exact winning Aadhaar hook ('Aadhaar PDF ka password kya hota hai? 🔐') with the same 0s opening and format. Compare it against the two weaker repeats to find out whether the 1971 views came from timing or from the hook details. Only one strong reel has this wording, so it is not yet proven.",
-      "Test the contrarian style on other password topics ('PAN PDF ka password, PAN number nahi hota.'). This tests whether the contrarian hook works outside Aadhaar. It did well on Aadhaar (21 saves) but is untested elsewhere.",
-      "Test 'compress PDF to KB' and 'PDF to Word' with 2 to 3 hook variants each (question, problem and what-if). Both topics did well with a single reel, and more variants would show whether the topic or the hook drove it."
+      "Test why the first Aadhaar post worked. Its duration was 0s and its views were 1971, against 145-184 for the same hook at 21-26s. Re-post a near-identical question hook with different length, posting time, or cover, and change only one variable at a time.",
+      "Test more contrarian 'X password Y nahi hota' hooks on other documents, such as the PAN card, Form 16, and bank statements. Compare them directly with the question version of the same document. Only one pair (e-PAN) shows this so far, so it is still unproven.",
+      "Test the 'What if your PDF is too big?' and 'PDF ko edit kaise karein?' hooks again with different formats, such as a Hinglish version of the what_if hook and a manual demo. Check whether 1,300+ views holds on another topic like compress or pdf_to_word, since each has only one post."
     ]
   },
   "english": {

@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-11-29T20:33:56+00:00
+Updated 2026-11-29T23:00:11+00:00
 
-Reels made: 57. Posted: 47. Measured: 46.
+Reels made: 58. Posted: 48. Measured: 46.
 
 ## english: results by topic
 
@@ -69,25 +69,25 @@ Reels made: 57. Posted: 47. Measured: 46.
 
 **Keep**
 
-- Hooks that name a concrete person or a concrete, relatable pain ("Meena signed on paper at 10 PM.", "Why did Rohan miss his own interview?") gave 6.7–8.2s average watch, well above the cheat-sheet, myth-buster and discovery formats at 3.3–4.1s. Story hooks alone are not enough, though: view counts for these were only 115–143.
-- The top organic result was the photo/ID use case with a curiosity hook ("Can one selfie become an ID photo?"). It got 449 views, the most of any reel, with 6.2s average watch and 2 saves. The same_task_before_after format may be worth repeating, but this is one post.
-- Reels that make the viewer want to pass them on got the shares: #ilovedocuments had 18 shares and the signature story had 7. A relatable, everyday-document angle seems to drive sending the reel to others, but the evidence is thin.
-- Hooks that state a specific, relatable problem in the first line ("How do you send 4 photos as one PDF?", "Ravi's signature was 2 MB. The form wanted 20 KB.") reached 129–140 views with 5.8–7.0s average watch. That is average reach with decent retention, so treat it as a baseline, not a winner.
-- Many of the best-scoring reels are 0s manual posts. They are not comparable to the generated reels, so don't copy their style. Their 8–9s average watch on 0s of video suggests watch time there is inflated by looping or autoplay.
+- Lead with a concrete, relatable character or situation in the hook. Story hooks such as 'Meena signed on paper at 10 PM' (127 views, 7 shares, 6.7s watch) and 'Why did Rohan miss his own interview?' (143 views, 8.2s watch) held attention better than most formats.
+- Name a specific pain or outcome that viewers recognise. 'Can one selfie become an ID photo?' was the top non-manual reel (450 views, 398 reach, 2 saves).
+- Use a visual before/after for a single task. The remove_background reels reached the most people (450 and 143 views, with 6.2s and 6.3s watch). Only one of the two did well, so this is a lead, not a rule.
+- Keep the story format. Story reels averaged 6–8s watch (Rohan 8.2s, Meera 7.9s, Priya 7.2s, Meena 6.7s). The weaker formats averaged 3–4s: myth_buster 3.3s, cheat_sheet 4.1s and discovery 4.1s.
+- Give viewers a reason to share or save. The shares came from the signature story (7) and a hashtag reel (18). Saves came from the selfie/ID photo reel and the cheat sheet. Treat the 18 shares as a one-off until it is repeated.
 
 **Avoid**
 
-- Cheat-sheet, myth-buster and discovery formats with a generic or abstract claim ("Stop paying the cyber cafe for these 5 things", "1 forward is all it takes.", "Your PDF is 5 MB. The form says 200 KB."). They got 3.3–4.1s average watch and almost no engagement, and the protect_pdf reel had the lowest views (81).
-- Hooks that don't say what the reel is about ("Meera did everything right. Except one thing.", "1 forward is all it takes."). Few viewers stay to find out, and there is no topic keyword to attract search or Explore traffic.
-- Generic catch-all promo hooks ("Any PDF or photo job – one free website 👇"). This one had the lowest average watch (1.7s) and only 134 views.
-- Long reels of 29–32s with a slow reveal (cheat_sheet 32s, jpg_to_pdf 31s, resize_signature 29s). Their retention was a small share of the runtime. Shorter cuts have not been tested, so this is a hypothesis, not a finding.
-- Judging a topic from a single reel. Every topic has one post and all counts are small (81–449 views, 0–2 saves, 0–1 comments), so differences between topics are mostly noise.
+- Vague or abstract hooks with no person or situation. '1 forward is all it takes.' got 81 views and 3.3s watch, the worst result.
+- Myth-buster, cheat-sheet and 'discovery' formats that open with a spec or a list. 'Your PDF is 5 MB. The form says 200 KB.' and 'Stop paying the cyber cafe for 5 things' both held viewers for only about 4.1s and got no likes or only one.
+- Generic CTA hooks ('Any PDF or photo job – one free website 👇'). This one had a 1.7s average watch, so viewers left almost immediately.
+- Question hooks about a how-to with no stakes. 'How do you send 4 photos as one PDF?' got 0 likes, 0 comments, 0 shares and 0 saves.
+- Reels of 30s or longer that don't hold viewers. Most 23–32s reels lost viewers after 4–8s. Cut length until the payoff arrives within the average watch time.
 
 **Next Tests**
 
-- Rerun the best generated format (same_task_before_after) on 2–3 other tasks, such as the signature, a PDF merge and a photo resize. Keep the hook a short curiosity question, as in the selfie ID photo reel. See whether the 400+ views repeat or the selfie result was a one-off.
-- Hold the topic fixed and change only the hook. Post the same story as a person-and-time hook ("Priya's interview call came at 6 PM.") and as a direct problem hook. Cut both to about 15s to test whether shorter reels hold average watch above 7s.
-- Add a clear share trigger to a story reel, such as an end line "send this to someone filling a form tonight" or an on-screen caption. Compare shares per 100 views against the 0–7 shares of current story reels.
+- Make the same selfie-to-ID-photo reel with 2–3 different hooks, keeping the topic, before/after format and length fixed. This shows whether the hook or the topic drove the 450 views.
+- Re-do a weak topic in story form with a named character and a deadline (for example compress_pdf_kb or protect_pdf). Compare watch time against the 4.1s and 3.3s baselines.
+- Cut one story reel from about 25s to about 15s with the same hook. See whether avg_watch_s holds near 7–8s, which would raise the share of the video watched.
 
 ## hinglish: results by topic
 
@@ -176,6 +176,7 @@ Reels made: 57. Posted: 47. Measured: 46.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-29 | english | resize_image_kb | deadline_story | Pappu has 2 minutes. Will it upload? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgV39YMx-Vj/) |
 | 2026-11-29 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya? | 1331 | 9.5 | 20 | 0 | 1 | 16 |  | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |
 | 2026-11-29 | hinglish | id_card_print | secret_answer | Masked Aadhaar full number nahi hota | 1707 | 10.2 | 22 | 0 | 0 | 4 |  | [open](https://www.instagram.com/reel/DgT_htcTRWq/) |
 | 2026-11-28 | english | remove_background | what_if | What if your photo background was white in 5 seconds? | 143 | 6.3 | 2 | 0 | 0 | 0 | 114 | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |

@@ -18,6 +18,7 @@ from reelbot import config, learn, store  # noqa: E402
 
 IST = timezone(timedelta(hours=5, minutes=30))
 STYLE_SWITCH = datetime(2026, 11, 18, 18, 22, tzinfo=timezone.utc)   # flat explainer style went live
+STYLE_3D_BACK = datetime(2026, 11, 28, 8, 6, tzinfo=timezone.utc)   # back to 3D cartoon stories
 FORMAT_NAMES = {
     "secret_answer": "Question + checked answer", "story": "Short story", "discovery": "Discovery",
     "myth_buster": "Myth buster", "did_you_know": "Did you know", "three_things": "Three things",
@@ -42,6 +43,9 @@ def pretty(s):
 def style_of(p, posted):
     if p.get("manual"):
         return "Posted by hand"
+    first = (((p.get("script") or {}).get("scenes")) or [{}])[0]
+    if "actors" in first or (p.get("queued") and posted >= STYLE_3D_BACK):
+        return "3D story"
     if posted >= STYLE_SWITCH:
         return "Flat explainer"
     if posted.astimezone(IST).date() == datetime(2026, 11, 18).date():

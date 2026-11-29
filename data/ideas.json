@@ -1,75 +1,5 @@
 [
   {
-    "tool": "resize_photo_kb",
-    "format": "if_then_chain",
-    "hook_en": "If your photo is 3 MB, the form rejects it. If you resize it wrong, it rejects it again.",
-    "hook_hinglish": "Agar photo 3 MB ki hai to form reject karega. Galat resize kiya to phir reject.",
-    "angle": "A character is rejected three times for different reasons (size, blur, wrong dimensions), then fixes it at 20-50 KB.",
-    "from": "https://www.instagram.com/reel/Df6e3okxgav/",
-    "added": "2026-11-23T04:28:33+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "deadline_story",
-    "hook_en": "Two hours. Nine PDFs. One upload slot.",
-    "hook_hinglish": "Do ghante. Nau PDFs. Sirf ek upload slot.",
-    "angle": "A job seeker has marksheets, ID and resume as separate files and the portal accepts only one. They merge them in order and upload with time to spare.",
-    "from": "https://www.instagram.com/reel/Df2iMUWlffy/",
-    "added": "2026-11-23T04:28:33+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "old_vs_new_surprise",
-    "hook_en": "Ye kya lagadia? Your Aadhaar PDF asks for a password you never knew.",
-    "hook_hinglish": "Ye kya lagadia? Aadhaar PDF password maang rahi hai aur tumhe pata hi nahi.",
-    "angle": "The old way: guessing passwords on a 3D screen. The new way: enter the right format and unlock it in one step.",
-    "from": "https://www.instagram.com/reel/Df6f9VNvE_7/",
-    "added": "2026-11-23T04:28:33+00:00",
-    "used": 0
-  },
-  {
-    "tool": "signature_bg_remover",
-    "format": "upcoming_lineup_countdown",
-    "hook_en": "5 forms coming up this month that will ask for your signature on a white background.",
-    "hook_hinglish": "Is mahine ke 5 forms jo white background pe signature maangenge.",
-    "angle": "The narrator counts down five forms and shows the same signature cleaned up once, ready for all of them.",
-    "from": "https://www.instagram.com/reel/De_yDEMxumA/",
-    "added": "2026-11-23T04:28:33+00:00",
-    "used": 1
-  },
-  {
-    "tool": "bank_statement_excel",
-    "format": "old_vs_new_surprise",
-    "hook_en": "Old way: retype 200 bank rows. New way: one upload.",
-    "hook_hinglish": "Purana tareeka: 200 rows haath se type karo. Naya: ek upload.",
-    "angle": "A character types rows by hand while the clock runs, then the statement converts to Excel in seconds.",
-    "from": "https://www.instagram.com/reel/Df6f9VNvE_7/",
-    "added": "2026-11-23T04:28:33+00:00",
-    "used": 0
-  },
-  {
-    "tool": "jpg_to_pdf",
-    "format": "bad_news_share_alert",
-    "hook_en": "Bad news: the portal does not accept JPG. Share this with a friend filling a form tonight.",
-    "hook_hinglish": "Bad news: portal JPG nahi leta. Aaj raat form bhar rahe dost ko bhej do.",
-    "angle": "A student's scanned photos are rejected, so they convert them to one PDF and get a success panel.",
-    "from": "https://www.instagram.com/reel/DfzP76ayo_c/",
-    "added": "2026-11-23T04:28:33+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "disguise_reveal_then_objections",
-    "hook_en": "This normal-looking file hides your Aadhaar details, and nobody can open it without the key.",
-    "hook_hinglish": "Ye normal file lagti hai, par isme aapka Aadhaar chhupa hai, aur bina key ke koi khol nahi sakta.",
-    "angle": "A character gets an Aadhaar PDF that won't open. The narrator reveals the password pattern, answers 'what if I type it wrong?', then shows it unlocked.",
-    "from": "https://www.instagram.com/reel/DgFT6_whi4Z/",
-    "added": "2026-11-23T13:42:19+00:00",
-    "used": 1
-  },
-  {
     "tool": "protect_pdf",
     "format": "disguise_reveal_then_objections",
     "hook_en": "This plain PDF is secretly a locked safe, and nobody can peek inside.",
@@ -798,5 +728,75 @@
     "from": "https://www.instagram.com/reel/DgSK2aCBHYw/",
     "added": "2026-11-28T12:17:14+00:00",
     "used": 1
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "struggle_to_win_story",
+    "hook_en": "Your form got rejected because of a 3 KB signature. Here's the fix.",
+    "hook_hinglish": "Sirf 3 KB ki signature ki wajah se tera form reject ho gaya? Ye fix dekh.",
+    "angle": "A student's exam form bounces with a 'signature too large' error minutes before the deadline. He resizes it to the 10-20 KB range and submits, and the narrator names how his stomach dropped.",
+    "from": "https://www.instagram.com/reel/DgST1YLIsZL/",
+    "added": "2026-11-29T04:32:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "best_under_limit_picks",
+    "hook_en": "Under 50 KB, this is the best way to shrink your form photo.",
+    "hook_hinglish": "50 KB ke andar photo chahiye? Ye hai sabse aasaan tareeka.",
+    "angle": "A 2 MB selfie is squeezed to under 50 KB while the narrator shows how clear it stays, then the upload turns green.",
+    "from": "https://www.instagram.com/reel/DgT3SERR4h-/",
+    "added": "2026-11-29T04:32:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "blind_ab_test_reveal",
+    "hook_en": "Two PDFs: one is 4 MB, one is 90 KB. Can you tell which is which?",
+    "hook_hinglish": "Do PDF hain: ek 4 MB ka, ek 90 KB ka. Batao kaun sa kaun sa hai?",
+    "angle": "The narrator shows both documents side by side and asks viewers to guess. The reveal is that the compressed one looks identical and uploads in seconds.",
+    "from": "https://www.instagram.com/reel/DfmYEEpSddZ/",
+    "added": "2026-11-29T04:32:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "looks_basic_hidden_power",
+    "hook_en": "That Aadhaar PDF looks locked and useless, but it opens in one step.",
+    "hook_hinglish": "Ye Aadhaar PDF locked aur bekaar lagti hai, par ek step mein khul jaati hai.",
+    "angle": "A character is stuck at a password prompt on a downloaded Aadhaar PDF, then the tool opens it and the panel shows success.",
+    "from": "https://www.instagram.com/reel/DgT2rcTRN8X/",
+    "added": "2026-11-29T04:32:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "wait_or_do_it_now_verdict",
+    "hook_en": "Uploading 6 separate PDFs one by one? Stop. Do this first.",
+    "hook_hinglish": "6 alag PDF ek-ek karke upload kar rahe ho? Ruko. Pehle ye karo.",
+    "angle": "A job seeker hesitates between six clumsy uploads and one merged file. The narrator weighs time and rejection risk, and the verdict is merge.",
+    "from": "https://www.instagram.com/reel/DgSSZPnP2Q0/",
+    "added": "2026-11-29T04:32:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "struggle_to_win_story",
+    "hook_en": "Studio wants Rs 200 for a passport photo. You already have one on your phone.",
+    "hook_hinglish": "Studio 200 rupaye maang raha hai passport photo ke liye. Photo tere phone mein hi hai.",
+    "angle": "A job seeker rushes to a studio queue, then makes a correctly sized passport photo from a phone selfie in seconds.",
+    "from": "https://www.instagram.com/reel/DgST1YLIsZL/",
+    "added": "2026-11-29T04:32:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "looks_basic_hidden_power",
+    "hook_en": "A boring bank statement PDF is hiding a clean Excel sheet.",
+    "hook_hinglish": "Ye boring bank statement PDF ke andar ek saaf Excel sheet chhupi hai.",
+    "angle": "A tangled statement PDF becomes tidy rows and columns, and the narrator shows the hidden power of sorting and totals.",
+    "from": "https://www.instagram.com/reel/DgT3SERR4h-/",
+    "added": "2026-11-29T04:32:35+00:00",
+    "used": 0
   }
 ]

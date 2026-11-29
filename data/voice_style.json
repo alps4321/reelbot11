@@ -1,30 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.62,
-      "pause_s": 8.1,
-      "lang": "hi",
-      "per_k": 5.2
-    },
-    {
-      "wps": 3.98,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 3.8
-    },
-    {
-      "wps": 3.4,
-      "pause_s": 0.32,
-      "lang": "hi",
-      "per_k": 3.6
-    },
-    {
-      "wps": 0.62,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 4.7
-    },
-    {
       "wps": 2.53,
       "pause_s": 2.04,
       "lang": "hi",
@@ -239,10 +215,34 @@
       "pause_s": 0.26,
       "lang": "en",
       "per_k": 3.3
+    },
+    {
+      "wps": 3.1,
+      "pause_s": 0.41,
+      "lang": "hi",
+      "per_k": 19.4
+    },
+    {
+      "wps": 2.85,
+      "pause_s": 3.49,
+      "lang": "hi",
+      "per_k": 6.3
+    },
+    {
+      "wps": 2.93,
+      "pause_s": 0.32,
+      "lang": "en",
+      "per_k": 0.1
+    },
+    {
+      "wps": 2.91,
+      "pause_s": 0.32,
+      "lang": "en",
+      "per_k": 0.1
     }
   ],
-  "notes": "The strongest speaker here talks fast, at about 4 words per second, with almost no pauses, and puts stress on the key noun in each line. Open with the claim in the very first word, and save one short beat for the 'easy part' pivot.",
-  "updated": "2026-11-28T12:17:14+00:00",
-  "words_per_second": 3.36,
-  "pause_s": 0.32
+  "notes": "The strongest speakers (Reels 1 and 3) keep a steady, conversational pace of about 3 words per second with very few pauses, and they put the stakes or the price limit in the first sentence. Weak ones (Reel 2) go flat with long dead pauses, so we should keep energy up, stress the numbers (KB, rupees, deadline), and pause only right before a reveal.",
+  "updated": "2026-11-29T04:32:35+00:00",
+  "words_per_second": 3.23,
+  "pause_s": 0.34
 }

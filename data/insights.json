@@ -1,88 +1,5 @@
 [
   {
-    "at": "2026-11-22T12:00:19+00:00",
-    "permalink": "https://www.instagram.com/reel/Df7NsrfPzI2/",
-    "why": "It promises hidden features and then lists them fast, so the viewer gets one surprise after another. Each item is a single concrete thing you can picture.",
-    "hook_pattern": "[Thing you use] has hidden features you didn't know about",
-    "structure": [
-      "Hidden features promise",
-      "Rapid-fire concrete examples",
-      "Closing 'and more' line"
-    ],
-    "visual": "I couldn't view these frames, so this is inferred from the caption and speech. Probably gameplay clips that match each feature as it is named.",
-    "speaking": "Continuous, about 3 words a second, with no pauses. Casual Hindi, with energy coming from the list rhythm."
-  },
-  {
-    "at": "2026-11-23T04:28:33+00:00",
-    "permalink": "https://www.instagram.com/reel/Df6f9VNvE_7/",
-    "why": "A talking-head creator reacts to a new GTA 6 detail and compares it to the old game, with gameplay cut in. The fast, excited delivery makes the comparison feel like insider news. Views were modest relative to followers, so the topic helps more than the format.",
-    "hook_pattern": "A short on-screen reaction caption ('Ye Kya Lagadia') over a surprised face, followed by 'this new thing is different from the old one'.",
-    "structure": [
-      "Shocked on-screen caption over a face and a controller",
-      "Gameplay clip of the new detail",
-      "Compare it with the old game",
-      "Explain what changes for the player",
-      "Warn about a problem or catch"
-    ],
-    "visual": "A creator in an orange tee sits in front of a TV showing the game. Cut-ins of gameplay fill the top of the frame, with a small caption chip.",
-    "speaking": "Fast at about 3.2 words per second, with big hand gestures and a surprised tone. Pauses are few and sentences run together."
-  },
-  {
-    "at": "2026-11-23T04:28:33+00:00",
-    "permalink": "https://www.instagram.com/reel/Df6e3okxgav/",
-    "why": "It opens with a bold claim ('crazy for animals') and then runs a chain of vivid mini-scenarios. Each scenario shows a different consequence, so there is always something new to see.",
-    "hook_pattern": "'[Thing] has crazy [detail]' followed by a chain of 'if you do X, then Y happens' consequences.",
-    "structure": [
-      "Bold claim in the title chip",
-      "If you do X, Y happens",
-      "Escalating examples, each with a gameplay clip",
-      "Surprising last consequence"
-    ],
-    "visual": "The creator in the same room, with a title chip and a new gameplay clip about every 3 seconds.",
-    "speaking": "Quick at about 3.8 words per second, with no pauses. Storytelling tone, with named characters and 'if you do this, then this' logic."
-  },
-  {
-    "at": "2026-11-23T04:28:33+00:00",
-    "permalink": "https://www.instagram.com/reel/DfzP76ayo_c/",
-    "why": "It is a bad-news hook that affects a huge audience (every Jio user), plus a direct request to share it with family and friends. People send it on because it protects the people they care about. It got 5.9M views, far above the other reels.",
-    "hook_pattern": "'[Brand] bad news' + 'Share this with everyone who has [thing]'",
-    "structure": [
-      "Bad-news hook with an emoji",
-      "Plan or price changes, listed",
-      "What you lose and what you keep",
-      "Share with everyone who is affected"
-    ],
-    "visual": "A text-heavy news-style card with a list of plans and prices and a keyword list in the caption.",
-    "speaking": "No speech is available. The tone is concerned and the pace is quick."
-  },
-  {
-    "at": "2026-11-23T04:28:33+00:00",
-    "permalink": "https://www.instagram.com/reel/De_yDEMxumA/",
-    "why": "A dated list with specific names makes the reel feel like a useful reference. The caption asks which item the viewer prefers, which draws comments.",
-    "hook_pattern": "'Upcoming [things] in [month]' + 'Which one are you most excited for?'",
-    "structure": [
-      "Title with the month",
-      "One item at a time with specs",
-      "Ask the viewer to pick a favorite"
-    ],
-    "visual": "Product shots one after another with a large title.",
-    "speaking": "No speech is available. Items come in rapid succession."
-  },
-  {
-    "at": "2026-11-23T04:28:33+00:00",
-    "permalink": "https://www.instagram.com/reel/Df2iMUWlffy/",
-    "why": "The caption sets up a relatable student countdown: seven days, one impossible final, no study partner. The tool is the answer to that emotion. It got many views but few likes, so the story hooks people more than the product does.",
-    "hook_pattern": "'[Short time]. [Big problem]. [Missing help].' as three short pain points, then the tool.",
-    "structure": [
-      "Three short pain lines",
-      "Show the pain",
-      "Introduce the tool as relief",
-      "Show the result"
-    ],
-    "visual": "A student scene on screen with pain captions and an app screen as the solution.",
-    "speaking": "No speech is available. The tone is dramatic first and calm once the tool appears."
-  },
-  {
     "at": "2026-11-23T04:28:33+00:00",
     "permalink": "https://www.instagram.com/reel/DftXLfuBVRI/",
     "why": "A sale announcement for government-exam students, with urgency from the live sale and a code. It works because the audience is clearly targeted, but it is a promotion, so it is not a good model for us.",
@@ -834,5 +751,96 @@
     ],
     "visual": "Close hand-held shots of the product on a clean desk. Short bold captions with one highlighted word, and a presenter cutaway at the pivot.",
     "speaking": "Fast at about 4.3 words per second, with few pauses. Upbeat and confident, and the stress lands on the key noun of each sentence."
+  },
+  {
+    "at": "2026-11-29T04:32:35+00:00",
+    "permalink": "https://www.instagram.com/reel/DgST1YLIsZL/",
+    "why": "It opens on a shame many students feel (can't speak English) and names the exact moments it hurts: feeling inferior, and freezing at work when the manager speaks English. Viewers see themselves in it, so they comment and share.",
+    "hook_pattern": "[Skill] kaise seekhe? Bahut saare students ki ye problem hai ki [specific embarrassing moment]",
+    "structure": [
+      "Question hook that names the skill",
+      "Say the problem is widespread so the viewer feels less alone",
+      "Describe the moment of failure",
+      "Name the emotional cost (inferior, small)",
+      "Raise the stakes at the workplace or job",
+      "Implied promise of a solution"
+    ],
+    "visual": "A single teacher talking straight to camera, with simple text on screen and no b-roll.",
+    "speaking": "Fast, about 3 words per second, with few pauses. The tone is earnest and empathetic, like an elder sibling explaining a problem."
+  },
+  {
+    "at": "2026-11-29T04:32:35+00:00",
+    "permalink": "https://www.instagram.com/reel/DgSSZPnP2Q0/",
+    "why": "It speaks to a decision the viewer is actually making (wait for the next phone or buy now). It gives clear verdicts fast, with specs as proof. It performed weakly, probably because the voice is a dense spec dump with no emotion or visual change.",
+    "hook_pattern": "Waiting for [next thing]? Don't [buy/do X] before you know this",
+    "structure": [
+      "Waiting-or-buying question",
+      "Warning not to act yet",
+      "Quick list of what changes and what stays the same",
+      "Price or timing verdict",
+      "Comment prompt (not usable for us)"
+    ],
+    "visual": "Phone and spec visuals with text overlays, with cuts on each spec.",
+    "speaking": "Dense and monotone, with long pauses of about 3.5 s and no emphasis. This is the weak point to avoid."
+  },
+  {
+    "at": "2026-11-29T04:32:35+00:00",
+    "permalink": "https://www.instagram.com/reel/DgT3SERR4h-/",
+    "why": "The price ceiling in the first sentence ('under 5000') frames the whole reel as a bargain. It then makes one item feel special with sensory details (the 'mechanical heart beating', the transparent back). Each feature is paired with a benefit.",
+    "hook_pattern": "Under [limit], this might be the best [thing] you can get",
+    "structure": [
+      "Price or limit claim",
+      "Look at the design",
+      "Hidden feature revealed (skeleton dial)",
+      "Benefit in plain words (no battery)",
+      "Material and durability specs",
+      "Price comparison to similar products",
+      "Call to action"
+    ],
+    "visual": "Close-up product shots, a flip to show the back, and the wrist in motion.",
+    "speaking": "Steady, confident and conversational. The phrase 'I mean' recurs for emphasis and there are few pauses."
+  },
+  {
+    "at": "2026-11-29T04:32:35+00:00",
+    "permalink": "https://www.instagram.com/reel/DgT2rcTRN8X/",
+    "why": "It is the same script as Reel 3 with a different hook (disbelief at the price). It puts the contrast late ('starts from 10,000, this costs 5000'), which makes the value land as a payoff.",
+    "hook_pattern": "You won't believe how [premium thing] is this [cheap/small]",
+    "structure": [
+      "Disbelief hook",
+      "Design showcase",
+      "Hidden mechanism",
+      "Material specs",
+      "Price contrast with the usual cost",
+      "Follow call to action"
+    ],
+    "visual": "Product close-ups on repeat, with the price reveal near the end.",
+    "speaking": "Same easy, confident explainer tone. Dropping the 'under 5000' anchor probably weakened the hook."
+  },
+  {
+    "at": "2026-11-29T04:32:35+00:00",
+    "permalink": "https://www.instagram.com/reel/DgSQlhVNOFg/",
+    "why": "It mostly doesn't work. It is a plain sale announcement with a code, no story and no speech, and it got low engagement. The only pull is urgency ('SALE IS LIVE'). The lesson is that discounts alone don't earn shares.",
+    "hook_pattern": "SALE IS LIVE + code",
+    "structure": [
+      "Alarm emoji and sale banner",
+      "Code on screen",
+      "Hashtags"
+    ],
+    "visual": "Graphic promo card with big text.",
+    "speaking": "No narration, which is the opposite of our approach."
+  },
+  {
+    "at": "2026-11-29T04:32:35+00:00",
+    "permalink": "https://www.instagram.com/reel/DfmYEEpSddZ/",
+    "why": "The A/B blind test gives viewers a job: pick a winner. Hiding the answer for 24 hours drives comments and return visits. Pitting two rivals against each other starts a debate.",
+    "hook_pattern": "Blind test: A or B, which is better? Answer comes later",
+    "structure": [
+      "Name the contest",
+      "Show A and B results side by side",
+      "Ask for a pick",
+      "Delay the reveal"
+    ],
+    "visual": "Split screen or alternating A and B outputs with big labels.",
+    "speaking": "Short and neutral, so the viewer judges for themselves."
   }
 ]

@@ -1,17 +1,5 @@
 {
   "learned": {
-    "struggle_to_win_story": {
-      "description": "Narrate a short two-struggle story where the character is under pressure from a deadline and a problem, and the tool is the quiet turning point that lets them submit the form.",
-      "from": "https://www.instagram.com/reel/Df36hwyBVcp/",
-      "hook_pattern": "While [hardship A] was happening, [person] was fighting [hardship B]",
-      "added": "2026-11-24T04:29:50+00:00"
-    },
-    "numbered_free_tools_showcase": {
-      "description": "Narrate a tiny story where one character meets N small problems in a row. Each problem gets one of our tools as the fix, shown in a panel with a number badge and a clear before/after result.",
-      "from": "https://www.instagram.com/reel/DgHbYIwRC3K/",
-      "hook_pattern": "If you use [device/thing], these N free [tools] will make your life easier",
-      "added": "2026-11-24T14:18:49+00:00"
-    },
     "instant_demo_cold_open": {
       "description": "Start the story at the moment of success, where a character's file works instantly. Then rewind to show the problem and the tool that fixed it, with the result panel on screen.",
       "from": "https://www.instagram.com/reel/DgHbKDZR8O3/",
@@ -59,6 +47,18 @@
       "from": "https://www.instagram.com/reel/DgSK2aCBHYw/",
       "hook_pattern": "This looks like a basic [thing] but it can do what even a [premium thing] cannot",
       "added": "2026-11-28T12:17:14+00:00"
+    },
+    "wait_or_do_it_now_verdict": {
+      "description": "A character hesitates over a choice (do the slow manual way or use the tool now). The narrator weighs each option with one concrete number and ends on a clear verdict.",
+      "from": "https://www.instagram.com/reel/DgSSZPnP2Q0/",
+      "hook_pattern": "Waiting for [next thing]? Don't [buy/do X] before you know this",
+      "added": "2026-11-29T04:32:35+00:00"
+    },
+    "blind_ab_test_reveal": {
+      "description": "The narrator shows two results, A and B (for example a blurry compressed photo versus a clean one). Viewers guess which was made with the free tool, and the reveal comes at the end of the same reel.",
+      "from": "https://www.instagram.com/reel/DfmYEEpSddZ/",
+      "hook_pattern": "Blind test: A or B, which is better? Answer comes later",
+      "added": "2026-11-29T04:32:35+00:00"
     }
   }
 }

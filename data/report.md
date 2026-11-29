@@ -1,15 +1,15 @@
 # ReelBot report
 
-Updated 2026-11-29T15:38:02+00:00
+Updated 2026-11-29T20:33:56+00:00
 
-Reels made: 57. Posted: 47. Measured: 45.
+Reels made: 57. Posted: 47. Measured: 46.
 
 ## english: results by topic
 
 | topic | reels | avg score |
 |---|---|---|
 | general | 2 | 381.5 |
-| remove_background | 1 | 359.0 |
+| remove_background | 2 | 236.5 |
 | merge_pdf | 1 | 145.0 |
 | signature_bg_remover | 1 | 143.0 |
 | convert_image | 1 | 131.0 |
@@ -28,7 +28,7 @@ Reels made: 57. Posted: 47. Measured: 45.
 | hook_style | reels | avg score |
 |---|---|---|
 | manual | 3 | 302.7 |
-| how_to | 3 | 176.7 |
+| how_to | 4 | 161.0 |
 | story_open | 1 | 143.0 |
 | bold_claim | 2 | 115.0 |
 | question | 2 | 107.5 |
@@ -43,6 +43,7 @@ Reels made: 57. Posted: 47. Measured: 45.
 | same_task_before_after | 1 | 359.0 |
 | manual | 3 | 302.7 |
 | did_you_know | 1 | 131.0 |
+| what_if | 1 | 114.0 |
 | story | 6 | 103.0 |
 | secret_answer | 1 | 101.0 |
 | cheat_sheet | 1 | 99.0 |
@@ -53,7 +54,7 @@ Reels made: 57. Posted: 47. Measured: 45.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 6 | 152.3 |
+| natural | 7 | 146.9 |
 | calm | 1 | 114.0 |
 | brisk | 3 | 75.7 |
 
@@ -101,8 +102,8 @@ Reels made: 57. Posted: 47. Measured: 45.
 | resize_photo_kb | 1 | 325.0 |
 | id_card_print | 6 | 200.0 |
 | pdf_to_jpg | 1 | 157.0 |
+| bank_statement_excel | 4 | 133.2 |
 | general | 1 | 119.0 |
-| bank_statement_excel | 3 | 105.7 |
 | pdf_to_excel | 1 | 85.0 |
 | image_to_pdf | 1 | 78.0 |
 
@@ -113,7 +114,7 @@ Reels made: 57. Posted: 47. Measured: 45.
 | contrarian | 3 | 857.7 |
 | manual | 2 | 648.0 |
 | question | 11 | 442.2 |
-| problem | 6 | 352.7 |
+| problem | 7 | 333.1 |
 | story_open | 1 | 200.0 |
 | how_to | 1 | 170.0 |
 | bold_claim | 1 | 157.0 |
@@ -126,7 +127,7 @@ Reels made: 57. Posted: 47. Measured: 45.
 |---|---|---|
 | what_if | 1 | 1293.0 |
 | manual | 2 | 648.0 |
-| secret_answer | 20 | 411.3 |
+| secret_answer | 21 | 402.0 |
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
@@ -136,7 +137,7 @@ Reels made: 57. Posted: 47. Measured: 45.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 11 | 422.0 |
+| natural | 12 | 404.8 |
 | brisk | 10 | 286.8 |
 | calm | 2 | 214.0 |
 
@@ -145,7 +146,7 @@ Reels made: 57. Posted: 47. Measured: 45.
 | distance | reels | avg score |
 |---|---|---|
 | far | 2 | 274.0 |
-| near | 19 | 255.8 |
+| near | 20 | 253.8 |
 
 ## hinglish: what the bot has learned
 
@@ -175,10 +176,10 @@ Reels made: 57. Posted: 47. Measured: 45.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |
+| 2026-11-29 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya? | 1331 | 9.5 | 20 | 0 | 1 | 16 |  | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |
 | 2026-11-29 | hinglish | id_card_print | secret_answer | Masked Aadhaar full number nahi hota | 1707 | 10.2 | 22 | 0 | 0 | 4 |  | [open](https://www.instagram.com/reel/DgT_htcTRWq/) |
-| 2026-11-28 | english | remove_background | what_if | What if your photo background was white in 5 seconds? | 129 | 6.5 | 1 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |
-| 2026-11-28 | hinglish | bank_statement_excel | secret_answer | HDFC PDF ka password kya hai? | 195 | 9.4 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgSpaAShQjX/) |
+| 2026-11-28 | english | remove_background | what_if | What if your photo background was white in 5 seconds? | 143 | 6.3 | 2 | 0 | 0 | 0 | 114 | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |
+| 2026-11-28 | hinglish | bank_statement_excel | secret_answer | HDFC PDF ka password kya hai? | 217 | 9.3 | 2 | 0 | 0 | 0 | 216 | [open](https://www.instagram.com/reel/DgSpaAShQjX/) |
 | 2026-11-28 | hinglish | general | magic_trick | Phone dekhe bina battery % aur exact umar? | 169 | 8.2 | 3 | 0 | 0 | 0 | 119 | [open](https://www.instagram.com/reel/DgSchH5BYeA/) |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! | 928 | 8.1 | 12 | 1 | 0 | 5 | 917 | [open](https://www.instagram.com/reel/DgSCW0BvYwF/) |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hai? |  |  |  |  |  |  |  | dry run |

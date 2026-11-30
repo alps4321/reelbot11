@@ -1,18 +1,18 @@
 {
- "at": "2026-11-28T10:07:38Z",
- "followers": 19,
- "media": 42,
+ "at": "2026-11-30T04:26:08Z",
+ "followers": 22,
+ "media": 49,
  "views_by_follow_type": {
-  "UNKNOWN": 2,
-  "FOLLOWER": 188,
-  "NON_FOLLOWER": 13273
+  "FOLLOWER": 234,
+  "NON_FOLLOWER": 18541,
+  "UNKNOWN": 2
  },
  "reach_by_follow_type": {
-  "FOLLOWER": 11,
-  "NON_FOLLOWER": 10748
+  "FOLLOWER": 15,
+  "NON_FOLLOWER": 14588
  },
  "views_by_media_product_type": {
   "POST": 8,
-  "REEL": 13455
+  "REEL": 18769
  }
 }

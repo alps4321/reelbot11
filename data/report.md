@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-11-30T15:44:08+00:00
+Updated 2026-11-30T17:00:12+00:00
 
-Reels made: 59. Posted: 49. Measured: 48.
+Reels made: 60. Posted: 50. Measured: 48.
 
 ## english: results by topic
 
@@ -152,30 +152,31 @@ Reels made: 59. Posted: 49. Measured: 48.
 
 **Keep**
 
-- Use the 'secret_answer' format with a password/unlock hook on Aadhaar or e-PAN PDFs. 'Aadhaar PDF ka password kya hota hai?' was the top reel (score 2286, 24 saves, 18 shares). Four of the top seven reels are in this family.
-- Use a contrarian 'it's NOT what you think' hook on a concrete document. 'Masked Aadhaar full number nahi hota' (1759), 'Aadhaar PDF ka password, Aadhaar number nahi hota' (1308) and 'e-PAN password PAN number nahi!' (917) all have above-average watch time (7.6–10.2s).
-- Name a specific, high-stakes Indian document (Aadhaar, e-PAN, masked Aadhaar). Hooks about Aadhaar and e-PAN fill most of the top ten, and the best ones drew saves and shares.
-- Keep the hook short and Hinglish, and state the pain point or surprise within a few words. 'What if your PDF is too big?' (1293) and 'PDF ko edit kaise karein?' (1237) both reached 1,300+ views with 8.8–9.2s average watch.
-- Where possible, make the reel something people save or share. The top reels got 13–24 saves, and 10–18 shares on the Aadhaar PDF reels. The low scorers got 0–1 saves and almost no shares.
+- Lead with a concrete, high-intent document question where the answer is a payoff (secret_answer format): the top 3 reels are all Aadhaar/ID PDF password or masked-Aadhaar topics with 8-10s avg watch, vs 3-5s for most of the weak reels.
+- Stay on the Aadhaar PDF password topic: unlock_aadhaar has 3 of the top 4 reels (1971, 1559 and 1411 views), and it is the only topic with consistent shares and saves (18/24, 3/19, 12/20 shares/saved).
+- Contrarian 'it's NOT what you think' hooks work when they correct a common belief: 'Masked Aadhaar full number nahi hota' (1718 views, 10.2s watch) and 'Aadhaar number nahi hota' (1411 views, 20 saves).
+- Keep hooks short and in plain Hinglish, around 6-8 words (e.g. 'Aadhaar PDF ka password kya?'). The shorter variant got 1559 views, while longer wordings of the same idea mostly did worse.
+- Use emoji/visual cues sparingly on the strongest question hooks (the top reel used a lock emoji), and make the answer worth saving: saves, not likes, track score best.
 
 **Avoid**
 
-- Don't repeat the same 'X PDF ka password kya hai?' question hook on weak topics. The HDFC statement reels (97–216) and the PAN card PDF reels (147–158) all scored low. One HDFC reel ran 31s at 2.2s average watch and got 0 interactions.
-- Don't use generic or definitional hooks like 'Masked Aadhaar kya hota hai?' or 'Photos ko ek PDF kaise banayein?'. They scored 78–144 with average watch of 3.1–4.6s, and the top-ranked reels got more watch time.
-- Avoid off-topic or unrelated hooks (Egypt honey, charging 100%, battery % and age trick). They scored 119–348 and didn't bring in the target audience. The Egypt honey reel got 222 views, and the charging reel got 436 views with no comments.
-- Avoid clips of 25s or longer with weak hooks. Most reels under 150 score ran 24–31s and had average watch of 2.2–5.3s, so viewers drop early.
-- Don't post near-duplicate hooks. 'Aadhaar PDF ka password kya hota hai?' scored 2286 once, then 131 and 99 on re-posts with the same wording. This suggests the gap is down to something other than the wording, such as the cover, timing or audio, and it isn't yet identified.
+- Generic or vague 'what is X' hooks such as 'Masked Aadhaar kya hota hai?' and 'Photos ko ek PDF kaise banayein?': they got 116-203 views and 2-5s avg watch.
+- Off-topic or unrelated hooks (Egypt honey story, 'Charging 100% tak mat karo', battery-age magic trick): they got 170-436 views, no saves or shares to speak of, and don't build the document-help audience.
+- Long, repeated bank/PAN password hooks (HDFC statement, PAN card PDF): 5 or more near-identical reels got 139-217 views and 0-1 saves, and the topic looks saturated or low-interest.
+- Low-intent utility topics with no emotional hook (pdf_to_excel, image_to_pdf, resize photo KB): 116-245 views and avg watch under 4s.
+- Longer 26-31s videos with a weak opening: the weakest reels cluster at 24-31s with avg watch of 2-5s, i.e. viewers drop off in the first few seconds.
 
 **Next Tests**
 
-- Re-run the winning 'Aadhaar PDF ka password' reel with the same hook but a different cover, first-second visual and posting time. This checks whether 2286 vs 131/99 comes from the hook or from execution. Hold the length at the roughly 20s of the winner and change one thing at a time.
-- Test the contrarian 'X nahi hota' hook on new documents: PAN card, bank statement (HDFC) and Aadhaar print validity. For example, 'HDFC PDF ka password account number nahi hota'. Compare against their question-style versions, which scored 97–263.
-- Test 'What if…' or direct-pain hooks ('PDF ko edit kaise karein?', 'What if your PDF is too big?') on pdf_to_word and compress_pdf_kb with an explicit save/share prompt in the reel. These topics scored 1237–1293 on single posts, and one post each is not enough to call them winners.
+- Run a controlled A/B on the same Aadhaar password topic: contrarian ('Aadhaar number nahi hota') vs. short question ('Aadhaar PDF ka password kya?'), same length (about 21s) and same CTA, to see which hook drives more saves and shares. The current evidence is confounded, since the same topic got 131-1971 views depending on hook and length.
+- Test the masked-Aadhaar contrarian angle on adjacent topics (e-PAN, voter ID, driving licence) using the 'X nahi hota' pattern. 'e-PAN password PAN number nahi!' got 928 views, which is promising but is a single post.
+- Test a 15-20s cut versus the current 24-31s of the same secret_answer reel, with the answer revealed in the first 3 seconds, to check whether faster payoff lifts avg watch above 8s. The two 0s-length reels at the top need their actual runtime checked before drawing conclusions on length.
 
 ## Reels
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-30 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgX0QqsB56y/) |
 | 2026-11-30 | hinglish | id_card_print | secret_answer | Aadhaar print out fake nahi hota! | 343 | 8.2 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgW1ipJxixI/) |
 | 2026-11-29 | english | resize_image_kb | deadline_story | Pappu has 2 minutes. Will it upload? | 151 | 5.6 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgV39YMx-Vj/) |
 | 2026-11-29 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya? | 1559 | 9.5 | 27 | 0 | 3 | 19 | 1667 | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |

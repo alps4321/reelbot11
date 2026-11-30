@@ -1,23 +1,5 @@
 {
   "learned": {
-    "easy_way_vs_fun_way": {
-      "description": "Have a character try the long, silly way to get a task done, then have the narrator show the one-click tool. Keep the tone playful.",
-      "from": "https://www.instagram.com/reel/Df6fppGjy6i/",
-      "hook_pattern": "Pro tip: there's an easy way, but here's the fun way",
-      "added": "2026-11-27T13:03:47+00:00"
-    },
-    "looks_basic_hidden_power": {
-      "description": "Show a plain-looking file or tool and have the narrator claim it can do what the fancy option cannot. Then pivot with 'that's the easy part' and reveal two or three hidden abilities in quick panels.",
-      "from": "https://www.instagram.com/reel/DgSK2aCBHYw/",
-      "hook_pattern": "This looks like a basic [thing] but it can do what even a [premium thing] cannot",
-      "added": "2026-11-28T12:17:14+00:00"
-    },
-    "wait_or_do_it_now_verdict": {
-      "description": "A character hesitates over a choice (do the slow manual way or use the tool now). The narrator weighs each option with one concrete number and ends on a clear verdict.",
-      "from": "https://www.instagram.com/reel/DgSSZPnP2Q0/",
-      "hook_pattern": "Waiting for [next thing]? Don't [buy/do X] before you know this",
-      "added": "2026-11-29T04:32:35+00:00"
-    },
     "blind_ab_test_reveal": {
       "description": "The narrator shows two results, A and B (for example a blurry compressed photo versus a clean one). Viewers guess which was made with the free tool, and the reveal comes at the end of the same reel.",
       "from": "https://www.instagram.com/reel/DfmYEEpSddZ/",
@@ -59,6 +41,24 @@
       "from": "https://www.instagram.com/reel/DgU1Ye1N1os/",
       "hook_pattern": "[Sale/offer] is live, use the code.",
       "added": "2026-11-30T04:28:15+00:00"
+    },
+    "hidden_find_price_gap": {
+      "description": "Narrate a character finding a free tool that does what people normally pay or struggle for. Reveal the usual cost or effort against the free, quick result in one on-screen number panel near the end.",
+      "from": "https://www.instagram.com/reel/DgW8n1Wxe-W/",
+      "hook_pattern": "This is the most affordable [thing] from [trusted place]",
+      "added": "2026-11-30T14:23:20+00:00"
+    },
+    "dream_tool_confession": {
+      "description": "A 3D character gets quietly emotional because a long-dreaded document problem is finally solved. The narrator confesses the feeling first and names the site only at the end.",
+      "from": "https://www.instagram.com/reel/DgXDpNrxGIv/",
+      "hook_pattern": "I found a [website/tool] that made me a little emotional",
+      "added": "2026-11-30T14:23:20+00:00"
+    },
+    "three_tricks_countdown": {
+      "description": "A narrator promises three tricks for one tool, and a 3D character tries each one in turn. Each trick gets its own panel showing a file size or a success tick.",
+      "from": "https://www.instagram.com/reel/DgXCYAHxYdn/",
+      "hook_pattern": "3 crazy [things] on [product] you need to see",
+      "added": "2026-11-30T14:23:20+00:00"
     }
   }
 }

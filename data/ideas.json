@@ -1,65 +1,5 @@
 [
   {
-    "tool": "compress_pdf_kb",
-    "format": "deadline_story",
-    "hook_en": "The form portal said 'max 200 KB' and the deadline was in 10 minutes.",
-    "hook_hinglish": "Form portal bola 'max 200 KB' aur deadline thi sirf 10 minute mein.",
-    "angle": "A student's 2 MB marksheet PDF gets rejected. The narrator counts down while the file shrinks to 180 KB with a green success panel.",
-    "from": "https://www.instagram.com/reel/Dfwxhe3BSQp/",
-    "added": "2026-11-24T14:18:49+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "numbered_free_tools_showcase",
-    "hook_en": "3 photo errors that reject your form, and one free fix for each.",
-    "hook_hinglish": "Form reject karwane wale 3 photo errors, aur teeno ka free fix.",
-    "angle": "A job seeker hits 3 error panels in a row: too big, wrong size and a blurry background. Each is fixed in turn to 20-50 KB, with a number badge.",
-    "from": "https://www.instagram.com/reel/DgHbYIwRC3K/",
-    "added": "2026-11-24T14:18:49+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "instant_demo_cold_open",
-    "hook_en": "One click, and 5 scattered documents became one clean PDF.",
-    "hook_hinglish": "Ek click mein 5 alag documents ban gaye ek clean PDF.",
-    "angle": "Open on the finished single PDF with a success tick. Then rewind to the character panicking over 5 loose files.",
-    "from": "https://www.instagram.com/reel/DgHbKDZR8O3/",
-    "added": "2026-11-24T14:18:49+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "secret_answer",
-    "hook_en": "Your Aadhaar PDF won't open, and the password is not what you think.",
-    "hook_hinglish": "Aapka Aadhaar PDF nahi khul raha, aur password woh nahi jo aap sochte ho.",
-    "angle": "A character fails with the wrong password three times. The narrator reveals the pattern, then the tool opens the file.",
-    "from": "https://www.instagram.com/reel/DgHbYIwRC3K/",
-    "added": "2026-11-24T14:18:49+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "old_vs_new_surprise",
-    "hook_en": "Studio charges ₹100 for this. Watch it take 10 seconds for free.",
-    "hook_hinglish": "Studio ₹100 leta hai iske liye. Dekho 10 second mein free ho gaya.",
-    "angle": "A character queues at a photo studio, then the same passport photo is made on the site before he reaches the counter.",
-    "from": "https://www.instagram.com/reel/DgHbYIwRC3K/",
-    "added": "2026-11-24T14:18:49+00:00",
-    "used": 0
-  },
-  {
-    "tool": "signature_bg_remover",
-    "format": "proof_shots_showcase",
-    "hook_en": "Your signature on white paper looks messy. Here's the clean version.",
-    "hook_hinglish": "Safed paper pe signature gandi dikhti hai. Yeh dekho clean version.",
-    "angle": "Show the shadowed signature photo next to the clean transparent one, then sized to 10-20 KB for the exam form.",
-    "from": "https://www.instagram.com/reel/DgHbKDZR8O3/",
-    "added": "2026-11-24T14:18:49+00:00",
-    "used": 0
-  },
-  {
     "tool": "bank_statement_excel",
     "format": "hot_take_problem_callout",
     "hook_en": "Stop retyping your bank statement into Excel by hand.",
@@ -797,6 +737,66 @@
     "angle": "A character is about to pay for a studio, then unveils the tool, and a clean photo with the right size appears on the panel.",
     "from": "https://www.instagram.com/reel/DfXc7EBsJmz/",
     "added": "2026-11-30T04:28:15+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "hidden_find_price_gap",
+    "hook_en": "Other sites charge you to shrink a PDF. This one does it free, in seconds.",
+    "hook_hinglish": "Baaki sites PDF chhota karne ke paise lete hain. Ye free mein seconds mein kar deta hai.",
+    "angle": "A student pays at a cyber cafe to compress a 4 MB PDF to 200 KB. His friend shows him the free site and the price panel drops from Rs 30 to Rs 0.",
+    "from": "https://www.instagram.com/reel/DgW8n1Wxe-W/",
+    "added": "2026-11-30T14:23:20+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "deadline_story",
+    "hook_en": "Form closes tonight, and your signature is too big. Fix it in 10 seconds.",
+    "hook_hinglish": "Form aaj raat band hai aur signature ki size bahut badi hai. 10 second mein fix karo.",
+    "angle": "A job seeker gets a 'signature must be 10-20 KB' error at 11:50 PM. He resizes it, the error panel turns green, and the form is submitted.",
+    "from": "https://www.instagram.com/reel/DgXIF8vh9aZ/",
+    "added": "2026-11-30T14:23:20+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "three_tricks_countdown",
+    "hook_en": "3 photo mistakes that get your exam form rejected, and one free fix.",
+    "hook_hinglish": "Exam form reject karwane wali 3 photo galtiyan, aur ek free fix.",
+    "angle": "A character is rejected three times: wrong size, wrong background, wrong KB. The Passport Photo Maker fixes all three in one go.",
+    "from": "https://www.instagram.com/reel/DgXCYAHxYdn/",
+    "added": "2026-11-30T14:23:20+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "trend_in_real_life",
+    "hook_en": "Bhai, aajkal kuch bhi ho raha hai: your Aadhaar PDF needs a password, and nobody remembers the format.",
+    "hook_hinglish": "Bhai aajkal kuch bhi ho raha hai: Aadhaar PDF ko password chahiye aur format kisi ko yaad nahi.",
+    "angle": "Amazed narration as a character is locked out of his own Aadhaar PDF, then opens it with the right steps and a success tick.",
+    "from": "https://www.instagram.com/reel/DgWw3szxRsH/",
+    "added": "2026-11-30T14:23:20+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "dream_tool_confession",
+    "hook_en": "I found a site that made me emotional: my bank statement turned into Excel in one click.",
+    "hook_hinglish": "Mujhe ek site mili jisne mujhe emotional kar diya: bank statement ek click mein Excel ban gaya.",
+    "angle": "A character spends hours copying rows by hand, then the tool turns the statement into a neat Excel sheet, and he gets teary-eyed.",
+    "from": "https://www.instagram.com/reel/DgXDpNrxGIv/",
+    "added": "2026-11-30T14:23:20+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "easy_way_vs_fun_way",
+    "hook_en": "Uploading 6 documents one by one? Merge them into one PDF instead.",
+    "hook_hinglish": "6 documents ek ek karke upload kar rahe ho? Ek PDF mein merge kar lo.",
+    "angle": "The slow friend uploads six files and the portal times out. The smart friend merges them into one file and submits on the first try. Save this for your next form.",
+    "from": "https://www.instagram.com/reel/DgW8n1Wxe-W/",
+    "added": "2026-11-30T14:23:20+00:00",
     "used": 0
   }
 ]

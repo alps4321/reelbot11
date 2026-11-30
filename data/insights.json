@@ -1,88 +1,5 @@
 [
   {
-    "at": "2026-11-24T14:18:49+00:00",
-    "permalink": "https://www.instagram.com/reel/Dfwxhe3BSQp/",
-    "why": "A sale push with a deadline ('last chance', 'last day') and a lowest-price promise, which gets high views from the urgency. There is no speech, so it relied on visuals and text.",
-    "hook_pattern": "Last chance: [offer] ends today",
-    "structure": [
-      "Urgency headline",
-      "Offer shown on screen",
-      "Deadline repeated in the caption"
-    ],
-    "visual": "Promotional graphics with text and no narration.",
-    "speaking": "No speech. For us, use a firm, urgent narrator."
-  },
-  {
-    "at": "2026-11-25T04:31:55+00:00",
-    "permalink": "https://www.instagram.com/reel/DfOqoiwRWEi/",
-    "why": "It pairs a hot product with a concrete price payoff ('lowest price') and a timely reason to act (Diwali). The caption also asks viewers to share it with people who are about to buy. Speech and frames weren't available, so this is read from the caption alone.",
-    "hook_pattern": "[Hot thing] at its lowest price ever, and the reason to act is a deadline everyone shares",
-    "structure": [
-      "Name the desirable thing with a bold price claim",
-      "Show the price or deal proof on screen",
-      "Give the seasonal reason to act now",
-      "Ask viewers to share it with the person who needs it"
-    ],
-    "visual": "Not visible. The caption suggests a product hero shot with large price text.",
-    "speaking": "Not available. Likely fast and excited, with the price stressed."
-  },
-  {
-    "at": "2026-11-25T04:31:55+00:00",
-    "permalink": "https://www.instagram.com/reel/DgEweR8AUql/",
-    "why": "It leads with an emotional sentence about a mother's sacrifice for her child's dream, aimed at aspirants. It sets up identification and pride before any promotion. Speech wasn't available, so this is based on the caption.",
-    "hook_pattern": "A parent gives up [something] but can't watch your dream break",
-    "structure": [
-      "Open on the sacrifice line",
-      "Show the aspirant's struggle moment",
-      "Show the small win the sacrifice made possible",
-      "Point to the full story elsewhere"
-    ],
-    "visual": "Not visible. The caption suggests a documentary or emotional scene with a text overlay.",
-    "speaking": "Not available. Likely slow, warm and soft."
-  },
-  {
-    "at": "2026-11-25T04:31:55+00:00",
-    "permalink": "https://www.instagram.com/reel/DfwalieuXd3/",
-    "why": "It uses a hard deadline ('last day') and a concrete incentive, which makes people act now. It is a plain sale reel, and it got average views.",
-    "hook_pattern": "Last day to get [benefit]. Don't miss it",
-    "structure": [
-      "Say it's the last day",
-      "State the benefit",
-      "Show how to claim it",
-      "Repeat the urgency"
-    ],
-    "visual": "Not visible. Probably bold sale text and a promo graphic.",
-    "speaking": "Not available. Likely quick and urgent."
-  },
-  {
-    "at": "2026-11-25T04:31:55+00:00",
-    "permalink": "https://www.instagram.com/reel/Df9eEpjPHJM/",
-    "why": "It gives a quick rule or tip in a few steps and hooks on the word 'crazy'. The speech is fast, about 4 words per second, with no pauses, so it feels dense and useful. The transcript is garbled, so this is a partial read.",
-    "hook_pattern": "[Thing] is crazy: keep 2-3 things in [place] for safety",
-    "structure": [
-      "Hook with a 'crazy' claim",
-      "Give the rule of 2-3 items",
-      "Explain each with a reason",
-      "Close on what it protects you from"
-    ],
-    "visual": "Not visible. Likely gameplay footage with a caption.",
-    "speaking": "Fast, continuous, no pauses, casual Hindi."
-  },
-  {
-    "at": "2026-11-25T04:31:55+00:00",
-    "permalink": "https://www.instagram.com/reel/Df7OT-FPOkc/",
-    "why": "It lists 'insane things' as a stream of surprising details, so every few seconds gives a new reason to keep watching. The transcript is garbled and the engagement was low.",
-    "hook_pattern": "[Popular thing]: insane things you didn't know",
-    "structure": [
-      "Tease insane things",
-      "Show detail after detail",
-      "Give a reaction to each",
-      "End on a last surprise"
-    ],
-    "visual": "Not visible. Likely fast cuts of gameplay.",
-    "speaking": "Slow, with long pauses of about 5 seconds, then bursts of excitement."
-  },
-  {
     "at": "2026-11-25T04:31:55+00:00",
     "permalink": "https://www.instagram.com/reel/DfSDY7XPB70/",
     "why": "It uses a 'line lagne wali hai' (queue about to form) hook and promises a short list of 5 things to watch. It has low reach because the account is small. The list format and the keyword-rich caption still help.",
@@ -841,5 +758,89 @@
     ],
     "visual": "Not available.",
     "speaking": "Not available."
+  },
+  {
+    "at": "2026-11-30T14:23:20+00:00",
+    "permalink": "https://www.instagram.com/reel/DgW8n1Wxe-W/",
+    "why": "It leads with a superlative and a concrete price promise, then adds one vivid, surprising image (a mechanical heart beating). Each feature is tied to a viewer benefit. The reveal of Rs 5,000 against the usual Rs 10,000 gives a clear before and after number.",
+    "hook_pattern": "This is the most affordable [thing] from [trusted place]",
+    "structure": [
+      "Superlative hook that names the product and the place",
+      "Looks-premium claim with one vivid metaphor",
+      "Flip or peek reveal of a hidden feature",
+      "Benefit explained against regular alternatives",
+      "Price gap reveal: normally X, this one Y",
+      "Follow for more hidden finds"
+    ],
+    "visual": "Close product shots with slow rotations, a flip to the back, and the strap swapped. The price is shown on screen.",
+    "speaking": "Fast, steady, confident, about 2.9 words per second with short pauses. It starts at once, with emphasis on 'premium', 'conversation starter' and the prices."
+  },
+  {
+    "at": "2026-11-30T14:23:20+00:00",
+    "permalink": "https://www.instagram.com/reel/DgWw3szxRsH/",
+    "why": "It hooks on a trending, culturally loved topic (a Ramayan game) with a casual 'you won't believe what's happening' tone. It is short and gets to the point straight away, so viewers watch to the end.",
+    "hook_pattern": "Bhai, aajkal kuch bhi ho raha hai: someone made [familiar trending thing] into [unexpected form]",
+    "structure": [
+      "Casual amazed opener",
+      "Name the unexpected mashup",
+      "One line on how it works",
+      "Familiar story or comfort anchor"
+    ],
+    "visual": "Gameplay or screen capture of the surprising thing with bold captions.",
+    "speaking": "Fast, excited, informal, with no pauses and an instant start. About 4 words per second."
+  },
+  {
+    "at": "2026-11-30T14:23:20+00:00",
+    "permalink": "https://www.instagram.com/reel/DgXDpNrxGIv/",
+    "why": "A personal emotional confession ('this website made me emotional') creates curiosity about what the site is. The hook is the feeling, not the feature. The reel is very short.",
+    "hook_pattern": "I found a [website/tool] that made me a little emotional",
+    "structure": [
+      "Confession of a feeling",
+      "Hint at a dream or wish coming true",
+      "Reveal the site"
+    ],
+    "visual": "Screen recording of the site with a reaction overlay.",
+    "speaking": "Quick and intimate, with a soft emotional tone and no pauses."
+  },
+  {
+    "at": "2026-11-30T14:23:20+00:00",
+    "permalink": "https://www.instagram.com/reel/DgWjQb3tBuK/",
+    "why": "It uses a hard deadline ('last day') and a coupon code to push action now. It only suits those who already know the brand, so it is a weaker format for us.",
+    "hook_pattern": "Last day: [offer] ends tonight",
+    "structure": [
+      "Deadline banner",
+      "Offer and code",
+      "Action prompt"
+    ],
+    "visual": "Static promo graphics with a countdown.",
+    "speaking": "No speech."
+  },
+  {
+    "at": "2026-11-30T14:23:20+00:00",
+    "permalink": "https://www.instagram.com/reel/DgXCYAHxYdn/",
+    "why": "A numbered promise ('3 crazy features') sets clear expectations and makes viewers wait for all three. Emoji and keywords add to the curiosity.",
+    "hook_pattern": "3 crazy [things] on [product] you need to see",
+    "structure": [
+      "Number promise",
+      "Feature 1 demo",
+      "Feature 2 demo",
+      "Feature 3 demo"
+    ],
+    "visual": "Camera sample clips with feature labels.",
+    "speaking": "No speech."
+  },
+  {
+    "at": "2026-11-30T14:23:20+00:00",
+    "permalink": "https://www.instagram.com/reel/DgXIF8vh9aZ/",
+    "why": "The offer is stacked with a free bonus and an urgent cutoff time (tonight at 12). Loss-aversion language ('price will go up') drives the urgency.",
+    "hook_pattern": "Only until midnight: get [bonus] free",
+    "structure": [
+      "Bonus claim",
+      "Code",
+      "Cutoff warning",
+      "Closing push"
+    ],
+    "visual": "Promo card with bold text.",
+    "speaking": "No speech."
   }
 ]

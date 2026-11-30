@@ -1,15 +1,17 @@
 # Live reel stats
 
-Updated 30 Nov 2026, 02:14 PM India time (refreshed about every 5 minutes)
+Updated 01 Dec 2026, 03:11 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 | Aadhaar ka print out bekar nahi hota. UIDAI ke his | 296 | +0 | 7.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgW1ipJxixI/) |
-| 2026-11-30 | Pappu nearly missed the form deadline. Chinki save | 151 | +14 | 5.6 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgV39YMx-Vj/) |
-| 2026-11-29 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 1547 | +74 | 9.5 | 27 | 0 | 3 | 19 | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |
-| 2026-11-29 | Masked Aadhaar = pehle 8 digits xxxx, sirf aakhri  | 1718 | +5 | 10.2 | 22 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/DgT_htcTRWq/) |
-| 2026-11-29 | Pappu tried a bedsheet. Chinki tried Remove Backgr | 143 | +0 | 6.3 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |
-| 2026-11-28 | HDFC NetBanking/app wale statement ka password = a | 219 | +0 | 9.3 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgSpaAShQjX/) |
+| 2026-12-01 | HDFC NetBanking/app statement ka password = aapki  | 208 | +0 | 4.8 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgYHzShogJm/) |
+| 2026-11-30 | e-PAN PDF ka password: DOB as DDMMYYYY, bina space | 2010 | +0 | 9.3 | 27 | 0 | 1 | 15 | [open](https://www.instagram.com/reel/DgX0QqsB56y/) |
+| 2026-11-30 | Aadhaar ka print out bekar nahi hota. UIDAI ke his | 348 | +52 | 8.2 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgW1ipJxixI/) |
+| 2026-11-30 | Pappu nearly missed the form deadline. Chinki save | 154 | +3 | 5.5 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgV39YMx-Vj/) |
+| 2026-11-29 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 1562 | +15 | 9.5 | 27 | 0 | 3 | 19 | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |
+| 2026-11-29 | Masked Aadhaar = pehle 8 digits xxxx, sirf aakhri  | 1721 | +3 | 10.2 | 22 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/DgT_htcTRWq/) |
+| 2026-11-29 | Pappu tried a bedsheet. Chinki tried Remove Backgr | 144 | +1 | 6.3 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |
+| 2026-11-28 | HDFC NetBanking/app wale statement ka password = a | 220 | +1 | 9.2 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgSpaAShQjX/) |
 | 2026-11-28 | Docu ka magic trick 🎩✨ | 170 | +0 | 8.1 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgSchH5BYeA/) |
 | 2026-11-28 | e-PAN ka password PAN number nahi hota. Birthday D | 928 | +0 | 8.1 | 12 | 1 | 0 | 5 | [open](https://www.instagram.com/reel/DgSCW0BvYwF/) |
 | 2026-11-28 | Your iPhone photo opens fine, but the form says wr | 167 | +0 | 7.1 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgRoCPAgezW/) |
@@ -22,7 +24,7 @@ Updated 30 Nov 2026, 02:14 PM India time (refreshed about every 5 minutes)
 | 2026-11-26 | e-PAN ka password aapki date of birth hai, DDMMYYY | 212 | +0 | 4.2 | 3 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgMQ4HUB-s5/) |
 | 2026-11-25 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 146 | +0 | 4.0 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgKizPitu-w/) |
 | 2026-11-25 | A plain PDF can be forwarded by anyone who gets it | 82 | +0 | 3.3 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgJ5V8oK93k/) |
-| 2026-11-25 | e-Aadhaar ka print out bhi original jitna valid ha | 370 | +0 | 6.4 | 3 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DgJrs6eF2Qp/) |
+| 2026-11-25 | e-Aadhaar ka print out bhi original jitna valid ha | 371 | +1 | 6.4 | 3 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DgJrs6eF2Qp/) |
 | 2026-11-24 | Masked Aadhaar mein pehle 8 digits xxxx-xxxx ho ja | 245 | +0 | 3.8 | 4 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/DgH-IJBEvo4/) |
 | 2026-11-24 | A 5 MB scan can fit a 200 KB limit. Check the text | 137 | +0 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgHUoOsjNcV/) |
 | 2026-11-24 | HDFC NetBanking ya app se statement download kiya  | 197 | +0 | 4.7 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgHJjTRjdJo/) |
@@ -32,7 +34,7 @@ Updated 30 Nov 2026, 02:14 PM India time (refreshed about every 5 minutes)
 | 2026-11-22 | Aadhaar letter, PVC card, e-Aadhaar aur mAadhaar:  | 463 | +0 | 7.1 | 6 | 0 | 2 | 4 | [open](https://www.instagram.com/reel/DgC130IEonh/) |
 | 2026-11-22 | Ravi's signature was 2 MB and the form wanted 20 K | 129 | +0 | 5.8 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgCLaSuk_Tm/) |
 | 2026-11-22 | HDFC statement PDF khul nahi raha? NetBanking ya a | 140 | +0 | 2.2 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgB9aV1j1GF/) |
-| 2026-11-21 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 203 | +0 | 4.6 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgAPbEXpaEb/) |
+| 2026-11-21 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 204 | +1 | 4.6 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgAPbEXpaEb/) |
 | 2026-11-21 | Priya was typing 400 rows by hand. One convert lat | 113 | +0 | 4.8 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Df_moeXFFfy/) |
 | 2026-11-21 | e-PAN PDF ka password aapki date of birth hai, DDM | 293 | +0 | 6.3 | 7 | 0 | 5 | 3 | [open](https://www.instagram.com/reel/Df_Y1KHFdvj/) |
 | 2026-11-20 | PDF ka table copy karo toh sab bikhar jaata hai. A | 123 | +0 | 3.4 | 3 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/Df9qx1VEh4p/) |

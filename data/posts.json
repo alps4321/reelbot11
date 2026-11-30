@@ -13812,18 +13812,19 @@
     "posted_at": "2026-11-28T17:00:10+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "22:30",
     "metrics": {
-      "views": 217,
-      "reach": 177,
+      "views": 220,
+      "reach": 180,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
-      "avg_watch_s": 9.3
+      "avg_watch_s": 9.2
     },
     "history": [
       {
@@ -13849,6 +13850,18 @@
         "saved": 0,
         "total_interactions": 2,
         "avg_watch_s": 9.3
+      },
+      {
+        "at": "2026-11-30T18:58:43+00:00",
+        "hours": 48,
+        "views": 220,
+        "reach": 180,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "avg_watch_s": 9.2
       }
     ]
   },
@@ -15601,5 +15614,258 @@
     "posted_at": "2026-11-30T17:00:12+00:00",
     "checked": [],
     "slot": "22:30"
+  },
+  {
+    "id": "20261130-185904-hinglish",
+    "created_at": "2026-11-30T19:09:10+00:00",
+    "language": "hinglish",
+    "topic": "bank_statement_excel",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "hdfc_statement_password",
+    "idea": "Bhai, aajkal kuch bhi ho raha hai: your Aadhaar PDF needs a password, and nobody remembers the format.",
+    "plan_reason": "winner day: unlock_aadhaar has the best average score; proven formula slot; hook style: best so far; format: new test; pace: best so far; idea from the niche scout",
+    "title": "HDFC statement ka password DOB nahi hota",
+    "hook": "HDFC statement password DOB nahi! 🔒",
+    "seconds": 17.1,
+    "script": {
+      "title": "HDFC statement ka password DOB nahi hota",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "HDFC statement password DOB nahi! 🔒",
+          "emphasis": [
+            "DOB nahi"
+          ],
+          "voice": "एचडीएफसी स्टेटमेंट का पासवर्ड... डीओबी नहीं होता!",
+          "say": "HDFC statement ka password DOB nahi hota!",
+          "label": "5:50 PM",
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Jawab end mein hai",
+          "emphasis": [
+            "end mein"
+          ],
+          "voice": "पप्पू का डीओबी फेल। जवाब आगे है!",
+          "say": "Pappu ka DOB fail. Jawab aage hai!",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": 0.0,
+              "look": "camera",
+              "float": {
+                "text": "DOB ❌",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "statement.pdf",
+              "size": "180 KB",
+              "message": "Wrong password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Excel abhi chahiye!",
+          "emphasis": [
+            "Excel"
+          ],
+          "voice": "अंकल चिल्लाए: एक्सेल अभी चाहिए!",
+          "say": "Uncle chillaye: Excel abhi chahiye!",
+          "label": "6:00 PM",
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": -0.7,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "6:00 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Password = Customer ID",
+          "emphasis": [
+            "Customer ID"
+          ],
+          "voice": "चिंकी बोली... पासवर्ड आपकी कस्टमर आईडी है।",
+          "say": "Chinki boli password aapki Customer ID hai.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "PASSWORD = CUSTOMER ID"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "NetBanking / app statement",
+          "emphasis": [
+            "NetBanking"
+          ],
+          "voice": "सिर्फ नेटबैंकिंग या ऐप वाले स्टेटमेंट का।",
+          "say": "Sirf NetBanking ya app wale statement ka.",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": -0.6,
+              "look": "right"
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "NetBanking / App downloa"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Bank Statement Converter → Excel",
+          "emphasis": [
+            "Excel"
+          ],
+          "voice": "डोकू, हेल्प! एक्सेल बन गई!",
+          "say": "Docu, help! Excel ban gayi!",
+          "label": null,
+          "set": "office",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": -0.8,
+              "look": "camera",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.8,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "statement.xlsx",
+              "size": "64 KB",
+              "message": "Excel ready"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो। आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo. ilovedocuments.ai",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "HDFC NetBanking/app statement ka password = aapki numeric Customer ID. Credit card ya e-mail statement ka format alag ho sakta hai.\nPhir Bank Statement Converter se PDF ko Excel bana lo. Free, no sign-up, no watermark.\nPappu jaisa kisne try kiya? Comment karo! 👇\nilovedocuments.ai",
+      "hashtags": [
+        "#hdfc",
+        "#bankstatement",
+        "#pdftoexcel",
+        "#hinglish",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "HDFC NetBanking/app statement ka password = aapki numeric Customer ID. Credit card ya e-mail statement ka format alag ho sakta hai.\nPhir Bank Statement Converter se PDF ko Excel bana lo. Free, no sign-up, no watermark.\nPappu jaisa kisne try kiya? Comment karo! 👇\nilovedocuments.ai\n\n#hdfc #bankstatement #pdftoexcel #hinglish #ilovedocuments",
+    "video": "20261130-185904-hinglish.mp4",
+    "media_id": "18068861450791998",
+    "permalink": "https://www.instagram.com/reel/DgYHzShogJm/",
+    "posted_at": "2026-11-30T20:00:11+00:00",
+    "checked": [],
+    "slot": "01:30"
   }
 ]

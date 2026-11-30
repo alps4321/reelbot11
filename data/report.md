@@ -1,6 +1,6 @@
 # ReelBot report
 
-Updated 2026-11-30T20:00:11+00:00
+Updated 2026-11-30T20:02:44+00:00
 
 Reels made: 61. Posted: 51. Measured: 48.
 
@@ -95,9 +95,9 @@ Reels made: 61. Posted: 51. Measured: 48.
 |---|---|---|
 | compress_pdf_kb | 1 | 1293.0 |
 | pdf_to_word | 1 | 1237.0 |
-| unlock_aadhaar | 5 | 1098.2 |
+| unlock_aadhaar | 5 | 1098.4 |
 | passport_photo | 1 | 971.0 |
-| id_card_print | 7 | 422.4 |
+| id_card_print | 7 | 422.7 |
 | resize_image_kb | 1 | 348.0 |
 | unlock_pdf | 5 | 335.6 |
 | resize_photo_kb | 1 | 325.0 |
@@ -111,9 +111,9 @@ Reels made: 61. Posted: 51. Measured: 48.
 
 | hook_style | reels | avg score |
 |---|---|---|
-| contrarian | 4 | 1080.8 |
+| contrarian | 4 | 1081.2 |
 | manual | 2 | 648.0 |
-| question | 12 | 544.2 |
+| question | 12 | 544.3 |
 | problem | 7 | 333.1 |
 | story_open | 1 | 200.0 |
 | how_to | 1 | 170.0 |
@@ -127,7 +127,7 @@ Reels made: 61. Posted: 51. Measured: 48.
 |---|---|---|
 | what_if | 1 | 1293.0 |
 | manual | 2 | 648.0 |
-| secret_answer | 23 | 515.6 |
+| secret_answer | 23 | 515.7 |
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
@@ -137,7 +137,7 @@ Reels made: 61. Posted: 51. Measured: 48.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 14 | 591.1 |
+| natural | 14 | 591.3 |
 | brisk | 10 | 286.8 |
 | calm | 2 | 214.0 |
 
@@ -145,7 +145,7 @@ Reels made: 61. Posted: 51. Measured: 48.
 
 | distance | reels | avg score |
 |---|---|---|
-| near | 22 | 386.0 |
+| near | 22 | 386.2 |
 | far | 2 | 274.0 |
 
 ## hinglish: what the bot has learned
@@ -180,9 +180,9 @@ Reels made: 61. Posted: 51. Measured: 48.
 | 2026-11-30 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgX0QqsB56y/) |
 | 2026-11-30 | hinglish | id_card_print | secret_answer | Aadhaar print out fake nahi hota! | 343 | 8.2 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgW1ipJxixI/) |
 | 2026-11-29 | english | resize_image_kb | deadline_story | Pappu has 2 minutes. Will it upload? | 151 | 5.6 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgV39YMx-Vj/) |
-| 2026-11-29 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya? | 1559 | 9.5 | 27 | 0 | 3 | 19 | 1667 | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |
-| 2026-11-29 | hinglish | id_card_print | secret_answer | Masked Aadhaar full number nahi hota | 1718 | 10.2 | 22 | 0 | 0 | 4 | 1757 | [open](https://www.instagram.com/reel/DgT_htcTRWq/) |
-| 2026-11-28 | english | remove_background | what_if | What if your photo background was white in 5 seconds? | 143 | 6.3 | 2 | 0 | 0 | 0 | 114 | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |
+| 2026-11-29 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya? | 1559 | 9.5 | 27 | 0 | 3 | 19 | 1668 | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |
+| 2026-11-29 | hinglish | id_card_print | secret_answer | Masked Aadhaar full number nahi hota | 1718 | 10.2 | 22 | 0 | 0 | 4 | 1759 | [open](https://www.instagram.com/reel/DgT_htcTRWq/) |
+| 2026-11-28 | english | remove_background | what_if | What if your photo background was white in 5 seconds? | 144 | 6.3 | 2 | 0 | 0 | 0 | 114 | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |
 | 2026-11-28 | hinglish | bank_statement_excel | secret_answer | HDFC PDF ka password kya hai? | 220 | 9.2 | 2 | 0 | 0 | 0 | 216 | [open](https://www.instagram.com/reel/DgSpaAShQjX/) |
 | 2026-11-28 | hinglish | general | magic_trick | Phone dekhe bina battery % aur exact umar? | 170 | 8.1 | 3 | 0 | 0 | 0 | 119 | [open](https://www.instagram.com/reel/DgSchH5BYeA/) |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! | 928 | 8.1 | 12 | 1 | 0 | 5 | 910 | [open](https://www.instagram.com/reel/DgSCW0BvYwF/) |

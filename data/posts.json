@@ -7561,17 +7561,18 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "11:00",
     "metrics": {
-      "views": 184,
-      "reach": 163,
+      "views": 185,
+      "reach": 164,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 4.4,
+      "avg_watch_s": 4.3,
       "views_last_hour": 0
     },
     "history": [
@@ -7633,6 +7634,17 @@
         "saved": 0,
         "total_interactions": 1,
         "avg_watch_s": 4.4
+      },
+      {
+        "at": "2026-11-30T00:17:42+00:00",
+        "hours": 168,
+        "views": 185,
+        "reach": 164,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 4.3
       }
     ]
   },
@@ -9405,18 +9417,19 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "11:00",
     "metrics": {
-      "views": 368,
-      "reach": 314,
+      "views": 370,
+      "reach": 316,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 3,
-      "avg_watch_s": 6.4,
-      "views_last_hour": 0
+      "total_interactions": 6,
+      "avg_watch_s": 6.4
     },
     "history": [
       {
@@ -9459,6 +9472,18 @@
         "hours": 72,
         "views": 368,
         "reach": 314,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 3,
+        "total_interactions": 6,
+        "avg_watch_s": 6.4
+      },
+      {
+        "at": "2026-11-30T06:58:31+00:00",
+        "hours": 120,
+        "views": 370,
+        "reach": 316,
         "likes": 3,
         "comments": 0,
         "shares": 0,
@@ -11167,7 +11192,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "11:00",
     "metrics": {
@@ -11207,6 +11233,18 @@
       {
         "at": "2026-11-29T14:02:16+00:00",
         "hours": 48,
+        "views": 146,
+        "reach": 131,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "avg_watch_s": 3.1
+      },
+      {
+        "at": "2026-11-30T06:58:31+00:00",
+        "hours": 72,
         "views": 146,
         "reach": 131,
         "likes": 2,
@@ -12007,12 +12045,13 @@
     "posted_at": "2026-11-28T05:30:14+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "11:00",
     "metrics": {
-      "views": 147,
-      "reach": 127,
+      "views": 149,
+      "reach": 129,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -12037,6 +12076,18 @@
         "hours": 24,
         "views": 147,
         "reach": 127,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 5.3
+      },
+      {
+        "at": "2026-11-30T06:58:32+00:00",
+        "hours": 48,
+        "views": 149,
+        "reach": 129,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -14255,12 +14306,13 @@
     "permalink": "https://www.instagram.com/reel/DgT_htcTRWq/",
     "posted_at": "2026-11-29T05:00:12+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 1707,
-      "reach": 1417,
+      "views": 1718,
+      "reach": 1430,
       "likes": 22,
       "comments": 0,
       "shares": 0,
@@ -14274,6 +14326,18 @@
         "hours": 6,
         "views": 1707,
         "reach": 1417,
+        "likes": 22,
+        "comments": 0,
+        "shares": 0,
+        "saved": 4,
+        "total_interactions": 26,
+        "avg_watch_s": 10.2
+      },
+      {
+        "at": "2026-11-30T06:58:34+00:00",
+        "hours": 24,
+        "views": 1718,
+        "reach": 1430,
         "likes": 22,
         "comments": 0,
         "shares": 0,
@@ -14820,7 +14884,289 @@
     "media_id": "18156114547527382",
     "permalink": "https://www.instagram.com/reel/DgV39YMx-Vj/",
     "posted_at": "2026-11-29T23:00:11+00:00",
+    "checked": [
+      6
+    ],
+    "slot": "04:30",
+    "metrics": {
+      "views": 151,
+      "reach": 134,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "avg_watch_s": 5.6
+    },
+    "history": [
+      {
+        "at": "2026-11-30T06:58:34+00:00",
+        "hours": 6,
+        "views": 151,
+        "reach": 134,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 5.6
+      }
+    ]
+  },
+  {
+    "id": "20261130-065858-hinglish",
+    "created_at": "2026-11-30T07:10:23+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "aadhaar_all_forms_valid",
+    "idea": "",
+    "plan_reason": "testing a less-tried tool; proven formula slot; hook style: best so far; format: explore; pace: best so far",
+    "title": "Aadhaar print out valid hai, Pappu ka panic",
+    "hook": "Aadhaar print out fake nahi hota!",
+    "seconds": 16.5,
+    "script": {
+      "title": "Aadhaar print out valid hai, Pappu ka panic",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Aadhaar print out fake nahi hota!",
+          "emphasis": [
+            "fake"
+          ],
+          "voice": "आधार का प्रिंट आउट... क्या बेकार है?",
+          "say": "Aadhaar ka print out kya bekar hai?",
+          "label": "OFFICE, 10:30 AM",
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.6,
+              "look": "camera",
+              "float": {
+                "text": "Print out?",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Pappu: Original card lao!",
+          "emphasis": [
+            "Original"
+          ],
+          "voice": "पप्पू बोला, ओरिजिनल ही चलेगा।",
+          "say": "Pappu bola, original hi chalega.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "point",
+              "x": -0.7,
+              "look": "right"
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Jawab end mein hai",
+          "emphasis": [
+            "end"
+          ],
+          "voice": "गलत! जवाब एंड में है।",
+          "say": "Galat! Jawab end mein hai.",
+          "label": null,
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": -0.2,
+              "look": "camera"
+            },
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -1.05,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Print out = fake?"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Sharma Uncle gussa!",
+          "emphasis": [
+            "gussa"
+          ],
+          "voice": "अंकल चिल्लाए, फोटोकॉपी नहीं चलेगी!",
+          "say": "Uncle chillaye, photocopy nahi chalegi!",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.6,
+              "look": "left",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.8,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "aadhaar.pdf",
+              "size": "",
+              "message": "Not accepted?"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "UIDAI: sab equally valid",
+          "emphasis": [
+            "valid"
+          ],
+          "voice": "UIDAI कहता है... सब बराबर valid हैं।",
+          "say": "UIDAI kehta hai sab barabar valid hain.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "e-Aadhaar",
+              "size": "",
+              "message": "UIDAI: valid"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Letter, PVC, e-Aadhaar, mAadhaar",
+          "emphasis": [
+            "sab"
+          ],
+          "voice": "लेटर, पीवीसी, ई-आधार, एम-आधार, सब।",
+          "say": "Letter, PVC, e-Aadhaar, mAadhaar, sab.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": -0.5,
+              "look": "camera",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "SAB EQUALLY VALID"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो! आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo! ilovedocuments.ai.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Aadhaar ka print out bekar nahi hota. UIDAI ke hisaab se letter, PVC card, e-Aadhaar aur mAadhaar sab equally valid hain. Save kar lo next form ke liye. Aapko kisne bola tha original hi chahiye? Comment karo. ilovedocuments.ai",
+      "hashtags": [
+        "#Aadhaar",
+        "#eAadhaar",
+        "#UIDAI",
+        "#IndianForms",
+        "#SaveKarLo"
+      ]
+    },
+    "caption": "Aadhaar ka print out bekar nahi hota. UIDAI ke hisaab se letter, PVC card, e-Aadhaar aur mAadhaar sab equally valid hain. Save kar lo next form ke liye. Aapko kisne bola tha original hi chahiye? Comment karo. ilovedocuments.ai\n\n#Aadhaar #eAadhaar #UIDAI #IndianForms #SaveKarLo",
+    "video": "20261130-065858-hinglish.mp4",
+    "media_id": "18122076658972648",
+    "permalink": "https://www.instagram.com/reel/DgW1ipJxixI/",
+    "posted_at": "2026-11-30T08:00:12+00:00",
     "checked": [],
-    "slot": "04:30"
+    "slot": "13:30"
   }
 ]

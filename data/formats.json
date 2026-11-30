@@ -1,35 +1,5 @@
 {
   "learned": {
-    "two_jobs_one_tool_explainer": {
-      "description": "Open on a chore the narrator hates, then have the 3D character use one tool to do two jobs in one go. Show a time or size payoff on a panel, then reveal one bonus use near the end.",
-      "from": "https://www.instagram.com/reel/DgMe-Gdz6k1/",
-      "hook_pattern": "If you hate [chore], you need this [thing that does two jobs in one]",
-      "added": "2026-11-26T13:08:34+00:00"
-    },
-    "one_person_vs_studio": {
-      "description": "Tell a story where one small character does with one free tool what a big crowd of workers takes days to do. Show the crowd struggling, then the solo hero finishing in seconds, and name the single tool as the reveal.",
-      "from": "https://www.instagram.com/reel/DgNTe9VPkTj/",
-      "hook_pattern": "One person did X that a whole team needs Y years for, using only N tools",
-      "added": "2026-11-27T03:56:38+00:00"
-    },
-    "parent_sacrifice_tribute": {
-      "description": "Show a parent quietly sacrificing for a child's form or exam in 3D scenes. Let a small document problem be the last hurdle, solved with our tool, and end on gratitude.",
-      "from": "https://www.instagram.com/reel/Df9BowyBAAM/",
-      "hook_pattern": "Behind every [struggling person] are countless sacrifices nobody saw",
-      "added": "2026-11-27T03:56:38+00:00"
-    },
-    "guess_the_number_reveal": {
-      "description": "Have the narrator ask the viewer to guess a number (file size, KB limit, pages), then have the characters reveal the real one on a panel. Close by telling the viewer to save the reel for their next form.",
-      "from": "https://www.instagram.com/reel/DfG3tGiNiII/",
-      "hook_pattern": "Look at this [surprising object]. What would you guess it costs?",
-      "added": "2026-11-27T13:03:47+00:00"
-    },
-    "best_under_limit_picks": {
-      "description": "Pick a limit that forms enforce (such as 50 KB) and have the narrator show a character who gets under it with one of our tools. Show the size dropping on a panel.",
-      "from": "https://www.instagram.com/reel/DfE1LG4txJj/",
-      "hook_pattern": "Best [thing] under [limit]",
-      "added": "2026-11-27T13:03:47+00:00"
-    },
     "easy_way_vs_fun_way": {
       "description": "Have a character try the long, silly way to get a task done, then have the narrator show the one-click tool. Keep the tone playful.",
       "from": "https://www.instagram.com/reel/Df6fppGjy6i/",
@@ -59,6 +29,36 @@
       "from": "https://www.instagram.com/reel/Dfz_CpvFNOr/",
       "hook_pattern": "The voice in your head when [relatable stuck moment]",
       "added": "2026-11-29T12:31:03+00:00"
+    },
+    "forget_the_hype_name_at_end": {
+      "description": "Open by waving away a famous problem or hyped thing, and say the tool's name will be revealed at the end. Let the 3D character try 3-4 quick perks as captions, then show the locked name card unlocking on the tool panel.",
+      "from": "https://www.instagram.com/reel/DgVclw1zOr9/",
+      "hook_pattern": "Forget [hyped thing], this [free/small thing] beats it. I'll tell you the name at the end.",
+      "added": "2026-11-30T04:28:15+00:00"
+    },
+    "comeback_tease_reveal": {
+      "description": "Start with a character who finds the old problem 'coming back' (a deadline, an upload limit). Keep the cause hidden through the story and reveal the tool panel solving it in the final beat.",
+      "from": "https://www.instagram.com/reel/DgIEBaRxd62/",
+      "hook_pattern": "It's coming back... watch till the end to see what.",
+      "added": "2026-11-30T04:28:15+00:00"
+    },
+    "launch_announcement": {
+      "description": "Announce the tool as if it were a launch: a character unveils it in one line, then one visual proof of the result (size drops, file converts).",
+      "from": "https://www.instagram.com/reel/DfXc7EBsJmz/",
+      "hook_pattern": "[Hot product name] is here.",
+      "added": "2026-11-30T04:28:15+00:00"
+    },
+    "trend_in_real_life": {
+      "description": "Take a trending game or movie idea and have the 3D characters live it out in a form-filling quest, with levels, bosses and loot as the steps.",
+      "from": "https://www.instagram.com/reel/DgSWh-Msbs8/",
+      "hook_pattern": "Why limit [trend] when you can live it in real life?",
+      "added": "2026-11-30T04:28:15+00:00"
+    },
+    "urgent_offer_alert": {
+      "description": "Not suitable for us as is, since we have no codes. Borrow only the urgency: a clock and a closing portal.",
+      "from": "https://www.instagram.com/reel/DgU1Ye1N1os/",
+      "hook_pattern": "[Sale/offer] is live, use the code.",
+      "added": "2026-11-30T04:28:15+00:00"
     }
   }
 }

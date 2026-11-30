@@ -1,89 +1,5 @@
 [
   {
-    "at": "2026-11-24T04:29:50+00:00",
-    "permalink": "https://www.instagram.com/reel/Df7PCokPZUL/",
-    "why": "It turns game stats into a lesson about real life ('what you eat changes your whole path'), which is relatable and funny. The stats screen is shown as proof, and the creator explains the cause and effect slowly.",
-    "hook_pattern": "What you do here changes everything, look at the stats",
-    "structure": [
-      "Claim: your choices change your whole path",
-      "Show the stats screen as evidence",
-      "Cause and effect: eat this and that happens, eat too much and the opposite happens",
-      "Punchline in the caption"
-    ],
-    "visual": "Split screen with a stats menu on top and the creator below, with a short title tag",
-    "speaking": "Slower, about 2.2 words/s, with small pauses and an explaining tone"
-  },
-  {
-    "at": "2026-11-24T04:29:50+00:00",
-    "permalink": "https://www.instagram.com/reel/DgFVjsYxVhi/",
-    "why": "A list of new features plus a clear 'share with everyone who uses this' prompt drives shares. Its audience is large and the topic is relevant to them right now.",
-    "hook_pattern": "[Version] new features, share with everyone who has [device]",
-    "structure": [
-      "Name the update and why it matters",
-      "Rapid list of features",
-      "Share prompt"
-    ],
-    "visual": "Screen recordings and feature graphics",
-    "speaking": "Fast list delivery with emphasis on each new item"
-  },
-  {
-    "at": "2026-11-24T04:29:50+00:00",
-    "permalink": "https://www.instagram.com/reel/DfzAdLTMCCD/",
-    "why": "A short emotional line about pride in serving the nation, with a patriotic emoji, speaks to the identity of govt-exam aspirants.",
-    "hook_pattern": "[Identity line] is in our blood",
-    "structure": [
-      "Emotional line",
-      "Visual of aspirant life",
-      "Hashtag community"
-    ],
-    "visual": "Emotional, cinematic clips with no speech",
-    "speaking": "No speech, mood-led"
-  },
-  {
-    "at": "2026-11-24T04:29:50+00:00",
-    "permalink": "https://www.instagram.com/reel/Df36hwyBVcp/",
-    "why": "It sets up a double struggle (father's illness, daughter's exam) and promises a full story, which pulls in viewers who care about the outcome.",
-    "hook_pattern": "While [hardship A] was happening, [person] was fighting [hardship B]",
-    "structure": [
-      "Contrast of two struggles",
-      "Question: how did they manage it?",
-      "Promise of the full story"
-    ],
-    "visual": "Emotional real-life stills and footage",
-    "speaking": "Soft, serious"
-  },
-  {
-    "at": "2026-11-24T14:18:49+00:00",
-    "permalink": "https://www.instagram.com/reel/DgHbYIwRC3K/",
-    "why": "It promises a numbered set of free, useful tools in the first second and opens with the most surprising one, an AI that takes over the mouse. Close-up screen demos make every claim visible, and the creator promises that all the names are in the video, so viewers rewatch.",
-    "hook_pattern": "If you use [device/thing], these N free [tools] will make your life easier",
-    "structure": [
-      "Hook: promise N free tools for a specific audience",
-      "Tool 1 is the most surprising one, shown live",
-      "Tool 2 solves a privacy or pain moment with a vivid before/after ('look away, it hides')",
-      "Tool 3 is a multi-purpose tool with a quick list of what it does",
-      "Close by telling viewers the names are in the video so they rewatch"
-    ],
-    "visual": "Close-up laptop screen demos, big bold captions with one highlighted word at a time, a '3 useful apps' label and a small number badge showing which item you are on.",
-    "speaking": "Fast, almost 3.5 words per second, with short pauses and a friendly, excited tone. 'Heck, it can even...' adds a bonus beat."
-  },
-  {
-    "at": "2026-11-24T14:18:49+00:00",
-    "permalink": "https://www.instagram.com/reel/DgHbKDZR8O3/",
-    "why": "It is the same content as the first reel with a different order. It opens with a live command to the computer, which is a curiosity hook, then lists the apps. The presenter's face and reactions add trust, and the number-badge captions keep the pace.",
-    "hook_pattern": "Watch this: [instant demo], then N free tools to make your life easier",
-    "structure": [
-      "Cold-open demo of something working instantly",
-      "Promise N free tools",
-      "Tool 1: a multi-tool launcher with a list of what it can do",
-      "Tool 2: the privacy trick",
-      "Tool 3: the AI that takes over the mouse",
-      "Re-watch line at the end"
-    ],
-    "visual": "The presenter's face and laptop in a wood-panelled room, then close-up screen recordings with bold captions and a yellow circle that highlights the key spot.",
-    "speaking": "Quick and conversational, with almost no dead air, and a rising 'Heck, it can even' line for the bonus."
-  },
-  {
     "at": "2026-11-24T14:18:49+00:00",
     "permalink": "https://www.instagram.com/reel/Dfwxhe3BSQp/",
     "why": "A sale push with a deadline ('last chance', 'last day') and a lowest-price promise, which gets high views from the urgency. There is no speech, so it relied on visuals and text.",
@@ -843,5 +759,87 @@
     ],
     "visual": "Cinematic story clips with voiceover",
     "speaking": "Warm, encouraging, slower, with emotional emphasis"
+  },
+  {
+    "at": "2026-11-30T04:28:15+00:00",
+    "permalink": "https://www.instagram.com/reel/DgVclw1zOr9/",
+    "why": "It borrows the buzz around a huge launch (GTA 6) and promises something better, then holds back the name until the end, so people stay to the last second. The quick list of perks (open city, custom cars, flying) keeps each beat short.",
+    "hook_pattern": "Forget [hyped thing], this [free/small thing] beats it. I'll tell you the name at the end.",
+    "structure": [
+      "Hook that dismisses a hyped thing",
+      "Promise that the name comes at the end",
+      "Rapid list of 4-5 perks",
+      "Tease 'the real fun is...'",
+      "Quality and size proof (graphics, 50 lakh downloads)",
+      "Reveal and call to action"
+    ],
+    "visual": "The creator sits at a desk in the first second, then the video switches to a cream-coloured card layout. A bold two-line caption with yellow highlights sits on top, a row of topic chips sits above it,",
+    "speaking": "Fast at about 2.7 words per second, with short pauses (about 0.3 s) between perks. Casual, excited Hindi with the key words stressed."
+  },
+  {
+    "at": "2026-11-30T04:28:15+00:00",
+    "permalink": "https://www.instagram.com/reel/DgIEBaRxd62/",
+    "why": "'It's coming back' plus 'watch till the end' creates curiosity, and tagging a favourite creator adds comments. The topic is a known event that fans have been waiting for.",
+    "hook_pattern": "It's coming back... watch till the end to see what.",
+    "structure": [
+      "Teaser line with an emoji",
+      "Ask the viewer to tag or watch to the end",
+      "Build-up of visuals",
+      "Reveal"
+    ],
+    "visual": "Cinematic montage of known faces with a big title and a reveal at the end.",
+    "speaking": "Not available (no speech). The caption is punchy, in capitals, with an emoji."
+  },
+  {
+    "at": "2026-11-30T04:28:15+00:00",
+    "permalink": "https://www.instagram.com/reel/DfXc7EBsJmz/",
+    "why": "A named product launch with a hashtag cluster. It draws views from a big existing audience and a topic people are searching for, not from a clever hook.",
+    "hook_pattern": "[Hot product name] is here.",
+    "structure": [
+      "Product reveal",
+      "Feature shots",
+      "Hashtags"
+    ],
+    "visual": "Clean product shots with a short title.",
+    "speaking": "Not available."
+  },
+  {
+    "at": "2026-11-30T04:28:15+00:00",
+    "permalink": "https://www.instagram.com/reel/DgSWh-Msbs8/",
+    "why": "It reframes a trending topic (GTA 6) as a life metaphor ('life is an open-world game'), which gives an easy, shareable emotional angle on top of a trending topic.",
+    "hook_pattern": "Why limit [trend] when you can live it in real life?",
+    "structure": [
+      "Trend hook",
+      "Real-life twist",
+      "Relatable line"
+    ],
+    "visual": "Real-life footage that mimics the trend.",
+    "speaking": "Not available."
+  },
+  {
+    "at": "2026-11-30T04:28:15+00:00",
+    "permalink": "https://www.instagram.com/reel/DgU1Ye1N1os/",
+    "why": "A short sale message with a code and a 'LIVE' alert creates urgency.",
+    "hook_pattern": "[Sale/offer] is live, use the code.",
+    "structure": [
+      "Urgent alert",
+      "Code",
+      "Hashtags"
+    ],
+    "visual": "Not available.",
+    "speaking": "Not available."
+  },
+  {
+    "at": "2026-11-30T04:28:15+00:00",
+    "permalink": "https://www.instagram.com/reel/DgIGN7LPtdi/",
+    "why": "A question-style hook ('is it worth the hype?') plus a product name gets search traffic. It sets up a verdict.",
+    "hook_pattern": "Is [product] actually worth the hype?",
+    "structure": [
+      "Question hook",
+      "Review points",
+      "Verdict"
+    ],
+    "visual": "Not available.",
+    "speaking": "Not available."
   }
 ]

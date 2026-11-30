@@ -1,12 +1,6 @@
 {
   "samples": [
     {
-      "wps": 2.53,
-      "pause_s": 2.04,
-      "lang": "hi",
-      "per_k": 3.4
-    },
-    {
       "wps": 3.23,
       "pause_s": 0.3,
       "lang": "en",
@@ -239,10 +233,16 @@
       "pause_s": 0.32,
       "lang": "en",
       "per_k": 0.1
+    },
+    {
+      "wps": 2.66,
+      "pause_s": 0.34,
+      "lang": "hi",
+      "per_k": 9.9
     }
   ],
-  "notes": "The strongest speakers keep short sentences, stress the key number or twist, and drop a short pause right before the reveal or punchline. They match energy to the moment: fast and upbeat for offers and reactions, slower and warmer for emotional beats.",
-  "updated": "2026-11-29T12:31:03+00:00",
+  "notes": "The best speaker here keeps a fast pace (about 2.7 words per second) with very short pauses, and stresses one key word per line, which matches the highlighted caption word. They hold the reveal back with an explicit promise ('at the end') and then say it plainly with a slight pause just before it.",
+  "updated": "2026-11-30T04:28:15+00:00",
   "words_per_second": 3.23,
   "pause_s": 0.34
 }

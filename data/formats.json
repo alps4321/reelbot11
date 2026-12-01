@@ -1,35 +1,5 @@
 {
   "learned": {
-    "blind_ab_test_reveal": {
-      "description": "The narrator shows two results, A and B (for example a blurry compressed photo versus a clean one). Viewers guess which was made with the free tool, and the reveal comes at the end of the same reel.",
-      "from": "https://www.instagram.com/reel/DfmYEEpSddZ/",
-      "hook_pattern": "Blind test: A or B, which is better? Answer comes later",
-      "added": "2026-11-29T04:32:35+00:00"
-    },
-    "inner_voice_skit": {
-      "description": "A character is stuck on a form task while the narrator plays their anxious inner voice, escalating the worry, then calmly resolving it with one tool.",
-      "from": "https://www.instagram.com/reel/Dfz_CpvFNOr/",
-      "hook_pattern": "The voice in your head when [relatable stuck moment]",
-      "added": "2026-11-29T12:31:03+00:00"
-    },
-    "forget_the_hype_name_at_end": {
-      "description": "Open by waving away a famous problem or hyped thing, and say the tool's name will be revealed at the end. Let the 3D character try 3-4 quick perks as captions, then show the locked name card unlocking on the tool panel.",
-      "from": "https://www.instagram.com/reel/DgVclw1zOr9/",
-      "hook_pattern": "Forget [hyped thing], this [free/small thing] beats it. I'll tell you the name at the end.",
-      "added": "2026-11-30T04:28:15+00:00"
-    },
-    "comeback_tease_reveal": {
-      "description": "Start with a character who finds the old problem 'coming back' (a deadline, an upload limit). Keep the cause hidden through the story and reveal the tool panel solving it in the final beat.",
-      "from": "https://www.instagram.com/reel/DgIEBaRxd62/",
-      "hook_pattern": "It's coming back... watch till the end to see what.",
-      "added": "2026-11-30T04:28:15+00:00"
-    },
-    "launch_announcement": {
-      "description": "Announce the tool as if it were a launch: a character unveils it in one line, then one visual proof of the result (size drops, file converts).",
-      "from": "https://www.instagram.com/reel/DfXc7EBsJmz/",
-      "hook_pattern": "[Hot product name] is here.",
-      "added": "2026-11-30T04:28:15+00:00"
-    },
     "trend_in_real_life": {
       "description": "Take a trending game or movie idea and have the 3D characters live it out in a form-filling quest, with levels, bosses and loot as the steps.",
       "from": "https://www.instagram.com/reel/DgSWh-Msbs8/",
@@ -59,6 +29,36 @@
       "from": "https://www.instagram.com/reel/DgXCYAHxYdn/",
       "hook_pattern": "3 crazy [things] on [product] you need to see",
       "added": "2026-11-30T14:23:20+00:00"
+    },
+    "absurd_claim_feature_run": {
+      "description": "Open with an exaggerated, funny claim about the tool. Then have the 3D character show 3 or 4 surprising things it does, one per beat, each with a highlighted caption and a result panel. Close with a punchline.",
+      "from": "https://www.instagram.com/reel/DgZ6KTYhvgh/",
+      "hook_pattern": "Throw away your X because this Y can do things you can't imagine",
+      "added": "2026-12-01T21:55:51+00:00"
+    },
+    "one_demo_watch_this": {
+      "description": "In under 20 seconds, the narrator tells the 3D character 'watch this'. The character does one tool action, and the panel shows a before and after. Keep the tone casual.",
+      "from": "https://www.instagram.com/reel/DgXENOMxpjk/",
+      "hook_pattern": "Bhai, [trending thing] ne [common thing] ko bhi [surprising result] kar diya, dekho",
+      "added": "2026-12-01T21:55:51+00:00"
+    },
+    "upcoming_list_tease": {
+      "description": "The narrator teases a short list of what's coming. The 3D characters count off 3 items on screen, each with a panel.",
+      "from": "https://www.instagram.com/reel/DgZpDv6BoO-/",
+      "hook_pattern": "[Month] mein aane wale X? (upcoming list tease)",
+      "added": "2026-12-01T21:55:51+00:00"
+    },
+    "parent_belief_story": {
+      "description": "Tell a small emotional story where a parent quietly helps a student with a form or document. Narrate it softly, and end with the tool solving the problem.",
+      "from": "https://www.instagram.com/reel/DgZYGnhh6NR/",
+      "hook_pattern": "A parent's belief makes every hard thing easy",
+      "added": "2026-12-01T21:55:51+00:00"
+    },
+    "spec_stack_proof": {
+      "description": "Open by asking whether this is the best tool. The narrator then quickly lists 3 or 4 hard numbers on screen panels, such as KB sizes and seconds, to prove it.",
+      "from": "https://www.instagram.com/reel/DgZ3XzURnpq/",
+      "hook_pattern": "The best X in the world? Y has the specs to back it up",
+      "added": "2026-12-01T21:55:51+00:00"
     }
   }
 }

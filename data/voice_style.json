@@ -1,24 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.43,
-      "pause_s": 0.3,
-      "lang": "hi",
-      "per_k": 1.9
-    },
-    {
-      "wps": 2.99,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 1.4
-    },
-    {
-      "wps": 1.8,
-      "pause_s": 1.56,
-      "lang": "hi",
-      "per_k": 0.1
-    },
-    {
       "wps": 3.18,
       "pause_s": 11.92,
       "lang": "hi",
@@ -239,10 +221,28 @@
       "pause_s": 0.0,
       "lang": "hi",
       "per_k": 2.7
+    },
+    {
+      "wps": 4.05,
+      "pause_s": 0.3,
+      "lang": "en",
+      "per_k": 3.2
+    },
+    {
+      "wps": 3.87,
+      "pause_s": 0.0,
+      "lang": "hi",
+      "per_k": 0.7
+    },
+    {
+      "wps": 3.08,
+      "pause_s": 0.3,
+      "lang": "en",
+      "per_k": 0.3
     }
   ],
-  "notes": "The best speakers here keep a quick pace with almost no pauses, and they stress the numbers and the one key word of each line. They keep the tone casual, like a friend telling you something, and they hold back the payoff until the last beat.",
-  "updated": "2026-12-01T04:30:26+00:00",
-  "words_per_second": 3.28,
+  "notes": "The best speakers here keep a fast, near-constant pace of about 4 words per second with almost no pauses, and they land emphasis on the key verb or number, which the captions then highlight. They sound like a friend ('bhai', a joke) rather than an announcer, and when a number matters, as with the 12,000 against 8,199 price, they slow down slightly and let it stand out.",
+  "updated": "2026-12-01T21:55:51+00:00",
+  "words_per_second": 3.36,
   "pause_s": 0.33
 }

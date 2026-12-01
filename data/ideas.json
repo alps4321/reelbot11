@@ -1,75 +1,5 @@
 [
   {
-    "tool": "bank_statement_excel",
-    "format": "what_if",
-    "hook_en": "What if your bank statement PDF turned into Excel in one click?",
-    "hook_hinglish": "Agar aapka bank statement PDF ek click mein Excel ban jaye toh?",
-    "angle": "A student copies rows by hand for hours. Then the tool shows the same statement as a clean sheet in seconds.",
-    "from": "https://www.instagram.com/reel/Df7OT-FPOkc/",
-    "added": "2026-11-25T04:31:55+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "instant_demo_cold_open",
-    "hook_en": "Passport photo, ready in 10 seconds. No studio.",
-    "hook_hinglish": "Passport photo 10 second mein ready, studio ki zaroorat nahi.",
-    "angle": "The reel opens on the finished photo, then rewinds to show the messy selfie that became it.",
-    "from": "https://www.instagram.com/reel/Df9eEpjPHJM/",
-    "added": "2026-11-25T04:31:55+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "deadline_story",
-    "hook_en": "One day left, and the form says the signature must be 10-20 KB. Hers is 400.",
-    "hook_hinglish": "Form ka last din hai, signature 10-20 KB chahiye aur uska 400 KB ka hai.",
-    "angle": "A student's exam form is rejected with a size error. The signature shrinks to 18 KB, the form goes through, and the deadline is met.",
-    "from": "https://www.instagram.com/reel/DgGXHhimbts/",
-    "added": "2026-11-25T13:29:35+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "instant_demo_cold_open",
-    "hook_en": "Stop re-scanning your documents. The portal only wants 200 KB.",
-    "hook_hinglish": "Document dobara scan karna band karo, portal ko sirf 200 KB chahiye.",
-    "angle": "Open on the red upload error, then show the compress panel go from 3 MB to 190 KB and the upload succeeds.",
-    "from": "https://www.instagram.com/reel/DgKl2PCx0a2/",
-    "added": "2026-11-25T13:29:35+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "proof_shots_showcase",
-    "hook_en": "A perfect passport photo for free. No studio, no Rs. 100.",
-    "hook_hinglish": "Passport photo bilkul free, studio nahi, Rs. 100 nahi.",
-    "angle": "A selfie goes in, and a correctly sized white-background photo comes out. Price tags of studio vs free are shown side by side.",
-    "from": "https://www.instagram.com/reel/DfW7U0lxQ1u/",
-    "added": "2026-11-25T13:29:35+00:00",
-    "used": 0
-  },
-  {
-    "tool": "pdf_to_word",
-    "format": "numbered_free_tools_showcase",
-    "hook_en": "3 free ways to edit a PDF resume on your phone, best for job seekers.",
-    "hook_hinglish": "PDF resume phone par edit karne ke 3 free tareeke, job seekers ke liye best.",
-    "angle": "A job seeker has only a PDF resume and needs to change one line. Three numbered cards show the fix, ending with the Word file.",
-    "from": "https://www.instagram.com/reel/DgE2O_vh0x3/",
-    "added": "2026-11-25T13:29:35+00:00",
-    "used": 1
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "struggle_to_win_story",
-    "hook_en": "He was locked out of his own Aadhaar PDF for two days. Then one step fixed it.",
-    "hook_hinglish": "Apna hi Aadhaar PDF do din tak nahi khula, phir ek step mein kaam ho gaya.",
-    "angle": "A character is stuck on a password prompt before a form deadline. They try wrong passwords, then unlock the file and finish the form.",
-    "from": "https://www.instagram.com/reel/Df1WHJWB9ua/",
-    "added": "2026-11-25T13:29:35+00:00",
-    "used": 0
-  },
-  {
     "tool": "merge_pdf",
     "format": "aspirant_pride_moment",
     "hook_en": "Rank 5 and Rank 284 both started by putting their documents in one clean file.",
@@ -797,6 +727,76 @@
     "angle": "A student retypes a resume. The narrator hints at the secret behind a '?' card, then reveals PDF to Word.",
     "from": "https://www.instagram.com/reel/DgX9RJPTmfn/",
     "added": "2026-12-01T04:30:26+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "absurd_claim_feature_run",
+    "hook_en": "Your photo is 4 MB, the form says 50 KB max. This one site fixes it in seconds.",
+    "hook_hinglish": "Photo 4 MB ki hai, form bol raha 50 KB max. Ye ek site seconds mein fix kar deti hai.",
+    "angle": "A student's photo keeps getting rejected on the form portal. The 3D character shrinks it step by step, showing the size panel going from 4 MB to 38 KB, then the green success tick.",
+    "from": "https://www.instagram.com/reel/DgZ6KTYhvgh/",
+    "added": "2026-12-01T21:55:51+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "spec_stack_proof",
+    "hook_en": "Is this the best free PDF compressor? Look at the numbers.",
+    "hook_hinglish": "Kya ye sabse best free PDF compressor hai? Numbers dekho.",
+    "angle": "A 12 MB marksheet PDF is stuck at the upload limit. The character compresses it, and the panels stack up the numbers: 12 MB, 190 KB, 4 seconds, 0 rupees. Then comes the success tick.",
+    "from": "https://www.instagram.com/reel/DgZ3XzURnpq/",
+    "added": "2026-12-01T21:55:51+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "hidden_find_price_gap",
+    "hook_en": "Cyber cafe charged ₹50 to open my Aadhaar PDF. It's free here.",
+    "hook_hinglish": "Cyber cafe ne Aadhaar PDF kholne ke ₹50 liye. Yahan ye bilkul free hai.",
+    "angle": "A student pays at the cafe and sees the receipt, then the character opens the same file for free on screen. The price panel shows ₹50 against ₹0.",
+    "from": "https://www.instagram.com/reel/DgaZFJrgR1c/",
+    "added": "2026-12-01T21:55:51+00:00",
+    "used": 0
+  },
+  {
+    "tool": "remove_background",
+    "format": "one_demo_watch_this",
+    "hook_en": "Watch this: one tap and the photo background is gone.",
+    "hook_hinglish": "Bhai dekho, ek tap mein photo ka background gayab.",
+    "angle": "The narrator says 'watch this'. The character drops a messy-background photo into the tool, and the panel flips to a clean white background in a short before and after.",
+    "from": "https://www.instagram.com/reel/DgXENOMxpjk/",
+    "added": "2026-12-01T21:55:51+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "three_tricks_countdown",
+    "hook_en": "Upcoming exam forms? Get these 3 PDF things ready before the date.",
+    "hook_hinglish": "Aane wale exam forms? Date se pehle ye 3 PDF kaam ready rakho.",
+    "angle": "The character counts down 3 jobs before a form deadline: merge your documents into one file, check the size, then save it. Each one gets a panel, and the story ends with the single merged file.",
+    "from": "https://www.instagram.com/reel/DgZpDv6BoO-/",
+    "added": "2026-12-01T21:55:51+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "parent_belief_story",
+    "hook_en": "Papa stayed up with me while I fixed my form. This is what got it done.",
+    "hook_hinglish": "Papa mere saath jage jab main form theek kar raha tha. Isi se kaam hua.",
+    "angle": "A father sits next to his daughter late at night as her scanned JPG pages get rejected. The character turns them into one PDF, the upload goes through, and the father smiles.",
+    "from": "https://www.instagram.com/reel/DgZYGnhh6NR/",
+    "added": "2026-12-01T21:55:51+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "absurd_claim_feature_run",
+    "hook_en": "Throw away the studio visit, because this site makes your passport photo free.",
+    "hook_hinglish": "Studio jaana band karo, kyunki ye site passport photo free mein bana deti hai.",
+    "angle": "A job seeker is about to pay for a studio print. The character shows 3 surprising things in a row: the background fixed, the size correct, and the sheet ready to print. The punchline is that no studio was needed.",
+    "from": "https://www.instagram.com/reel/DgZ6KTYhvgh/",
+    "added": "2026-12-01T21:55:51+00:00",
     "used": 0
   }
 ]

@@ -1,91 +1,5 @@
 [
   {
-    "at": "2026-11-25T13:29:35+00:00",
-    "permalink": "https://www.instagram.com/reel/DgGXHhimbts/",
-    "why": "The caption puts the time pressure first: one day before finals. A named student already knows the material, which makes the outcome feel safe. Its call to action is a comment-for-link promise, which we cannot copy.",
-    "hook_pattern": "T-minus [short time] before [high-stakes event] and [Name] is already ready, thanks to [tool].",
-    "structure": [
-      "Countdown to a high-stakes moment",
-      "A named student is calm because of the tool",
-      "Show the tool's study features",
-      "Ending with the result"
-    ],
-    "visual": "Not visible in the data. Probably a product demo, which is a guess.",
-    "speaking": "No speech available."
-  },
-  {
-    "at": "2026-11-25T13:29:35+00:00",
-    "permalink": "https://www.instagram.com/reel/DfW7U0lxQ1u/",
-    "why": "The headline shows a concrete number and a plan name, 'Rs. 15 plan', with the surprise word 'Unlimited 5G'. A cheap price paired with a big benefit makes people share it with friends. The reel got 2.77M views, 111.7 engagement per 1,000 followers.",
-    "hook_pattern": "[Famous brand] [surprising big benefit] for just [tiny price].",
-    "structure": [
-      "Shock claim with a small price",
-      "Quick proof of the plan details",
-      "Who should use it and how",
-      "Share with friends who save on recharges"
-    ],
-    "visual": "Not visible in the data. Likely a text-heavy phone or plan screen, which is a guess.",
-    "speaking": "No speech available."
-  },
-  {
-    "at": "2026-11-25T13:29:35+00:00",
-    "permalink": "https://www.instagram.com/reel/DgE2O_vh0x3/",
-    "why": "A ranked 'best phones under a set budget' title promises a short answer to a purchase question. The budget number sets the audience, and the caption is plain. It got 3.18M views.",
-    "hook_pattern": "Best [thing] under [budget/limit]",
-    "structure": [
-      "Title gives the limit and the category",
-      "Show several picks in a row",
-      "Quick verdict per pick",
-      "Closing recommendation"
-    ],
-    "visual": "Not visible in the data. Likely product shots with price cards, which is a guess.",
-    "speaking": "No speech available."
-  },
-  {
-    "at": "2026-11-26T04:29:10+00:00",
-    "permalink": "https://www.instagram.com/reel/DgKzWQkh0vq/",
-    "why": "It opens on a new feature people have been asking for and shows the exact tap path on screen. Each step is quick and easy to copy, and the closing line gives a specific person to share it with.",
-    "hook_pattern": "[Popular app] finally got the feature everyone asked for, here is the one gesture that unlocks it",
-    "structure": [
-      "Hook: the long-awaited feature has arrived, with an on-screen title",
-      "Show the exact gesture (type, then press and hold)",
-      "State the limit or benefit (up to 14 days ahead)",
-      "Give 2 or 3 relatable use cases with a light joke",
-      "Add a bonus (works for photos and videos, and when the phone is off)",
-      "Share line aimed at a specific kind of person"
-    ],
-    "visual": "Close-up of a hand using the phone. A bold title card at the start, then big word-by-word captions with the key word highlighted. Hard cuts between steps.",
-    "speaking": "Fast at about 4 words per second, with almost no pauses. Friendly and a little cheeky. Stress falls on the action words."
-  },
-  {
-    "at": "2026-11-26T04:29:10+00:00",
-    "permalink": "https://www.instagram.com/reel/DgKq9leMVIk/",
-    "why": "It shows a new product from a trusted face, and the viewer gets a real look at it. Mixing Hindi and English signals both familiarity and aspiration.",
-    "hook_pattern": "My new [desirable thing] is here and I'm loving it",
-    "structure": [
-      "Reveal of the product",
-      "Walk through the buying or unboxing steps",
-      "Praise the performance",
-      "Point out the standout feature",
-      "Close with a personal verdict"
-    ],
-    "visual": "Presenter and product, with the screen and logo shown in close-up.",
-    "speaking": "Slow and conversational, a mix of Hindi and English, with emphasis on the superlatives."
-  },
-  {
-    "at": "2026-11-26T04:29:10+00:00",
-    "permalink": "https://www.instagram.com/reel/DgKsyBxxlzo/",
-    "why": "It is a gaming reel built on a bold claim about a specific popular name, which makes people argue and share. The caption asks viewers to share it with their friend group.",
-    "hook_pattern": "[Popular thing] can't run on [common device], and you know someone who lags",
-    "structure": [
-      "Bold claim in the title",
-      "Show the evidence",
-      "Tag-a-friend share line"
-    ],
-    "visual": "Gaming clips with punchy text.",
-    "speaking": "Not available, since the reel has no narration. A loud, confident tone is likely."
-  },
-  {
     "at": "2026-11-26T04:29:10+00:00",
     "permalink": "https://www.instagram.com/reel/Df6gLK-hg6N/",
     "why": "It names a character and promises a turn in the story, which creates curiosity. Its low reach suggests the story relies on a click-through that we can't offer.",
@@ -843,5 +757,93 @@
     ],
     "visual": "Not checked: no frames viewed.",
     "speaking": "No speech available."
+  },
+  {
+    "at": "2026-12-01T21:55:51+00:00",
+    "permalink": "https://www.instagram.com/reel/DgZ6KTYhvgh/",
+    "why": "A provocative, absurd opening line ('throw away your dogs and cats') makes the viewer curious right away. After that, each beat shows one new, visible behavior, so there is always a fresh reason to keep watching. Big highlighted captions and a fast 4 words per second pace keep it moving.",
+    "hook_pattern": "Throw away your X because this Y can do things you can't imagine",
+    "structure": [
+      "Bold, slightly outrageous claim in the first second",
+      "Title card on screen: 'This Pet Breaks All Rules!'",
+      "Feature 1 shown live (follows you around)",
+      "Feature 2 (reacts to gestures)",
+      "Feature 3 (reacts to petting)",
+      "Feature 4 (a funny trick, play dead)",
+      "Payoff joke: all this without a single treat",
+      "Follow CTA"
+    ],
+    "visual": "Close, low-angle shots of the product in motion. A red-and-white title card. Word-by-word karaoke captions with the key word highlighted in a purple box. A person reacts and smiles on camera.",
+    "speaking": "Fast, energetic and playful, with almost no pauses. Emphasis lands on the verbs. Jokes are delivered deadpan."
+  },
+  {
+    "at": "2026-12-01T21:55:51+00:00",
+    "permalink": "https://www.instagram.com/reel/DgXENOMxpjk/",
+    "why": "A short 14-second reel built around a single demo: a trending topic (AI) plus a quick 'watch this' proof. The Hinglish tone feels like a friend talking, and the short length encourages a full watch.",
+    "hook_pattern": "Bhai, [trending thing] ne [common thing] ko bhi [surprising result] kar diya, dekho",
+    "structure": [
+      "Casual attention grab ('bhai')",
+      "Name the trend (AI is doing everything now)",
+      "One live demo",
+      "Quick reaction"
+    ],
+    "visual": "Hands-on phone demo, close-up and unpolished, with a reaction.",
+    "speaking": "Fast, casual Hindi-English, with no pauses and a friend-like tone."
+  },
+  {
+    "at": "2026-12-01T21:55:51+00:00",
+    "permalink": "https://www.instagram.com/reel/DgaZFJrgR1c/",
+    "why": "It builds trust by saying 'this is not sponsored'. It then backs the claim with proof on screen: the old invoice for 12,000 next to the new price of 8,199. The viewer sees the saving as a concrete number, and a stop-scrolling opener adds urgency.",
+    "hook_pattern": "Stop scrolling: this is the best X deal right now, and it's not sponsored",
+    "structure": [
+      "Stop-scrolling hook with a persistent '40% OFF' title card",
+      "Honesty line: we bought it ourselves",
+      "Proof: old invoice vs. new price",
+      "Feature list, quick",
+      "Verdict: an easy pick at this price"
+    ],
+    "visual": "A presenter sits beside the product. Screen recordings show the invoice and the product page. Highlighted captions pick out the numbers.",
+    "speaking": "Measured and explanatory at about 3 words per second, with a confident, conversational tone. The price numbers are stressed."
+  },
+  {
+    "at": "2026-12-01T21:55:51+00:00",
+    "permalink": "https://www.instagram.com/reel/DgZpDv6BoO-/",
+    "why": "The reel has no speech and promises a list of what's coming next month. That teases curiosity about the upcoming phones, and it did well (13.9 per 1,000 followers), probably because people save and share what's coming next.",
+    "hook_pattern": "[Month] mein aane wale X? (upcoming list tease)",
+    "structure": [
+      "Question-style caption hook",
+      "Countdown of upcoming items",
+      "Hashtag-driven discovery"
+    ],
+    "visual": "Not visible. Likely product renders or footage. Unknown.",
+    "speaking": "No narration in this reel, so there is nothing to learn here for voice."
+  },
+  {
+    "at": "2026-12-01T21:55:51+00:00",
+    "permalink": "https://www.instagram.com/reel/DgZYGnhh6NR/",
+    "why": "It is an emotional father-and-child story about support and sticking with it, aimed at exam aspirants. The feeling it creates is why people watch and share it. The full version is promised through the highlights link.",
+    "hook_pattern": "A parent's belief makes every hard thing easy",
+    "structure": [
+      "Emotional scene",
+      "Struggle shown",
+      "Parent's support",
+      "Dream becomes possible"
+    ],
+    "visual": "Not visible. A narrative scene in a cinematic or dramatic style.",
+    "speaking": "No usable speech. Likely music-led and emotional."
+  },
+  {
+    "at": "2026-12-01T21:55:51+00:00",
+    "permalink": "https://www.instagram.com/reel/DgZ3XzURnpq/",
+    "why": "It makes a superlative claim ('the best in the world') and backs it with a quick burst of numbers: 8400mAh, 120W, 16GB, 1TB. A spec stack gives the viewer a reason to trust the claim.",
+    "hook_pattern": "The best X in the world? Y has the specs to back it up",
+    "structure": [
+      "Superlative question hook",
+      "Spec stack on screen",
+      "Visual proof of the feature",
+      "Verdict"
+    ],
+    "visual": "Product close-ups with spec overlays. Not fully visible.",
+    "speaking": "No usable speech. Likely music-led with text callouts."
   }
 ]

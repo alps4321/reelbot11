@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-11-30T20:02:44+00:00
+Updated 2026-12-01T02:00:10+00:00
 
-Reels made: 61. Posted: 51. Measured: 48.
+Reels made: 62. Posted: 52. Measured: 49.
 
 ## english: results by topic
 
@@ -13,6 +13,7 @@ Reels made: 61. Posted: 51. Measured: 48.
 | merge_pdf | 1 | 145.0 |
 | signature_bg_remover | 1 | 143.0 |
 | convert_image | 1 | 130.0 |
+| resize_image_kb | 1 | 120.0 |
 | word_to_pdf | 1 | 114.0 |
 | jpg_to_pdf | 1 | 101.0 |
 | cheat_sheet_5_tools | 1 | 99.0 |
@@ -29,7 +30,7 @@ Reels made: 61. Posted: 51. Measured: 48.
 |---|---|---|
 | manual | 3 | 302.7 |
 | how_to | 4 | 161.0 |
-| story_open | 1 | 143.0 |
+| story_open | 2 | 131.5 |
 | bold_claim | 2 | 114.5 |
 | question | 2 | 107.5 |
 | problem | 1 | 96.0 |
@@ -43,6 +44,7 @@ Reels made: 61. Posted: 51. Measured: 48.
 | same_task_before_after | 1 | 359.0 |
 | manual | 3 | 302.7 |
 | did_you_know | 1 | 130.0 |
+| deadline_story | 1 | 120.0 |
 | what_if | 1 | 114.0 |
 | story | 6 | 103.0 |
 | secret_answer | 1 | 101.0 |
@@ -54,7 +56,7 @@ Reels made: 61. Posted: 51. Measured: 48.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 7 | 146.7 |
+| natural | 8 | 143.4 |
 | calm | 1 | 114.0 |
 | brisk | 3 | 75.7 |
 
@@ -69,25 +71,25 @@ Reels made: 61. Posted: 51. Measured: 48.
 
 **Keep**
 
-- Lead with a concrete, relatable character or situation in the hook. Story hooks such as 'Meena signed on paper at 10 PM' (127 views, 7 shares, 6.7s watch) and 'Why did Rohan miss his own interview?' (143 views, 8.2s watch) held attention better than most formats.
-- Name a specific pain or outcome that viewers recognise. 'Can one selfie become an ID photo?' was the top non-manual reel (450 views, 398 reach, 2 saves).
-- Use a visual before/after for a single task. The remove_background reels reached the most people (450 and 143 views, with 6.2s and 6.3s watch). Only one of the two did well, so this is a lead, not a rule.
-- Keep the story format. Story reels averaged 6–8s watch (Rohan 8.2s, Meera 7.9s, Priya 7.2s, Meena 6.7s). The weaker formats averaged 3–4s: myth_buster 3.3s, cheat_sheet 4.1s and discovery 4.1s.
-- Give viewers a reason to share or save. The shares came from the signature story (7) and a hashtag reel (18). Saves came from the selfie/ID photo reel and the cheat sheet. Treat the 18 shares as a one-off until it is repeated.
+- Keep hooks that name a concrete, relatable situation or a specific outcome: the 'Can one selfie become an ID photo?' reel (359, the best non-manual reel) and the 'Meena signed on paper at 10 PM.' reel (143, 7 shares) both do this. The data is thin, so this is a tendency and not proven.
+- Hold attention at 6 to 8 seconds average watch. The story and question reels sit at about 7 to 8s: Rohan 8.1, Meera 7.9, Priya 7.2, iPhone JPG 7.1, Meena 6.7. Reels near 4s or below scored lowest.
+- Lean on the remove_background topic. Both reels score above 100 (359 and 114) and reach 119 to 398 accounts. Two posts is too few to call it a winner.
+- Use a clear before/after or 'one task, one result' structure, as in the selfie to ID photo reel (same_task_before_after, 359). It has the highest views (450) and reach (398) of the non-manual reels.
+- Keep reels to about 20 to 30s. The top non-manual reels run 21 to 30s, so there's no sign that longer reels help.
 
 **Avoid**
 
-- Vague or abstract hooks with no person or situation. '1 forward is all it takes.' got 81 views and 3.3s watch, the worst result.
-- Myth-buster, cheat-sheet and 'discovery' formats that open with a spec or a list. 'Your PDF is 5 MB. The form says 200 KB.' and 'Stop paying the cyber cafe for 5 things' both held viewers for only about 4.1s and got no likes or only one.
-- Generic CTA hooks ('Any PDF or photo job – one free website 👇'). This one had a 1.7s average watch, so viewers left almost immediately.
-- Question hooks about a how-to with no stakes. 'How do you send 4 photos as one PDF?' got 0 likes, 0 comments, 0 shares and 0 saves.
-- Reels of 30s or longer that don't hold viewers. Most 23–32s reels lost viewers after 4–8s. Cut length until the payoff arrives within the average watch time.
+- Avoid hooks that state a generic stat or tip and don't show a person or situation. 'Your PDF is 5 MB. The form says 200 KB.' (92, 4.1s watch, 0 interactions) and 'Stop paying the cyber cafe for these 5 things' (99, 4.1s) both lost viewers early.
+- Avoid vague or cryptic openers like '1 forward is all it takes.' It is the lowest score (55), has 3.3s average watch and only 82 views. The myth_buster and number format is unproven, but this attempt failed.
+- Avoid cheat-sheet and listicle formats. The 5-tools cheat sheet got only 4.1s of watch time, though 2 saves show some reference value.
+- Avoid generic 'any PDF or photo job' promo hooks. The merge_pdf reel got only 1.7s average watch, the worst of all, with 0 saves.
+- Don't read the top scores as proof. The manual posts (#ilovedocuments, the website plug) rank first or second on shares or saves but are not comparable. They aren't tool-demo content, and no reel has more than 450 views.
 
 **Next Tests**
 
-- Make the same selfie-to-ID-photo reel with 2–3 different hooks, keeping the topic, before/after format and length fixed. This shows whether the hook or the topic drove the 450 views.
-- Re-do a weak topic in story form with a named character and a deadline (for example compress_pdf_kb or protect_pdf). Compare watch time against the 4.1s and 3.3s baselines.
-- Cut one story reel from about 25s to about 15s with the same hook. See whether avg_watch_s holds near 7–8s, which would raise the share of the video watched.
+- Rerun the best performer's formula on a new topic: a how_to hook posed as a question, in a same_task_before_after format, with a result-first demo. Try 'Can one PDF become a 200 KB file?' on compress_pdf_kb to see whether the format beats the 4.1s watch time from the previous attempt.
+- Test a story open with a named character and a time deadline (like 'Meena signed on paper at 10 PM.') on two new topics. Compare shares and avg_watch_s with the Meena reel (6.7s, 7 shares) to see whether shares come from the story or from the signature topic.
+- Post a second remove_background reel with a different hook style, such as a story_open or bold_claim, and keep the topic fixed. If it beats 114 or matches 359, the topic is driving results. If it doesn't, the 'selfie to ID photo' hook was the cause.
 
 ## hinglish: results by topic
 
@@ -176,10 +178,11 @@ Reels made: 61. Posted: 51. Measured: 48.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-01 | english | unlock_aadhaar | deadline_story | Aadhaar PDF won't open? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgYxUxkgZ9c/) |
 | 2026-11-30 | hinglish | bank_statement_excel | secret_answer | HDFC statement password DOB nahi! 🔒 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgYHzShogJm/) |
-| 2026-11-30 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgX0QqsB56y/) |
+| 2026-11-30 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 | 2015 | 9.3 | 27 | 0 | 1 | 15 |  | [open](https://www.instagram.com/reel/DgX0QqsB56y/) |
 | 2026-11-30 | hinglish | id_card_print | secret_answer | Aadhaar print out fake nahi hota! | 343 | 8.2 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgW1ipJxixI/) |
-| 2026-11-29 | english | resize_image_kb | deadline_story | Pappu has 2 minutes. Will it upload? | 151 | 5.6 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgV39YMx-Vj/) |
+| 2026-11-29 | english | resize_image_kb | deadline_story | Pappu has 2 minutes. Will it upload? | 154 | 5.5 | 1 | 0 | 0 | 0 | 120 | [open](https://www.instagram.com/reel/DgV39YMx-Vj/) |
 | 2026-11-29 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya? | 1559 | 9.5 | 27 | 0 | 3 | 19 | 1668 | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |
 | 2026-11-29 | hinglish | id_card_print | secret_answer | Masked Aadhaar full number nahi hota | 1718 | 10.2 | 22 | 0 | 0 | 4 | 1759 | [open](https://www.instagram.com/reel/DgT_htcTRWq/) |
 | 2026-11-28 | english | remove_background | what_if | What if your photo background was white in 5 seconds? | 144 | 6.3 | 2 | 0 | 0 | 0 | 114 | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |
@@ -209,7 +212,7 @@ Reels made: 61. Posted: 51. Measured: 48.
 | 2026-11-22 | hinglish | id_card_print | secret_answer | Kya Aadhaar ka print out original jitna valid hai? | 463 | 7.1 | 6 | 0 | 2 | 4 | 384 | [open](https://www.instagram.com/reel/DgC130IEonh/) |
 | 2026-11-22 | english | resize_signature_kb | story | Ravi's signature was 2 MB. The form wanted 20 KB. | 129 | 5.8 | 1 | 0 | 0 | 0 | 91 | [open](https://www.instagram.com/reel/DgCLaSuk_Tm/) |
 | 2026-11-22 | hinglish | bank_statement_excel | secret_answer | HDFC bank statement PDF ka password kya hai? | 140 | 2.2 | 0 | 0 | 0 | 0 | 80 | [open](https://www.instagram.com/reel/DgB9aV1j1GF/) |
-| 2026-11-21 | hinglish | id_card_print | secret_answer | Masked Aadhaar kya hota hai? | 203 | 4.6 | 2 | 0 | 0 | 0 | 144 | [open](https://www.instagram.com/reel/DgAPbEXpaEb/) |
+| 2026-11-21 | hinglish | id_card_print | secret_answer | Masked Aadhaar kya hota hai? | 204 | 4.6 | 2 | 0 | 0 | 0 | 144 | [open](https://www.instagram.com/reel/DgAPbEXpaEb/) |
 | 2026-11-21 | english | bank_statement_excel | story | Priya had 400 rows to type by tonight. | 113 | 4.8 | 4 | 0 | 0 | 0 | 80 | [open](https://www.instagram.com/reel/Df_moeXFFfy/) |
 | 2026-11-21 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hota hai? | 293 | 6.3 | 7 | 0 | 5 | 3 | 263 | [open](https://www.instagram.com/reel/Df_Y1KHFdvj/) |
 | 2026-11-20 | hinglish | pdf_to_excel | secret_answer | PDF ka table Excel mein kaise layein? | 123 | 3.4 | 3 | 0 | 1 | 0 | 85 | [open](https://www.instagram.com/reel/Df9qx1VEh4p/) |

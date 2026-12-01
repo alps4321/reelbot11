@@ -6272,14 +6272,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 203,
-      "reach": 170,
+      "views": 204,
+      "reach": 171,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 4.6,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -15039,18 +15039,19 @@
     "permalink": "https://www.instagram.com/reel/DgV39YMx-Vj/",
     "posted_at": "2026-11-29T23:00:11+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 151,
-      "reach": 134,
+      "views": 154,
+      "reach": 137,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 1,
-      "avg_watch_s": 5.6
+      "avg_watch_s": 5.5
     },
     "history": [
       {
@@ -15064,6 +15065,18 @@
         "saved": 0,
         "total_interactions": 1,
         "avg_watch_s": 5.6
+      },
+      {
+        "at": "2026-12-01T00:57:53+00:00",
+        "hours": 24,
+        "views": 154,
+        "reach": 137,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 5.5
       }
     ]
   },
@@ -15625,8 +15638,34 @@
     "media_id": "17890850484624623",
     "permalink": "https://www.instagram.com/reel/DgX0QqsB56y/",
     "posted_at": "2026-11-30T17:00:12+00:00",
-    "checked": [],
-    "slot": "22:30"
+    "checked": [
+      6
+    ],
+    "slot": "22:30",
+    "metrics": {
+      "views": 2015,
+      "reach": 1653,
+      "likes": 27,
+      "comments": 0,
+      "shares": 1,
+      "saved": 15,
+      "total_interactions": 43,
+      "avg_watch_s": 9.3
+    },
+    "history": [
+      {
+        "at": "2026-12-01T00:57:54+00:00",
+        "hours": 6,
+        "views": 2015,
+        "reach": 1653,
+        "likes": 27,
+        "comments": 0,
+        "shares": 1,
+        "saved": 15,
+        "total_interactions": 43,
+        "avg_watch_s": 9.3
+      }
+    ]
   },
   {
     "id": "20261130-185904-hinglish",
@@ -15880,5 +15919,277 @@
     "posted_at": "2026-11-30T20:00:11+00:00",
     "checked": [],
     "slot": "01:30"
+  },
+  {
+    "id": "20261201-005816-english",
+    "created_at": "2026-12-01T01:12:02+00:00",
+    "language": "english",
+    "topic": "unlock_aadhaar",
+    "hook_style": "how_to",
+    "format": "deadline_story",
+    "pace": "natural",
+    "distance": null,
+    "answer": null,
+    "idea": "Forget guessing your Aadhaar password. This takes 10 seconds, and the name is at the end.",
+    "plan_reason": "winner day: unlock_aadhaar has the best average score; hook style: best so far; format: best so far; pace: best so far; idea from the niche scout",
+    "title": "Pappu and the Aadhaar PDF lock",
+    "hook": "Aadhaar PDF won't open?",
+    "seconds": 21.0,
+    "script": {
+      "title": "Pappu and the Aadhaar PDF lock",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Aadhaar PDF won't open?",
+          "emphasis": [
+            "won't open"
+          ],
+          "voice": "Pappu has two minutes... and a locked Aadhaar.",
+          "say": "Pappu has 2 minutes and a locked Aadhaar.",
+          "label": "11:58 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "11:58 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "11:58 PM",
+          "emphasis": [],
+          "voice": "He types his phone number. Wrong.",
+          "say": "He types his phone number. Wrong.",
+          "label": "11:58 PM",
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": -0.6,
+              "look": "right",
+              "float": {
+                "text": "98765?",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "aadhaar.pdf",
+              "size": "310 KB",
+              "message": "Wrong password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "11:59 PM",
+          "emphasis": [],
+          "voice": "Then his name in small letters. Wrong again!",
+          "say": "Then his name in small letters. Wrong again!",
+          "label": "11:59 PM",
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.6,
+              "look": "right"
+            },
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "11:59 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "11:59 PM",
+          "emphasis": [],
+          "voice": "Chinki sighs. Docu, help!",
+          "say": "Chinki sighs. \"Docu, help!\"",
+          "label": "11:59 PM",
+          "set": "bedroom",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 1.05,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Unlock Aadhaar PDF"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "11:59 PM",
+          "emphasis": [],
+          "voice": "Use I love documents dot A I. Free, and it stays on your phone.",
+          "say": "Use ilovedocuments.ai. Free, and it stays on your phone.",
+          "label": "11:59 PM",
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "phone",
+              "x": 0.7,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Free. Runs on your devic"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "11:59 PM",
+          "emphasis": [],
+          "voice": "The password is first four letters in CAPITALS... plus birth year.",
+          "say": "The password is first 4 letters in CAPITALS plus birth year.",
+          "label": "11:59 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": -0.6,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Rahul, 1998 = RAHU1998"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "11:59:50 PM",
+          "emphasis": [],
+          "voice": "Unlocked, with ten seconds left!",
+          "say": "Unlocked, with 10 seconds left!",
+          "label": "11:59:50 PM",
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.6,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "aadhaar.pdf",
+              "size": "310 KB",
+              "message": "Unlocked"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Save this for your next form.",
+          "say": "Save this for your next form.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Pappu tried his phone number. Then his name in small letters. Chinki knew better. 😅\nAadhaar PDF password: first 4 letters of your name in CAPITALS + birth year.\nComment your name's first 4 letters and we'll tell you if they look right! Save this for your next form.\nilovedocuments.ai",
+      "hashtags": [
+        "#aadhaar",
+        "#eaadhaar",
+        "#pdfpassword",
+        "#indianforms",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "Pappu tried his phone number. Then his name in small letters. Chinki knew better. 😅\nAadhaar PDF password: first 4 letters of your name in CAPITALS + birth year.\nComment your name's first 4 letters and we'll tell you if they look right! Save this for your next form.\nilovedocuments.ai\n\n#aadhaar #eaadhaar #pdfpassword #indianforms #ilovedocuments",
+    "video": "20261201-005816-english.mp4",
+    "media_id": "17999700816019520",
+    "permalink": "https://www.instagram.com/reel/DgYxUxkgZ9c/",
+    "posted_at": "2026-12-01T02:00:10+00:00",
+    "checked": [],
+    "slot": "07:30"
   }
 ]

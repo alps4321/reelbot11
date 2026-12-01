@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-01T02:00:10+00:00
+Updated 2026-12-01T02:07:01+00:00
 
-Reels made: 62. Posted: 52. Measured: 49.
+Reels made: 62. Posted: 52. Measured: 50.
 
 ## english: results by topic
 
@@ -179,7 +179,7 @@ Reels made: 62. Posted: 52. Measured: 49.
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-01 | english | unlock_aadhaar | deadline_story | Aadhaar PDF won't open? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgYxUxkgZ9c/) |
-| 2026-11-30 | hinglish | bank_statement_excel | secret_answer | HDFC statement password DOB nahi! 🔒 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgYHzShogJm/) |
+| 2026-11-30 | hinglish | bank_statement_excel | secret_answer | HDFC statement password DOB nahi! 🔒 | 208 | 4.8 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgYHzShogJm/) |
 | 2026-11-30 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 | 2015 | 9.3 | 27 | 0 | 1 | 15 |  | [open](https://www.instagram.com/reel/DgX0QqsB56y/) |
 | 2026-11-30 | hinglish | id_card_print | secret_answer | Aadhaar print out fake nahi hota! | 343 | 8.2 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgW1ipJxixI/) |
 | 2026-11-29 | english | resize_image_kb | deadline_story | Pappu has 2 minutes. Will it upload? | 154 | 5.5 | 1 | 0 | 0 | 0 | 120 | [open](https://www.instagram.com/reel/DgV39YMx-Vj/) |

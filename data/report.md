@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-01T23:00:10+00:00
+Updated 2026-12-01T23:03:08+00:00
 
-Reels made: 64. Posted: 54. Measured: 52.
+Reels made: 63. Posted: 53. Measured: 52.
 
 ## english: results by topic
 
@@ -13,7 +13,7 @@ Reels made: 64. Posted: 54. Measured: 52.
 | merge_pdf | 1 | 145.0 |
 | signature_bg_remover | 1 | 143.0 |
 | convert_image | 1 | 130.0 |
-| resize_image_kb | 1 | 120.0 |
+| resize_image_kb | 1 | 119.0 |
 | word_to_pdf | 1 | 114.0 |
 | jpg_to_pdf | 1 | 101.0 |
 | cheat_sheet_5_tools | 1 | 99.0 |
@@ -30,7 +30,7 @@ Reels made: 64. Posted: 54. Measured: 52.
 |---|---|---|
 | manual | 3 | 302.7 |
 | how_to | 4 | 161.0 |
-| story_open | 2 | 131.5 |
+| story_open | 2 | 131.0 |
 | bold_claim | 2 | 114.5 |
 | question | 2 | 107.5 |
 | problem | 1 | 96.0 |
@@ -44,7 +44,7 @@ Reels made: 64. Posted: 54. Measured: 52.
 | same_task_before_after | 1 | 359.0 |
 | manual | 3 | 302.7 |
 | did_you_know | 1 | 130.0 |
-| deadline_story | 1 | 120.0 |
+| deadline_story | 1 | 119.0 |
 | what_if | 1 | 114.0 |
 | story | 6 | 103.0 |
 | secret_answer | 1 | 101.0 |
@@ -56,7 +56,7 @@ Reels made: 64. Posted: 54. Measured: 52.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 8 | 143.4 |
+| natural | 8 | 143.2 |
 | calm | 1 | 114.0 |
 | brisk | 3 | 75.7 |
 
@@ -99,12 +99,12 @@ Reels made: 64. Posted: 54. Measured: 52.
 | pdf_to_word | 1 | 1237.0 |
 | unlock_aadhaar | 5 | 1097.0 |
 | passport_photo | 1 | 971.0 |
-| unlock_pdf | 6 | 615.0 |
-| id_card_print | 8 | 417.9 |
+| unlock_pdf | 6 | 614.5 |
+| id_card_print | 8 | 417.8 |
 | resize_image_kb | 1 | 348.0 |
 | resize_photo_kb | 1 | 325.0 |
 | pdf_to_jpg | 1 | 157.0 |
-| bank_statement_excel | 5 | 139.4 |
+| bank_statement_excel | 5 | 139.2 |
 | general | 1 | 119.0 |
 | pdf_to_excel | 1 | 85.0 |
 | image_to_pdf | 1 | 78.0 |
@@ -113,8 +113,8 @@ Reels made: 64. Posted: 54. Measured: 52.
 
 | hook_style | reels | avg score |
 |---|---|---|
-| contrarian | 6 | 812.2 |
-| question | 13 | 656.7 |
+| contrarian | 6 | 811.8 |
+| question | 13 | 656.5 |
 | manual | 2 | 648.0 |
 | problem | 7 | 333.1 |
 | story_open | 1 | 200.0 |
@@ -129,7 +129,7 @@ Reels made: 64. Posted: 54. Measured: 52.
 |---|---|---|
 | what_if | 1 | 1293.0 |
 | manual | 2 | 648.0 |
-| secret_answer | 26 | 554.4 |
+| secret_answer | 26 | 554.2 |
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
@@ -139,7 +139,7 @@ Reels made: 64. Posted: 54. Measured: 52.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 17 | 637.1 |
+| natural | 17 | 636.8 |
 | brisk | 10 | 286.8 |
 | calm | 2 | 214.0 |
 
@@ -147,7 +147,7 @@ Reels made: 64. Posted: 54. Measured: 52.
 
 | distance | reels | avg score |
 |---|---|---|
-| near | 25 | 442.0 |
+| near | 25 | 441.8 |
 | far | 2 | 274.0 |
 
 ## hinglish: what the bot has learned
@@ -178,13 +178,12 @@ Reels made: 64. Posted: 54. Measured: 52.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | hinglish | id_card_print | secret_answer | Print wala Aadhaar valid nahi? 🤔 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgbCQFTIjqw/) |
 | 2026-12-01 | hinglish | id_card_print | secret_answer | Aadhaar ki copy kisko bhi dete ho? | 1615 | 8.8 | 18 | 0 | 0 | 4 |  | [open](https://www.instagram.com/reel/DgZvEqRpQNw/) |
 | 2026-12-01 | english | unlock_aadhaar | deadline_story | Aadhaar PDF won't open? | 351 | 6.8 | 3 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgYxUxkgZ9c/) |
-| 2026-11-30 | hinglish | bank_statement_excel | secret_answer | HDFC statement password DOB nahi! 🔒 | 210 | 4.7 | 0 | 0 | 0 | 0 | 164 | [open](https://www.instagram.com/reel/DgYHzShogJm/) |
-| 2026-11-30 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 | 2056 | 9.3 | 28 | 0 | 1 | 17 | 2012 | [open](https://www.instagram.com/reel/DgX0QqsB56y/) |
-| 2026-11-30 | hinglish | id_card_print | secret_answer | Aadhaar print out fake nahi hota! | 387 | 8.4 | 0 | 0 | 0 | 0 | 393 | [open](https://www.instagram.com/reel/DgW1ipJxixI/) |
-| 2026-11-29 | english | resize_image_kb | deadline_story | Pappu has 2 minutes. Will it upload? | 154 | 5.5 | 1 | 0 | 0 | 0 | 120 | [open](https://www.instagram.com/reel/DgV39YMx-Vj/) |
+| 2026-11-30 | hinglish | bank_statement_excel | secret_answer | HDFC statement password DOB nahi! 🔒 | 210 | 4.7 | 0 | 0 | 0 | 0 | 163 | [open](https://www.instagram.com/reel/DgYHzShogJm/) |
+| 2026-11-30 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 | 2056 | 9.3 | 28 | 0 | 1 | 17 | 2009 | [open](https://www.instagram.com/reel/DgX0QqsB56y/) |
+| 2026-11-30 | hinglish | id_card_print | secret_answer | Aadhaar print out fake nahi hota! | 387 | 8.4 | 0 | 0 | 0 | 0 | 392 | [open](https://www.instagram.com/reel/DgW1ipJxixI/) |
+| 2026-11-29 | english | resize_image_kb | deadline_story | Pappu has 2 minutes. Will it upload? | 154 | 5.5 | 1 | 0 | 0 | 0 | 119 | [open](https://www.instagram.com/reel/DgV39YMx-Vj/) |
 | 2026-11-29 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya? | 1563 | 9.5 | 27 | 0 | 3 | 19 | 1661 | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |
 | 2026-11-29 | hinglish | id_card_print | secret_answer | Masked Aadhaar full number nahi hota | 1721 | 10.2 | 22 | 0 | 0 | 4 | 1750 | [open](https://www.instagram.com/reel/DgT_htcTRWq/) |
 | 2026-11-28 | english | remove_background | what_if | What if your photo background was white in 5 seconds? | 144 | 6.3 | 2 | 0 | 0 | 0 | 114 | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |

@@ -1,66 +1,6 @@
 [
   {
     "tool": "bank_statement_excel",
-    "format": "hot_take_problem_callout",
-    "hook_en": "Stop retyping your bank statement into Excel by hand.",
-    "hook_hinglish": "Bank statement ko haath se Excel mein type karna band karo.",
-    "angle": "The narrator calls out retyping as wasted time while a character types for hours. The PDF becomes a table in seconds.",
-    "from": "https://www.instagram.com/reel/DgHbYIwRC3K/",
-    "added": "2026-11-24T14:18:49+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "deadline_story",
-    "hook_en": "The form closes tonight. Your photo is 2 MB and the limit is 50 KB.",
-    "hook_hinglish": "Form aaj raat band hoga, photo 2 MB ki hai aur limit 50 KB hai.",
-    "angle": "A student's upload keeps failing on the last night. The tool shrinks the photo to 20-50 KB and the form goes through.",
-    "from": "https://www.instagram.com/reel/DfwalieuXd3/",
-    "added": "2026-11-25T04:31:55+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "live_alert_urgency",
-    "hook_en": "Upload failed: file too large. Fix it before the window closes.",
-    "hook_hinglish": "Upload fail: file bahut badi hai. Window band hone se pehle fix karo.",
-    "angle": "A red error panel counts down. The PDF is compressed to under the KB limit and the success panel appears.",
-    "from": "https://www.instagram.com/reel/DfOqoiwRWEi/",
-    "added": "2026-11-25T04:31:55+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "aspirant_pride_moment",
-    "hook_en": "Mom stood in line for your Aadhaar. Don't get stuck on its password.",
-    "hook_hinglish": "Maa ne line mein lagke Aadhaar banwaya, ab password pe mat atko.",
-    "angle": "A student can't open the locked Aadhaar PDF and the mother looks worried. The tool unlocks it, the form is submitted, and the family is proud.",
-    "from": "https://www.instagram.com/reel/DgEweR8AUql/",
-    "added": "2026-11-25T04:31:55+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "numbered_free_tools_showcase",
-    "hook_en": "3 documents every form asks for, and one tool to join them.",
-    "hook_hinglish": "Har form mein 3 documents lagte hain, aur unhe jodne ka ek hi tool hai.",
-    "angle": "The narrator counts the marksheet, ID and photo. Each one drops into the Merge PDF panel and becomes a single file.",
-    "from": "https://www.instagram.com/reel/Df9eEpjPHJM/",
-    "added": "2026-11-25T04:31:55+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "hot_take_problem_callout",
-    "hook_en": "Your signature is the reason your form got rejected.",
-    "hook_hinglish": "Aapke signature ki wajah se form reject hota hai.",
-    "angle": "The character's form is rejected for a signature that is too big. The tool resizes it to 10-20 KB and the form is accepted.",
-    "from": "https://www.instagram.com/reel/DfSDY7XPB70/",
-    "added": "2026-11-25T04:31:55+00:00",
-    "used": 0
-  },
-  {
-    "tool": "bank_statement_excel",
     "format": "what_if",
     "hook_en": "What if your bank statement PDF turned into Excel in one click?",
     "hook_hinglish": "Agar aapka bank statement PDF ek click mein Excel ban jaye toh?",
@@ -797,6 +737,66 @@
     "angle": "The slow friend uploads six files and the portal times out. The smart friend merges them into one file and submits on the first try. Save this for your next form.",
     "from": "https://www.instagram.com/reel/DgW8n1Wxe-W/",
     "added": "2026-11-30T14:23:20+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "three_tricks_countdown",
+    "hook_en": "3 ways to beat 'file too large', and the last one saves your form",
+    "hook_hinglish": "File too large error ke 3 solutions, aur number 1 sabse kaam ka hai",
+    "angle": "A student keeps getting upload errors. The narrator counts down three fixes with size panels (4 MB, 900 KB, 200 KB), and the #1 fix stays behind a '?' box until the end.",
+    "from": "https://www.instagram.com/reel/DgX9RJPTmfn/",
+    "added": "2026-12-01T04:30:26+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "deadline_story",
+    "hook_en": "Your photo is 3 MB and the form wants 50 KB. Don't retake it.",
+    "hook_hinglish": "Photo 3 MB ki hai, form ko 50 KB chahiye. Dobara mat kheencho.",
+    "angle": "A job seeker has one hour left, and the upload error shows in red. The photo shrinks to 48 KB, the form accepts it, and the success panel appears.",
+    "from": "https://www.instagram.com/reel/DgW0fpNxqB3/",
+    "added": "2026-12-01T04:30:26+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "hidden_find_price_gap",
+    "hook_en": "Don't ask a cyber cafe to open your Aadhaar PDF. Do this instead.",
+    "hook_hinglish": "Aadhaar PDF kholne cyber cafe mat jao, ye free hai",
+    "angle": "A character is about to pay Rs 30 at a cafe. The narrator stops them and shows the free unlock in seconds.",
+    "from": "https://www.instagram.com/reel/DgW0fpNxqB3/",
+    "added": "2026-12-01T04:30:26+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "inner_voice_skit",
+    "hook_en": "Five PDFs, one upload box. Your brain right now.",
+    "hook_hinglish": "5 PDF aur upload sirf ek? Dimaag ki halat dekho",
+    "angle": "The student's inner voice panics, and the five files merge into one neat PDF.",
+    "from": "https://www.instagram.com/reel/DgXViO6PdSh/",
+    "added": "2026-12-01T04:30:26+00:00",
+    "used": 0
+  },
+  {
+    "tool": "signature_bg_remover",
+    "format": "urgent_offer_alert",
+    "hook_en": "The form closes tonight and your signature has a messy background",
+    "hook_hinglish": "Form aaj raat band hoga aur signature ka background gandha hai",
+    "angle": "A countdown clock runs while the narrator cleans the signature and resizes it to 20 KB.",
+    "from": "https://www.instagram.com/reel/DgXnlSfvGza/",
+    "added": "2026-12-01T04:30:26+00:00",
+    "used": 0
+  },
+  {
+    "tool": "pdf_to_word",
+    "format": "secret_answer",
+    "hook_en": "There is a hidden way to edit a PDF without retyping it, and it's at the end",
+    "hook_hinglish": "PDF ko bina retype kiye edit karne ka secret, end mein",
+    "angle": "A student retypes a resume. The narrator hints at the secret behind a '?' card, then reveals PDF to Word.",
+    "from": "https://www.instagram.com/reel/DgX9RJPTmfn/",
+    "added": "2026-12-01T04:30:26+00:00",
     "used": 0
   }
 ]

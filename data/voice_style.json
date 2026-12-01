@@ -1,24 +1,6 @@
 {
   "samples": [
     {
-      "wps": 4.01,
-      "pause_s": 0.84,
-      "lang": "en",
-      "per_k": 0.6
-    },
-    {
-      "wps": 2.7,
-      "pause_s": 0.36,
-      "lang": "en",
-      "per_k": 2.8
-    },
-    {
-      "wps": 3.72,
-      "pause_s": 0.6,
-      "lang": "ur",
-      "per_k": 1.9
-    },
-    {
       "wps": 3.43,
       "pause_s": 0.3,
       "lang": "hi",
@@ -239,10 +221,28 @@
       "pause_s": 0.0,
       "lang": "hi",
       "per_k": 1.1
+    },
+    {
+      "wps": 3.17,
+      "pause_s": 0.32,
+      "lang": "hi",
+      "per_k": 8.7
+    },
+    {
+      "wps": 4.53,
+      "pause_s": 0.0,
+      "lang": "hi",
+      "per_k": 5.5
+    },
+    {
+      "wps": 1.96,
+      "pause_s": 0.0,
+      "lang": "hi",
+      "per_k": 2.7
     }
   ],
-  "notes": "The strongest speakers start talking at once with no lead-in, and keep a quick pace of 3 to 4 words per second. They save their only real pause or stress for the key number or reveal, such as the price gap. Our narrator should do the same in a casual, amazed tone, with the number said slowly and clearly.",
-  "updated": "2026-11-30T14:23:20+00:00",
-  "words_per_second": 3.36,
-  "pause_s": 0.34
+  "notes": "The best speakers here keep a quick pace with almost no pauses, and they stress the numbers and the one key word of each line. They keep the tone casual, like a friend telling you something, and they hold back the payoff until the last beat.",
+  "updated": "2026-12-01T04:30:26+00:00",
+  "words_per_second": 3.28,
+  "pause_s": 0.33
 }

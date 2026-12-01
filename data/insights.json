@@ -1,61 +1,5 @@
 [
   {
-    "at": "2026-11-25T04:31:55+00:00",
-    "permalink": "https://www.instagram.com/reel/DfSDY7XPB70/",
-    "why": "It uses a 'line lagne wali hai' (queue about to form) hook and promises a short list of 5 things to watch. It has low reach because the account is small. The list format and the keyword-rich caption still help.",
-    "hook_pattern": "[Month] means [big thing] is coming. Here are 5 to watch before you [decide]",
-    "structure": [
-      "Hook on the coming rush",
-      "List 5 items",
-      "Say why each matters",
-      "Tell viewers to wait before buying"
-    ],
-    "visual": "Not visible. Likely a product list with graphics.",
-    "speaking": "Not available. Likely brisk and list-driven."
-  },
-  {
-    "at": "2026-11-25T13:29:35+00:00",
-    "permalink": "https://www.instagram.com/reel/DgKl2PCx0a2/",
-    "why": "It opens with a blunt command about paying for software, which hits anyone who has paid for a tool. The creator then cuts to a screen demo of the result, and the caption jokes with the same 'stop paying' line. This reel got only 375 views, so treat the pattern as weakly proven. The hook idea is soun",
-    "hook_pattern": "Stop paying for X, a free tool does the same job. Here is the proof.",
-    "structure": [
-      "Talking head states the money problem: 'if you are paying for X'",
-      "Red caption bar with a blunt command: 'Uninstall Photoshop'",
-      "Cut to screen recording of the real software and the result",
-      "Back to the presenter for a reveal and a verdict on the free alternative"
-    ],
-    "visual": "Presenter in a bright blue tee against a clean pale background, with a bold red rounded caption bar in the lower third. Cuts to a screen capture of the Photoshop canvas, then back to the presenter.",
-    "speaking": "Fast, around 5 words per second, with almost no pauses. Casual and confident, in a Hindi-English mix, with a joking tone."
-  },
-  {
-    "at": "2026-11-25T13:29:35+00:00",
-    "permalink": "https://www.instagram.com/reel/DgHWygXtFnw/",
-    "why": "The caption puts two exam ranks (AIR 5 and AIR 284) in the headline and promises the person's real strategy. Aspirants see a result they want and a method they can copy. The reel itself has no speech, so the proof comes from the caption.",
-    "hook_pattern": "[Specific impressive result] and [second result]: what was [Name]'s strategy?",
-    "structure": [
-      "Name the two ranks as the hook",
-      "Introduce the person and where they started",
-      "Show the preparation strategy",
-      "Point to the full story"
-    ],
-    "visual": "Not visible in the data. Most likely a candid interview or story card, which is a guess.",
-    "speaking": "No speech available."
-  },
-  {
-    "at": "2026-11-25T13:29:35+00:00",
-    "permalink": "https://www.instagram.com/reel/Df1WHJWB9ua/",
-    "why": "The caption opens with a life-or-death stake: two months on a ventilator. The person's name and a promise of 'what he went through and how life changed' give the viewer a reason to watch to the end. The reel itself has no speech.",
-    "hook_pattern": "[Name] spent [extreme time] at [lowest point]. Here is how it turned around.",
-    "structure": [
-      "Open on the lowest point with a precise duration",
-      "Show the hardship in a few beats",
-      "Turn: what changed",
-      "End with the win and a hopeful message"
-    ],
-    "visual": "Not visible in the data. Probably a story-style interview, which is a guess.",
-    "speaking": "No speech available. The caption suggests a sincere, emotional tone."
-  },
-  {
     "at": "2026-11-25T13:29:35+00:00",
     "permalink": "https://www.instagram.com/reel/DgGXHhimbts/",
     "why": "The caption puts the time pressure first: one day before finals. A named student already knows the material, which makes the outcome feel safe. Its call to action is a comment-for-link promise, which we cannot copy.",
@@ -842,5 +786,62 @@
     ],
     "visual": "Promo card with bold text.",
     "speaking": "No speech."
+  },
+  {
+    "at": "2026-12-01T04:30:26+00:00",
+    "permalink": "https://www.instagram.com/reel/DgX9RJPTmfn/",
+    "why": "It opens with a mystery: the #1 phone is hidden behind a '?' box and promised as the biggest surprise, so viewers stay to the end to learn which phone it is. The countdown from #5 to #1 gives a fixed length and a clear sense of progress, and the big captions with highlighted keywords make each spec ",
+    "hook_pattern": "Top N [things] coming [soon]: and the #1 is a secret that is revealed last",
+    "structure": [
+      "Mystery hook: 5 items are named, and the #1 slot shows a '?' with a 'biggest surprise' tag",
+      "Count down from #5, each item on its own card",
+      "Each card shows 2-3 headline numbers (battery, camera, price)",
+      "The tease is repeated just before the finale ('wait for the real bomb')",
+      "#1 is revealed with the price and a confirmed date",
+      "Question for the viewer: which one would you pick?"
+    ],
+    "visual": "Cream infographic cards with a bold black outline and yellow highlighter on key words, a big rank number, a product image, and spec chips. A '?' box covers the #1 slot, and a word-by-word caption sits",
+    "speaking": "Fast, about 3 words per second, with almost no pauses. Energetic and punchy, and numbers are stressed."
+  },
+  {
+    "at": "2026-12-01T04:30:26+00:00",
+    "permalink": "https://www.instagram.com/reel/DgXViO6PdSh/",
+    "why": "At 7.5 seconds it is short enough to be watched in full, and it opens by speaking straight to a problem the viewer has (a slow TV full of ads). The 'Fix your Slow...' caption makes the payoff clear.",
+    "hook_pattern": "Fix your slow [device] in 7 seconds",
+    "structure": [
+      "Direct address: 'look at this TV'",
+      "Name the pain (slow, full of ads)",
+      "Hint that a fix exists"
+    ],
+    "visual": "Not checked: only the first frame sheet was opened. The reel is a creator talking to camera.",
+    "speaking": "Quick and conversational, with no pauses, as if talking to a friend."
+  },
+  {
+    "at": "2026-12-01T04:30:26+00:00",
+    "permalink": "https://www.instagram.com/reel/DgW0fpNxqB3/",
+    "why": "'Don't recharge before watching this' warns the viewer that they may lose money right now. The steps are short and practical, so the reel feels worth saving.",
+    "hook_pattern": "Don't [do the routine thing] before you watch this",
+    "structure": [
+      "Warning that doing it now costs you",
+      "Step 1: choose your state/option",
+      "Step 2: filter or sort by the thing that matters",
+      "Step 3: pick the best result",
+      "Payoff: you got the cheaper or better one"
+    ],
+    "visual": "Not checked: only the first frame sheet was opened. The reel is a screen walkthrough with the creator speaking over it.",
+    "speaking": "Calm, steady and instructional, about 2 words per second, with each step stated plainly."
+  },
+  {
+    "at": "2026-12-01T04:30:26+00:00",
+    "permalink": "https://www.instagram.com/reel/DgXnlSfvGza/",
+    "why": "The 'few hours left' caption with a code creates urgency. No speech was available, so the rest cannot be analysed.",
+    "hook_pattern": "Few hours left: [offer] ends tonight",
+    "structure": [
+      "Time-limited offer stated",
+      "Code shown",
+      "Reason to act now"
+    ],
+    "visual": "Not checked: no frames viewed.",
+    "speaking": "No speech available."
   }
 ]

@@ -1,25 +1,25 @@
 {
   "hinglish": {
-    "measured": 30,
-    "updated": "2026-11-30T16:02:48+00:00",
+    "measured": 31,
+    "updated": "2026-12-01T09:58:44+00:00",
     "keep": [
-      "Lead with a concrete, high-intent document question where the answer is a payoff (secret_answer format): the top 3 reels are all Aadhaar/ID PDF password or masked-Aadhaar topics with 8-10s avg watch, vs 3-5s for most of the weak reels.",
-      "Stay on the Aadhaar PDF password topic: unlock_aadhaar has 3 of the top 4 reels (1971, 1559 and 1411 views), and it is the only topic with consistent shares and saves (18/24, 3/19, 12/20 shares/saved).",
-      "Contrarian 'it's NOT what you think' hooks work when they correct a common belief: 'Masked Aadhaar full number nahi hota' (1718 views, 10.2s watch) and 'Aadhaar number nahi hota' (1411 views, 20 saves).",
-      "Keep hooks short and in plain Hinglish, around 6-8 words (e.g. 'Aadhaar PDF ka password kya?'). The shorter variant got 1559 views, while longer wordings of the same idea mostly did worse.",
-      "Use emoji/visual cues sparingly on the strongest question hooks (the top reel used a lock emoji), and make the answer worth saving: saves, not likes, track score best."
+      "Lead with a password/secret question about a specific document, especially Aadhaar PDF. The unlock_aadhaar hooks scored 2286, 1667 and 1308. The top reel got 18 shares and 24 saves, and the 1308 reel got 12 shares and 20 saves.",
+      "Use the secret_answer format with a short hook of about 6 to 8 words. Examples are \"Aadhaar PDF ka password kya?\" and \"Masked Aadhaar full number nahi hota\". The longer, more generic wordings of the same hooks did worse.",
+      "Contrarian 'X is not what you think' hooks work when they are tied to Aadhaar or PAN. \"Masked Aadhaar full number nahi hota\" scored 1750 and the Aadhaar password contrarian scored 1308. Both averaged 7.6 to 10.2s watch.",
+      "Use hooks that name a concrete pain or outcome in a specific Indian document or form context. \"What if your PDF is too big?\" (1293) and \"PDF ko edit kaise karein?\" (1237) both held 8.8 to 9.2s average watch.",
+      "Aim for 8s or more average watch time. Every reel above 900 points averaged 7.6s or more, and the weak reels were mostly under 5s. Hooks that drive saves and shares (the top reel had 24 saves and 18 shares) track with the highest scores."
     ],
     "avoid": [
-      "Generic or vague 'what is X' hooks such as 'Masked Aadhaar kya hota hai?' and 'Photos ko ek PDF kaise banayein?': they got 116-203 views and 2-5s avg watch.",
-      "Off-topic or unrelated hooks (Egypt honey story, 'Charging 100% tak mat karo', battery-age magic trick): they got 170-436 views, no saves or shares to speak of, and don't build the document-help audience.",
-      "Long, repeated bank/PAN password hooks (HDFC statement, PAN card PDF): 5 or more near-identical reels got 139-217 views and 0-1 saves, and the topic looks saturated or low-interest.",
-      "Low-intent utility topics with no emotional hook (pdf_to_excel, image_to_pdf, resize photo KB): 116-245 views and avg watch under 4s.",
-      "Longer 26-31s videos with a weak opening: the weakest reels cluster at 24-31s with avg watch of 2-5s, i.e. viewers drop off in the first few seconds."
+      "Avoid generic or definitional hooks like \"Masked Aadhaar kya hota hai?\" (144 and 93). They averaged 3.1 to 4.6s watch and got almost no interactions.",
+      "Avoid password hooks for less popular documents: HDFC statements (80 to 216) and PAN card PDFs (147 to 158). Most of these averaged 2.2 to 5.1s watch with 0 to 1 saves.",
+      "Avoid off-topic or mismatched hooks. \"Egypt ke tomb mein 3000 saal purana shahad mila\" (200), \"Charging 100% tak mat karo\" (348) and the phone battery magic trick (119) have no link to the PDF or document pain points the account is about.",
+      "Avoid repeating the same Aadhaar print-out validity question in several wordings. The 105, 304, 384 and 393 versions all scored low and got almost no shares or saves.",
+      "Avoid flat how-to or utility hooks with no tension, such as \"Photos ko ek PDF kaise banayein?\" (78), \"PDF ka table Excel mein kaise layein?\" (85) and \"Masked Aadhaar download kaise karte hain?\" (170). All averaged 3.8s watch or less."
     ],
     "next_tests": [
-      "Run a controlled A/B on the same Aadhaar password topic: contrarian ('Aadhaar number nahi hota') vs. short question ('Aadhaar PDF ka password kya?'), same length (about 21s) and same CTA, to see which hook drives more saves and shares. The current evidence is confounded, since the same topic got 131-1971 views depending on hook and length.",
-      "Test the masked-Aadhaar contrarian angle on adjacent topics (e-PAN, voter ID, driving licence) using the 'X nahi hota' pattern. 'e-PAN password PAN number nahi!' got 928 views, which is promising but is a single post.",
-      "Test a 15-20s cut versus the current 24-31s of the same secret_answer reel, with the answer revealed in the first 3 seconds, to check whether faster payoff lifts avg watch above 8s. The two 0s-length reels at the top need their actual runtime checked before drawing conclusions on length."
+      "Retest the exact hook \"Aadhaar PDF ka password kya hota hai?\" with a different opening visual and a fixed 21s length. The same text scored 2286, 131 and 99 across posts, so this isolates whether the hook, the video or the timing drives the result. This is the biggest unproven point.",
+      "Test the contrarian 'X nahi hota' structure on other high-intent documents: \"PAN card PDF ka password PAN number nahi\", \"Voter ID password\" and \"Bank statement password\". The e-PAN contrarian scored 910, well above the PAN question hooks at 147 to 263, but that is a single post.",
+      "Test the 'What if' and edit-pain hooks (compress PDF to KB, PDF to Word) with an Aadhaar or form-deadline context, for example \"What if your Aadhaar PDF is too big for the form?\". Those formats reached 1237 to 1293 on thin data, and this adds the document context that worked best."
     ]
   },
   "english": {

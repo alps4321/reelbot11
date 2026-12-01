@@ -8543,7 +8543,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "11:00",
     "metrics": {
@@ -8553,8 +8554,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 3,
-      "avg_watch_s": 4.7
+      "avg_watch_s": 4.7,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -8614,6 +8615,17 @@
         "shares": 0,
         "saved": 1,
         "total_interactions": 3,
+        "avg_watch_s": 4.7
+      },
+      {
+        "at": "2026-11-30T21:41:33+00:00",
+        "hours": 168,
+        "views": 197,
+        "reach": 173,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
         "avg_watch_s": 4.7
       }
     ]
@@ -8859,7 +8871,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "13:00",
     "metrics": {
@@ -8869,8 +8882,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 4.1
+      "avg_watch_s": 4.1,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -8928,6 +8941,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 0,
+        "avg_watch_s": 4.1
+      },
+      {
+        "at": "2026-11-30T21:41:32+00:00",
+        "hours": 168,
+        "views": 137,
+        "reach": 106,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 4.1
       }
     ]
@@ -10362,7 +10386,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "11:00",
     "metrics": {
@@ -10414,6 +10439,18 @@
       {
         "at": "2026-11-29T14:02:13+00:00",
         "hours": 72,
+        "views": 212,
+        "reach": 181,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 4,
+        "avg_watch_s": 4.2
+      },
+      {
+        "at": "2026-12-01T09:58:28+00:00",
+        "hours": 120,
         "views": 212,
         "reach": 181,
         "likes": 3,
@@ -10654,7 +10691,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "13:00",
     "metrics": {
@@ -10705,6 +10743,18 @@
       {
         "at": "2026-11-29T14:02:14+00:00",
         "hours": 72,
+        "views": 116,
+        "reach": 91,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 7.9
+      },
+      {
+        "at": "2026-12-01T09:58:29+00:00",
+        "hours": 120,
         "views": 116,
         "reach": 91,
         "likes": 1,
@@ -12122,7 +12172,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "11:00",
     "metrics": {
@@ -12162,6 +12213,18 @@
       {
         "at": "2026-11-30T06:58:32+00:00",
         "hours": 48,
+        "views": 149,
+        "reach": 129,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 5.3
+      },
+      {
+        "at": "2026-12-01T09:58:29+00:00",
+        "hours": 72,
         "views": 149,
         "reach": 129,
         "likes": 1,
@@ -12385,7 +12448,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "13:00",
     "metrics": {
@@ -12425,6 +12489,18 @@
       {
         "at": "2026-11-30T15:43:47+00:00",
         "hours": 48,
+        "views": 167,
+        "reach": 145,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "avg_watch_s": 7.1
+      },
+      {
+        "at": "2026-12-01T09:58:30+00:00",
+        "hours": 72,
         "views": 167,
         "reach": 145,
         "likes": 2,
@@ -14448,12 +14524,13 @@
     "posted_at": "2026-11-29T05:00:12+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 1718,
-      "reach": 1430,
+      "views": 1721,
+      "reach": 1435,
       "likes": 22,
       "comments": 0,
       "shares": 0,
@@ -14479,6 +14556,18 @@
         "hours": 24,
         "views": 1718,
         "reach": 1430,
+        "likes": 22,
+        "comments": 0,
+        "shares": 0,
+        "saved": 4,
+        "total_interactions": 26,
+        "avg_watch_s": 10.2
+      },
+      {
+        "at": "2026-12-01T09:58:31+00:00",
+        "hours": 48,
+        "views": 1721,
+        "reach": 1435,
         "likes": 22,
         "comments": 0,
         "shares": 0,
@@ -15334,18 +15423,19 @@
     "permalink": "https://www.instagram.com/reel/DgW1ipJxixI/",
     "posted_at": "2026-11-30T08:00:12+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "13:30",
     "metrics": {
-      "views": 343,
-      "reach": 279,
+      "views": 387,
+      "reach": 315,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "avg_watch_s": 8.2
+      "avg_watch_s": 8.4
     },
     "history": [
       {
@@ -15359,6 +15449,18 @@
         "saved": 0,
         "total_interactions": 0,
         "avg_watch_s": 8.2
+      },
+      {
+        "at": "2026-12-01T09:58:31+00:00",
+        "hours": 24,
+        "views": 387,
+        "reach": 315,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 8.4
       }
     ]
   },
@@ -16215,7 +16317,285 @@
     "media_id": "17999700816019520",
     "permalink": "https://www.instagram.com/reel/DgYxUxkgZ9c/",
     "posted_at": "2026-12-01T02:00:10+00:00",
+    "checked": [
+      6
+    ],
+    "slot": "07:30",
+    "metrics": {
+      "views": 351,
+      "reach": 296,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 3,
+      "avg_watch_s": 6.8
+    },
+    "history": [
+      {
+        "at": "2026-12-01T09:58:32+00:00",
+        "hours": 6,
+        "views": 351,
+        "reach": 296,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 3,
+        "avg_watch_s": 6.8
+      }
+    ]
+  },
+  {
+    "id": "20261201-095904-hinglish",
+    "created_at": "2026-12-01T10:11:36+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "question",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "masked_aadhaar",
+    "idea": "Don't ask a cyber cafe to open your Aadhaar PDF. Do this instead.",
+    "plan_reason": "winner day: unlock_aadhaar has the best average score; proven formula slot; hook style: best so far; format: new test; pace: best so far; idea from the niche scout",
+    "title": "Pappu ka Aadhaar photocopy",
+    "hook": "Aadhaar ki copy kisko bhi dete ho?",
+    "seconds": 22.8,
+    "script": {
+      "title": "Pappu ka Aadhaar photocopy",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Aadhaar ki copy kisko bhi dete ho?",
+          "emphasis": [
+            "Aadhaar",
+            "copy"
+          ],
+          "voice": "आधार की कॉपी... किसी को भी दे देते हो?",
+          "say": "Aadhaar ki copy kisi ko bhi de dete ho?",
+          "label": "CYBER CAFE",
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Poora number dikh raha hai!",
+          "emphasis": [
+            "Poora number"
+          ],
+          "voice": "पप्पू ने पूरा नंबर दे दिया। जवाब एंड में है।",
+          "say": "Pappu ne poora number de diya. Jawab end mein hai.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.8,
+              "look": "right",
+              "float": {
+                "text": "1234 5678 ",
+                "color": "#ff5a66"
+              }
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.9,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Sharma Uncle: Ye kya kiya?!",
+          "emphasis": [
+            "kya kiya"
+          ],
+          "voice": "शर्मा अंकल चिल्लाए, ये क्या किया!",
+          "say": "Sharma Uncle chillaye, ye kya kiya!",
+          "label": null,
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.6,
+              "look": "left",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.8,
+              "look": "right"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Masked Aadhaar: XXXX-XXXX 9012",
+          "emphasis": [
+            "XXXX-XXXX"
+          ],
+          "voice": "चिंकी बोली... मास्क्ड आधार लो। पहले आठ digit xxxx-xxxx, सिर्फ़ last चार दिखते हैं।",
+          "say": "Chinki boli masked Aadhaar lo. Pehle 8 digit xxxx-xxxx, sirf last 4 dikhte hain.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.2,
+              "look": "right"
+            },
+            {
+              "color": "orange",
+              "pose": "stand",
+              "x": 1.05,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "XXXX-XXXX 9012"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "e-Aadhaar download mein choose karo",
+          "emphasis": [
+            "download"
+          ],
+          "voice": "ई-आधार download करते time ही चुन लो। शेयर करना safe है।",
+          "say": "e-Aadhaar download karte time hi chun lo. Share karna safe hai.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": 0.0,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "e-Aadhaar.pdf",
+              "size": "",
+              "message": "Safer to share"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "ID Card Print: front + back, ek A4",
+          "emphasis": [
+            "ek A4"
+          ],
+          "voice": "डोकू, help! आगे-पीछे, एक A4 पे print।",
+          "say": "Docu, help! Aage-peeche, ek A4 pe print.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.6,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "ID Card Print: Front + B"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो। आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo. ilovedocuments.ai.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Aadhaar ki copy dene se pehle masked Aadhaar yaad rakho: pehle 8 digit xxxx-xxxx, last 4 visible. Download karte time choose karo. Phir ID Card Print se front-back ek A4 pe. Aapne kabhi poora number de diya? Comment karo! ilovedocuments.ai",
+      "hashtags": [
+        "#aadhaar",
+        "#maskedaadhaar",
+        "#idcardprint",
+        "#pdftools",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "Aadhaar ki copy dene se pehle masked Aadhaar yaad rakho: pehle 8 digit xxxx-xxxx, last 4 visible. Download karte time choose karo. Phir ID Card Print se front-back ek A4 pe. Aapne kabhi poora number de diya? Comment karo! ilovedocuments.ai\n\n#aadhaar #maskedaadhaar #idcardprint #pdftools #ilovedocuments",
+    "video": "20261201-095904-hinglish.mp4",
+    "media_id": "17897445171621635",
+    "permalink": "https://www.instagram.com/reel/DgZvEqRpQNw/",
+    "posted_at": "2026-12-01T11:00:11+00:00",
     "checked": [],
-    "slot": "07:30"
+    "slot": "16:30"
   }
 ]

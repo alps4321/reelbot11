@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-02T05:00:13+00:00
+Updated 2026-12-02T10:57:14+00:00
 
-Reels made: 65. Posted: 55. Measured: 52.
+Reels made: 65. Posted: 55. Measured: 53.
 
 ## english: results by topic
 
@@ -180,15 +180,15 @@ Reels made: 65. Posted: 55. Measured: 52.
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-02 | english | split_pdf | one_demo_watch_this | Big PDF ke tukde kaise karein? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |
-| 2026-12-01 | hinglish | id_card_print | secret_answer | Print wala Aadhaar valid nahi? 🤔 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgbCQFTIjqw/) |
+| 2026-12-01 | hinglish | id_card_print | secret_answer | Print wala Aadhaar valid nahi? 🤔 | 943 | 9.1 | 8 | 0 | 4 | 2 |  | [open](https://www.instagram.com/reel/DgbCQFTIjqw/) |
 | 2026-12-01 | hinglish | id_card_print | secret_answer | Aadhaar ki copy kisko bhi dete ho? | 1615 | 8.8 | 18 | 0 | 0 | 4 |  | [open](https://www.instagram.com/reel/DgZvEqRpQNw/) |
 | 2026-12-01 | english | unlock_aadhaar | deadline_story | Aadhaar PDF won't open? | 363 | 6.8 | 3 | 0 | 0 | 0 | 303 | [open](https://www.instagram.com/reel/DgYxUxkgZ9c/) |
 | 2026-11-30 | hinglish | bank_statement_excel | secret_answer | HDFC statement password DOB nahi! 🔒 | 210 | 4.7 | 0 | 0 | 0 | 0 | 163 | [open](https://www.instagram.com/reel/DgYHzShogJm/) |
 | 2026-11-30 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 | 2056 | 9.3 | 28 | 0 | 1 | 17 | 2009 | [open](https://www.instagram.com/reel/DgX0QqsB56y/) |
-| 2026-11-30 | hinglish | id_card_print | secret_answer | Aadhaar print out fake nahi hota! | 387 | 8.4 | 0 | 0 | 0 | 0 | 392 | [open](https://www.instagram.com/reel/DgW1ipJxixI/) |
+| 2026-11-30 | hinglish | id_card_print | secret_answer | Aadhaar print out fake nahi hota! | 388 | 8.4 | 0 | 0 | 0 | 0 | 392 | [open](https://www.instagram.com/reel/DgW1ipJxixI/) |
 | 2026-11-29 | english | resize_image_kb | deadline_story | Pappu has 2 minutes. Will it upload? | 154 | 5.5 | 1 | 0 | 0 | 0 | 119 | [open](https://www.instagram.com/reel/DgV39YMx-Vj/) |
 | 2026-11-29 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya? | 1563 | 9.5 | 27 | 0 | 3 | 19 | 1661 | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |
-| 2026-11-29 | hinglish | id_card_print | secret_answer | Masked Aadhaar full number nahi hota | 1721 | 10.2 | 22 | 0 | 0 | 4 | 1750 | [open](https://www.instagram.com/reel/DgT_htcTRWq/) |
+| 2026-11-29 | hinglish | id_card_print | secret_answer | Masked Aadhaar full number nahi hota | 1723 | 10.2 | 22 | 0 | 0 | 4 | 1750 | [open](https://www.instagram.com/reel/DgT_htcTRWq/) |
 | 2026-11-28 | english | remove_background | what_if | What if your photo background was white in 5 seconds? | 144 | 6.3 | 2 | 0 | 0 | 0 | 114 | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |
 | 2026-11-28 | hinglish | bank_statement_excel | secret_answer | HDFC PDF ka password kya hai? | 220 | 9.2 | 2 | 0 | 0 | 0 | 216 | [open](https://www.instagram.com/reel/DgSpaAShQjX/) |
 | 2026-11-28 | hinglish | general | magic_trick | Phone dekhe bina battery % aur exact umar? | 170 | 8.1 | 3 | 0 | 0 | 0 | 119 | [open](https://www.instagram.com/reel/DgSchH5BYeA/) |
@@ -206,7 +206,7 @@ Reels made: 65. Posted: 55. Measured: 52.
 | 2026-11-26 | hinglish | unlock_pdf | secret_answer | PAN card PDF ka password kya hai? | 212 | 4.2 | 3 | 0 | 0 | 1 | 147 | [open](https://www.instagram.com/reel/DgMQ4HUB-s5/) |
 | 2026-11-25 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 146 | 4.0 | 1 | 0 | 0 | 1 | 99 | [open](https://www.instagram.com/reel/DgKizPitu-w/) |
 | 2026-11-25 | english | protect_pdf | myth_buster | 1 forward is all it takes. | 82 | 3.3 | 0 | 0 | 0 | 1 | 55 | [open](https://www.instagram.com/reel/DgJ5V8oK93k/) |
-| 2026-11-25 | hinglish | id_card_print | secret_answer | Kya Aadhaar ka print out valid hai? | 370 | 6.4 | 3 | 0 | 0 | 3 | 304 | [open](https://www.instagram.com/reel/DgJrs6eF2Qp/) |
+| 2026-11-25 | hinglish | id_card_print | secret_answer | Kya Aadhaar ka print out valid hai? | 371 | 6.4 | 3 | 0 | 0 | 3 | 304 | [open](https://www.instagram.com/reel/DgJrs6eF2Qp/) |
 | 2026-11-24 | hinglish | id_card_print | secret_answer | Masked Aadhaar download kaise karte hain? | 245 | 3.8 | 4 | 0 | 1 | 0 | 170 | [open](https://www.instagram.com/reel/DgH-IJBEvo4/) |
 | 2026-11-24 | english | compress_pdf_kb | discovery | Your PDF is 5 MB. The form says 200 KB. | 137 | 4.1 | 0 | 0 | 0 | 0 | 92 | [open](https://www.instagram.com/reel/DgHUoOsjNcV/) |
 | 2026-11-24 | hinglish | bank_statement_excel | secret_answer | HDFC statement PDF ka password kya hota hai? | 197 | 4.7 | 2 | 0 | 0 | 1 | 140 | [open](https://www.instagram.com/reel/DgHJjTRjdJo/) |
@@ -238,7 +238,7 @@ Reels made: 65. Posted: 55. Measured: 52.
 | 2026-11-16 | english | jpg_to_pdf | two_friends | Form closes at 11:58 PM. Which friend wins? |  |  |  |  |  |  |  | dry run |
 | 2026-11-16 | hinglish | unlock_aadhaar | what_if | What if your form closed in 2 minutes? |  |  |  |  |  |  |  | dry run |
 | 2026-11-16 | english | resize_photo_kb | what_if | What if your form closed in 2 minutes? |  |  |  |  |  |  |  | dry run |
-| 2026-11-16 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? 🔐 | 1971 | 8.2 | 21 | 6 | 18 | 24 | 2286 | [open](https://www.instagram.com/reel/DfzobbpNmpf/) |
+| 2026-11-16 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? 🔐 | 1972 | 8.2 | 21 | 6 | 18 | 24 | 2286 | [open](https://www.instagram.com/reel/DfzobbpNmpf/) |
 | 2026-11-16 | hinglish | resize_photo_kb | manual | Form ne phir bola "File too large"? 😤 | 245 | 6.3 | 2 | 0 | 7 | 4 | 325 | [open](https://www.instagram.com/reel/DfzYzyOtsrh/) |
 | 2026-11-16 | english | general | manual | Please check our website too there are multiple tools that c | 352 | 9.3 | 6 | 0 | 0 | 1 | 363 | [open](https://www.instagram.com/reel/DfyxHBOtS5a/) |
 | 2026-11-16 | hinglish | passport_photo | manual | PDF ya photo ka koi bhi kaam ho – ek hi website kaafi hai 👇 | 920 | 8.7 | 9 | 1 | 2 | 4 | 971 | [open](https://www.instagram.com/reel/DfynYQJtJcQ/) |

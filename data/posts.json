@@ -16447,12 +16447,13 @@
     "permalink": "https://www.instagram.com/reel/DgYxUxkgZ9c/",
     "posted_at": "2026-12-01T02:00:10+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 351,
-      "reach": 296,
+      "views": 363,
+      "reach": 303,
       "likes": 3,
       "comments": 0,
       "shares": 0,
@@ -16466,6 +16467,18 @@
         "hours": 6,
         "views": 351,
         "reach": 296,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 3,
+        "avg_watch_s": 6.8
+      },
+      {
+        "at": "2026-12-02T02:39:01+00:00",
+        "hours": 24,
+        "views": 363,
+        "reach": 303,
         "likes": 3,
         "comments": 0,
         "shares": 0,

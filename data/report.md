@@ -1,14 +1,15 @@
 # ReelBot report
 
-Updated 2026-12-01T23:03:08+00:00
+Updated 2026-12-02T02:39:01+00:00
 
-Reels made: 63. Posted: 53. Measured: 52.
+Reels made: 64. Posted: 54. Measured: 52.
 
 ## english: results by topic
 
 | topic | reels | avg score |
 |---|---|---|
 | general | 2 | 381.5 |
+| unlock_aadhaar | 1 | 303.0 |
 | remove_background | 2 | 236.5 |
 | merge_pdf | 1 | 145.0 |
 | signature_bg_remover | 1 | 143.0 |
@@ -29,7 +30,7 @@ Reels made: 63. Posted: 53. Measured: 52.
 | hook_style | reels | avg score |
 |---|---|---|
 | manual | 3 | 302.7 |
-| how_to | 4 | 161.0 |
+| how_to | 5 | 189.4 |
 | story_open | 2 | 131.0 |
 | bold_claim | 2 | 114.5 |
 | question | 2 | 107.5 |
@@ -43,8 +44,8 @@ Reels made: 63. Posted: 53. Measured: 52.
 |---|---|---|
 | same_task_before_after | 1 | 359.0 |
 | manual | 3 | 302.7 |
+| deadline_story | 2 | 211.0 |
 | did_you_know | 1 | 130.0 |
-| deadline_story | 1 | 119.0 |
 | what_if | 1 | 114.0 |
 | story | 6 | 103.0 |
 | secret_answer | 1 | 101.0 |
@@ -56,7 +57,7 @@ Reels made: 63. Posted: 53. Measured: 52.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 8 | 143.2 |
+| natural | 9 | 161.0 |
 | calm | 1 | 114.0 |
 | brisk | 3 | 75.7 |
 
@@ -178,8 +179,9 @@ Reels made: 63. Posted: 53. Measured: 52.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-01 | hinglish | id_card_print | secret_answer | Print wala Aadhaar valid nahi? 🤔 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgbCQFTIjqw/) |
 | 2026-12-01 | hinglish | id_card_print | secret_answer | Aadhaar ki copy kisko bhi dete ho? | 1615 | 8.8 | 18 | 0 | 0 | 4 |  | [open](https://www.instagram.com/reel/DgZvEqRpQNw/) |
-| 2026-12-01 | english | unlock_aadhaar | deadline_story | Aadhaar PDF won't open? | 351 | 6.8 | 3 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgYxUxkgZ9c/) |
+| 2026-12-01 | english | unlock_aadhaar | deadline_story | Aadhaar PDF won't open? | 363 | 6.8 | 3 | 0 | 0 | 0 | 303 | [open](https://www.instagram.com/reel/DgYxUxkgZ9c/) |
 | 2026-11-30 | hinglish | bank_statement_excel | secret_answer | HDFC statement password DOB nahi! 🔒 | 210 | 4.7 | 0 | 0 | 0 | 0 | 163 | [open](https://www.instagram.com/reel/DgYHzShogJm/) |
 | 2026-11-30 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 | 2056 | 9.3 | 28 | 0 | 1 | 17 | 2009 | [open](https://www.instagram.com/reel/DgX0QqsB56y/) |
 | 2026-11-30 | hinglish | id_card_print | secret_answer | Aadhaar print out fake nahi hota! | 387 | 8.4 | 0 | 0 | 0 | 0 | 392 | [open](https://www.instagram.com/reel/DgW1ipJxixI/) |

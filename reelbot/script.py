@@ -399,6 +399,13 @@ def validate(cfg, s, lang):
         raise ScriptError(f"voiceover is {words} words, outside 30-150")
     if not s.get("caption"):
         raise ScriptError("caption missing")
+    if not lang.get("tts_script"):    # English reels: the Hindi cast must not pull the lines into Hinglish
+        text = " ".join([sc["say"] for sc in scenes] + [sc.get("screen") or "" for sc in scenes] + [s["caption"]])
+        words = [w.strip(".,?!:;\"'()") for w in text.lower().split()]
+        hindi = sum(w in HINDI for w in words)
+        if hindi > max(3, len(words) * 0.06):
+            raise ScriptError(f"this is the English reel: write every line, on-screen text and the caption in simple "
+                              f"English (the characters can keep their names), not Hinglish ({hindi} Hindi words found)")
     tags = [t if t.startswith("#") else f"#{t}" for t in s.get("hashtags", [])]
     s["hashtags"] = tags[: cfg["content"]["max_hashtags"]]
     return s

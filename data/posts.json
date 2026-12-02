@@ -16814,18 +16814,19 @@
     "permalink": "https://www.instagram.com/reel/DgZvEqRpQNw/",
     "posted_at": "2026-12-01T11:00:11+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 1615,
-      "reach": 1353,
-      "likes": 18,
+      "views": 1627,
+      "reach": 1360,
+      "likes": 20,
       "comments": 0,
       "shares": 0,
       "saved": 4,
-      "total_interactions": 22,
-      "avg_watch_s": 8.8
+      "total_interactions": 24,
+      "avg_watch_s": 8.7
     },
     "history": [
       {
@@ -16839,6 +16840,18 @@
         "saved": 4,
         "total_interactions": 22,
         "avg_watch_s": 8.8
+      },
+      {
+        "at": "2026-12-02T12:58:27+00:00",
+        "hours": 24,
+        "views": 1627,
+        "reach": 1360,
+        "likes": 20,
+        "comments": 0,
+        "shares": 0,
+        "saved": 4,
+        "total_interactions": 24,
+        "avg_watch_s": 8.7
       }
     ]
   },
@@ -17352,7 +17365,307 @@
     "media_id": "18137474794782889",
     "permalink": "https://www.instagram.com/reel/DgbqkH1ArNH/",
     "posted_at": "2026-12-02T05:00:12+00:00",
+    "checked": [
+      6
+    ],
+    "slot": "10:30",
+    "metrics": {
+      "views": 168,
+      "reach": 144,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 3,
+      "avg_watch_s": 5.7
+    },
+    "history": [
+      {
+        "at": "2026-12-02T12:58:28+00:00",
+        "hours": 6,
+        "views": 168,
+        "reach": 144,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 3,
+        "avg_watch_s": 5.7
+      }
+    ]
+  },
+  {
+    "id": "20261202-125854-hinglish",
+    "created_at": "2026-12-02T13:09:00+00:00",
+    "language": "hinglish",
+    "topic": "unlock_aadhaar",
+    "hook_style": "question",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "aadhaar_password",
+    "idea": "Is this the best free PDF compressor? Look at the numbers.",
+    "plan_reason": "proven tool (top 5, rotating); proven formula slot; hook style: best so far; format: best so far; pace: best so far; idea from the niche scout",
+    "title": "Pappu ka Aadhaar PDF password",
+    "hook": "Aadhaar PDF ka password kya hota hai?",
+    "seconds": 21.4,
+    "script": {
+      "title": "Pappu ka Aadhaar PDF password",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Aadhaar PDF ka password kya hota hai?",
+          "emphasis": [
+            "password"
+          ],
+          "voice": "आधार पीडीएफ का पासवर्ड क्या होता है?",
+          "say": "Aadhaar PDF ka password kya hota hai?",
+          "label": "11:58 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Pappu ne apna naam daala",
+          "emphasis": [
+            "naam"
+          ],
+          "voice": "पप्पू ने पूरा नाम डाला... गलत!",
+          "say": "Pappu ne poora naam daala galat!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.5,
+              "look": "camera",
+              "float": {
+                "text": "PAPPU KUMA",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "aadhaar.pdf",
+              "size": "",
+              "message": "Wrong password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Answer end mein hai",
+          "emphasis": [
+            "end mein"
+          ],
+          "voice": "फिर जन्मदिन डाला। फिर गलत! जवाब एंड में है।",
+          "say": "Phir birthday daala. Phir galat! Answer end mein hai.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.6,
+              "look": "right"
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.7,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Form ki last date aaj hai!",
+          "emphasis": [
+            "aaj"
+          ],
+          "voice": "शर्मा अंकल चिल्लाए, फॉर्म आज बंद है!",
+          "say": "Sharma Uncle chillaye, form aaj band hai!",
+          "label": "LAST DATE",
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.6,
+              "look": "left",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.7,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "11:59 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "4 CAPITAL letters + saal",
+          "emphasis": [
+            "CAPITAL"
+          ],
+          "voice": "चिंकी बोली... नाम के पहले चार अक्षर कैपिटल, और जन्म का साल।",
+          "say": "Chinki boli naam ke pehle 4 letters capital, aur birth year.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "SURESH KUMAR, 1990 -> SU"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "SURE1990",
+          "emphasis": [
+            "SURE1990"
+          ],
+          "voice": "सुरेश कुमार, 1990। पासवर्ड, SURE1990।",
+          "say": "Suresh Kumar, 1990. Password, SURE1990.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.6,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.6,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "aadhaar.pdf",
+              "size": "",
+              "message": "Password sahi hai"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Uncle: Ye kaise kiya?",
+          "emphasis": [
+            "kaise"
+          ],
+          "voice": "अंकल धीरे से बोले, ये कैसे किया?",
+          "say": "Uncle dheere se bole, ye kaise kiya?",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": -0.6,
+              "look": "right",
+              "tie": true,
+              "float": {
+                "text": "???",
+                "color": "#ffd24a"
+              }
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 0.6,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो। आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo. ilovedocuments.ai",
+          "label": null,
+          "set": "park",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Aadhaar PDF ka password: naam ke pehle 4 letters CAPITAL + birth year. Pappu ko der se pata chala 😄\nSave kar lo next form ke liye. Aapka password kya tha? Comment karo!\nilovedocuments.ai",
+      "hashtags": [
+        "#Aadhaar",
+        "#eAadhaar",
+        "#PDFPassword",
+        "#OnlineForm",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "Aadhaar PDF ka password: naam ke pehle 4 letters CAPITAL + birth year. Pappu ko der se pata chala 😄\nSave kar lo next form ke liye. Aapka password kya tha? Comment karo!\nilovedocuments.ai\n\n#Aadhaar #eAadhaar #PDFPassword #OnlineForm #ilovedocuments",
+    "video": "20261202-125854-hinglish.mp4",
+    "media_id": "18069883037511631",
+    "permalink": "https://www.instagram.com/reel/DgcoKyit7UU/",
+    "posted_at": "2026-12-02T14:00:09+00:00",
     "checked": [],
-    "slot": "10:30"
+    "slot": "19:30"
   }
 ]

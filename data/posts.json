@@ -17020,5 +17020,237 @@
     "posted_at": "2026-12-01T23:00:10+00:00",
     "checked": [],
     "slot": "04:30"
+  },
+  {
+    "id": "20261202-035813-english",
+    "created_at": "2026-12-02T04:10:41+00:00",
+    "language": "english",
+    "topic": "split_pdf",
+    "hook_style": "how_to",
+    "format": "one_demo_watch_this",
+    "pace": "natural",
+    "distance": null,
+    "answer": null,
+    "idea": "",
+    "plan_reason": "testing a less-tried tool; hook style: explore; format: explore; pace: best so far",
+    "title": "Pappu splits a big PDF",
+    "hook": "Big PDF ke tukde kaise karein?",
+    "seconds": 19.5,
+    "script": {
+      "title": "Pappu splits a big PDF",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Big PDF ke tukde kaise karein?",
+          "emphasis": [
+            "tukde"
+          ],
+          "voice": "Bhai, ek PDF ke tukde kaise karte hain? ... Pappu ko dekho.",
+          "say": "Bhai, ek PDF ke tukde kaise karte hain? Pappu ko dekho.",
+          "label": "FORM DUE 6 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera",
+              "float": {
+                "text": "60 pages",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Portal bola: sirf 5 pages",
+          "emphasis": [
+            "5 pages"
+          ],
+          "voice": "Portal ko sirf five pages chahiye.",
+          "say": "Portal ko sirf 5 pages chahiye.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.6,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "forms.pdf",
+              "size": "",
+              "message": "Upload only 5 pages"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Pappu ka jugaad",
+          "emphasis": [
+            "jugaad"
+          ],
+          "voice": "Pappu ne screen par ungli se tukde kiye.",
+          "say": "Pappu ne screen par ungli se tukde kiye.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "point",
+              "x": -0.5,
+              "look": "left"
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Chinki: Split PDF.",
+          "emphasis": [
+            "Split PDF"
+          ],
+          "voice": "Chinki bolee... bas Split PDF.",
+          "say": "Chinki boli, bas Split PDF.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.6,
+              "look": "left"
+            },
+            {
+              "color": "orange",
+              "pose": "stand",
+              "x": -0.6,
+              "look": "right"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Docu, help!",
+          "emphasis": [
+            "Docu"
+          ],
+          "voice": "Pappu bola, Docu, help!",
+          "say": "Pappu bola, Docu, help!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "SPLIT PDF"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "60 pages → 5 pages",
+          "emphasis": [
+            "5 pages"
+          ],
+          "voice": "Pages chuno... aur ek chhota PDF ready.",
+          "say": "Pages chuno, aur ek chhota PDF ready.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.5,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.7,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Free hai, browser mein chalta hai. I love documents dot A I. Next form ke liye save karo.",
+          "say": "Free hai, browser mein chalta hai. ilovedocuments.ai. Next form ke liye save karo.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "60 pages ka PDF, portal ko chahiye sirf 5. Split PDF se ho gaya.\nFile aapke device par hi rehti hai, upload nahi hoti.\nAapka PDF kitne pages ka tha? Comment karo.\nilovedocuments.ai",
+      "hashtags": [
+        "#SplitPDF",
+        "#PDFTools",
+        "#OnlineForm",
+        "#ilovedocuments",
+        "#DesiHumor"
+      ]
+    },
+    "caption": "60 pages ka PDF, portal ko chahiye sirf 5. Split PDF se ho gaya.\nFile aapke device par hi rehti hai, upload nahi hoti.\nAapka PDF kitne pages ka tha? Comment karo.\nilovedocuments.ai\n\n#SplitPDF #PDFTools #OnlineForm #ilovedocuments #DesiHumor",
+    "video": "20261202-035813-english.mp4",
+    "media_id": "18137474794782889",
+    "permalink": "https://www.instagram.com/reel/DgbqkH1ArNH/",
+    "posted_at": "2026-12-02T05:00:12+00:00",
+    "checked": [],
+    "slot": "10:30"
   }
 ]

@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-02T02:39:01+00:00
+Updated 2026-12-02T05:00:13+00:00
 
-Reels made: 64. Posted: 54. Measured: 52.
+Reels made: 65. Posted: 55. Measured: 52.
 
 ## english: results by topic
 
@@ -72,25 +72,25 @@ Reels made: 64. Posted: 54. Measured: 52.
 
 **Keep**
 
-- Keep hooks that name a concrete, relatable situation or a specific outcome: the 'Can one selfie become an ID photo?' reel (359, the best non-manual reel) and the 'Meena signed on paper at 10 PM.' reel (143, 7 shares) both do this. The data is thin, so this is a tendency and not proven.
-- Hold attention at 6 to 8 seconds average watch. The story and question reels sit at about 7 to 8s: Rohan 8.1, Meera 7.9, Priya 7.2, iPhone JPG 7.1, Meena 6.7. Reels near 4s or below scored lowest.
-- Lean on the remove_background topic. Both reels score above 100 (359 and 114) and reach 119 to 398 accounts. Two posts is too few to call it a winner.
-- Use a clear before/after or 'one task, one result' structure, as in the selfie to ID photo reel (same_task_before_after, 359). It has the highest views (450) and reach (398) of the non-manual reels.
-- Keep reels to about 20 to 30s. The top non-manual reels run 21 to 30s, so there's no sign that longer reels help.
+- Lead with a concrete, relatable user problem or question about a specific document task (e.g. 'Can one selfie become an ID photo?', 'Aadhaar PDF won't open?'). These how_to hooks on remove_background and unlock_aadhaar got the most views (450 and 363) among the non-manual reels and the longest watch times of the structured reels (6.2s and 6.8s).
+- Use before/after or same-task demos and deadline framing (same_task_before_after, deadline_story). They took the top two structured slots, scoring 359 and 303.
+- Keep the video to about 20-21s. The top two structured reels ran 21s, and the 20-22s remove_background and resize_image_kb reels held 5.5-6.3s average watch.
+- Use a story with a named person and a time pressure when the story is the hook. Meena (10 PM) got 7 shares, the most of any structured reel, and Rohan's interview story got the only comment. Treat this as a hint, since each count is tiny.
+- Add a clear hook that points to the free website and tools. The two best manual reels did this ('Please check our website too...', 'ilovedocuments') and got shares (18) and saves. These are manual posts, so we can't tell the hook caused the result.
 
 **Avoid**
 
-- Avoid hooks that state a generic stat or tip and don't show a person or situation. 'Your PDF is 5 MB. The form says 200 KB.' (92, 4.1s watch, 0 interactions) and 'Stop paying the cyber cafe for these 5 things' (99, 4.1s) both lost viewers early.
-- Avoid vague or cryptic openers like '1 forward is all it takes.' It is the lowest score (55), has 3.3s average watch and only 82 views. The myth_buster and number format is unproven, but this attempt failed.
-- Avoid cheat-sheet and listicle formats. The 5-tools cheat sheet got only 4.1s of watch time, though 2 saves show some reference value.
-- Avoid generic 'any PDF or photo job' promo hooks. The merge_pdf reel got only 1.7s average watch, the worst of all, with 0 saves.
-- Don't read the top scores as proof. The manual posts (#ilovedocuments, the website plug) rank first or second on shares or saves but are not comparable. They aren't tool-demo content, and no reel has more than 450 views.
+- Cheat-sheet or list formats and bold 'stop paying' claims. The cheat_sheet_5_tools reel ran 32s and held only 4.1s of watch time.
+- Abstract or cryptic hooks that don't name a task. 'Your PDF is 5 MB. The form says 200 KB.' (4.1s) and '1 forward is all it takes.' (3.3s) had the lowest watch times, and the second one also got the fewest views (82).
+- Myth-buster and number-led hooks like protect_pdf. This is the lowest scorer (55) and has 0 likes.
+- Long reels of 29s or more with a slow setup. The 29-32s reels (resize_signature_kb, cheat_sheet, jpg_to_pdf) scored 91-101 and none got above 7.0s of watch time.
+- Generic multi-tool pitches ('Any PDF or photo job – one free website') with no specific task. This reel held only 1.7s of watch time.
 
 **Next Tests**
 
-- Rerun the best performer's formula on a new topic: a how_to hook posed as a question, in a same_task_before_after format, with a result-first demo. Try 'Can one PDF become a 200 KB file?' on compress_pdf_kb to see whether the format beats the 4.1s watch time from the previous attempt.
-- Test a story open with a named character and a time deadline (like 'Meena signed on paper at 10 PM.') on two new topics. Compare shares and avg_watch_s with the Meena reel (6.7s, 7 shares) to see whether shares come from the story or from the signature topic.
-- Post a second remove_background reel with a different hook style, such as a story_open or bold_claim, and keep the topic fixed. If it beats 114 or matches 359, the topic is driving results. If it doesn't, the 'selfie to ID photo' hook was the cause.
+- Run the same remove_background or unlock_aadhaar how_to hook as a different topic, such as 'Can one photo become a signature?', in the same 20-21s before/after format. This checks whether the format and the question hook drive the result, or whether the topic does.
+- Make a 15-18s cut of a story reel (Meena, Rohan or Priya) with the problem shown in the first 2s. Compare it to the 26-30s versions to test whether shorter length lifts watch time.
+- Add an explicit CTA at the end of a structured reel, for example 'Send this to someone with a form due', and compare shares and saves to the same reel without it. Shares and saves are near zero on structured reels, while the manual CTA reels got 18 shares.
 
 ## hinglish: results by topic
 
@@ -179,6 +179,7 @@ Reels made: 64. Posted: 54. Measured: 52.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-02 | english | split_pdf | one_demo_watch_this | Big PDF ke tukde kaise karein? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |
 | 2026-12-01 | hinglish | id_card_print | secret_answer | Print wala Aadhaar valid nahi? 🤔 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgbCQFTIjqw/) |
 | 2026-12-01 | hinglish | id_card_print | secret_answer | Aadhaar ki copy kisko bhi dete ho? | 1615 | 8.8 | 18 | 0 | 0 | 4 |  | [open](https://www.instagram.com/reel/DgZvEqRpQNw/) |
 | 2026-12-01 | english | unlock_aadhaar | deadline_story | Aadhaar PDF won't open? | 363 | 6.8 | 3 | 0 | 0 | 0 | 303 | [open](https://www.instagram.com/reel/DgYxUxkgZ9c/) |

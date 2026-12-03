@@ -1,25 +1,25 @@
 {
   "hinglish": {
-    "measured": 35,
-    "updated": "2026-12-03T00:59:06+00:00",
+    "measured": 36,
+    "updated": "2026-12-03T16:08:01+00:00",
     "keep": [
-      "Question hooks that name the exact thing people are stuck on, such as 'Aadhaar PDF ka password kya hota hai?' and 'e-PAN PDF ka password kya hai?'. Four of the top five reels use them, and they have the highest saves (17–24) and shares (up to 18).",
-      "Stick to the Aadhaar and e-PAN unlock topics (unlock_aadhaar, unlock_pdf). They take 3 of the top 4 spots with 1,400–2,000 views. The id_card_print contrarian hook 'Masked Aadhaar full number nahi hota' is the exception, at 1,723 views.",
-      "Use short hooks of about 6–8 words, in Hinglish with a clear payoff. The top hooks are 'Aadhaar PDF ka password kya?' and 'Masked Aadhaar full number nahi hota'. The longer 'Kya Aadhaar ka print out original jitna valid hai?' got only 384 views.",
-      "Where a contrarian twist fits, state it flatly as a fact, e.g. 'Aadhaar PDF ka password, Aadhaar number nahi hota.' It got 53 interactions, 12 shares and 20 saves. The version with a 🤔 got 1,266 views. The two flat ones (1,411 and 1,723 views) did better.",
-      "Aim for average watch time of about 9s or more. The top reels run 8–10s, and the reels at 3–5s sit at the bottom. Each reel's first 3 seconds need to deliver the answer or promise it."
+      "Lead with a direct 'X ka password kya hota hai?' question on a specific document (Aadhaar PDF, e-PAN PDF). The top 2 reels use this and get 1,972 and 2,067 views, the best saves (24, 17) and the best shares for Aadhaar (18).",
+      "Stay on password-unlock topics (unlock_aadhaar, unlock_pdf). They take 3 of the top 6 slots and show the strongest saves (19-24 per reel) and shares, so viewers find the answer worth keeping.",
+      "Keep the hook short and specific, with a lock emoji where it fits. 'Aadhaar PDF ka password kya?' scored 1,661 and the 🔐 and 🔒 versions scored 2,286 and 2,006. The same wording without an emoji scored much lower (146, 131, 263), so the emoji is a possible factor but isn't proven.",
+      "Use the contrarian 'X nahi hota' correction on Aadhaar or ID topics. It reached 1,750 and 1,308 views, with 12 shares on the password one. It beat the plain question on average watch time for id_card_print (10.2s vs 8.7s).",
+      "Aim for average watch time above about 8s. All the top 10 reels except one are at 8s or more, and the weakest sit at 2-5s."
     ],
     "avoid": [
-      "Bank-statement password reels (HDFC, bank_statement_excel). All 5 got 139–220 views, with near-zero interactions and 2.2–9.2s watch time. Four of the five sit at or below 5.1s.",
-      "Near-duplicate hooks on a topic that has already run. 'Aadhaar PDF ka password kya hota hai?' got 1,972 views on one posting and 185 and 146 on two others. 'Masked Aadhaar kya hota hai?' also ran twice and got 204 and 146 views.",
-      "Generic or off-topic reels: image_to_pdf, pdf_to_excel, the 'Charging 100%' battery reel, the Egypt honey story and the phone-battery magic trick. They got 116–436 views, with saves of 2 or fewer. The data doesn't show whether the topic or the hook was the problem.",
-      "Hooks that sound like a definition or tutorial: 'Masked Aadhaar download kaise karte hain?' (3.8s watch), 'Photos ko ek PDF kaise banayein?' (3.5s) and 'Kya Aadhaar ka print out valid hai?' (304 views).",
-      "Mentioning HDFC or any other bank by name in the hook. All five HDFC reels got 220 views or fewer."
+      "HDFC / bank-statement password hooks. All 5 reels on this topic scored 80-216, with 0-1 saves and watch times of 2-5s (one 9.2s outlier).",
+      "Generic or 'how to' hooks on unrelated utility topics such as image_to_pdf, pdf_to_excel and 'Masked Aadhaar download kaise karte hain?'. They scored 78-170 with 3-4s watch time and almost no engagement.",
+      "Weak, off-topic or broad openers: the Egypt honey story, the myth-buster, the magic trick and 'Charging 100% tak mat karo'. They scored 119-348 and none was close to the top reels.",
+      "Near-duplicate wording on the same topic. 'Aadhaar PDF ka password kya hota hai?' ranges from 2,286 down to 99-146, so something besides the hook text (posting time, visuals, or the first seconds) is driving results. Don't expect a good hook to repeat its result.",
+      "Long videos of 26s or more on low-intent topics. Several of the lowest scorers run 26-31s with watch time under 4s. The data is too thin to treat length as a cause."
     ],
     "next_tests": [
-      "Make a new Aadhaar-password reel with a fresh hook that isn't a copy of the 1,972-view one, e.g. 'Aadhaar PDF ka password, Aadhaar number nahi hota.' Compare its views and saves against the winners. This checks whether the topic, not one lucky post, drives the results.",
-      "Run the 'Masked Aadhaar full number nahi hota' flat-contrarian hook on a second id_card_print reel with different wording, e.g. 'Masked Aadhaar mein poora number nahi hota'. Check whether it reaches 1,000+ views again, since the other 7 id_card_print reels fell well below that.",
-      "Test a general 'PAN/Aadhaar/e-PAN PDF ka password' reel without a bank name, in place of the HDFC ones, to see if the weakness is the bank topic or the format. Keep watch time at 8s or more as the pass bar. With about 30 reels and mostly under 2,000 views, none of this is proven yet."
+      "Re-post the exact top hook, 'Aadhaar PDF ka password kya hota hai? 🔐', 3 times with and without the emoji and at different times of day. This separates emoji and timing effects from random variance, since identical text has ranged from 99 to 2,286.",
+      "Try the contrarian-correction hook on password topics beyond Aadhaar, for example 'PAN card PDF password PAN number nahi hota'. The e-PAN contrarian version scored 910 against 2,006 for the question, so check whether the Aadhaar contrarian result carries over.",
+      "Cut videos to under 20s with the answer revealed in the first 3-5s, on unlock_aadhaar and unlock_pdf only. This tests whether faster delivery lifts avg_watch_s and saves, because length is currently confounded with topic."
     ]
   },
   "english": {

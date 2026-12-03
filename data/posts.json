@@ -14102,7 +14102,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "22:30",
     "metrics": {
@@ -14112,8 +14113,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 9.2,
-      "views_last_hour": 1
+      "total_interactions": 2,
+      "avg_watch_s": 9.2
     },
     "history": [
       {
@@ -14157,6 +14158,18 @@
         "hours": 72,
         "views": 220,
         "reach": 180,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "avg_watch_s": 9.2
+      },
+      {
+        "at": "2026-12-03T18:59:40+00:00",
+        "hours": 120,
+        "views": 221,
+        "reach": 182,
         "likes": 2,
         "comments": 0,
         "shares": 0,
@@ -16071,7 +16084,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "22:30",
     "metrics": {
@@ -16081,8 +16095,8 @@
       "comments": 0,
       "shares": 1,
       "saved": 17,
-      "avg_watch_s": 9.3,
-      "views_last_hour": 2
+      "total_interactions": 46,
+      "avg_watch_s": 9.3
     },
     "history": [
       {
@@ -16114,6 +16128,18 @@
         "hours": 48,
         "views": 2063,
         "reach": 1690,
+        "likes": 28,
+        "comments": 0,
+        "shares": 1,
+        "saved": 17,
+        "total_interactions": 46,
+        "avg_watch_s": 9.3
+      },
+      {
+        "at": "2026-12-03T18:59:41+00:00",
+        "hours": 72,
+        "views": 2067,
+        "reach": 1693,
         "likes": 28,
         "comments": 0,
         "shares": 1,
@@ -18743,5 +18769,257 @@
     "posted_at": "2026-12-03T17:00:12+00:00",
     "checked": [],
     "slot": "22:30"
+  },
+  {
+    "id": "20261203-190001-hinglish",
+    "created_at": "2026-12-03T19:10:34+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "calm",
+    "distance": "near",
+    "answer": "masked_aadhaar",
+    "idea": "New for you: a passport photo, made without a studio.",
+    "plan_reason": "winner day: passport_photo has the best average score; proven formula slot; hook style: best so far; format: best so far; pace: explore; idea from the niche scout",
+    "title": "Masked Aadhaar kya hota hai",
+    "hook": "Masked Aadhaar = poora number nahi",
+    "seconds": 20.9,
+    "script": {
+      "title": "Masked Aadhaar kya hota hai",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Masked Aadhaar = poora number nahi",
+          "emphasis": [
+            "poora number"
+          ],
+          "voice": "मास्क्ड आधार में पूरा नंबर नहीं होता...",
+          "say": "Masked Aadhaar mein poora number nahi hota",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "मास्क्ड आधार क्या? आंसर एंड में है।",
+          "say": "Masked Aadhaar kya? Answer end mein hai.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "talk",
+              "x": -0.8,
+              "look": "right"
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "SHARMA UNCLE KA GUSSA",
+          "emphasis": [],
+          "voice": "पप्पू ने पूरा नंबर भेज दिया!",
+          "say": "Pappu ne poora number bhej diya!",
+          "label": "SHARMA UNCLE KA GUSSA",
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.8,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "aadhaar.pdf",
+              "size": "1.2 MB",
+              "message": "Poora number visible"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [
+            "xxxx-xxxx"
+          ],
+          "voice": "चिंकी बोली, पहले आठ डिजिट xxxx-xxxx हो जाते हैं।",
+          "say": "Chinki boli, pehle 8 digit xxxx-xxxx ho jaate hain.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "XXXX-XXXX-1234"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [
+            "last 4"
+          ],
+          "voice": "सिर्फ़ लास्ट चार डिजिट दिखते हैं।",
+          "say": "Sirf last 4 digit dikhte hain.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": -0.8,
+              "look": "right"
+            },
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Sirf last 4 visible"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [
+            "e-Aadhaar"
+          ],
+          "voice": "ई-आधार डाउनलोड करते time चुनो। शेयर करना सेफ़।",
+          "say": "e-Aadhaar download karte time chuno. Share karna safe.",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.8,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "stand",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "masked-aadhaar.pdf",
+              "size": "",
+              "message": "Safer to share"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Save"
+          ],
+          "voice": "सेव कर लो। आगे-पीछे एक A4 पर, आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo. Aage-peeche ek A4 par, ilovedocuments.ai.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        }
+      ],
+      "caption": "Masked Aadhaar: pehle 8 digit xxxx-xxxx, sirf last 4 visible. e-Aadhaar download karte time choose karo. Safer to share.\nID card front-back ek A4 par print karna ho to ID Card Print try karo. Free, no sign-up, no watermark.\nKya aapne kabhi poora number bhej diya? Comment karo!\nilovedocuments.ai",
+      "hashtags": [
+        "#Aadhaar",
+        "#MaskedAadhaar",
+        "#IDCardPrint",
+        "#Hinglish",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "Masked Aadhaar: pehle 8 digit xxxx-xxxx, sirf last 4 visible. e-Aadhaar download karte time choose karo. Safer to share.\nID card front-back ek A4 par print karna ho to ID Card Print try karo. Free, no sign-up, no watermark.\nKya aapne kabhi poora number bhej diya? Comment karo!\nilovedocuments.ai\n\n#Aadhaar #MaskedAadhaar #IDCardPrint #Hinglish #ilovedocuments",
+    "video": "20261203-190001-hinglish.mp4",
+    "media_id": "17918130591502751",
+    "permalink": "https://www.instagram.com/reel/Dgf2WCwi8I7/",
+    "posted_at": "2026-12-03T20:00:11+00:00",
+    "checked": [],
+    "slot": "01:30"
   }
 ]

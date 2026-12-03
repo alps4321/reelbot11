@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-03T17:00:13+00:00
+Updated 2026-12-03T20:00:11+00:00
 
-Reels made: 69. Posted: 59. Measured: 57.
+Reels made: 70. Posted: 60. Measured: 57.
 
 ## english: results by topic
 
@@ -181,6 +181,7 @@ Reels made: 69. Posted: 59. Measured: 57.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-03 | hinglish | id_card_print | secret_answer | Masked Aadhaar = poora number nahi |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
 | 2026-12-03 | hinglish | bank_statement_excel | secret_answer | HDFC statement PDF ka password? 🔒 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgfisC6BVki/) |
 | 2026-12-03 | english | sign_pdf | two_friends | Sign a PDF. No printer? | 130 | 5.3 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
 | 2026-12-03 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hota | 1860 | 10.0 | 23 | 0 | 4 | 8 |  | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |

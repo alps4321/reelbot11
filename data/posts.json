@@ -10752,7 +10752,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "13:00",
     "metrics": {
@@ -10822,6 +10823,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 1,
+        "avg_watch_s": 7.9
+      },
+      {
+        "at": "2026-12-03T06:57:00+00:00",
+        "hours": 168,
+        "views": 116,
+        "reach": 91,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 7.9
       }
     ]
@@ -12573,7 +12585,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "13:00",
     "metrics": {
@@ -12632,6 +12645,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 2,
+        "avg_watch_s": 7.1
+      },
+      {
+        "at": "2026-12-03T06:56:56+00:00",
+        "hours": 120,
+        "views": 168,
+        "reach": 146,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 7.1
       }
     ]
@@ -15666,7 +15690,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "13:30",
     "metrics": {
@@ -15714,6 +15739,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 0,
+        "avg_watch_s": 8.4
+      },
+      {
+        "at": "2026-12-03T06:56:51+00:00",
+        "hours": 72,
+        "views": 389,
+        "reach": 318,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 8.4
       }
     ]
@@ -18108,7 +18144,9 @@
     "media_id": "18139824313732305",
     "permalink": "https://www.instagram.com/reel/Dgd7MuUBJgL/",
     "posted_at": "2026-12-03T02:00:09+00:00",
-    "checked": [],
+    "checked": [
+      6
+    ],
     "slot": "07:30",
     "metrics": {
       "views": 1428,
@@ -18119,7 +18157,20 @@
       "saved": 5,
       "avg_watch_s": 10.3,
       "views_last_hour": 0
-    }
+    },
+    "history": [
+      {
+        "at": "2026-12-03T06:56:46+00:00",
+        "hours": 6,
+        "views": 1428,
+        "reach": 1063,
+        "likes": 17,
+        "comments": 0,
+        "shares": 3,
+        "saved": 5,
+        "avg_watch_s": 10.3
+      }
+    ]
   },
   {
     "id": "20261203-065855-english",

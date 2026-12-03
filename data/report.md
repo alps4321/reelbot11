@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-03T08:00:10+00:00
+Updated 2026-12-03T08:03:26+00:00
 
-Reels made: 68. Posted: 58. Measured: 56.
+Reels made: 67. Posted: 57. Measured: 56.
 
 ## english: results by topic
 
@@ -181,7 +181,6 @@ Reels made: 68. Posted: 58. Measured: 56.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | english | sign_pdf | two_friends | Sign a PDF. No printer? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
 | 2026-12-03 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hota | 1428 | 10.3 | 17 | 0 | 3 | 5 |  | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
 | 2026-12-02 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 173 | 6.5 | 3 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgcoKyit7UU/) |
 | 2026-12-02 | english | split_pdf | one_demo_watch_this | Big PDF ke tukde kaise karein? | 174 | 5.6 | 2 | 0 | 0 | 1 | 144 | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |

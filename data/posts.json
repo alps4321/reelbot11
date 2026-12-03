@@ -10132,7 +10132,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "19:00",
     "metrics": {
@@ -10142,8 +10143,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 2,
-      "avg_watch_s": 4.0
+      "avg_watch_s": 3.9,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -10202,6 +10203,17 @@
         "saved": 1,
         "total_interactions": 2,
         "avg_watch_s": 4.0
+      },
+      {
+        "at": "2026-12-02T08:03:20+00:00",
+        "hours": 168,
+        "views": 146,
+        "reach": 123,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "avg_watch_s": 3.9
       }
     ]
   },
@@ -11946,12 +11958,13 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "19:00",
     "metrics": {
       "views": 1411,
-      "reach": 1147,
+      "reach": 1148,
       "likes": 19,
       "comments": 0,
       "shares": 12,
@@ -12000,6 +12013,18 @@
         "hours": 72,
         "views": 1411,
         "reach": 1147,
+        "likes": 19,
+        "comments": 0,
+        "shares": 12,
+        "saved": 20,
+        "total_interactions": 53,
+        "avg_watch_s": 7.6
+      },
+      {
+        "at": "2026-12-03T00:58:50+00:00",
+        "hours": 120,
+        "views": 1411,
+        "reach": 1148,
         "likes": 19,
         "comments": 0,
         "shares": 12,
@@ -14977,11 +15002,12 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "19:30",
     "metrics": {
-      "views": 1563,
+      "views": 1566,
       "reach": 1207,
       "likes": 27,
       "comments": 0,
@@ -15019,6 +15045,18 @@
         "at": "2026-12-01T23:03:05+00:00",
         "hours": 48,
         "views": 1563,
+        "reach": 1207,
+        "likes": 27,
+        "comments": 0,
+        "shares": 3,
+        "saved": 19,
+        "total_interactions": 50,
+        "avg_watch_s": 9.5
+      },
+      {
+        "at": "2026-12-03T00:58:51+00:00",
+        "hours": 72,
+        "views": 1566,
         "reach": 1207,
         "likes": 27,
         "comments": 0,
@@ -15283,12 +15321,13 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "04:30",
     "metrics": {
       "views": 154,
-      "reach": 137,
+      "reach": 138,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -15326,6 +15365,18 @@
         "hours": 48,
         "views": 154,
         "reach": 137,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 5.5
+      },
+      {
+        "at": "2026-12-03T00:58:51+00:00",
+        "hours": 72,
+        "views": 154,
+        "reach": 138,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -15921,12 +15972,13 @@
     "posted_at": "2026-11-30T17:00:12+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "22:30",
     "metrics": {
-      "views": 2056,
-      "reach": 1684,
+      "views": 2063,
+      "reach": 1690,
       "likes": 28,
       "comments": 0,
       "shares": 1,
@@ -15952,6 +16004,18 @@
         "hours": 24,
         "views": 2056,
         "reach": 1684,
+        "likes": 28,
+        "comments": 0,
+        "shares": 1,
+        "saved": 17,
+        "total_interactions": 46,
+        "avg_watch_s": 9.3
+      },
+      {
+        "at": "2026-12-03T00:58:52+00:00",
+        "hours": 48,
+        "views": 2063,
+        "reach": 1690,
         "likes": 28,
         "comments": 0,
         "shares": 1,
@@ -16213,12 +16277,13 @@
     "posted_at": "2026-11-30T20:00:11+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "01:30",
     "metrics": {
-      "views": 210,
-      "reach": 183,
+      "views": 212,
+      "reach": 185,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -16244,6 +16309,18 @@
         "hours": 24,
         "views": 210,
         "reach": 183,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 4.7
+      },
+      {
+        "at": "2026-12-03T00:58:53+00:00",
+        "hours": 48,
+        "views": 212,
+        "reach": 185,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -17108,18 +17185,19 @@
     "permalink": "https://www.instagram.com/reel/DgbCQFTIjqw/",
     "posted_at": "2026-12-01T23:00:10+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 943,
-      "reach": 685,
-      "likes": 8,
+      "views": 1266,
+      "reach": 982,
+      "likes": 10,
       "comments": 0,
       "shares": 4,
-      "saved": 2,
-      "total_interactions": 14,
-      "avg_watch_s": 9.1
+      "saved": 3,
+      "total_interactions": 17,
+      "avg_watch_s": 9.3
     },
     "history": [
       {
@@ -17133,6 +17211,18 @@
         "saved": 2,
         "total_interactions": 14,
         "avg_watch_s": 9.1
+      },
+      {
+        "at": "2026-12-03T00:58:54+00:00",
+        "hours": 24,
+        "views": 1266,
+        "reach": 982,
+        "likes": 10,
+        "comments": 0,
+        "shares": 4,
+        "saved": 3,
+        "total_interactions": 17,
+        "avg_watch_s": 9.3
       }
     ]
   },
@@ -17665,7 +17755,311 @@
     "media_id": "18069883037511631",
     "permalink": "https://www.instagram.com/reel/DgcoKyit7UU/",
     "posted_at": "2026-12-02T14:00:09+00:00",
+    "checked": [
+      6
+    ],
+    "slot": "19:30",
+    "metrics": {
+      "views": 168,
+      "reach": 150,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "avg_watch_s": 6.2
+    },
+    "history": [
+      {
+        "at": "2026-12-03T00:58:55+00:00",
+        "hours": 6,
+        "views": 168,
+        "reach": 150,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 6.2
+      }
+    ]
+  },
+  {
+    "id": "20261203-005920-hinglish",
+    "created_at": "2026-12-03T01:14:14+00:00",
+    "language": "hinglish",
+    "topic": "unlock_pdf",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "epan_password",
+    "idea": "3 ways to beat 'file too large', and the last one saves your form",
+    "plan_reason": "proven tool (top 5, rotating); proven formula slot; hook style: best so far; format: new test; pace: best so far; idea from the niche scout",
+    "title": "e-PAN password: DOB, bas ek rule",
+    "hook": "e-PAN password PAN number nahi hota",
+    "seconds": 22.1,
+    "script": {
+      "title": "e-PAN password: DOB, bas ek rule",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "e-PAN password PAN number nahi hota",
+          "emphasis": [
+            "PAN number",
+            "nahi"
+          ],
+          "voice": "ई-पैन का पासवर्ड, पैन नंबर नहीं होता।",
+          "say": "e-PAN ka password, PAN number nahi hota.",
+          "label": "11:40 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Pappu ne 5 baar try kiya",
+          "emphasis": [
+            "5 baar"
+          ],
+          "voice": "पप्पू ने पाँच बार ट्राई किया... फिर भी लॉक्ड!",
+          "say": "Pappu ne 5 baar try kiya phir bhi locked!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": 0.0,
+              "look": "camera",
+              "float": {
+                "text": "ABCDE1234F",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "e-PAN.pdf",
+              "size": "",
+              "message": "Incorrect password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Jawab end mein hai",
+          "emphasis": [
+            "end mein"
+          ],
+          "voice": "जवाब एंड में है, रुको।",
+          "say": "Jawab end mein hai, ruko.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "yell",
+              "x": -0.8,
+              "look": "right"
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Sharma Uncle: Form kal tak!",
+          "emphasis": [
+            "kal tak"
+          ],
+          "voice": "शर्मा अंकल चिल्लाए, फॉर्म कल तक है!",
+          "say": "Sharma Uncle chillaye, form kal tak hai!",
+          "label": "DEADLINE KAL",
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.5,
+              "look": "left",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.7,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "11:50 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Chinki: Date of birth",
+          "emphasis": [
+            "Date of birth"
+          ],
+          "voice": "चिंकी बोली, भैया, डेट ऑफ बर्थ डालो।",
+          "say": "Chinki boli, bhaiya, date of birth daalo.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.7,
+              "look": "left"
+            },
+            {
+              "color": "orange",
+              "pose": "stand",
+              "x": -0.7,
+              "look": "right"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "15 Aug 1990 = 15081990",
+          "emphasis": [
+            "15081990"
+          ],
+          "voice": "DDMMYYYY, बिना स्पेस। पंद्रह अगस्त उन्नीस सौ नब्बे, यानी 15081990.",
+          "say": "DDMMYYYY, bina space. 15 August 1990 matlab 15081990.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "15 Aug 1990 → 15081990"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Unlock PDF: password hatao",
+          "emphasis": [
+            "Unlock PDF"
+          ],
+          "voice": "पासवर्ड हटाना है? डॉक्यू, हेल्प! अनलॉक पीडीएफ।",
+          "say": "Password hatana hai? Docu, help! Unlock PDF.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.6,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": 0.7,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "e-PAN.pdf",
+              "size": "",
+              "message": "Password removed"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो। ilovedocuments.ai पर, अंकल भी पूछ रहे हैं।",
+          "say": "Save kar lo. ilovedocuments.ai par, uncle bhi pooch rahe hain.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": 0.2,
+              "look": "camera",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "e-PAN ka password PAN number nahi, aapki DOB hai: DDMMYYYY. 15 August 1990 = 15081990. Save kar lo next form ke liye. Aapka PDF kaunsa lock hai? Comment karo. ilovedocuments.ai",
+      "hashtags": [
+        "#ePAN",
+        "#PDFPassword",
+        "#PANCard",
+        "#DesiMemes",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "e-PAN ka password PAN number nahi, aapki DOB hai: DDMMYYYY. 15 August 1990 = 15081990. Save kar lo next form ke liye. Aapka PDF kaunsa lock hai? Comment karo. ilovedocuments.ai\n\n#ePAN #PDFPassword #PANCard #DesiMemes #ilovedocuments",
+    "video": "20261203-005920-hinglish.mp4",
+    "media_id": "18139824313732305",
+    "permalink": "https://www.instagram.com/reel/Dgd7MuUBJgL/",
+    "posted_at": "2026-12-03T02:00:09+00:00",
     "checked": [],
-    "slot": "19:30"
+    "slot": "07:30"
   }
 ]

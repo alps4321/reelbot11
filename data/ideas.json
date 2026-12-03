@@ -677,7 +677,7 @@
     "angle": "A student keeps getting upload errors. The narrator counts down three fixes with size panels (4 MB, 900 KB, 200 KB), and the #1 fix stays behind a '?' box until the end.",
     "from": "https://www.instagram.com/reel/DgX9RJPTmfn/",
     "added": "2026-12-01T04:30:26+00:00",
-    "used": 0
+    "used": 1
   },
   {
     "tool": "resize_photo_kb",

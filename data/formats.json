@@ -1,41 +1,5 @@
 {
   "learned": {
-    "trend_in_real_life": {
-      "description": "Take a trending game or movie idea and have the 3D characters live it out in a form-filling quest, with levels, bosses and loot as the steps.",
-      "from": "https://www.instagram.com/reel/DgSWh-Msbs8/",
-      "hook_pattern": "Why limit [trend] when you can live it in real life?",
-      "added": "2026-11-30T04:28:15+00:00"
-    },
-    "urgent_offer_alert": {
-      "description": "Not suitable for us as is, since we have no codes. Borrow only the urgency: a clock and a closing portal.",
-      "from": "https://www.instagram.com/reel/DgU1Ye1N1os/",
-      "hook_pattern": "[Sale/offer] is live, use the code.",
-      "added": "2026-11-30T04:28:15+00:00"
-    },
-    "hidden_find_price_gap": {
-      "description": "Narrate a character finding a free tool that does what people normally pay or struggle for. Reveal the usual cost or effort against the free, quick result in one on-screen number panel near the end.",
-      "from": "https://www.instagram.com/reel/DgW8n1Wxe-W/",
-      "hook_pattern": "This is the most affordable [thing] from [trusted place]",
-      "added": "2026-11-30T14:23:20+00:00"
-    },
-    "dream_tool_confession": {
-      "description": "A 3D character gets quietly emotional because a long-dreaded document problem is finally solved. The narrator confesses the feeling first and names the site only at the end.",
-      "from": "https://www.instagram.com/reel/DgXDpNrxGIv/",
-      "hook_pattern": "I found a [website/tool] that made me a little emotional",
-      "added": "2026-11-30T14:23:20+00:00"
-    },
-    "three_tricks_countdown": {
-      "description": "A narrator promises three tricks for one tool, and a 3D character tries each one in turn. Each trick gets its own panel showing a file size or a success tick.",
-      "from": "https://www.instagram.com/reel/DgXCYAHxYdn/",
-      "hook_pattern": "3 crazy [things] on [product] you need to see",
-      "added": "2026-11-30T14:23:20+00:00"
-    },
-    "absurd_claim_feature_run": {
-      "description": "Open with an exaggerated, funny claim about the tool. Then have the 3D character show 3 or 4 surprising things it does, one per beat, each with a highlighted caption and a result panel. Close with a punchline.",
-      "from": "https://www.instagram.com/reel/DgZ6KTYhvgh/",
-      "hook_pattern": "Throw away your X because this Y can do things you can't imagine",
-      "added": "2026-12-01T21:55:51+00:00"
-    },
     "one_demo_watch_this": {
       "description": "In under 20 seconds, the narrator tells the 3D character 'watch this'. The character does one tool action, and the panel shows a before and after. Keep the tone casual.",
       "from": "https://www.instagram.com/reel/DgXENOMxpjk/",
@@ -59,6 +23,42 @@
       "from": "https://www.instagram.com/reel/DgZ3XzURnpq/",
       "hook_pattern": "The best X in the world? Y has the specs to back it up",
       "added": "2026-12-01T21:55:51+00:00"
+    },
+    "no_wait_instant_fix": {
+      "description": "Open on a character stuck at a specific stressful moment, such as a form closing at midnight. The narrator says they don't need to wait for anyone, and the tool fixes it in one visible step.",
+      "from": "https://www.instagram.com/reel/DgcUcZzsAy8/",
+      "hook_pattern": "Stuck on [specific painful moment]? You don't have to wait until [later] to fix it",
+      "added": "2026-12-03T03:02:09+00:00"
+    },
+    "free_and_instant_promise": {
+      "description": "Have the narrator promise two things up front, free and instant. Let the 3D characters prove both with a timer and a price tag showing zero.",
+      "from": "https://www.instagram.com/reel/DgcUcZzsAy8/",
+      "hook_pattern": "Free, instant, and no [middleman or waiting] needed for [pain]",
+      "added": "2026-12-03T03:02:09+00:00"
+    },
+    "cross_and_tick_verdict": {
+      "description": "Open with two ways of doing a task, one marked with a cross and one with a tick. The narrator states the verdict firmly, then a character shows why on a panel with sizes and errors.",
+      "from": "https://www.instagram.com/reel/Dgccv8aR1hC/",
+      "hook_pattern": "[Popular option] ❌ [Better option] ✅",
+      "added": "2026-12-03T03:02:09+00:00"
+    },
+    "head_to_head_under_limit": {
+      "description": "Put two methods side by side, such as a slow way against our tool, within a hard limit like 50 KB or 5 minutes. Run 3 short rounds on screen and let the narrator announce the winner.",
+      "from": "https://www.instagram.com/reel/DgcoyM-I1BW/",
+      "hook_pattern": "[A] vs [B]: the two [things] to beat under [budget or limit]?",
+      "added": "2026-12-03T03:02:09+00:00"
+    },
+    "race_to_finish_line": {
+      "description": "Stage a race between two characters to finish a task, one using the long way and one using our tool. The narrator commentates like a sports host and ends at the finish line with the success panel.",
+      "from": "https://www.instagram.com/reel/Df2aupPgSbi/",
+      "hook_pattern": "Which [option] wins this round? Now it's your turn to take it across the finish line",
+      "added": "2026-12-03T03:02:09+00:00"
+    },
+    "relief_feeling_story": {
+      "description": "Open with the narrator naming the relief feeling, such as the moment the upload finally goes through. Then let the character act out the sigh of relief once the tool succeeds.",
+      "from": "https://www.instagram.com/reel/DgP2YoytqI-/",
+      "hook_pattern": "No better feeling than [relieved emotional moment]",
+      "added": "2026-12-03T03:02:09+00:00"
     }
   }
 }

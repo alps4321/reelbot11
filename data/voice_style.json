@@ -241,8 +241,8 @@
       "per_k": 0.3
     }
   ],
-  "notes": "The best speakers here keep a fast, near-constant pace of about 4 words per second with almost no pauses, and they land emphasis on the key verb or number, which the captions then highlight. They sound like a friend ('bhai', a joke) rather than an announcer, and when a number matters, as with the 12,000 against 8,199 price, they slow down slightly and let it stand out.",
-  "updated": "2026-12-01T21:55:51+00:00",
+  "notes": "The strongest speakers (the verdict and comparison reels) are fast and declarative, and they put the stress on the deciding word, with a short pause before the winner. The weakest, the flat ad-style one, shows that an even pace with no emphasis loses people, so vary pace and pause before the payoff.",
+  "updated": "2026-12-03T03:02:09+00:00",
   "words_per_second": 3.36,
   "pause_s": 0.33
 }

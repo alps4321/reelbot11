@@ -1,90 +1,5 @@
 [
   {
-    "at": "2026-11-26T04:29:10+00:00",
-    "permalink": "https://www.instagram.com/reel/Df6gLK-hg6N/",
-    "why": "It names a character and promises a turn in the story, which creates curiosity. Its low reach suggests the story relies on a click-through that we can't offer.",
-    "hook_pattern": "[Name] failed again, but this time something changed everything",
-    "structure": [
-      "Character and setback",
-      "Hint at a turn",
-      "Send viewers elsewhere for the answer"
-    ],
-    "visual": "Emotional story shots.",
-    "speaking": "Not available."
-  },
-  {
-    "at": "2026-11-26T13:08:34+00:00",
-    "permalink": "https://www.instagram.com/reel/DgNFvwJSONX/",
-    "why": "It opens on a bold claim ('most useful', 'install anywhere') and then shows a three-step setup (peel, insert, turn on) that feels easy. After that it lists one benefit per sentence at a fast, steady pace, so there is no dead air and every few seconds adds a new reason to stay.",
-    "hook_pattern": "This is the most useful [thing] and it works [anywhere/with no effort]",
-    "structure": [
-      "Bold superlative claim in the first second",
-      "Three effortless setup steps shown on screen",
-      "Rapid-fire benefit list, one feature per sentence",
-      "Closing line with a follow CTA and a promise of more tomorrow"
-    ],
-    "visual": "Clean close-up product demo with hands doing the steps, then cutaways of the app and footage quality.",
-    "speaking": "Fast (about 4 words per second), few pauses, upbeat and confident, with every sentence a new fact."
-  },
-  {
-    "at": "2026-11-26T13:08:34+00:00",
-    "permalink": "https://www.instagram.com/reel/DgMe-Gdz6k1/",
-    "why": "'World's first' creates instant curiosity. The reel then answers a familiar pain (wrinkled clothes, monsoon damp) with a simple 'put it in, set it, done' flow and a concrete payoff ('ready in under 10 minutes'). It added a surprise bonus use (drying shoes) late.",
-    "hook_pattern": "If you hate [chore], you need this [thing that does two jobs in one]",
-    "structure": [
-      "Pain-point hook ('if you hate X')",
-      "Two-in-one claim",
-      "Simple steps: connect, load, set",
-      "Concrete time payoff",
-      "Surprise bonus use",
-      "Seasonal relevance",
-      "Follow CTA"
-    ],
-    "visual": "Product demo with clothes going in and coming out, plus a close-up of the attachment for shoes.",
-    "speaking": "Moderate pace (about 3 words per second), friendly and explanatory, with small pauses before each new benefit."
-  },
-  {
-    "at": "2026-11-26T13:08:34+00:00",
-    "permalink": "https://www.instagram.com/reel/DgMfuJIx1JL/",
-    "why": "This is the same script as reel 2 with a shorter hook, and it got far less reach (0 likes, 8.9k views). That suggests the repost or duplicate got little distribution, and that a bare claim with no pain-point opener is weaker.",
-    "hook_pattern": "This is the world's first gadget that can [do two things]",
-    "structure": [
-      "Claim",
-      "Steps",
-      "Payoff",
-      "Bonus use",
-      "CTA"
-    ],
-    "visual": "Same product demo as the stronger version.",
-    "speaking": "Even and explanatory, with a slightly flatter opener."
-  },
-  {
-    "at": "2026-11-26T13:08:34+00:00",
-    "permalink": "https://www.instagram.com/reel/DgNEfhrRusn/",
-    "why": "A dated 'upcoming' list with a comment question gets saves and opinions. It is a numbered list of things people already want, so it is easy to scan and gives a reason to come back.",
-    "hook_pattern": "[N] [things] coming in [month]: which one do you want?",
-    "structure": [
-      "Dated list title",
-      "One item per card",
-      "Question to the audience in the caption"
-    ],
-    "visual": "Fast phone-spec cards, one per item, with big text.",
-    "speaking": "No usable speech. Visual-led, with likely text overlays and quick cuts."
-  },
-  {
-    "at": "2026-11-26T13:08:34+00:00",
-    "permalink": "https://www.instagram.com/reel/DgM7W9Bv48E/",
-    "why": "Weak reach for the account's size (19 comments, 0.8 engagement per 1,000 followers). It is a plain sale announcement with a muddled Hindi transcript and no story or demo, so it is mainly a counter-example.",
-    "hook_pattern": "Special offer on [product] right now",
-    "structure": [
-      "Offer announcement",
-      "Product mention",
-      "Shop link"
-    ],
-    "visual": "Product shots with a promo overlay.",
-    "speaking": "Slow (under 2 words per second), casual Hindi, no tension."
-  },
-  {
     "at": "2026-11-26T13:08:34+00:00",
     "permalink": "https://www.instagram.com/reel/DgM-WOcvXRC/",
     "why": "It is a price-drop pitch with nothing to watch and almost no engagement (20 likes, 2.9k views). The only lesson is that a bare price claim with no demo or story does not hold attention.",
@@ -845,5 +760,89 @@
     ],
     "visual": "Product close-ups with spec overlays. Not fully visible.",
     "speaking": "No usable speech. Likely music-led with text callouts."
+  },
+  {
+    "at": "2026-12-03T03:02:09+00:00",
+    "permalink": "https://www.instagram.com/reel/DgcUcZzsAy8/",
+    "why": "It names a relatable student pain, a doubt at night with no one to ask, and promises an instant free fix. Its low engagement suggests the generic, ad-like delivery is the weak part, so the pain-to-free-fix pattern is worth reusing with a concrete story.",
+    "hook_pattern": "Stuck on [specific painful moment]? You don't have to wait until [later] to fix it",
+    "structure": [
+      "Name the painful moment",
+      "Say the wait is not needed",
+      "Show the free instant fix",
+      "Describe the benefit",
+      "Soft call to act"
+    ],
+    "visual": "Branded promo visuals with the product screen and text overlays",
+    "speaking": "Even, ad-like, friendly; little variation in pace or emphasis"
+  },
+  {
+    "at": "2026-12-03T03:02:09+00:00",
+    "permalink": "https://www.instagram.com/reel/DgcUcZzsAy8/",
+    "why": "Same source as above, read for its offer: the word 'free' and the 'anytime, anywhere' line remove the cost and timing barriers, which suits students on tight budgets.",
+    "hook_pattern": "Free, instant, and no [middleman or waiting] needed for [pain]",
+    "structure": [
+      "Pain",
+      "Free and instant promise",
+      "Proof by demo",
+      "Reassurance"
+    ],
+    "visual": "Product UI with captions",
+    "speaking": "Calm, reassuring, steady"
+  },
+  {
+    "at": "2026-12-03T03:02:09+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgccv8aR1hC/",
+    "why": "It uses a bold cross-and-tick verdict ('Ultra ❌ Pro ✅') that makes a stark choice in under two seconds, then asks viewers to share with friends. The verdict format invites debate and sharing.",
+    "hook_pattern": "[Popular option] ❌ [Better option] ✅",
+    "structure": [
+      "Show the verdict with cross and tick",
+      "Give the reason for the choice",
+      "Show visual proof",
+      "Ask the viewer to share"
+    ],
+    "visual": "Large cross and tick marks over a product visual, short punchy captions",
+    "speaking": "Fast, confident, declarative, with a clear stress on the verdict word"
+  },
+  {
+    "at": "2026-12-03T03:02:09+00:00",
+    "permalink": "https://www.instagram.com/reel/DgcoyM-I1BW/",
+    "why": "It frames a head-to-head comparison inside a clear budget limit ('under ₹30,000') and promises to cover only what matters. The Indian price anchor and the 'two to beat' framing make the choice feel simple.",
+    "hook_pattern": "[A] vs [B]: the two [things] to beat under [budget or limit]?",
+    "structure": [
+      "Name both contenders and the limit",
+      "Say you compare only what matters",
+      "Go through 3 to 4 rounds",
+      "Name the winner"
+    ],
+    "visual": "Split-screen comparison with spec rows and a winner highlight",
+    "speaking": "Brisk, list-like, upbeat, with a pause before the winner"
+  },
+  {
+    "at": "2026-12-03T03:02:09+00:00",
+    "permalink": "https://www.instagram.com/reel/Df2aupPgSbi/",
+    "why": "It turns a plain task into a game with a race and a finish line: 'which design wins this round?', then a direct challenge to the viewer. Playful framing and the viewer's role as player keep people watching.",
+    "hook_pattern": "Which [option] wins this round? Now it's your turn to take it across the finish line",
+    "structure": [
+      "Pose a which-wins question",
+      "Show the race or round",
+      "Hand over the challenge to the viewer",
+      "Finish line moment"
+    ],
+    "visual": "Race-themed visuals, bright colors, a finish line",
+    "speaking": "Playful and energetic, with a rising tone before the challenge"
+  },
+  {
+    "at": "2026-12-03T03:02:09+00:00",
+    "permalink": "https://www.instagram.com/reel/DgP2YoytqI-/",
+    "why": "A personal homecoming moment gets a huge audience because the creator already has trust and a large following. The emotion of returning home is what spreads, not information. I couldn't verify more because there is no speech or video available.",
+    "hook_pattern": "No better feeling than [relieved emotional moment]",
+    "structure": [
+      "State the feeling",
+      "Show the moment",
+      "Celebrate"
+    ],
+    "visual": "Personal footage, celebratory mood (inferred from the caption only)",
+    "speaking": "Warm and short (inferred)"
   }
 ]

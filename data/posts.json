@@ -2329,13 +2329,13 @@
     ],
     "metrics": {
       "views": 1333,
-      "reach": 1115,
+      "reach": 1117,
       "likes": 7,
       "comments": 2,
       "shares": 0,
       "saved": 13,
       "avg_watch_s": 9.2,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -2649,7 +2649,7 @@
     ],
     "metrics": {
       "views": 450,
-      "reach": 398,
+      "reach": 400,
       "likes": 3,
       "comments": 0,
       "shares": 0,
@@ -3982,7 +3982,7 @@
     ],
     "metrics": {
       "views": 436,
-      "reach": 380,
+      "reach": 381,
       "likes": 8,
       "comments": 0,
       "shares": 1,
@@ -4283,7 +4283,7 @@
     "slot": "11:00",
     "metrics": {
       "views": 187,
-      "reach": 142,
+      "reach": 143,
       "likes": 4,
       "comments": 0,
       "shares": 0,
@@ -4604,7 +4604,7 @@
     "slot": "13:00",
     "metrics": {
       "views": 144,
-      "reach": 107,
+      "reach": 108,
       "likes": 2,
       "comments": 1,
       "shares": 0,
@@ -5222,7 +5222,7 @@
     "slot": null,
     "metrics": {
       "views": 116,
-      "reach": 105,
+      "reach": 106,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -5636,7 +5636,7 @@
     "slot": "11:00",
     "metrics": {
       "views": 293,
-      "reach": 253,
+      "reach": 254,
       "likes": 7,
       "comments": 0,
       "shares": 5,
@@ -5971,14 +5971,14 @@
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 113,
-      "reach": 83,
+      "views": 114,
+      "reach": 84,
       "likes": 4,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 4.8,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -6588,7 +6588,7 @@
     "slot": "11:00",
     "metrics": {
       "views": 140,
-      "reach": 123,
+      "reach": 124,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -6930,7 +6930,7 @@
     "slot": "13:00",
     "metrics": {
       "views": 129,
-      "reach": 105,
+      "reach": 106,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -7259,7 +7259,7 @@
     "slot": "19:00",
     "metrics": {
       "views": 463,
-      "reach": 385,
+      "reach": 386,
       "likes": 6,
       "comments": 0,
       "shares": 2,
@@ -7891,13 +7891,13 @@
     "slot": "13:00",
     "metrics": {
       "views": 130,
-      "reach": 106,
+      "reach": 107,
       "likes": 2,
       "comments": 0,
       "shares": 7,
       "saved": 0,
       "avg_watch_s": 6.6,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -8220,14 +8220,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 187,
-      "reach": 160,
+      "views": 189,
+      "reach": 161,
       "likes": 4,
       "comments": 0,
       "shares": 0,
       "saved": 6,
       "avg_watch_s": 5.1,
-      "views_last_hour": 0
+      "views_last_hour": 2
     },
     "history": [
       {
@@ -9174,7 +9174,7 @@
     "slot": "19:00",
     "metrics": {
       "views": 245,
-      "reach": 204,
+      "reach": 205,
       "likes": 4,
       "comments": 0,
       "shares": 1,
@@ -10435,7 +10435,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "11:00",
     "metrics": {
@@ -10445,8 +10446,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 4,
-      "avg_watch_s": 4.2
+      "avg_watch_s": 4.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -10506,6 +10507,17 @@
         "shares": 0,
         "saved": 1,
         "total_interactions": 4,
+        "avg_watch_s": 4.2
+      },
+      {
+        "at": "2026-12-02T08:03:19+00:00",
+        "hours": 168,
+        "views": 212,
+        "reach": 181,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
         "avg_watch_s": 4.2
       }
     ]
@@ -10750,8 +10762,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 7.9
+      "avg_watch_s": 7.9,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -11056,8 +11068,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 2,
-      "avg_watch_s": 5.1
+      "avg_watch_s": 5.1,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -11360,13 +11372,13 @@
     "slot": "11:00",
     "metrics": {
       "views": 146,
-      "reach": 131,
+      "reach": 132,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 2,
-      "avg_watch_s": 3.1
+      "avg_watch_s": 3.1,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -11670,13 +11682,13 @@
     "slot": "13:00",
     "metrics": {
       "views": 122,
-      "reach": 97,
+      "reach": 98,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 7.2
+      "avg_watch_s": 7.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -11969,8 +11981,8 @@
       "comments": 0,
       "shares": 12,
       "saved": 20,
-      "total_interactions": 53,
-      "avg_watch_s": 7.6
+      "avg_watch_s": 7.6,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -12273,18 +12285,19 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "11:00",
     "metrics": {
       "views": 149,
-      "reach": 129,
+      "reach": 130,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 5.3
+      "avg_watch_s": 5.3,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -12332,6 +12345,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 1,
+        "avg_watch_s": 5.3
+      },
+      {
+        "at": "2026-12-03T06:56:57+00:00",
+        "hours": 120,
+        "views": 149,
+        "reach": 130,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 5.3
       }
     ]
@@ -12553,14 +12577,14 @@
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 167,
-      "reach": 145,
+      "views": 168,
+      "reach": 146,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 2,
-      "avg_watch_s": 7.1
+      "avg_watch_s": 7.1,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -13609,8 +13633,8 @@
       "comments": 1,
       "shares": 0,
       "saved": 5,
-      "total_interactions": 18,
-      "avg_watch_s": 8.0
+      "avg_watch_s": 8.0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -13685,13 +13709,13 @@
     "queued": true,
     "metrics": {
       "views": 170,
-      "reach": 139,
+      "reach": 140,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 3,
-      "avg_watch_s": 8.1
+      "avg_watch_s": 8.1,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -14021,13 +14045,13 @@
     "slot": "22:30",
     "metrics": {
       "views": 220,
-      "reach": 180,
+      "reach": 181,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 2,
-      "avg_watch_s": 9.2
+      "avg_watch_s": 9.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -14377,13 +14401,13 @@
     "slot": "01:30",
     "metrics": {
       "views": 144,
-      "reach": 119,
+      "reach": 120,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 2,
-      "avg_watch_s": 6.3
+      "avg_watch_s": 6.3,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -14683,13 +14707,13 @@
     "slot": "10:30",
     "metrics": {
       "views": 1723,
-      "reach": 1436,
+      "reach": 1437,
       "likes": 22,
       "comments": 0,
       "shares": 0,
       "saved": 4,
-      "total_interactions": 26,
-      "avg_watch_s": 10.2
+      "avg_watch_s": 10.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -15013,8 +15037,8 @@
       "comments": 0,
       "shares": 3,
       "saved": 19,
-      "total_interactions": 50,
-      "avg_watch_s": 9.5
+      "avg_watch_s": 9.5,
+      "views_last_hour": 3
     },
     "history": [
       {
@@ -15332,8 +15356,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 5.5
+      "avg_watch_s": 5.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -15646,14 +15670,14 @@
     ],
     "slot": "13:30",
     "metrics": {
-      "views": 388,
-      "reach": 316,
+      "views": 389,
+      "reach": 318,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 8.4
+      "avg_watch_s": 8.4,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -15983,8 +16007,8 @@
       "comments": 0,
       "shares": 1,
       "saved": 17,
-      "total_interactions": 46,
-      "avg_watch_s": 9.3
+      "avg_watch_s": 9.3,
+      "views_last_hour": 3
     },
     "history": [
       {
@@ -16288,8 +16312,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 4.7
+      "avg_watch_s": 4.7,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -16612,8 +16636,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 3,
-      "avg_watch_s": 6.7
+      "avg_watch_s": 6.7,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -16909,14 +16933,14 @@
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 1627,
-      "reach": 1360,
+      "views": 1630,
+      "reach": 1364,
       "likes": 20,
       "comments": 0,
       "shares": 0,
       "saved": 4,
-      "total_interactions": 24,
-      "avg_watch_s": 8.7
+      "avg_watch_s": 8.7,
+      "views_last_hour": 6
     },
     "history": [
       {
@@ -17203,14 +17227,14 @@
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 1266,
-      "reach": 982,
+      "views": 1279,
+      "reach": 992,
       "likes": 10,
       "comments": 0,
       "shares": 4,
       "saved": 3,
-      "total_interactions": 17,
-      "avg_watch_s": 9.3
+      "avg_watch_s": 9.3,
+      "views_last_hour": 711
     },
     "history": [
       {
@@ -17469,18 +17493,19 @@
     "permalink": "https://www.instagram.com/reel/DgbqkH1ArNH/",
     "posted_at": "2026-12-02T05:00:12+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 168,
-      "reach": 144,
+      "views": 174,
+      "reach": 150,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 3,
-      "avg_watch_s": 5.7
+      "avg_watch_s": 5.6,
+      "views_last_hour": 6
     },
     "history": [
       {
@@ -17494,6 +17519,17 @@
         "saved": 1,
         "total_interactions": 3,
         "avg_watch_s": 5.7
+      },
+      {
+        "at": "2026-12-03T06:56:47+00:00",
+        "hours": 24,
+        "views": 174,
+        "reach": 150,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "avg_watch_s": 5.6
       }
     ]
   },
@@ -17773,14 +17809,14 @@
     ],
     "slot": "19:30",
     "metrics": {
-      "views": 168,
-      "reach": 150,
-      "likes": 1,
+      "views": 173,
+      "reach": 153,
+      "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 6.2
+      "avg_watch_s": 6.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -18073,6 +18109,250 @@
     "permalink": "https://www.instagram.com/reel/Dgd7MuUBJgL/",
     "posted_at": "2026-12-03T02:00:09+00:00",
     "checked": [],
-    "slot": "07:30"
+    "slot": "07:30",
+    "metrics": {
+      "views": 1428,
+      "reach": 1063,
+      "likes": 17,
+      "comments": 0,
+      "shares": 3,
+      "saved": 5,
+      "avg_watch_s": 10.3,
+      "views_last_hour": 0
+    }
+  },
+  {
+    "id": "20261203-065855-english",
+    "created_at": "2026-12-03T07:11:31+00:00",
+    "language": "english",
+    "topic": "sign_pdf",
+    "hook_style": "problem",
+    "format": "two_friends",
+    "pace": "calm",
+    "distance": null,
+    "answer": null,
+    "idea": "",
+    "plan_reason": "testing a less-tried tool; hook style: explore; format: new test; pace: explore",
+    "title": "Pappu's paper signature",
+    "hook": "Sign a PDF. No printer?",
+    "seconds": 20.5,
+    "script": {
+      "title": "Pappu's paper signature",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Sign a PDF. No printer?",
+          "emphasis": [
+            "No printer"
+          ],
+          "voice": "Form needs a signature... but no printer?",
+          "say": "Form needs a signature but no printer?",
+          "label": "11:40 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sit",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Pappu signs paper, clicks a photo.",
+          "say": "Pappu signs paper, clicks a photo.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": 0.0,
+              "look": "camera",
+              "float": {
+                "text": "Sign.jpg",
+                "color": "#ff9a3c"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "11:58 PM",
+          "emphasis": [],
+          "voice": "Form says... PDF only. Pappu panics!",
+          "say": "Form says PDF only. Pappu panics!",
+          "label": "11:58 PM",
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.6,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "sign.jpg",
+              "size": "1.8 MB",
+              "message": "Only PDF allowed"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Chinki says, \"Bhaiya, just sign on phone.\"",
+          "say": "Chinki says, \"Bhaiya, just sign on phone.\"",
+          "label": null,
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.8,
+              "look": "right"
+            },
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Pappu yells, \"Docu, help!\"",
+          "say": "Pappu yells, \"Docu, help!\"",
+          "label": null,
+          "set": "bedroom",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "yell",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 1.05,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "SIGN PDF"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "11:59 PM",
+          "emphasis": [],
+          "voice": "Draw, place, download. No watermark.",
+          "say": "Draw, place, download. No watermark.",
+          "label": "11:59 PM",
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.7,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.7,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "form.pdf",
+              "size": "210 KB",
+              "message": "Signed"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Save it. I love documents dot A I.",
+          "say": "Save it. ilovedocuments.ai",
+          "label": null,
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Pappu signed on paper. The form wanted a PDF. 😅\nSign PDF on your phone, no printer needed.\nWhich form needed your signature last? Comment below!\nSave this for your next form.\nilovedocuments.ai",
+      "hashtags": [
+        "#SignPDF",
+        "#OnlineForm",
+        "#PDFTools",
+        "#StudentLife",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "Pappu signed on paper. The form wanted a PDF. 😅\nSign PDF on your phone, no printer needed.\nWhich form needed your signature last? Comment below!\nSave this for your next form.\nilovedocuments.ai\n\n#SignPDF #OnlineForm #PDFTools #StudentLife #ilovedocuments",
+    "video": "20261203-065855-english.mp4",
+    "media_id": "18113814629264229",
+    "permalink": "https://www.instagram.com/reel/DgekDbHTsUF/",
+    "posted_at": "2026-12-03T08:00:09+00:00",
+    "checked": [],
+    "slot": "13:30"
   }
 ]

@@ -1,20 +1,21 @@
 # Live reel stats
 
-Updated 03 Dec 2026, 12:27 PM India time (refreshed about every 5 minutes)
+Updated 03 Dec 2026, 03:39 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | e-PAN ka password PAN number nahi, aapki DOB hai:  | 1428 | +0 | 10.3 | 17 | 0 | 3 | 5 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
-| 2026-12-02 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 173 | +0 | 6.5 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgcoKyit7UU/) |
-| 2026-12-02 | 60 pages ka PDF, portal ko chahiye sirf 5. Split P | 174 | +6 | 5.6 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |
-| 2026-12-02 | Print wala Aadhaar bhi valid hai, UIDAI ke hisaab  | 1279 | +711 | 9.3 | 10 | 0 | 4 | 3 | [open](https://www.instagram.com/reel/DgbCQFTIjqw/) |
-| 2026-12-01 | Aadhaar ki copy dene se pehle masked Aadhaar yaad  | 1630 | +6 | 8.7 | 20 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/DgZvEqRpQNw/) |
-| 2026-12-01 | Pappu tried his phone number. Then his name in sma | 364 | +1 | 6.7 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgYxUxkgZ9c/) |
-| 2026-12-01 | HDFC NetBanking/app statement ka password = aapki  | 212 | +1 | 4.7 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgYHzShogJm/) |
-| 2026-11-30 | e-PAN PDF ka password: DOB as DDMMYYYY, bina space | 2063 | +3 | 9.3 | 28 | 0 | 1 | 17 | [open](https://www.instagram.com/reel/DgX0QqsB56y/) |
-| 2026-11-30 | Aadhaar ka print out bekar nahi hota. UIDAI ke his | 389 | +1 | 8.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgW1ipJxixI/) |
+| 2026-12-03 | Pappu signed on paper. The form wanted a PDF. 😅 | 126 | +0 | 5.0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
+| 2026-12-03 | e-PAN ka password PAN number nahi, aapki DOB hai:  | 1832 | +404 | 10.0 | 23 | 0 | 4 | 8 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
+| 2026-12-02 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 174 | +1 | 6.5 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgcoKyit7UU/) |
+| 2026-12-02 | 60 pages ka PDF, portal ko chahiye sirf 5. Split P | 174 | +0 | 5.6 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |
+| 2026-12-02 | Print wala Aadhaar bhi valid hai, UIDAI ke hisaab  | 1280 | +1 | 9.3 | 10 | 0 | 4 | 3 | [open](https://www.instagram.com/reel/DgbCQFTIjqw/) |
+| 2026-12-01 | Aadhaar ki copy dene se pehle masked Aadhaar yaad  | 1630 | +0 | 8.7 | 20 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/DgZvEqRpQNw/) |
+| 2026-12-01 | Pappu tried his phone number. Then his name in sma | 364 | +0 | 6.7 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgYxUxkgZ9c/) |
+| 2026-12-01 | HDFC NetBanking/app statement ka password = aapki  | 212 | +0 | 4.7 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgYHzShogJm/) |
+| 2026-11-30 | e-PAN PDF ka password: DOB as DDMMYYYY, bina space | 2065 | +2 | 9.3 | 28 | 0 | 1 | 17 | [open](https://www.instagram.com/reel/DgX0QqsB56y/) |
+| 2026-11-30 | Aadhaar ka print out bekar nahi hota. UIDAI ke his | 389 | +0 | 8.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgW1ipJxixI/) |
 | 2026-11-30 | Pappu nearly missed the form deadline. Chinki save | 154 | +0 | 5.5 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgV39YMx-Vj/) |
-| 2026-11-29 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 1566 | +3 | 9.5 | 27 | 0 | 3 | 19 | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |
+| 2026-11-29 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 1566 | +0 | 9.5 | 27 | 0 | 3 | 19 | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |
 | 2026-11-29 | Masked Aadhaar = pehle 8 digits xxxx, sirf aakhri  | 1723 | +0 | 10.2 | 22 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/DgT_htcTRWq/) |
 | 2026-11-29 | Pappu tried a bedsheet. Chinki tried Remove Backgr | 144 | +0 | 6.3 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |
 | 2026-11-28 | HDFC NetBanking/app wale statement ka password = a | 220 | +0 | 9.2 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgSpaAShQjX/) |
@@ -32,7 +33,7 @@ Updated 03 Dec 2026, 12:27 PM India time (refreshed about every 5 minutes)
 | 2026-11-25 | A plain PDF can be forwarded by anyone who gets it | 82 | +0 | 3.3 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgJ5V8oK93k/) |
 | 2026-11-25 | e-Aadhaar ka print out bhi original jitna valid ha | 371 | +0 | 6.4 | 3 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DgJrs6eF2Qp/) |
 | 2026-11-24 | Masked Aadhaar mein pehle 8 digits xxxx-xxxx ho ja | 245 | +0 | 3.8 | 4 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/DgH-IJBEvo4/) |
-| 2026-11-24 | A 5 MB scan can fit a 200 KB limit. Check the text | 137 | +0 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgHUoOsjNcV/) |
+| 2026-11-24 | A 5 MB scan can fit a 200 KB limit. Check the text | 138 | +1 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgHUoOsjNcV/) |
 | 2026-11-24 | HDFC NetBanking ya app se statement download kiya  | 197 | +0 | 4.7 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgHJjTRjdJo/) |
 | 2026-11-23 | e-PAN download kiya aur file lock mili? Password a | 189 | +2 | 5.1 | 4 | 0 | 0 | 6 | [open](https://www.instagram.com/reel/DgFYoYpiVuN/) |
 | 2026-11-23 | Meena tried 6 times to retake her signature photo. | 130 | +0 | 6.6 | 2 | 0 | 7 | 0 | [open](https://www.instagram.com/reel/DgEvxw4gtdv/) |
@@ -53,4 +54,3 @@ Updated 03 Dec 2026, 12:27 PM India time (refreshed about every 5 minutes)
 | 2026-11-18 | One hour of erasing vs 10 seconds. Same selfie, cl | 450 | +0 | 6.2 | 3 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Df34jo3pcP6/) |
 | 2026-11-18 | PDF mein ek line badalni thi, aur Rohan resume dob | 1333 | +0 | 9.2 | 7 | 2 | 0 | 13 | [open](https://www.instagram.com/reel/Df3sRygisaf/) |
 | 2026-11-17 | Stop paying the cyber cafe for these 5 things 👇 | 147 | +0 | 4.1 | 1 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Df2KxDjjwSe/) |
-| 2026-11-17 | 4 photos. 1 PDF. Done in a minute. 📄 | 140 | +0 | 7.0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Df2IYAIAR7x/) |

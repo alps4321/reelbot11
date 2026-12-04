@@ -1,6 +1,6 @@
 # ReelBot report
 
-Updated 2026-12-04T05:00:11+00:00
+Updated 2026-12-04T05:22:21+00:00
 
 Reels made: 71. Posted: 61. Measured: 59.
 
@@ -12,8 +12,8 @@ Reels made: 71. Posted: 61. Measured: 59.
 | unlock_aadhaar | 1 | 301.0 |
 | remove_background | 2 | 236.5 |
 | merge_pdf | 1 | 145.0 |
-| split_pdf | 1 | 144.0 |
 | signature_bg_remover | 1 | 143.0 |
+| split_pdf | 1 | 143.0 |
 | convert_image | 1 | 130.0 |
 | resize_image_kb | 1 | 119.0 |
 | word_to_pdf | 1 | 114.0 |
@@ -31,7 +31,7 @@ Reels made: 71. Posted: 61. Measured: 59.
 | hook_style | reels | avg score |
 |---|---|---|
 | manual | 3 | 302.7 |
-| how_to | 6 | 181.5 |
+| how_to | 6 | 181.3 |
 | story_open | 2 | 131.0 |
 | bold_claim | 2 | 114.5 |
 | question | 2 | 107.5 |
@@ -46,7 +46,7 @@ Reels made: 71. Posted: 61. Measured: 59.
 | same_task_before_after | 1 | 359.0 |
 | manual | 3 | 302.7 |
 | deadline_story | 2 | 210.0 |
-| one_demo_watch_this | 1 | 144.0 |
+| one_demo_watch_this | 1 | 143.0 |
 | did_you_know | 1 | 130.0 |
 | what_if | 1 | 114.0 |
 | story | 6 | 103.0 |
@@ -59,7 +59,7 @@ Reels made: 71. Posted: 61. Measured: 59.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 10 | 159.1 |
+| natural | 10 | 159.0 |
 | calm | 1 | 114.0 |
 | brisk | 3 | 75.7 |
 
@@ -187,7 +187,7 @@ Reels made: 71. Posted: 61. Measured: 59.
 | 2026-12-03 | english | sign_pdf | two_friends | Sign a PDF. No printer? | 130 | 5.3 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
 | 2026-12-03 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hota | 1866 | 9.9 | 23 | 0 | 4 | 8 | 1875 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
 | 2026-12-02 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 176 | 6.6 | 4 | 0 | 0 | 0 | 146 | [open](https://www.instagram.com/reel/DgcoKyit7UU/) |
-| 2026-12-02 | english | split_pdf | one_demo_watch_this | Big PDF ke tukde kaise karein? | 174 | 5.6 | 2 | 0 | 0 | 1 | 144 | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |
+| 2026-12-02 | english | split_pdf | one_demo_watch_this | Big PDF ke tukde kaise karein? | 174 | 5.6 | 2 | 0 | 0 | 1 | 143 | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |
 | 2026-12-01 | hinglish | id_card_print | secret_answer | Print wala Aadhaar valid nahi? 🤔 | 1285 | 9.3 | 10 | 0 | 4 | 3 | 1254 | [open](https://www.instagram.com/reel/DgbCQFTIjqw/) |
 | 2026-12-01 | hinglish | id_card_print | secret_answer | Aadhaar ki copy kisko bhi dete ho? | 1630 | 8.7 | 20 | 0 | 0 | 4 | 1476 | [open](https://www.instagram.com/reel/DgZvEqRpQNw/) |
 | 2026-12-01 | english | unlock_aadhaar | deadline_story | Aadhaar PDF won't open? | 364 | 6.7 | 3 | 0 | 0 | 0 | 301 | [open](https://www.instagram.com/reel/DgYxUxkgZ9c/) |

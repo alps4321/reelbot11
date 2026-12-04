@@ -1,49 +1,5 @@
 [
   {
-    "at": "2026-11-26T13:08:34+00:00",
-    "permalink": "https://www.instagram.com/reel/DgM-WOcvXRC/",
-    "why": "It is a price-drop pitch with nothing to watch and almost no engagement (20 likes, 2.9k views). The only lesson is that a bare price claim with no demo or story does not hold attention.",
-    "hook_pattern": "Biggest price drop on [product]",
-    "structure": [
-      "Price claim",
-      "Sale mention",
-      "Shop link"
-    ],
-    "visual": "Static promo shots.",
-    "speaking": "Fast, flat Hindi with no pauses, so nothing lands."
-  },
-  {
-    "at": "2026-11-27T03:56:38+00:00",
-    "permalink": "https://www.instagram.com/reel/DgNTe9VPkTj/",
-    "why": "It sets one person against a whole studio, so the viewer wants to know how. The spoken answer arrives as a short tool list (four tools), which makes it feel doable. The AI-plus-Ramayana topic is also novel and emotional.",
-    "hook_pattern": "One person did X that a whole team needs Y years for, using only N tools",
-    "structure": [
-      "Shock claim: one person made something huge",
-      "Contrast with how long a studio needs",
-      "Quick tour of what it does",
-      "Pause: 'but the real question is how'",
-      "Reveal the N simple tools",
-      "Big-picture line about the tool's power",
-      "Offer to share"
-    ],
-    "visual": "Screen-recorded gameplay clips with dramatic fantasy visuals and bold Hindi captions; the creator is not on screen.",
-    "speaking": "Fast, about 3.2 words per second, with short pauses and an excited tone. A deliberate stop before the reveal. Ends with a direct ask."
-  },
-  {
-    "at": "2026-11-27T03:56:38+00:00",
-    "permalink": "https://www.instagram.com/reel/Df9BowyBAAM/",
-    "why": "It's an emotional tribute to a father's sacrifice, which aspirants share with family. It sells nothing, so it earns saves and shares on feeling alone.",
-    "hook_pattern": "Behind every [struggling person] are countless sacrifices nobody saw",
-    "structure": [
-      "Quiet image of the parent working",
-      "Small sacrifice moments",
-      "Child's resolve",
-      "Warm closing line"
-    ],
-    "visual": "Emotional, cinematic family scenes with a short Hindi caption and no tool shown.",
-    "speaking": "Slow, soft, minimal words. This reel has no speech, so use a gentle narrator voice with long pauses."
-  },
-  {
     "at": "2026-11-27T03:56:38+00:00",
     "permalink": "https://www.instagram.com/reel/DgMe0OdzSci/",
     "why": "It names a painful, widely shared feeling (repeated failure erodes confidence) and promises a way back. Aspirants see themselves in it.",
@@ -844,5 +800,53 @@
     ],
     "visual": "Personal footage, celebratory mood (inferred from the caption only)",
     "speaking": "Warm and short (inferred)"
+  },
+  {
+    "at": "2026-12-04T04:50:22+00:00",
+    "permalink": "https://www.instagram.com/reel/DgeHc_XPPll/",
+    "why": "It opens with a hidden-cost shock (₹15,000 more, quietly) and then proves it with one animated chart panel at a time. Each number lands on screen as it is spoken, so the claim feels checked, not just said.",
+    "hook_pattern": "Quietly, [thing you use] now costs ₹X more than before",
+    "structure": [
+      "Shock number in the first second",
+      "Cause named in one line (RAM and storage)",
+      "Chart panel with before and after numbers",
+      "Bigger drop revealed in a dark highlight card",
+      "Ask the viewer to act while there is still time"
+    ],
+    "visual": "Presenter cut-out on the left, cream infographic cards on the right. Yellow highlighted keywords, bold chart bars, a red percentage sticker.",
+    "speaking": "Fast (2.8 words/s) with short pauses. Flat, newsy tone, and every number is stressed."
+  },
+  {
+    "at": "2026-12-04T04:50:22+00:00",
+    "permalink": "https://www.instagram.com/reel/DgfGKm_BORy/",
+    "why": "A bold, unusual claim (you have never seen a keyboard like this) gets a visual payoff within seconds. Then one feature per sentence, each shown in a close-up, with a promise of more tomorrow.",
+    "hook_pattern": "You have never seen [a familiar thing] like this before",
+    "structure": [
+      "Extreme claim hook",
+      "Show the object in a striking close-up",
+      "One feature per sentence, each with its own shot",
+      "Surprise reaction word ('What?')",
+      "Who it is for",
+      "Follow for tomorrow's video"
+    ],
+    "visual": "Saturated red and purple lighting, hand-held close-ups, a person at a desk, bold white captions with the current word highlighted in purple.",
+    "speaking": "Very fast (4.1 words/s), punchy, with exaggerated emphasis on words like 'insane' and 'crazy'. Few pauses."
+  },
+  {
+    "at": "2026-12-04T04:50:22+00:00",
+    "permalink": "https://www.instagram.com/reel/DgfOjPLIkHQ/",
+    "why": "It starts from a trusted fact (number one, 10 lakh users) and then reveals an upgrade. The features are taken one at a time, each framed as removing one annoyance. A brand-style closing line gives it a clean ending.",
+    "hook_pattern": "[Trusted thing] just got a lot smarter, and here is what changed",
+    "structure": [
+      "Credibility line (number one, 10 lakh users)",
+      "Upgrade reveal",
+      "Feature 1 with a number (212 km range)",
+      "Feature 2 solves an annoyance (no need to look at the phone)",
+      "Feature 3 voice assistant",
+      "Closing English tagline",
+      "Ask for an opinion"
+    ],
+    "visual": "Bright outdoor ride footage, a presenter talking to camera, small lower-third captions with the brand word in yellow.",
+    "speaking": "Calm, steady (3.4 words/s), warm and explanatory. Pauses are slightly longer at the start (1.3 s) and the tone is friendly."
   }
 ]

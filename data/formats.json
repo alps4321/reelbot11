@@ -1,11 +1,5 @@
 {
   "learned": {
-    "one_demo_watch_this": {
-      "description": "In under 20 seconds, the narrator tells the 3D character 'watch this'. The character does one tool action, and the panel shows a before and after. Keep the tone casual.",
-      "from": "https://www.instagram.com/reel/DgXENOMxpjk/",
-      "hook_pattern": "Bhai, [trending thing] ne [common thing] ko bhi [surprising result] kar diya, dekho",
-      "added": "2026-12-01T21:55:51+00:00"
-    },
     "upcoming_list_tease": {
       "description": "The narrator teases a short list of what's coming. The 3D characters count off 3 items on screen, each with a panel.",
       "from": "https://www.instagram.com/reel/DgZpDv6BoO-/",
@@ -59,6 +53,12 @@
       "from": "https://www.instagram.com/reel/DgP2YoytqI-/",
       "hook_pattern": "No better feeling than [relieved emotional moment]",
       "added": "2026-12-03T03:02:09+00:00"
+    },
+    "before_after_upgrade": {
+      "description": "Show the old painful way in the first beats, then the upgrade as a one-click result. Narrate each annoyance and its fix in the same sentence, and end on a one-line tagline.",
+      "from": "https://www.instagram.com/reel/DgfOjPLIkHQ/",
+      "hook_pattern": "[Trusted thing] just got a lot smarter, and here is what changed",
+      "added": "2026-12-04T04:50:22+00:00"
     }
   }
 }

@@ -1,24 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.18,
-      "pause_s": 11.92,
-      "lang": "hi",
-      "per_k": 1.4
-    },
-    {
-      "wps": 3.76,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 0.9
-    },
-    {
-      "wps": 3.91,
-      "pause_s": 0.26,
-      "lang": "en",
-      "per_k": 4.4
-    },
-    {
       "wps": 3.57,
       "pause_s": 0.36,
       "lang": "hi",
@@ -239,10 +221,28 @@
       "pause_s": 0.3,
       "lang": "en",
       "per_k": 0.3
+    },
+    {
+      "wps": 2.78,
+      "pause_s": 0.34,
+      "lang": "hi",
+      "per_k": 9.5
+    },
+    {
+      "wps": 4.13,
+      "pause_s": 0.46,
+      "lang": "en",
+      "per_k": 4.8
+    },
+    {
+      "wps": 3.38,
+      "pause_s": 1.24,
+      "lang": "hi",
+      "per_k": 3.9
     }
   ],
-  "notes": "The strongest speakers (the verdict and comparison reels) are fast and declarative, and they put the stress on the deciding word, with a short pause before the winner. The weakest, the flat ad-style one, shows that an even pace with no emphasis loses people, so vary pace and pause before the payoff.",
-  "updated": "2026-12-03T03:02:09+00:00",
+  "notes": "The best speakers here keep a quick pace (3 to 4 words/s) and keep pauses short, and they put hard stress on the one number or word that carries the surprise. They use a calm, confident tone and finish with one clear closing line, which for us is 'save this for your next form'.",
+  "updated": "2026-12-04T04:50:22+00:00",
   "words_per_second": 3.36,
-  "pause_s": 0.33
+  "pause_s": 0.34
 }

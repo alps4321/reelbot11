@@ -1,65 +1,5 @@
 [
   {
-    "tool": "passport_photo",
-    "format": "proof_shots_showcase",
-    "hook_en": "A studio charges 100 rupees for this, and you can make it at home for free.",
-    "hook_hinglish": "Studio 100 rupaye leta hai iske liye, tum ghar pe free mein bana sakte ho.",
-    "angle": "A 3D character walks past a studio queue, makes a passport photo at home, and shows the finished sheet with its size on screen.",
-    "from": "https://www.instagram.com/reel/DgKq9leMVIk/",
-    "added": "2026-11-26T04:29:10+00:00",
-    "used": 0
-  },
-  {
-    "tool": "jpg_to_pdf",
-    "format": "two_friends",
-    "hook_en": "Tell your friend the form wants a PDF, and watch his face when he has only photos.",
-    "hook_hinglish": "Dost ko bolo form ko PDF chahiye, aur uske paas sirf photos hain, uska chehra dekho.",
-    "angle": "One friend panics over scanned photos. The other converts them to a single PDF in seconds, and the first calms down.",
-    "from": "https://www.instagram.com/reel/DgKsyBxxlzo/",
-    "added": "2026-11-26T04:29:10+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "instant_demo_cold_open",
-    "hook_en": "This 4 MB PDF just became 180 KB, and the form finally accepted it.",
-    "hook_hinglish": "Ye 4 MB ki PDF 180 KB ho gayi, aur form ne finally accept kar li.",
-    "angle": "A student's upload fails with 'file too large'. The 3D character compresses it in three steps, and the success panel shows the size drop.",
-    "from": "https://www.instagram.com/reel/DgNFvwJSONX/",
-    "added": "2026-11-26T13:08:34+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "two_jobs_one_tool_explainer",
-    "hook_en": "If your signature keeps getting rejected, you need this one trick.",
-    "hook_hinglish": "Agar tumhara signature baar baar reject ho raha hai, toh bas ye ek trick chahiye.",
-    "angle": "One tool removes the background and brings the signature to 10-20 KB, so one upload fixes two errors. The bonus is that the same file works for the next form.",
-    "from": "https://www.instagram.com/reel/DgMe-Gdz6k1/",
-    "added": "2026-11-26T13:08:34+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "numbered_free_tools_showcase",
-    "hook_en": "5 free tools every job seeker needs before the next application.",
-    "hook_hinglish": "Har job seeker ko next application se pehle ye 5 free tools chahiye.",
-    "angle": "The narrator counts down five tools, one card each: passport photo, resize photo to 20-50 KB, compress PDF, merge PDF, sign PDF. The CTA is to save it for the next form.",
-    "from": "https://www.instagram.com/reel/DgNEfhrRusn/",
-    "added": "2026-11-26T13:08:34+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "deadline_story",
-    "hook_en": "It is 11:50 PM, the form closes at midnight, and you have 6 separate PDFs.",
-    "hook_hinglish": "Raat ke 11:50 hain, form 12 baje band hoga, aur tumhare paas 6 alag PDFs hain.",
-    "angle": "A panicking aspirant merges six documents into one file in seconds and submits before the clock hits 12.",
-    "from": "https://www.instagram.com/reel/DgNFvwJSONX/",
-    "added": "2026-11-26T13:08:34+00:00",
-    "used": 0
-  },
-  {
     "tool": "unlock_aadhaar",
     "format": "hot_take_problem_callout",
     "hook_en": "Stop wasting 20 minutes guessing your Aadhaar PDF password.",
@@ -797,6 +737,66 @@
     "angle": "A portal accepts only one file. A character gets an error with five documents, then merges them into one and passes.",
     "from": "https://www.instagram.com/reel/Dgccv8aR1hC/",
     "added": "2026-12-03T03:02:09+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "spec_stack_proof",
+    "hook_en": "Your PDF is 4.2 MB. The form portal says 200 KB. Watch the number drop.",
+    "hook_hinglish": "Aapka PDF 4.2 MB ka hai, portal bol raha hai 200 KB. Number girta dekho.",
+    "angle": "A student's upload fails with a red size error. Panels show 4.2 MB, then 900 KB, then 190 KB, then success.",
+    "from": "https://www.instagram.com/reel/DgeHc_XPPll/",
+    "added": "2026-12-04T04:50:22+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "no_wait_instant_fix",
+    "hook_en": "Photo rejected: 'must be 20-50 KB'. Fixed before the chai cools.",
+    "hook_hinglish": "Photo reject ho gayi: '20-50 KB chahiye'. Chai thandi hone se pehle fix.",
+    "angle": "A job seeker sees the rejection error, drops the photo in, gets a 38 KB result, and the form goes through.",
+    "from": "https://www.instagram.com/reel/DgfGKm_BORy/",
+    "added": "2026-12-04T04:50:22+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "one_demo_watch_this",
+    "hook_en": "You have never opened your Aadhaar PDF this easily.",
+    "hook_hinglish": "Aapne Aadhaar PDF itni aasani se kabhi nahi khola hoga.",
+    "angle": "A character is stuck on the password box. The narrator shows the steps one by one and the PDF opens.",
+    "from": "https://www.instagram.com/reel/DgfGKm_BORy/",
+    "added": "2026-12-04T04:50:22+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "before_after_upgrade",
+    "hook_en": "Five scattered PDFs became one clean file. Here is the upgrade.",
+    "hook_hinglish": "Paanch alag PDF ek clean file ban gayi. Ye raha upgrade.",
+    "angle": "Old way: five attachments, and the portal accepts only one. New way: merge in order and upload once.",
+    "from": "https://www.instagram.com/reel/DgfOjPLIkHQ/",
+    "added": "2026-12-04T04:50:22+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "cross_and_tick_verdict",
+    "hook_en": "Signature 2 MB: cross. Signature 15 KB: tick.",
+    "hook_hinglish": "Signature 2 MB: cross. Signature 15 KB: tick.",
+    "angle": "Two signature uploads shown side by side. The big one is rejected and the resized 15 KB one is accepted.",
+    "from": "https://www.instagram.com/reel/DgeHc_XPPll/",
+    "added": "2026-12-04T04:50:22+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "relief_feeling_story",
+    "hook_en": "No studio trip needed. Your passport photo, ready in one minute.",
+    "hook_hinglish": "Studio jaane ki zaroorat nahi. Passport photo, ek minute mein ready.",
+    "angle": "A student is about to queue at a studio. They make the photo at home, and the relief shows on their face and in the captions.",
+    "from": "https://www.instagram.com/reel/DgfOjPLIkHQ/",
+    "added": "2026-12-04T04:50:22+00:00",
     "used": 0
   }
 ]

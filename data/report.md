@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-04T05:22:21+00:00
+Updated 2026-12-04T11:00:13+00:00
 
-Reels made: 71. Posted: 61. Measured: 59.
+Reels made: 72. Posted: 62. Measured: 59.
 
 ## english: results by topic
 
@@ -19,6 +19,7 @@ Reels made: 71. Posted: 61. Measured: 59.
 | word_to_pdf | 1 | 114.0 |
 | jpg_to_pdf | 1 | 101.0 |
 | cheat_sheet_5_tools | 1 | 99.0 |
+| sign_pdf | 1 | 99.0 |
 | pdf_to_word | 1 | 96.0 |
 | compress_image | 1 | 94.0 |
 | compress_pdf_kb | 1 | 92.0 |
@@ -35,7 +36,7 @@ Reels made: 71. Posted: 61. Measured: 59.
 | story_open | 2 | 131.0 |
 | bold_claim | 2 | 114.5 |
 | question | 2 | 107.5 |
-| problem | 1 | 96.0 |
+| problem | 2 | 97.5 |
 | contrarian | 2 | 93.0 |
 | number | 1 | 55.0 |
 
@@ -52,6 +53,7 @@ Reels made: 71. Posted: 61. Measured: 59.
 | story | 6 | 103.0 |
 | secret_answer | 1 | 101.0 |
 | cheat_sheet | 1 | 99.0 |
+| two_friends | 1 | 99.0 |
 | discovery | 1 | 92.0 |
 | myth_buster | 1 | 55.0 |
 
@@ -60,7 +62,7 @@ Reels made: 71. Posted: 61. Measured: 59.
 | pace | reels | avg score |
 |---|---|---|
 | natural | 10 | 159.0 |
-| calm | 1 | 114.0 |
+| calm | 2 | 106.5 |
 | brisk | 3 | 75.7 |
 
 ## english: results by distance
@@ -74,25 +76,25 @@ Reels made: 71. Posted: 61. Measured: 59.
 
 **Keep**
 
-- Hooks that name a concrete, relatable Indian user task or pain point earned the best non-manual results ("Can one selfie become an ID photo?" 450 views, 400 reach, score 359; "Aadhaar PDF won't open?" score 301). Both are short, specific problem hooks.
-- Before/after or deadline framing on a single task did best among the topic-specific reels (same_task_before_after 359, deadline_story 301). Each shows one clear transformation or urgency.
-- Keep reels near 20–21s. The top two topic-specific reels (359, 301) both ran 21s. Reels of 29–32s mostly scored under 100, though only a few reels are long, so this is a weak signal.
-- Reels that hold attention at 6–8s average watch time did better. Hooks with a person or story (Meena, Rohan, Priya) hold about 6.6–8.1s, but their views are still modest, so the story hook helps retention more than reach.
-- Keep a clear call to the website. The two top-scoring reels (400 and 363) are manual posts that point viewers to the site, and they drove the shares (18) and saves (1). This is likely driven by audience or distribution rather than content quality, so treat it as unproven.
+- Lead with a concrete, relatable situation or question tied to a real task. The best non-manual reels do this: 'Can one selfie become an ID photo?' (450 views, 359 score) and 'Aadhaar PDF won't open?' (364 views, 301 score).
+- Keep hooks short, about 5 to 8 words, and name one specific document pain point. Examples are Aadhaar PDF, ID photo and signature background.
+- Use a visible transformation or fix, such as same_task_before_after or deadline_story. These formats took the top two non-manual spots with avg watch of 6.2 to 6.7s, against 4.1s or less for the weakest formats.
+- Use person-in-a-deadline story hooks with a name and a time. 'Meena signed on paper at 10 PM.' got 7 shares, the most of any topic-specific reel. 'Why did Rohan miss his own interview?' held 8.1s average watch.
+- Aim at 20 to 30s with one task per reel. Every reel with avg watch of 6s or more is a single-task reel of 20 to 31s.
 
 **Avoid**
 
-- Long cheat-sheet or myth-buster formats (cheat_sheet_5_tools 32s, protect_pdf 25s). They had the lowest average watch times (4.1s and 3.3s) and the lowest views (82 for protect_pdf).
-- Number or bold-claim hooks aimed at a general audience ("1 forward is all it takes.", "Stop paying the cyber cafe for these 5 things"). They scored 55 and 99 and drew almost no engagement.
-- Hooks that state specs without a person or problem ("Your PDF is 5 MB. The form says 200 KB."). It held viewers for only 4.1s, scored 92, and had no likes, shares or saves.
-- Hinglish-only hooks on a technical task ("Big PDF ke tukde kaise karein?") and generic promo hooks ("Any PDF or photo job – one free website"). They scored 144–145, and the promo reel held viewers for only 1.7s.
-- Stories that open on a name but give no clear task up front ("Meera did everything right. Except one thing.", "Pappu has 2 minutes. Will it upload?"). They sit in the bottom half at 94–119 and got almost no saves or shares.
+- Avoid listicle or cheat-sheet reels that cover several tools, such as 'Stop paying the cyber cafe for these 5 things'. They run 32s, hold only 4.1s average watch and score 99.
+- Avoid vague, cryptic or fear-style hooks that don't say the task. 'Sign a PDF. No printer?' and '1 forward is all it takes.' scored 99 and 55. The second had the lowest watch time (3.3s) and the fewest views (82).
+- Avoid spec-number hooks like 'Your PDF is 5 MB. The form says 200 KB.' This reel got 4.1s average watch and 0 engagement. Its topic, compress_pdf_kb, is only one data point, so it is not proven bad.
+- Avoid generic manual or promo captions. 'Any PDF or photo job – one free website' got 1.7s average watch and 0 saves. The top two scores are manual posts, so those scores are probably noise, not a lesson.
+- Don't expect saves or comments from any current format. 15 of the 19 reels have 0 saves and 16 of 19 have 0 comments. Interaction is too thin to rank formats on.
 
 **Next Tests**
 
-- Run the same hook pattern as the winners, "Can X become Y?" or "[Document] won't open?", on 3 new topics (e.g. resize photo to 50 KB, compress PDF, convert PDF to Word). Keep each reel at 20–21s so you can tell whether the hook pattern repeats the result.
-- Re-make one story reel that underperformed (e.g. compress_image or pdf_to_word) as a same_task_before_after at about 21s, with the same topic and a problem-first hook. This isolates format from topic.
-- Test a Hinglish version of a top hook ("Selfie se ID photo kaise banayein?") against its English original, posted under the same conditions, to see whether language changes reach. The Hinglish reel so far (score 144) is one data point and proves nothing.
+- Run the same hook style on the same topic in 2 formats to separate hook from format: remove_background as how_to with same_task_before_after (359) against a deadline_story version. Currently one reel each, so the gap could be chance.
+- Rebuild the weak cheat_sheet_5_tools into 5 single-task reels of 20 to 25s, each opening on a named situation like 'Aadhaar PDF won't open?'. Check whether per-reel avg watch beats 4.1s.
+- Test a deadline_story or named-person story on a high-intent topic that has not had one yet (compress_pdf_kb or sign_pdf), with a share prompt on the last frame. Shares were the one strong signal on story reels, but 7 shares is a small sample.
 
 ## hinglish: results by topic
 
@@ -181,10 +183,11 @@ Reels made: 71. Posted: 61. Measured: 59.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-04 | english | passport_photo | boss_junior | Passport photo at home? Really? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DghdsahTame/) |
 | 2026-12-04 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hai? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
 | 2026-12-03 | hinglish | id_card_print | secret_answer | Masked Aadhaar = poora number nahi | 232 | 7.3 | 4 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
 | 2026-12-03 | hinglish | bank_statement_excel | secret_answer | HDFC statement PDF ka password? 🔒 | 218 | 6.5 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgfisC6BVki/) |
-| 2026-12-03 | english | sign_pdf | two_friends | Sign a PDF. No printer? | 130 | 5.3 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
+| 2026-12-03 | english | sign_pdf | two_friends | Sign a PDF. No printer? | 130 | 5.3 | 0 | 0 | 0 | 0 | 99 | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
 | 2026-12-03 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hota | 1866 | 9.9 | 23 | 0 | 4 | 8 | 1875 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
 | 2026-12-02 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 176 | 6.6 | 4 | 0 | 0 | 0 | 146 | [open](https://www.instagram.com/reel/DgcoKyit7UU/) |
 | 2026-12-02 | english | split_pdf | one_demo_watch_this | Big PDF ke tukde kaise karein? | 174 | 5.6 | 2 | 0 | 0 | 1 | 143 | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |

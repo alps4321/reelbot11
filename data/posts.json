@@ -5978,7 +5978,7 @@
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 4.8,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -8227,7 +8227,7 @@
       "shares": 0,
       "saved": 6,
       "avg_watch_s": 5.1,
-      "views_last_hour": 2
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -11391,7 +11391,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "11:00",
     "metrics": {
@@ -11462,6 +11463,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 2,
+        "avg_watch_s": 3.1
+      },
+      {
+        "at": "2026-12-04T03:56:24+00:00",
+        "hours": 168,
+        "views": 146,
+        "reach": 132,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 3.1
       }
     ]
@@ -11701,7 +11713,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "13:00",
     "metrics": {
@@ -11772,6 +11785,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 1,
+        "avg_watch_s": 7.2
+      },
+      {
+        "at": "2026-12-04T07:09:57+00:00",
+        "hours": 168,
+        "views": 122,
+        "reach": 98,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 7.2
       }
     ]
@@ -18578,7 +18602,8 @@
     "permalink": "https://www.instagram.com/reel/DgekDbHTsUF/",
     "posted_at": "2026-12-03T08:00:09+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "13:30",
     "metrics": {
@@ -18588,13 +18613,25 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 5.3,
-      "views_last_hour": 0
+      "total_interactions": 0,
+      "avg_watch_s": 5.3
     },
     "history": [
       {
         "at": "2026-12-03T15:07:27+00:00",
         "hours": 6,
+        "views": 130,
+        "reach": 112,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 5.3
+      },
+      {
+        "at": "2026-12-04T09:58:23+00:00",
+        "hours": 24,
         "views": 130,
         "reach": 112,
         "likes": 0,
@@ -19390,5 +19427,300 @@
     "posted_at": "2026-12-04T05:00:11+00:00",
     "checked": [],
     "slot": "10:30"
+  },
+  {
+    "id": "20261204-095845-english",
+    "created_at": "2026-12-04T10:13:39+00:00",
+    "language": "english",
+    "topic": "passport_photo",
+    "hook_style": "how_to",
+    "format": "boss_junior",
+    "pace": "natural",
+    "distance": null,
+    "answer": null,
+    "idea": "No studio trip needed. Your passport photo, ready in one minute.",
+    "plan_reason": "winner day: passport_photo has the best average score; hook style: best so far; format: new test; pace: best so far; idea from the niche scout",
+    "title": "Sharma Uncle vs the passport photo",
+    "hook": "Passport photo at home? Really?",
+    "seconds": 21.8,
+    "script": {
+      "title": "Sharma Uncle vs the passport photo",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Passport photo at home? Really?",
+          "emphasis": [
+            "at home"
+          ],
+          "voice": "Passport photo at home... can it really be done?",
+          "say": "Passport photo at home can it really be done?",
+          "label": "9:40 AM",
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": -0.6,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Sharma Uncle shouted, \"Pappu! Where is my photo?\"",
+          "say": "Sharma Uncle shouted, \"Pappu! Where is my photo?\"",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": -0.6,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "photo.jpg",
+              "size": "",
+              "message": "Not passport size"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "DUE TODAY",
+          "emphasis": [],
+          "voice": "Studio is far. Visa form is due today!",
+          "say": "Studio is far. Visa form is due today!",
+          "label": "DUE TODAY",
+          "set": "office",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.5,
+              "look": "camera",
+              "float": {
+                "text": "Studio 10 ",
+                "color": "#ff5a66"
+              }
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.7,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "10:00 AM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Chinki whispered, \"Use Passport Photo Maker.\"",
+          "say": "Chinki whispered, \"Use Passport Photo Maker.\"",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": -0.8,
+              "look": "right"
+            },
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "stand",
+              "x": 1.1,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Pappu shouted, \"Docu, help!\"... Done.",
+          "say": "Pappu shouted, \"Docu, help!\" Done.",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 1.05,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "size_drop",
+              "file": "photo.jpg",
+              "from": "3.1 MB",
+              "to": "45 KB",
+              "message": ""
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "It's free, no sign-up, no watermark. On I love documents dot A I.",
+          "say": "It's free, no sign-up, no watermark. On ilovedocuments.ai.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "point",
+              "x": -0.6,
+              "look": "right"
+            },
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": 0.7,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "passport.jpg",
+              "size": "45 KB",
+              "message": "Photo ready"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Sharma Uncle went quiet. \"Beta... teach me too?\"",
+          "say": "Sharma Uncle went quiet. \"Beta teach me too?\"",
+          "label": null,
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": -0.6,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Save this for your next form.",
+          "say": "Save this for your next form.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Sharma Uncle shouted. Pappu panicked. Passport Photo Maker fixed it.\nPhoto ready at home, no studio trip.\nWho in your family needs this? Comment below.\nilovedocuments.ai",
+      "hashtags": [
+        "#passportphoto",
+        "#visa",
+        "#ilovedocuments",
+        "#onlineform",
+        "#india"
+      ]
+    },
+    "caption": "Sharma Uncle shouted. Pappu panicked. Passport Photo Maker fixed it.\nPhoto ready at home, no studio trip.\nWho in your family needs this? Comment below.\nilovedocuments.ai\n\n#passportphoto #visa #ilovedocuments #onlineform #india",
+    "video": "20261204-095845-english.mp4",
+    "media_id": "18416798728088755",
+    "permalink": "https://www.instagram.com/reel/DghdsahTame/",
+    "posted_at": "2026-12-04T11:00:13+00:00",
+    "checked": [],
+    "slot": "16:30"
   }
 ]

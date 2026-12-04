@@ -19851,5 +19851,270 @@
         "avg_watch_s": 6.6
       }
     ]
+  },
+  {
+    "id": "20261204-215852-hinglish",
+    "created_at": "2026-12-04T22:07:22+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "aadhaar_all_forms_valid",
+    "idea": "Your PDF is 4.2 MB. The form portal says 200 KB. Watch the number drop.",
+    "plan_reason": "proven tool (top 5, rotating); proven formula slot; hook style: best so far; format: new test; pace: best so far; idea from the niche scout",
+    "title": "Aadhaar printout nakli nahi hota",
+    "hook": "Aadhaar printout nakli nahi hota",
+    "seconds": 17.3,
+    "script": {
+      "title": "Aadhaar printout nakli nahi hota",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Aadhaar printout nakli nahi hota",
+          "emphasis": [
+            "nakli"
+          ],
+          "voice": "आधार का प्रिंटआउट नकली नहीं होता...",
+          "say": "Aadhaar ka printout nakli nahi hota",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": -0.7,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": 0.7,
+              "look": "left",
+              "float": {
+                "text": "Printout?",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Original hi chalega!",
+          "emphasis": [
+            "Original"
+          ],
+          "voice": "अंकल बोले, ओरिजिनल ही चलेगा!",
+          "say": "Uncle bole, original hi chalega!",
+          "label": "FORM DEADLINE: AAJ",
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": -0.6,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "UIDAI ka jawab",
+          "emphasis": [
+            "UIDAI"
+          ],
+          "voice": "चिंकी बोली, यूआईडीएआई का जवाब सुनो।",
+          "say": "Chinki boli, UIDAI ka jawab suno.",
+          "label": null,
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "stand",
+              "x": -1.0,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.0,
+              "look": "camera"
+            },
+            {
+              "color": "orange",
+              "pose": "stand",
+              "x": 1.0,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Sab barabar valid",
+          "emphasis": [
+            "valid"
+          ],
+          "voice": "लेटर, PVC, ई-आधार, एम-आधार... सब बराबर वैलिड।",
+          "say": "Letter, PVC, e-Aadhaar, mAadhaar sab barabar valid.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "stand",
+              "x": 1.05,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "ALL EQUALLY VALID (UIDAI"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Uncle chup. Phir: print kaise?",
+          "emphasis": [
+            "print kaise"
+          ],
+          "voice": "अंकल चुप... फिर धीरे से बोले, प्रिंट कैसे?",
+          "say": "Uncle chup phir dheere se bole, print kaise?",
+          "label": null,
+          "set": "office",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": -0.7,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "ID Card Print: front + back, one A4",
+          "emphasis": [
+            "one A4"
+          ],
+          "voice": "आई लव डॉक्यूमेंट्स पर, आईडी कार्ड प्रिंट, एक A4 पर।",
+          "say": "ilovedocuments.ai par ID Card Print, ek A4 par.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "phone",
+              "x": -0.8,
+              "look": "camera"
+            },
+            {
+              "color": "orange",
+              "pose": "point",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "aadhaar-front-back.pdf",
+              "size": "",
+              "message": "Front + back ready"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो, आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo, ilovedocuments.ai.",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "wave",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Printout nakli nahi hota. UIDAI ke hisaab se letter, PVC, e-Aadhaar aur mAadhaar sab barabar valid hain. 📄\nFront aur back ek A4 par print karna hai? ID Card Print try karo.\nSharma Uncle jaisa kaun hai aapke ghar mein? Comment karo.\nilovedocuments.ai: Free, no sign-up, no watermark.",
+      "hashtags": [
+        "#Aadhaar",
+        "#UIDAI",
+        "#IDCard",
+        "#PDFTools",
+        "#IndiaForms"
+      ]
+    },
+    "caption": "Printout nakli nahi hota. UIDAI ke hisaab se letter, PVC, e-Aadhaar aur mAadhaar sab barabar valid hain. 📄\nFront aur back ek A4 par print karna hai? ID Card Print try karo.\nSharma Uncle jaisa kaun hai aapke ghar mein? Comment karo.\nilovedocuments.ai: Free, no sign-up, no watermark.\n\n#Aadhaar #UIDAI #IDCard #PDFTools #IndiaForms",
+    "video": "20261204-215852-hinglish.mp4",
+    "media_id": "17901012342419282",
+    "permalink": "https://www.instagram.com/reel/DgivXtahL8L/",
+    "posted_at": "2026-12-04T23:00:13+00:00",
+    "checked": [],
+    "slot": "04:30"
   }
 ]

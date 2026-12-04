@@ -747,7 +747,7 @@
     "angle": "A student's upload fails with a red size error. Panels show 4.2 MB, then 900 KB, then 190 KB, then success.",
     "from": "https://www.instagram.com/reel/DgeHc_XPPll/",
     "added": "2026-12-04T04:50:22+00:00",
-    "used": 0
+    "used": 1
   },
   {
     "tool": "resize_photo_kb",

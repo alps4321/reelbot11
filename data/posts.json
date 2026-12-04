@@ -8883,7 +8883,7 @@
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 4.1,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -18940,18 +18940,19 @@
     "permalink": "https://www.instagram.com/reel/DgfisC6BVki/",
     "posted_at": "2026-12-03T17:00:12+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "22:30",
     "metrics": {
-      "views": 218,
-      "reach": 187,
+      "views": 227,
+      "reach": 193,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 6.5,
-      "views_last_hour": 0
+      "total_interactions": 0,
+      "avg_watch_s": 6.5
     },
     "history": [
       {
@@ -18963,6 +18964,18 @@
         "comments": 0,
         "shares": 0,
         "saved": 0,
+        "avg_watch_s": 6.5
+      },
+      {
+        "at": "2026-12-04T20:53:24+00:00",
+        "hours": 24,
+        "views": 227,
+        "reach": 193,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
         "avg_watch_s": 6.5
       }
     ]
@@ -19217,18 +19230,19 @@
     "permalink": "https://www.instagram.com/reel/Dgf2WCwi8I7/",
     "posted_at": "2026-12-03T20:00:11+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "01:30",
     "metrics": {
-      "views": 232,
-      "reach": 200,
+      "views": 297,
+      "reach": 253,
       "likes": 4,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "avg_watch_s": 7.3,
-      "views_last_hour": 0
+      "total_interactions": 6,
+      "avg_watch_s": 7.3
     },
     "history": [
       {
@@ -19240,6 +19254,18 @@
         "comments": 0,
         "shares": 0,
         "saved": 1,
+        "avg_watch_s": 7.3
+      },
+      {
+        "at": "2026-12-04T20:53:24+00:00",
+        "hours": 24,
+        "views": 297,
+        "reach": 253,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 6,
         "avg_watch_s": 7.3
       }
     ]
@@ -19797,7 +19823,33 @@
     "media_id": "18416798728088755",
     "permalink": "https://www.instagram.com/reel/DghdsahTame/",
     "posted_at": "2026-12-04T11:00:13+00:00",
-    "checked": [],
-    "slot": "16:30"
+    "checked": [
+      6
+    ],
+    "slot": "16:30",
+    "metrics": {
+      "views": 229,
+      "reach": 203,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 4,
+      "avg_watch_s": 6.6
+    },
+    "history": [
+      {
+        "at": "2026-12-04T20:53:25+00:00",
+        "hours": 6,
+        "views": 229,
+        "reach": 203,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 4,
+        "avg_watch_s": 6.6
+      }
+    ]
   }
 ]

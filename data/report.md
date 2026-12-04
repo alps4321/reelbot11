@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-04T14:55:52+00:00
+Updated 2026-12-04T20:53:25+00:00
 
-Reels made: 72. Posted: 62. Measured: 60.
+Reels made: 72. Posted: 62. Measured: 61.
 
 ## english: results by topic
 
@@ -105,11 +105,11 @@ Reels made: 72. Posted: 62. Measured: 60.
 | passport_photo | 1 | 971.0 |
 | unlock_aadhaar | 6 | 938.5 |
 | unlock_pdf | 7 | 793.9 |
-| id_card_print | 10 | 607.2 |
+| id_card_print | 11 | 575.8 |
 | resize_image_kb | 1 | 348.0 |
 | resize_photo_kb | 1 | 325.0 |
 | pdf_to_jpg | 1 | 157.0 |
-| bank_statement_excel | 5 | 139.4 |
+| bank_statement_excel | 6 | 151.7 |
 | general | 1 | 119.0 |
 | pdf_to_excel | 1 | 85.0 |
 | image_to_pdf | 1 | 78.0 |
@@ -118,9 +118,9 @@ Reels made: 72. Posted: 62. Measured: 60.
 
 | hook_style | reels | avg score |
 |---|---|---|
-| contrarian | 8 | 999.9 |
-| question | 15 | 676.9 |
+| contrarian | 9 | 917.9 |
 | manual | 2 | 648.0 |
+| question | 16 | 647.9 |
 | problem | 7 | 333.1 |
 | story_open | 1 | 200.0 |
 | how_to | 1 | 170.0 |
@@ -134,7 +134,7 @@ Reels made: 72. Posted: 62. Measured: 60.
 |---|---|---|
 | what_if | 1 | 1293.0 |
 | manual | 2 | 648.0 |
-| secret_answer | 30 | 638.6 |
+| secret_answer | 32 | 613.5 |
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
@@ -145,14 +145,14 @@ Reels made: 72. Posted: 62. Measured: 60.
 | pace | reels | avg score |
 |---|---|---|
 | natural | 21 | 741.6 |
-| brisk | 10 | 286.8 |
-| calm | 2 | 214.0 |
+| brisk | 11 | 280.1 |
+| calm | 3 | 230.0 |
 
 ## hinglish: results by distance
 
 | distance | reels | avg score |
 |---|---|---|
-| near | 29 | 544.5 |
+| near | 31 | 524.7 |
 | far | 2 | 274.0 |
 
 ## hinglish: what the bot has learned
@@ -183,10 +183,10 @@ Reels made: 72. Posted: 62. Measured: 60.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-04 | english | passport_photo | boss_junior | Passport photo at home? Really? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DghdsahTame/) |
+| 2026-12-04 | english | passport_photo | boss_junior | Passport photo at home? Really? | 229 | 6.6 | 4 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DghdsahTame/) |
 | 2026-12-04 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hai? | 254 | 7.6 | 6 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
-| 2026-12-03 | hinglish | id_card_print | secret_answer | Masked Aadhaar = poora number nahi | 232 | 7.3 | 4 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
-| 2026-12-03 | hinglish | bank_statement_excel | secret_answer | HDFC statement PDF ka password? 🔒 | 218 | 6.5 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgfisC6BVki/) |
+| 2026-12-03 | hinglish | id_card_print | secret_answer | Masked Aadhaar = poora number nahi | 297 | 7.3 | 4 | 0 | 0 | 1 | 262 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
+| 2026-12-03 | hinglish | bank_statement_excel | secret_answer | HDFC statement PDF ka password? 🔒 | 227 | 6.5 | 0 | 0 | 0 | 0 | 213 | [open](https://www.instagram.com/reel/DgfisC6BVki/) |
 | 2026-12-03 | english | sign_pdf | two_friends | Sign a PDF. No printer? | 130 | 5.3 | 0 | 0 | 0 | 0 | 99 | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
 | 2026-12-03 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hota | 1866 | 9.9 | 23 | 0 | 4 | 8 | 1873 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
 | 2026-12-02 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 176 | 6.6 | 4 | 0 | 0 | 0 | 146 | [open](https://www.instagram.com/reel/DgcoKyit7UU/) |

@@ -1,24 +1,25 @@
 # Live reel stats
 
-Updated 04 Dec 2026, 12:40 PM India time (refreshed about every 5 minutes)
+Updated 04 Dec 2026, 09:27 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-04 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 235 | +0 | 7.6 | 5 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
-| 2026-12-04 | Masked Aadhaar: pehle 8 digit xxxx-xxxx, sirf last | 254 | +22 | 7.4 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
-| 2026-12-03 | HDFC NetBanking ya app se download kiye statement  | 224 | +6 | 6.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgfisC6BVki/) |
-| 2026-12-03 | Pappu signed on paper. The form wanted a PDF. 😅 | 130 | +0 | 5.3 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
-| 2026-12-03 | e-PAN ka password PAN number nahi, aapki DOB hai:  | 1866 | +0 | 9.9 | 23 | 0 | 4 | 8 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
+| 2026-12-04 | Sharma Uncle shouted. Pappu panicked. Passport Pho | 229 | +0 | 6.6 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DghdsahTame/) |
+| 2026-12-04 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 255 | +20 | 7.6 | 6 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
+| 2026-12-04 | Masked Aadhaar: pehle 8 digit xxxx-xxxx, sirf last | 280 | +26 | 7.3 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
+| 2026-12-03 | HDFC NetBanking ya app se download kiye statement  | 226 | +2 | 6.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgfisC6BVki/) |
+| 2026-12-03 | Pappu signed on paper. The form wanted a PDF. 😅 | 131 | +1 | 5.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
+| 2026-12-03 | e-PAN ka password PAN number nahi, aapki DOB hai:  | 1867 | +1 | 9.9 | 23 | 0 | 4 | 8 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
 | 2026-12-02 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 176 | +0 | 6.6 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgcoKyit7UU/) |
 | 2026-12-02 | 60 pages ka PDF, portal ko chahiye sirf 5. Split P | 174 | +0 | 5.6 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |
 | 2026-12-02 | Print wala Aadhaar bhi valid hai, UIDAI ke hisaab  | 1285 | +0 | 9.3 | 10 | 0 | 4 | 3 | [open](https://www.instagram.com/reel/DgbCQFTIjqw/) |
-| 2026-12-01 | Aadhaar ki copy dene se pehle masked Aadhaar yaad  | 1630 | +0 | 8.7 | 20 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/DgZvEqRpQNw/) |
+| 2026-12-01 | Aadhaar ki copy dene se pehle masked Aadhaar yaad  | 1630 | +0 | 8.7 | 19 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/DgZvEqRpQNw/) |
 | 2026-12-01 | Pappu tried his phone number. Then his name in sma | 364 | +0 | 6.7 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgYxUxkgZ9c/) |
 | 2026-12-01 | HDFC NetBanking/app statement ka password = aapki  | 212 | +0 | 4.7 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgYHzShogJm/) |
 | 2026-11-30 | e-PAN PDF ka password: DOB as DDMMYYYY, bina space | 2069 | +0 | 9.3 | 28 | 0 | 1 | 17 | [open](https://www.instagram.com/reel/DgX0QqsB56y/) |
 | 2026-11-30 | Aadhaar ka print out bekar nahi hota. UIDAI ke his | 389 | +0 | 8.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgW1ipJxixI/) |
 | 2026-11-30 | Pappu nearly missed the form deadline. Chinki save | 154 | +0 | 5.5 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgV39YMx-Vj/) |
-| 2026-11-29 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 1567 | +0 | 9.5 | 26 | 0 | 3 | 19 | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |
+| 2026-11-29 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 1568 | +1 | 9.5 | 26 | 0 | 3 | 19 | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |
 | 2026-11-29 | Masked Aadhaar = pehle 8 digits xxxx, sirf aakhri  | 1723 | +0 | 10.2 | 22 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/DgT_htcTRWq/) |
 | 2026-11-29 | Pappu tried a bedsheet. Chinki tried Remove Backgr | 144 | +0 | 6.3 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |
 | 2026-11-28 | HDFC NetBanking/app wale statement ka password = a | 221 | +0 | 9.2 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgSpaAShQjX/) |
@@ -36,7 +37,7 @@ Updated 04 Dec 2026, 12:40 PM India time (refreshed about every 5 minutes)
 | 2026-11-25 | A plain PDF can be forwarded by anyone who gets it | 82 | +0 | 3.3 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgJ5V8oK93k/) |
 | 2026-11-25 | e-Aadhaar ka print out bhi original jitna valid ha | 371 | +0 | 6.4 | 3 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DgJrs6eF2Qp/) |
 | 2026-11-24 | Masked Aadhaar mein pehle 8 digits xxxx-xxxx ho ja | 245 | +0 | 3.8 | 4 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/DgH-IJBEvo4/) |
-| 2026-11-24 | A 5 MB scan can fit a 200 KB limit. Check the text | 138 | +1 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgHUoOsjNcV/) |
+| 2026-11-24 | A 5 MB scan can fit a 200 KB limit. Check the text | 138 | +0 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgHUoOsjNcV/) |
 | 2026-11-24 | HDFC NetBanking ya app se statement download kiya  | 197 | +0 | 4.7 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgHJjTRjdJo/) |
 | 2026-11-23 | e-PAN download kiya aur file lock mili? Password a | 189 | +0 | 5.1 | 4 | 0 | 0 | 6 | [open](https://www.instagram.com/reel/DgFYoYpiVuN/) |
 | 2026-11-23 | Meena tried 6 times to retake her signature photo. | 130 | +0 | 6.6 | 2 | 0 | 7 | 0 | [open](https://www.instagram.com/reel/DgEvxw4gtdv/) |
@@ -53,4 +54,3 @@ Updated 04 Dec 2026, 12:40 PM India time (refreshed about every 5 minutes)
 | 2026-11-19 | Rohan learned it the hard way: important mails can | 144 | +0 | 8.1 | 2 | 1 | 0 | 0 | [open](https://www.instagram.com/reel/Df6etz3jcm7/) |
 | 2026-11-19 | Screenshot lena shortcut lagta hai, par form mein  | 187 | +0 | 8.8 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Df6PCtYDKsH/) |
 | 2026-11-19 | Phone ki battery ko 100% tak charge karna zaroori  | 436 | +0 | 6.8 | 8 | 0 | 1 | 2 | [open](https://www.instagram.com/reel/Df5Yvw8Eckp/) |
-| 2026-11-18 | Rohan ki 6 MB PDF 180 KB ban gayi, aur form time p | 1324 | +0 | 8.8 | 17 | 1 | 0 | 4 | [open](https://www.instagram.com/reel/Df4hglbgBie/) |

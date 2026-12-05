@@ -1,16 +1,16 @@
 # Live reel stats
 
-Updated 05 Dec 2026, 04:34 AM India time (refreshed about every 5 minutes)
+Updated 05 Dec 2026, 09:45 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-05 | Printout nakli nahi hota. UIDAI ke hisaab se lette | 0 | +0 | 0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
-| 2026-12-04 | Sharma Uncle shouted. Pappu panicked. Passport Pho | 229 | +0 | 6.6 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DghdsahTame/) |
-| 2026-12-04 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 261 | +6 | 7.5 | 6 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
-| 2026-12-04 | Masked Aadhaar: pehle 8 digit xxxx-xxxx, sirf last | 297 | +17 | 7.3 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
-| 2026-12-03 | HDFC NetBanking ya app se download kiye statement  | 227 | +1 | 6.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgfisC6BVki/) |
+| 2026-12-05 | Printout nakli nahi hota. UIDAI ke hisaab se lette | 2276 | +2276 | 9.2 | 19 | 0 | 1 | 7 | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
+| 2026-12-04 | Sharma Uncle shouted. Pappu panicked. Passport Pho | 231 | +2 | 6.6 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DghdsahTame/) |
+| 2026-12-04 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 271 | +10 | 7.6 | 6 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
+| 2026-12-04 | Masked Aadhaar: pehle 8 digit xxxx-xxxx, sirf last | 297 | +0 | 7.3 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
+| 2026-12-03 | HDFC NetBanking ya app se download kiye statement  | 227 | +0 | 6.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgfisC6BVki/) |
 | 2026-12-03 | Pappu signed on paper. The form wanted a PDF. 😅 | 131 | +0 | 5.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
-| 2026-12-03 | e-PAN ka password PAN number nahi, aapki DOB hai:  | 1867 | +0 | 9.9 | 23 | 0 | 4 | 8 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
+| 2026-12-03 | e-PAN ka password PAN number nahi, aapki DOB hai:  | 1868 | +1 | 9.9 | 23 | 0 | 4 | 8 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
 | 2026-12-02 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 176 | +0 | 6.6 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgcoKyit7UU/) |
 | 2026-12-02 | 60 pages ka PDF, portal ko chahiye sirf 5. Split P | 174 | +0 | 5.6 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |
 | 2026-12-02 | Print wala Aadhaar bhi valid hai, UIDAI ke hisaab  | 1285 | +0 | 9.3 | 10 | 0 | 4 | 3 | [open](https://www.instagram.com/reel/DgbCQFTIjqw/) |
@@ -25,7 +25,7 @@ Updated 05 Dec 2026, 04:34 AM India time (refreshed about every 5 minutes)
 | 2026-11-29 | Pappu tried a bedsheet. Chinki tried Remove Backgr | 144 | +0 | 6.3 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |
 | 2026-11-28 | HDFC NetBanking/app wale statement ka password = a | 221 | +0 | 9.2 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgSpaAShQjX/) |
 | 2026-11-28 | Docu ka magic trick 🎩✨ | 171 | +0 | 8.1 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgSchH5BYeA/) |
-| 2026-11-28 | e-PAN ka password PAN number nahi hota. Birthday D | 933 | +1 | 8.0 | 12 | 1 | 0 | 5 | [open](https://www.instagram.com/reel/DgSCW0BvYwF/) |
+| 2026-11-28 | e-PAN ka password PAN number nahi hota. Birthday D | 933 | +0 | 8.0 | 12 | 1 | 0 | 5 | [open](https://www.instagram.com/reel/DgSCW0BvYwF/) |
 | 2026-11-28 | Your iPhone photo opens fine, but the form says wr | 168 | +0 | 7.1 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgRoCPAgezW/) |
 | 2026-11-28 | Aadhaar ka print out lene se pehle doubt tha? UIDA | 149 | +0 | 5.3 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgRaeCMhwbc/) |
 | 2026-11-27 | Aadhaar PDF ka password number nahi, naam ke 4 CAP | 1411 | +0 | 7.6 | 19 | 0 | 12 | 20 | [open](https://www.instagram.com/reel/DgPsFnATBVV/) |

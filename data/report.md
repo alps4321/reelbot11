@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-05T15:41:46+00:00
+Updated 2026-12-05T20:32:14+00:00
 
-Reels made: 75. Posted: 65. Measured: 63.
+Reels made: 75. Posted: 65. Measured: 64.
 
 ## english: results by topic
 
@@ -107,7 +107,7 @@ Reels made: 75. Posted: 65. Measured: 63.
 | passport_photo | 1 | 971.0 |
 | unlock_aadhaar | 7 | 843.3 |
 | unlock_pdf | 7 | 793.1 |
-| id_card_print | 11 | 575.8 |
+| id_card_print | 11 | 575.6 |
 | resize_image_kb | 1 | 348.0 |
 | resize_photo_kb | 1 | 325.0 |
 | pdf_to_jpg | 1 | 157.0 |
@@ -120,7 +120,7 @@ Reels made: 75. Posted: 65. Measured: 63.
 
 | hook_style | reels | avg score |
 |---|---|---|
-| contrarian | 9 | 917.3 |
+| contrarian | 9 | 917.1 |
 | manual | 2 | 648.0 |
 | question | 17 | 625.8 |
 | problem | 7 | 333.1 |
@@ -136,7 +136,7 @@ Reels made: 75. Posted: 65. Measured: 63.
 |---|---|---|
 | what_if | 1 | 1293.0 |
 | manual | 2 | 648.0 |
-| secret_answer | 33 | 603.0 |
+| secret_answer | 33 | 602.9 |
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
@@ -148,13 +148,13 @@ Reels made: 75. Posted: 65. Measured: 63.
 |---|---|---|
 | natural | 22 | 720.0 |
 | brisk | 11 | 280.1 |
-| calm | 3 | 230.0 |
+| calm | 3 | 229.3 |
 
 ## hinglish: results by distance
 
 | distance | reels | avg score |
 |---|---|---|
-| near | 32 | 516.7 |
+| near | 32 | 516.6 |
 | far | 2 | 274.0 |
 
 ## hinglish: what the bot has learned
@@ -185,12 +185,12 @@ Reels made: 75. Posted: 65. Measured: 63.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-05 | english | delete_pages | explainer | Extra pages in your PDF? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgkWhUkpfmW/) |
+| 2026-12-05 | english | delete_pages | explainer | Extra pages in your PDF? | 127 | 3.7 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgkWhUkpfmW/) |
 | 2026-12-05 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 | 311 | 8.2 | 4 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgjtCdmpMbM/) |
 | 2026-12-04 | hinglish | id_card_print | secret_answer | Aadhaar printout nakli nahi hota | 2572 | 9.4 | 24 | 0 | 1 | 8 |  | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
 | 2026-12-04 | english | passport_photo | boss_junior | Passport photo at home? Really? | 234 | 6.6 | 4 | 0 | 0 | 0 | 192 | [open](https://www.instagram.com/reel/DghdsahTame/) |
 | 2026-12-04 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hai? | 284 | 7.7 | 6 | 0 | 0 | 0 | 272 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
-| 2026-12-03 | hinglish | id_card_print | secret_answer | Masked Aadhaar = poora number nahi | 297 | 7.3 | 4 | 0 | 0 | 1 | 262 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
+| 2026-12-03 | hinglish | id_card_print | secret_answer | Masked Aadhaar = poora number nahi | 298 | 7.2 | 4 | 0 | 0 | 1 | 260 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
 | 2026-12-03 | hinglish | bank_statement_excel | secret_answer | HDFC statement PDF ka password? 🔒 | 227 | 6.5 | 0 | 0 | 0 | 0 | 213 | [open](https://www.instagram.com/reel/DgfisC6BVki/) |
 | 2026-12-03 | english | sign_pdf | two_friends | Sign a PDF. No printer? | 131 | 5.4 | 0 | 0 | 0 | 0 | 100 | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
 | 2026-12-03 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hota | 1868 | 9.9 | 23 | 0 | 4 | 8 | 1868 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |

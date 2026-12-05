@@ -1,60 +1,5 @@
 [
   {
-    "at": "2026-11-27T03:56:38+00:00",
-    "permalink": "https://www.instagram.com/reel/DgMe0OdzSci/",
-    "why": "It names a painful, widely shared feeling (repeated failure erodes confidence) and promises a way back. Aspirants see themselves in it.",
-    "hook_pattern": "When [repeated setback] happens, how do you trust yourself again?",
-    "structure": [
-      "Name the painful feeling",
-      "Show the low point",
-      "Turn toward a way forward",
-      "Point to the full story"
-    ],
-    "visual": "A talking-head or interview style with a bold Hindi question as the caption.",
-    "speaking": "Empathetic, steady and slow, with a reflective tone."
-  },
-  {
-    "at": "2026-11-27T03:56:38+00:00",
-    "permalink": "https://www.instagram.com/reel/DfRHs64Isx0/",
-    "why": "'Good News' is a news-alert hook that touches millions of people (every Jio user). The caption asks viewers to share it with family groups, which pushes reach. It got 2.8M views.",
-    "hook_pattern": "Good news for everyone who has [common thing]: share with your family group",
-    "structure": [
-      "Alert-style headline",
-      "The change in plain words",
-      "Who it affects",
-      "Share prompt"
-    ],
-    "visual": "News-style graphics with bold headline text and logos.",
-    "speaking": "Quick, crisp, authoritative anchor tone with no filler. This reel has no speech, so use brisk narration."
-  },
-  {
-    "at": "2026-11-27T03:56:38+00:00",
-    "permalink": "https://www.instagram.com/reel/DfPGB5IPRH1/",
-    "why": "It leads with a price and a stack of concrete specs, so a buyer can judge value at a glance. Its low engagement suggests it works only for people already shopping.",
-    "hook_pattern": "[Product] at an effective [price]: here is what you get",
-    "structure": [
-      "Price headline",
-      "Spec list with emojis",
-      "Verdict"
-    ],
-    "visual": "Product shots with a spec list overlay.",
-    "speaking": "Flat and informational (no speech in this reel)."
-  },
-  {
-    "at": "2026-11-27T03:56:38+00:00",
-    "permalink": "https://www.instagram.com/reel/Df10r2dSkSe/",
-    "why": "A price-hike warning hits everyone's wallet, so it gets many views (1.7M) and shares. The 'again' adds a feeling of annoyance people want to vent about.",
-    "hook_pattern": "[Annoying thing] is happening again: share so everyone knows",
-    "structure": [
-      "Headline with the annoyed emoji",
-      "Numbers or examples",
-      "Why it's happening",
-      "Share prompt"
-    ],
-    "visual": "News-style slides with price numbers and brand logos.",
-    "speaking": "Serious, quick and matter-of-fact (no speech in this reel)."
-  },
-  {
     "at": "2026-11-27T13:03:47+00:00",
     "permalink": "https://www.instagram.com/reel/DgPWyxjREio/",
     "why": "It opens with a bold 'world's first' claim, then shows the product doing the job right away. It removes a chore (ironing), puts a number on the payoff ('under 10 minutes') and lists the uses (shirts, pants, shoes) so many viewers can picture themselves using it. The seasonal line about monsoon and w",
@@ -848,5 +793,63 @@
     ],
     "visual": "Bright outdoor ride footage, a presenter talking to camera, small lower-third captions with the brand word in yellow.",
     "speaking": "Calm, steady (3.4 words/s), warm and explanatory. Pauses are slightly longer at the start (1.3 s) and the tone is friendly."
+  },
+  {
+    "at": "2026-12-05T04:16:54+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgh9fnQh9-C/",
+    "why": "It opens with a big promise ('4 insane sneakers') and then hands out one small surprise per item, such as the hidden heel-tab art and the 'we are family' text. The viewer stays to see the next reveal, and the fast narration never gives them a gap to leave.",
+    "hook_pattern": "We just got N insane [things] and you will love the first one",
+    "structure": [
+      "Promise of N cool items",
+      "Item 1 with a close-up and one hidden detail",
+      "Item 2, 3 and 4 introduced with 'Next up'",
+      "A hidden-detail reveal for each item",
+      "Short verdict and follow prompt"
+    ],
+    "visual": "Tight hand-held close-ups of each product, bold highlighted captions word by word, a title chip at the top, and a quick cut between items.",
+    "speaking": "Fast at about 3.9 words per second, with almost no pauses. Excited and conversational, with stress on the adjectives."
+  },
+  {
+    "at": "2026-12-05T04:16:54+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgh8SN0yDJr/",
+    "why": "It sets a bold comparison ('forget your soundbar') and backs it with concrete specs such as 200 W and 30% volume. The viewer can trust a claim that comes with numbers.",
+    "hook_pattern": "These [cheap thing] will make you forget [the expensive thing]",
+    "structure": [
+      "Bold replacement claim",
+      "Look and design",
+      "Spec proof with numbers",
+      "Connectivity features",
+      "Name and price signal",
+      "Share and follow prompt"
+    ],
+    "visual": "Product shots with a loud demo and on-screen spec callouts.",
+    "speaking": "Steady and confident at about 3 words per second, with short declarative lines and few pauses."
+  },
+  {
+    "at": "2026-12-05T04:16:54+00:00",
+    "permalink": "https://www.instagram.com/reel/DgCVgTmNZXb/",
+    "why": "It is a lifestyle moment with no talking, built on nostalgia and an identity ('my kind of Sunday'). That makes it easy to relate to and share, and the 1.1M views show how well mood-driven content travels. It is the least useful reel here as a template, because ours must be narrated and teach somethi",
+    "hook_pattern": "When [thing you love] and [thing you love] belong to the same era",
+    "structure": [
+      "Relatable mood scene",
+      "Music-led pacing",
+      "Personal tagline in the caption"
+    ],
+    "visual": "Cinematic car and scenery shots, with music instead of speech.",
+    "speaking": "No narration. The mood comes from the music."
+  },
+  {
+    "at": "2026-12-05T04:16:54+00:00",
+    "permalink": "https://www.instagram.com/reel/DghfomZh9oO/",
+    "why": "It names a daily pain (stuck on a question, waiting until tomorrow) and gives an instant, free answer. Likes are low because the content reads as an ad, so the useful part has to come first.",
+    "hook_pattern": "Stuck on [problem]? You don't need to wait until [later] anymore",
+    "structure": [
+      "Pain point",
+      "Instant fix",
+      "Free promise",
+      "Product mention"
+    ],
+    "visual": "Branded app screens with Hindi and English captions.",
+    "speaking": "No narration was available. The caption tone is friendly and reassuring."
   }
 ]

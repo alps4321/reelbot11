@@ -1,65 +1,5 @@
 [
   {
-    "tool": "unlock_aadhaar",
-    "format": "hot_take_problem_callout",
-    "hook_en": "Stop wasting 20 minutes guessing your Aadhaar PDF password.",
-    "hook_hinglish": "Aadhaar PDF ka password guess karke 20 minute waste karna band karo.",
-    "angle": "The character types wrong passwords while the error panel piles up. The narrator explains the password pattern and shows the unlock tool opening the file.",
-    "from": "https://www.instagram.com/reel/DgMe-Gdz6k1/",
-    "added": "2026-11-26T13:08:34+00:00",
-    "used": 0
-  },
-  {
-    "tool": "bank_statement_excel",
-    "format": "explainer",
-    "hook_en": "Your bank statement PDF can become an Excel sheet in one step.",
-    "hook_hinglish": "Tumhari bank statement PDF ek step mein Excel sheet ban sakti hai.",
-    "angle": "A job seeker needs to total months of spending. A messy PDF becomes a clean table, and a panel shows the rows turning into columns.",
-    "from": "https://www.instagram.com/reel/DgMfuJIx1JL/",
-    "added": "2026-11-26T13:08:34+00:00",
-    "used": 0
-  },
-  {
-    "tool": "remove_background",
-    "format": "two_friends",
-    "hook_en": "Two friends, same photo, only one got the clean white background.",
-    "hook_hinglish": "Do dost, same photo, but sirf ek ko clean white background mila.",
-    "angle": "One friend struggles with a messy photo edit while the other uses the background remover. The cleaner photo gets accepted on the form.",
-    "from": "https://www.instagram.com/reel/DgNFvwJSONX/",
-    "added": "2026-11-26T13:08:34+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "live_alert_urgency",
-    "hook_en": "Good news for every student who got 'file too large' on a form.",
-    "hook_hinglish": "Good news un sabke liye jinhe form pe 'file too large' mila.",
-    "angle": "A character is blocked at the last minute by a 2 MB limit. The tool brings the PDF to 150 KB, the form submits, and the narrator tells viewers to save this for their next form.",
-    "from": "https://www.instagram.com/reel/DfRHs64Isx0/",
-    "added": "2026-11-27T03:56:38+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "one_person_vs_studio",
-    "hook_en": "One photo, no studio, and it fits the 20-50 KB limit in seconds.",
-    "hook_hinglish": "Ek photo, koi studio nahi, aur 20-50 KB mein fit, bas kuch seconds mein.",
-    "angle": "A crowd of workers is stuck editing a photo by hand, while one character does it alone in seconds with the free tool.",
-    "from": "https://www.instagram.com/reel/DgNTe9VPkTj/",
-    "added": "2026-11-27T03:56:38+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "hot_take_problem_callout",
-    "hook_en": "Your Aadhaar PDF won't open, and it happens every single time.",
-    "hook_hinglish": "Aapka Aadhaar PDF khul hi nahi raha, aur har baar yahi hota hai.",
-    "angle": "A character is stuck on the password prompt again and again. They learn the password pattern and unlock the file with our tool.",
-    "from": "https://www.instagram.com/reel/Df10r2dSkSe/",
-    "added": "2026-11-27T03:56:38+00:00",
-    "used": 0
-  },
-  {
     "tool": "merge_pdf",
     "format": "struggle_to_win_story",
     "hook_en": "After the third rejection, he stopped blaming himself and fixed his file.",
@@ -798,5 +738,65 @@
     "from": "https://www.instagram.com/reel/DgfOjPLIkHQ/",
     "added": "2026-12-04T04:50:22+00:00",
     "used": 1
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "spec_stack_proof",
+    "hook_en": "This free tool turned a 4 MB PDF into 180 KB, and the form accepted it.",
+    "hook_hinglish": "Ye free tool ne 4 MB ki PDF ko 180 KB bana diya, aur form ne accept kar li.",
+    "angle": "A low-poly student faces a 'file too large' error, then sees three proof panels: size, time and price.",
+    "from": "https://www.instagram.com/reel/Dgh8SN0yDJr/",
+    "added": "2026-12-05T04:16:54+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "upcoming_list_tease",
+    "hook_en": "4 form-upload errors that stop you at the last step, and the fix for each one.",
+    "hook_hinglish": "4 form upload errors jo last step pe rok dete hain, aur har ek ka fix.",
+    "angle": "The narrator counts down four error panels and shows the signature size error last, as the sneakiest one.",
+    "from": "https://www.instagram.com/reel/Dgh9fnQh9-C/",
+    "added": "2026-12-05T04:16:54+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "no_wait_instant_fix",
+    "hook_en": "No need to wait for the studio to open. Make your passport photo right now.",
+    "hook_hinglish": "Studio khulne ka wait mat karo. Passport photo abhi bana lo.",
+    "angle": "A character is late for a form deadline at night. The studio is shut, so they make the photo on the site and the character relaxes.",
+    "from": "https://www.instagram.com/reel/DghfomZh9oO/",
+    "added": "2026-12-05T04:16:54+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "secret_answer",
+    "hook_en": "Your Aadhaar PDF is asking for a password, and most people never guess what it is.",
+    "hook_hinglish": "Aadhaar PDF password maang rahi hai, aur zyada log guess hi nahi kar paate.",
+    "angle": "A character is stuck at the password box, the narrator gives a clue, and the PDF opens.",
+    "from": "https://www.instagram.com/reel/Dgh9fnQh9-C/",
+    "added": "2026-12-05T04:16:54+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "before_after_upgrade",
+    "hook_en": "7 separate PDFs for one application? Turn them into one file in seconds.",
+    "hook_hinglish": "Ek application ke liye 7 alag PDF? Seconds mein ek file bana lo.",
+    "angle": "Seven loose file icons fly together into one tidy PDF and the upload goes through.",
+    "from": "https://www.instagram.com/reel/Dgh8SN0yDJr/",
+    "added": "2026-12-05T04:16:54+00:00",
+    "used": 0
+  },
+  {
+    "tool": "remove_background",
+    "format": "head_to_head_under_limit",
+    "hook_en": "Messy photo background against a clean one: which gets your form accepted?",
+    "hook_hinglish": "Gandi background wali photo vs clean wali: kaunsi form mein accept hogi?",
+    "angle": "Two characters upload the same photo, one with a cluttered background and one with a clean background. One gets a cross and the other a tick.",
+    "from": "https://www.instagram.com/reel/DgCVgTmNZXb/",
+    "added": "2026-12-05T04:16:54+00:00",
+    "used": 0
   }
 ]

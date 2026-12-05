@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-05T14:00:14+00:00
+Updated 2026-12-05T14:02:32+00:00
 
-Reels made: 75. Posted: 65. Measured: 63.
+Reels made: 74. Posted: 64. Measured: 63.
 
 ## english: results by topic
 
@@ -185,9 +185,8 @@ Reels made: 75. Posted: 65. Measured: 63.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-05 | english | delete_pages | explainer | Extra pages in your PDF? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgkWhUkpfmW/) |
 | 2026-12-05 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 | 311 | 8.2 | 4 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgjtCdmpMbM/) |
-| 2026-12-04 | hinglish | id_card_print | secret_answer | Aadhaar printout nakli nahi hota | 2570 | 9.4 | 24 | 0 | 1 | 8 |  | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
+| 2026-12-04 | hinglish | id_card_print | secret_answer | Aadhaar printout nakli nahi hota | 2572 | 9.4 | 24 | 0 | 1 | 8 |  | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
 | 2026-12-04 | english | passport_photo | boss_junior | Passport photo at home? Really? | 234 | 6.6 | 4 | 0 | 0 | 0 | 192 | [open](https://www.instagram.com/reel/DghdsahTame/) |
 | 2026-12-04 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hai? | 284 | 7.7 | 6 | 0 | 0 | 0 | 272 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
 | 2026-12-03 | hinglish | id_card_print | secret_answer | Masked Aadhaar = poora number nahi | 297 | 7.3 | 4 | 0 | 0 | 1 | 262 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |

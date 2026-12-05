@@ -18141,7 +18141,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "19:30",
     "metrics": {
@@ -18189,6 +18190,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
+        "avg_watch_s": 6.6
+      },
+      {
+        "at": "2026-12-05T12:56:20+00:00",
+        "hours": 72,
+        "views": 176,
+        "reach": 155,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 6.6
       }
     ]
@@ -20256,14 +20268,14 @@
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 2570,
-      "reach": 2040,
+      "views": 2572,
+      "reach": 2042,
       "likes": 24,
       "comments": 0,
       "shares": 1,
       "saved": 8,
       "avg_watch_s": 9.4,
-      "views_last_hour": 294
+      "views_last_hour": 296
     },
     "history": [
       {
@@ -20543,7 +20555,9 @@
     "media_id": "18115214108240740",
     "permalink": "https://www.instagram.com/reel/DgjtCdmpMbM/",
     "posted_at": "2026-12-05T08:00:10+00:00",
-    "checked": [],
+    "checked": [
+      6
+    ],
     "slot": "13:30",
     "metrics": {
       "views": 311,
@@ -20554,7 +20568,20 @@
       "saved": 0,
       "avg_watch_s": 8.2,
       "views_last_hour": 0
-    }
+    },
+    "history": [
+      {
+        "at": "2026-12-05T12:56:12+00:00",
+        "hours": 6,
+        "views": 311,
+        "reach": 254,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 8.2
+      }
+    ]
   },
   {
     "id": "20261205-125843-english",

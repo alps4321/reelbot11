@@ -1,65 +1,5 @@
 [
   {
-    "tool": "merge_pdf",
-    "format": "struggle_to_win_story",
-    "hook_en": "After the third rejection, he stopped blaming himself and fixed his file.",
-    "hook_hinglish": "Teesri rejection ke baad usne khud ko blame karna band kiya aur apni file theek ki.",
-    "angle": "A job seeker is rejected for sending 6 separate PDFs. He merges them into one clean file and finally gets the interview call.",
-    "from": "https://www.instagram.com/reel/DgMe0OdzSci/",
-    "added": "2026-11-27T03:56:38+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "parent_sacrifice_tribute",
-    "hook_en": "Papa waited an hour in a queue just for one passport photo.",
-    "hook_hinglish": "Papa ek ghanta line mein khade rahe sirf ek passport photo ke liye.",
-    "angle": "A father spends his day and money on photo shops. His child makes a perfect photo at home for free and thanks him. Save it for your next form.",
-    "from": "https://www.instagram.com/reel/Df9BowyBAAM/",
-    "added": "2026-11-27T03:56:38+00:00",
-    "used": 0
-  },
-  {
-    "tool": "pdf_to_word",
-    "format": "two_jobs_one_tool_explainer",
-    "hook_en": "Edit a locked-looking PDF, and sort out your resume at the same time.",
-    "hook_hinglish": "Locked jaisi dikhne wali PDF edit karo, aur resume bhi saath mein theek karo.",
-    "angle": "One character uses a single tool for two jobs, a resume fix and a form fix, so the viewer sees how many problems one tool solves.",
-    "from": "https://www.instagram.com/reel/DgNTe9VPkTj/",
-    "added": "2026-11-27T03:56:38+00:00",
-    "used": 1
-  },
-  {
-    "tool": "bank_statement_excel",
-    "format": "numbered_free_tools_showcase",
-    "hook_en": "3 things your bank statement PDF becomes in Excel, free.",
-    "hook_hinglish": "Bank statement PDF Excel mein ban jaye to 3 cheezein free mein ho jaati hain.",
-    "angle": "Three numbered panels show a messy PDF turning into clean rows, then totals, then a loan-ready sheet.",
-    "from": "https://www.instagram.com/reel/DfPGB5IPRH1/",
-    "added": "2026-11-27T03:56:38+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "two_jobs_one_tool_explainer",
-    "hook_en": "Throw away your size-checking trick, because one tool shrinks your PDF and keeps it readable.",
-    "hook_hinglish": "Wo purane tarike chhod do, ek hi tool PDF ko chhota bhi karta hai aur readable bhi rakhta hai.",
-    "angle": "A student's PDF is 4 MB and the portal accepts 500 KB. The tool shrinks it under the limit and the text stays sharp.",
-    "from": "https://www.instagram.com/reel/DgPWyxjREio/",
-    "added": "2026-11-27T13:03:47+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "guess_the_number_reveal",
-    "hook_en": "Guess how many KB your photo needs to be for this form. Most people get it wrong.",
-    "hook_hinglish": "Guess karo is form ke liye photo kitne KB ki honi chahiye. Zyada log galat bolte hain.",
-    "angle": "Characters guess the size and the form rejects each guess. The tool then lands it in the 20-50 KB range and the success panel shows.",
-    "from": "https://www.instagram.com/reel/DfG3tGiNiII/",
-    "added": "2026-11-27T13:03:47+00:00",
-    "used": 0
-  },
-  {
     "tool": "unlock_aadhaar",
     "format": "hot_take_problem_callout",
     "hook_en": "Don't send your Aadhaar PDF to anyone before you watch this.",
@@ -797,6 +737,66 @@
     "angle": "Two characters upload the same photo, one with a cluttered background and one with a clean background. One gets a cross and the other a tick.",
     "from": "https://www.instagram.com/reel/DgCVgTmNZXb/",
     "added": "2026-12-05T04:16:54+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "spec_stack_proof",
+    "hook_en": "This is a dream tool for anyone whose PDF is always too big.",
+    "hook_hinglish": "Ye un logon ka dream tool hai jinki PDF hamesha size se badi nikalti hai.",
+    "angle": "A student's 4 MB PDF keeps getting rejected. Three quick proof panels show 4 MB to 180 KB, still readable, no signup. The portal says Accepted.",
+    "from": "https://www.instagram.com/reel/DgkJn0bStW8/",
+    "added": "2026-12-05T12:34:42+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "blind_ab_verdict",
+    "hook_en": "Photo A or photo B: which one will the exam portal accept?",
+    "hook_hinglish": "Photo A ya photo B: exam portal kaunsi accept karega?",
+    "angle": "Two 3D characters hold up two photos, one at 400 KB and one at 40 KB. The portal rejects one and accepts the other. The narrator then shows the 20-50 KB fix.",
+    "from": "https://www.instagram.com/reel/DgjiUpkI2PH/",
+    "added": "2026-12-05T12:34:42+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "upcoming_list_tease",
+    "hook_en": "Your form closes tonight. Have these 3 PDFs ready as ONE file.",
+    "hook_hinglish": "Aaj raat form band ho raha hai. Ye 3 PDFs ek hi file mein ready rakho.",
+    "angle": "A character runs a deadline clock while three loose PDFs stack up. They merge into one file just in time.",
+    "from": "https://www.instagram.com/reel/DgMuDVezFgr/",
+    "added": "2026-12-05T12:34:42+00:00",
+    "used": 0
+  },
+  {
+    "tool": "signature_bg_remover",
+    "format": "cross_and_tick_verdict",
+    "hook_en": "Is your signature photo actually worth uploading? Not with that background.",
+    "hook_hinglish": "Kya teri signature photo upload karne layak hai? Is background ke saath nahi.",
+    "angle": "A signature on a crumpled paper gets a cross. After background removal on a clean white page it gets a tick.",
+    "from": "https://www.instagram.com/reel/DgPVIEYPUmp/",
+    "added": "2026-12-05T12:34:42+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "spec_stack_proof",
+    "hook_en": "Aadhaar PDF locked again? Here are 3 steps and it's open.",
+    "hook_hinglish": "Aadhaar PDF phir se locked? 3 steps mein khul jayegi.",
+    "angle": "A character is stuck at a padlock on an e-Aadhaar PDF. Three fast panels show the file going in, the password step, and the unlocked PDF.",
+    "from": "https://www.instagram.com/reel/DgkJn0bStW8/",
+    "added": "2026-12-05T12:34:42+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "blind_ab_verdict",
+    "hook_en": "Which upload will get rejected: the photo or the PDF?",
+    "hook_hinglish": "Kaun si upload reject hogi: photo ya PDF?",
+    "angle": "Two characters submit a document, one as a loose JPG and one as a clean PDF. Only the PDF gets a tick.",
+    "from": "https://www.instagram.com/reel/DgjiUpkI2PH/",
+    "added": "2026-12-05T12:34:42+00:00",
     "used": 0
   }
 ]

@@ -1,63 +1,6 @@
 [
   {
     "at": "2026-11-27T13:03:47+00:00",
-    "permalink": "https://www.instagram.com/reel/DgPWyxjREio/",
-    "why": "It opens with a bold 'world's first' claim, then shows the product doing the job right away. It removes a chore (ironing), puts a number on the payoff ('under 10 minutes') and lists the uses (shirts, pants, shoes) so many viewers can picture themselves using it. The seasonal line about monsoon and w",
-    "hook_pattern": "Throw away your [old tool] because this [new thing] does [job A] and even [job B] in one go",
-    "structure": [
-      "Bold claim: put the old way away, here is the first thing that does two jobs",
-      "Show the product with all its parts laid out",
-      "Simple steps: connect, load, set, walk away",
-      "Payoff with a number: ready in under 10 minutes",
-      "Range of uses, ending on a surprising bonus (shoes)",
-      "Seasonal reason to care (monsoon, winter)",
-      "Follow and link call to action"
-    ],
-    "visual": "Presenter in a bold coloured studio opens on camera. Cuts to clean product shots with warm lighting. Short, bold captions with one highlighted word (MOST USEFUL HOME GADGET, CLOTHES HERE). Then the pr",
-    "speaking": "Fast, about 3 words per second, with short pauses and an energetic, confident tone. Stress falls on the key claim and the 'best part' line. The reel is one continuous flow with no dead air."
-  },
-  {
-    "at": "2026-11-27T13:03:47+00:00",
-    "permalink": "https://www.instagram.com/reel/DfG3tGiNiII/",
-    "why": "A striking visual (a transparent phone) catches the eye with no explanation needed. The caption then asks viewers to guess the price, which sparks comments, and asks them to share with fans.",
-    "hook_pattern": "Look at this [surprising object]. What would you guess it costs?",
-    "structure": [
-      "Eye-catching visual reveal",
-      "Question that asks for a guess",
-      "Reveal or tease the answer"
-    ],
-    "visual": "Close-up showcase of one striking object, with an emoji-heavy caption and a question.",
-    "speaking": "No speech is available, so the pace is unknown. Presumably short, punchy and curious."
-  },
-  {
-    "at": "2026-11-27T13:03:47+00:00",
-    "permalink": "https://www.instagram.com/reel/DftePfnxnX1/",
-    "why": "A warning ('Don't buy X before watching this') creates fear of a costly mistake. Comparing options also gives viewers something to send to friends and family.",
-    "hook_pattern": "Don't [do common thing] before you watch this",
-    "structure": [
-      "Warning hook",
-      "Compare the common options",
-      "Verdict",
-      "Tell viewers to share it with someone who needs it"
-    ],
-    "visual": "Side-by-side comparison of options, with a bold headline.",
-    "speaking": "No speech is available, so the pace is unknown. Likely urgent and direct."
-  },
-  {
-    "at": "2026-11-27T13:03:47+00:00",
-    "permalink": "https://www.instagram.com/reel/DfO_biphqjZ/",
-    "why": "A list of upcoming items ('new upcoming launches') gives a reason to follow and save. The topic is high-interest, so people watch it to stay informed.",
-    "hook_pattern": "New [category] coming soon: here is what to know",
-    "structure": [
-      "Headline promise",
-      "Quick list of items",
-      "Close"
-    ],
-    "visual": "Fast montage of items, with titles and hashtags naming each one.",
-    "speaking": "No speech is available, so the pace is unknown. Likely rapid-fire."
-  },
-  {
-    "at": "2026-11-27T13:03:47+00:00",
     "permalink": "https://www.instagram.com/reel/DfE1LG4txJj/",
     "why": "'Best X under a budget' answers a question people are already searching for. A clear limit (40K) narrows the choice and makes it feel personal.",
     "hook_pattern": "Best [thing] under [limit]",
@@ -851,5 +794,64 @@
     ],
     "visual": "Branded app screens with Hindi and English captions.",
     "speaking": "No narration was available. The caption tone is friendly and reassuring."
+  },
+  {
+    "at": "2026-12-05T12:34:42+00:00",
+    "permalink": "https://www.instagram.com/reel/DgkJn0bStW8/",
+    "why": "It opens on a bold claim ('dream gadget') over a striking visual. Each feature then gets one short sentence, matched by a close-up of it working. The pace never drops, and the 'super useful' feature is saved for last.",
+    "hook_pattern": "This is a dream [tool] for people who [identity/desire]",
+    "structure": [
+      "Bold superlative claim with the product in frame",
+      "'It's X on steroids' one-line reframe",
+      "Demo of feature 1 (pull and it stays)",
+      "Demo of feature 2 (display shows exact number)",
+      "Demo of feature 3 (magnet)",
+      "Save the 'most useful' feature for last (center mode, phone sync)",
+      "Short follow CTA"
+    ],
+    "visual": "Close-up hands demoing the product on a saturated purple/studio background. Big highlighted word-by-word captions in white on purple pills. Quick cuts, one feature per cut.",
+    "speaking": "Very fast, about 4 words/s, almost no pauses, upbeat and confident. Each feature is a short punchy sentence, with emphasis on the payoff word."
+  },
+  {
+    "at": "2026-12-05T12:34:42+00:00",
+    "permalink": "https://www.instagram.com/reel/DgjiUpkI2PH/",
+    "why": "It asks the viewer to judge A against B and invites them to vote. Hiding the names until later gives a reason to engage and come back. It had the best engagement of the set.",
+    "hook_pattern": "Which is better, A or B? You decide before the reveal",
+    "structure": [
+      "Show A and B side by side with no labels",
+      "Viewer judges on their own",
+      "Ask for a vote",
+      "Reveal later"
+    ],
+    "visual": "Same shot shown twice, labelled A and B, with minimal text.",
+    "speaking": "No speech. Judgement is left to the viewer."
+  },
+  {
+    "at": "2026-12-05T12:34:42+00:00",
+    "permalink": "https://www.instagram.com/reel/DgMuDVezFgr/",
+    "why": "A countdown or urgency hook ('sale coming soon') with a siren emoji makes viewers feel they could miss out. It got a lot of views, 179K, even though it came from a low-engagement account.",
+    "hook_pattern": "[Something good] is coming soon, be ready before it lands",
+    "structure": [
+      "Urgent alert hook",
+      "Tease what is coming",
+      "Say when and how to be ready",
+      "Share reminder"
+    ],
+    "visual": "Alert-style graphic with a siren, large text and a bright, flashy palette.",
+    "speaking": "Urgent, short lines, rising energy."
+  },
+  {
+    "at": "2026-12-05T12:34:42+00:00",
+    "permalink": "https://www.instagram.com/reel/DgPVIEYPUmp/",
+    "why": "It poses a value question ('is it actually worth your money?') and puts hard numbers in the title (7000mAh, 128GB). That sets up a verdict the viewer wants to hear.",
+    "hook_pattern": "[Big spec] at a budget price? Is it actually worth it?",
+    "structure": [
+      "Impressive spec at a low price",
+      "Doubt: is it really worth it?",
+      "Specs shown",
+      "Verdict"
+    ],
+    "visual": "Product shots with spec text overlays and emoji.",
+    "speaking": "Casual and curious, ending in a verdict."
   }
 ]

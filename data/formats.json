@@ -1,11 +1,5 @@
 {
   "learned": {
-    "upcoming_list_tease": {
-      "description": "The narrator teases a short list of what's coming. The 3D characters count off 3 items on screen, each with a panel.",
-      "from": "https://www.instagram.com/reel/DgZpDv6BoO-/",
-      "hook_pattern": "[Month] mein aane wale X? (upcoming list tease)",
-      "added": "2026-12-01T21:55:51+00:00"
-    },
     "parent_belief_story": {
       "description": "Tell a small emotional story where a parent quietly helps a student with a form or document. Narrate it softly, and end with the tool solving the problem.",
       "from": "https://www.instagram.com/reel/DgZYGnhh6NR/",
@@ -59,6 +53,12 @@
       "from": "https://www.instagram.com/reel/DgfOjPLIkHQ/",
       "hook_pattern": "[Trusted thing] just got a lot smarter, and here is what changed",
       "added": "2026-12-04T04:50:22+00:00"
+    },
+    "blind_ab_verdict": {
+      "description": "Narrate two anonymous panels, 'File A' and 'File B', where one is the bad version (blurry, too big, rejected) and one is the fixed version. Have the narrator ask which one the portal will accept, then reveal the answer with a tick and a cross within the same reel.",
+      "from": "https://www.instagram.com/reel/DgjiUpkI2PH/",
+      "hook_pattern": "Which is better, A or B? You decide before the reveal",
+      "added": "2026-12-05T12:34:42+00:00"
     }
   }
 }

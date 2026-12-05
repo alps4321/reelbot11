@@ -1,12 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.38,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 15.8
-    },
-    {
       "wps": 3.4,
       "pause_s": 0.0,
       "lang": "hi",
@@ -239,10 +233,16 @@
       "pause_s": 0.32,
       "lang": "en",
       "per_k": 7.0
+    },
+    {
+      "wps": 4.04,
+      "pause_s": 0.32,
+      "lang": "en",
+      "per_k": 3.6
     }
   ],
-  "notes": "The best speakers here keep a fast, steady pace of 3 to 4 words per second with almost no pauses. They stress the adjectives and the numbers, and they pack facts tightly so the viewer has no moment to leave. Our narrator should do the same: short, punchy lines, a tiny beat before each reveal, and a calm, confident tone on the closing line.",
-  "updated": "2026-12-05T04:16:54+00:00",
+  "notes": "The best speaker here (Beebom) keeps a fast pace of about 4 words/s with almost no pauses, using short one-feature sentences and putting the stress on the payoff word. The others rely on visual suspense or urgency instead of talk, so our narration should stay quick and punchy and slow down only on the verdict.",
+  "updated": "2026-12-05T12:34:42+00:00",
   "words_per_second": 3.28,
   "pause_s": 0.34
 }

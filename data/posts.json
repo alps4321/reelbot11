@@ -12024,14 +12024,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 1411,
-      "reach": 1148,
+      "views": 1413,
+      "reach": 1150,
       "likes": 19,
       "comments": 0,
       "shares": 12,
       "saved": 20,
       "avg_watch_s": 7.6,
-      "views_last_hour": 0
+      "views_last_hour": 2
     },
     "history": [
       {
@@ -12646,7 +12646,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "13:00",
     "metrics": {
@@ -12710,6 +12711,17 @@
       {
         "at": "2026-12-03T06:56:56+00:00",
         "hours": 120,
+        "views": 168,
+        "reach": 146,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 7.1
+      },
+      {
+        "at": "2026-12-05T04:15:09+00:00",
+        "hours": 168,
         "views": 168,
         "reach": 146,
         "likes": 2,
@@ -13708,12 +13720,13 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 932,
-      "reach": 750,
+      "views": 933,
+      "reach": 751,
       "likes": 12,
       "comments": 1,
       "shares": 0,
@@ -13780,6 +13793,17 @@
         "shares": 0,
         "saved": 5,
         "total_interactions": 18,
+        "avg_watch_s": 8.0
+      },
+      {
+        "at": "2026-12-05T04:15:08+00:00",
+        "hours": 168,
+        "views": 933,
+        "reach": 751,
+        "likes": 12,
+        "comments": 1,
+        "shares": 0,
+        "saved": 5,
         "avg_watch_s": 8.0
       }
     ]
@@ -15185,8 +15209,8 @@
       "comments": 0,
       "shares": 3,
       "saved": 19,
-      "total_interactions": 49,
-      "avg_watch_s": 9.5
+      "avg_watch_s": 9.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -15517,8 +15541,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 5.5
+      "avg_watch_s": 5.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -15840,7 +15864,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "13:30",
     "metrics": {
@@ -15893,6 +15918,17 @@
       {
         "at": "2026-12-03T06:56:51+00:00",
         "hours": 72,
+        "views": 389,
+        "reach": 318,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 8.4
+      },
+      {
+        "at": "2026-12-05T12:56:26+00:00",
+        "hours": 120,
         "views": 389,
         "reach": 318,
         "likes": 0,
@@ -16194,7 +16230,7 @@
       "shares": 1,
       "saved": 17,
       "avg_watch_s": 9.3,
-      "views_last_hour": 2
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -17163,8 +17199,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 4,
-      "total_interactions": 23,
-      "avg_watch_s": 8.7
+      "avg_watch_s": 8.7,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -17483,8 +17519,8 @@
       "comments": 0,
       "shares": 4,
       "saved": 3,
-      "total_interactions": 17,
-      "avg_watch_s": 9.3
+      "avg_watch_s": 9.3,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -17779,8 +17815,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 3,
-      "avg_watch_s": 5.6
+      "avg_watch_s": 5.6,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -18115,8 +18151,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 4,
-      "avg_watch_s": 6.6
+      "avg_watch_s": 6.6,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -18445,8 +18481,8 @@
       "comments": 0,
       "shares": 4,
       "saved": 8,
-      "total_interactions": 35,
-      "avg_watch_s": 9.9
+      "avg_watch_s": 9.9,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -18718,18 +18754,19 @@
     "posted_at": "2026-12-03T08:00:09+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "13:30",
     "metrics": {
-      "views": 130,
-      "reach": 112,
+      "views": 131,
+      "reach": 114,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 5.3
+      "avg_watch_s": 5.4,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -18755,6 +18792,17 @@
         "saved": 0,
         "total_interactions": 0,
         "avg_watch_s": 5.3
+      },
+      {
+        "at": "2026-12-05T12:56:17+00:00",
+        "hours": 48,
+        "views": 131,
+        "reach": 114,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 5.4
       }
     ]
   },
@@ -19015,8 +19063,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 6.5
+      "avg_watch_s": 6.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -19305,8 +19353,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 6,
-      "avg_watch_s": 7.3
+      "avg_watch_s": 7.3,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -19572,14 +19620,14 @@
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 280,
-      "reach": 230,
+      "views": 284,
+      "reach": 233,
       "likes": 6,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 6,
-      "avg_watch_s": 7.7
+      "avg_watch_s": 7.7,
+      "views_last_hour": 13
     },
     "history": [
       {
@@ -19901,18 +19949,19 @@
     "permalink": "https://www.instagram.com/reel/DghdsahTame/",
     "posted_at": "2026-12-04T11:00:13+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 229,
-      "reach": 203,
+      "views": 234,
+      "reach": 206,
       "likes": 4,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 4,
-      "avg_watch_s": 6.6
+      "avg_watch_s": 6.6,
+      "views_last_hour": 3
     },
     "history": [
       {
@@ -19925,6 +19974,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
+        "avg_watch_s": 6.6
+      },
+      {
+        "at": "2026-12-05T12:56:13+00:00",
+        "hours": 24,
+        "views": 234,
+        "reach": 206,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 6.6
       }
     ]
@@ -20196,14 +20256,14 @@
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 2516,
-      "reach": 1999,
+      "views": 2570,
+      "reach": 2040,
       "likes": 24,
       "comments": 0,
       "shares": 1,
       "saved": 8,
-      "total_interactions": 33,
-      "avg_watch_s": 9.3
+      "avg_watch_s": 9.4,
+      "views_last_hour": 294
     },
     "history": [
       {
@@ -20484,6 +20544,280 @@
     "permalink": "https://www.instagram.com/reel/DgjtCdmpMbM/",
     "posted_at": "2026-12-05T08:00:10+00:00",
     "checked": [],
-    "slot": "13:30"
+    "slot": "13:30",
+    "metrics": {
+      "views": 311,
+      "reach": 254,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "avg_watch_s": 8.2,
+      "views_last_hour": 0
+    }
+  },
+  {
+    "id": "20261205-125843-english",
+    "created_at": "2026-12-05T13:08:43+00:00",
+    "language": "english",
+    "topic": "delete_pages",
+    "hook_style": "how_to",
+    "format": "explainer",
+    "pace": "natural",
+    "distance": null,
+    "answer": null,
+    "idea": "",
+    "plan_reason": "testing a less-tried tool; hook style: explore; format: new test; pace: explore",
+    "title": "Pappu Deletes Pages the Wrong Way",
+    "hook": "Extra pages in your PDF?",
+    "seconds": 21.2,
+    "script": {
+      "title": "Pappu Deletes Pages the Wrong Way",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Extra pages in your PDF?",
+          "emphasis": [
+            "Extra pages"
+          ],
+          "voice": "Pappu has a 20 page PDF. The form wants only 3. How?",
+          "say": "Pappu has a 20 page PDF. The form wants only 3. How?",
+          "label": "FORM LAST DATE: TODAY",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Print it. Cut with scissors?",
+          "emphasis": [
+            "scissors"
+          ],
+          "voice": "Pappu's plan: print it and cut pages.",
+          "say": "Pappu's plan: print it and cut pages.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.6,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Sharma Uncle sees this",
+          "emphasis": [
+            "Uncle"
+          ],
+          "voice": "Sharma Uncle yells, \"Printer is not free!\"",
+          "say": "Sharma Uncle yells, \"Printer is not free!\"",
+          "label": null,
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.8,
+              "look": "right"
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "form.pdf",
+              "size": "",
+              "message": "Only 3 pages allowed"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Chinki has one line",
+          "emphasis": [
+            "one line"
+          ],
+          "voice": "Chinki says... \"Just delete the pages.\"",
+          "say": "Chinki says \"Just delete the pages.\"",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.5,
+              "look": "left"
+            },
+            {
+              "color": "orange",
+              "pose": "stand",
+              "x": -0.7,
+              "look": "right"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Delete PDF Pages",
+          "emphasis": [
+            "Delete PDF Pages"
+          ],
+          "voice": "Open I love documents dot A I. Pick Delete PDF Pages.",
+          "say": "Open ilovedocuments.ai. Pick Delete PDF Pages.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": -0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Select pages to delete"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "20 pages → 3 pages",
+          "emphasis": [
+            "3 pages"
+          ],
+          "voice": "Tick the extra pages... and done!",
+          "say": "Tick the extra pages and done!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.8,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Free. Files stay on device.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Sharma Uncle quietly asks, \"Beta, how?\"",
+          "say": "Sharma Uncle quietly asks, \"Beta, how?\"",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": 0.6,
+              "look": "left",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": -0.7,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "form.pdf",
+              "size": "",
+              "message": "Done"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Save this for your next form.",
+          "say": "Save this for your next form.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "20 pages ko 3 banana hai? Printer nahi, scissors nahi. Bas Delete PDF Pages. Comment karo: aapne kaunsa galat jugaad try kiya?\nilovedocuments.ai",
+      "hashtags": [
+        "#pdf",
+        "#deletepages",
+        "#onlineform",
+        "#india",
+        "#pappu"
+      ]
+    },
+    "caption": "20 pages ko 3 banana hai? Printer nahi, scissors nahi. Bas Delete PDF Pages. Comment karo: aapne kaunsa galat jugaad try kiya?\nilovedocuments.ai\n\n#pdf #deletepages #onlineform #india #pappu",
+    "video": "20261205-125843-english.mp4",
+    "media_id": "18136705636829830",
+    "permalink": "https://www.instagram.com/reel/DgkWhUkpfmW/",
+    "posted_at": "2026-12-05T14:00:14+00:00",
+    "checked": [],
+    "slot": "19:30"
   }
 ]

@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-05T08:00:10+00:00
+Updated 2026-12-05T14:00:14+00:00
 
-Reels made: 74. Posted: 64. Measured: 62.
+Reels made: 75. Posted: 65. Measured: 63.
 
 ## english: results by topic
 
@@ -11,6 +11,7 @@ Reels made: 74. Posted: 64. Measured: 62.
 | general | 2 | 381.5 |
 | unlock_aadhaar | 1 | 301.0 |
 | remove_background | 2 | 236.5 |
+| passport_photo | 1 | 192.0 |
 | merge_pdf | 1 | 145.0 |
 | signature_bg_remover | 1 | 143.0 |
 | split_pdf | 1 | 143.0 |
@@ -18,8 +19,8 @@ Reels made: 74. Posted: 64. Measured: 62.
 | resize_image_kb | 1 | 119.0 |
 | word_to_pdf | 1 | 114.0 |
 | jpg_to_pdf | 1 | 101.0 |
+| sign_pdf | 1 | 100.0 |
 | cheat_sheet_5_tools | 1 | 99.0 |
-| sign_pdf | 1 | 99.0 |
 | pdf_to_word | 1 | 96.0 |
 | compress_image | 1 | 94.0 |
 | compress_pdf_kb | 1 | 92.0 |
@@ -32,11 +33,11 @@ Reels made: 74. Posted: 64. Measured: 62.
 | hook_style | reels | avg score |
 |---|---|---|
 | manual | 3 | 302.7 |
-| how_to | 6 | 181.3 |
+| how_to | 7 | 182.9 |
 | story_open | 2 | 131.0 |
 | bold_claim | 2 | 114.5 |
 | question | 2 | 107.5 |
-| problem | 2 | 97.5 |
+| problem | 2 | 98.0 |
 | contrarian | 2 | 93.0 |
 | number | 1 | 55.0 |
 
@@ -47,13 +48,14 @@ Reels made: 74. Posted: 64. Measured: 62.
 | same_task_before_after | 1 | 359.0 |
 | manual | 3 | 302.7 |
 | deadline_story | 2 | 210.0 |
+| boss_junior | 1 | 192.0 |
 | one_demo_watch_this | 1 | 143.0 |
 | did_you_know | 1 | 130.0 |
 | what_if | 1 | 114.0 |
 | story | 6 | 103.0 |
 | secret_answer | 1 | 101.0 |
+| two_friends | 1 | 100.0 |
 | cheat_sheet | 1 | 99.0 |
-| two_friends | 1 | 99.0 |
 | discovery | 1 | 92.0 |
 | myth_buster | 1 | 55.0 |
 
@@ -61,8 +63,8 @@ Reels made: 74. Posted: 64. Measured: 62.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 10 | 159.0 |
-| calm | 2 | 106.5 |
+| natural | 11 | 162.0 |
+| calm | 2 | 107.0 |
 | brisk | 3 | 75.7 |
 
 ## english: results by distance
@@ -76,25 +78,25 @@ Reels made: 74. Posted: 64. Measured: 62.
 
 **Keep**
 
-- Lead with a concrete, relatable situation or question tied to a real task. The best non-manual reels do this: 'Can one selfie become an ID photo?' (450 views, 359 score) and 'Aadhaar PDF won't open?' (364 views, 301 score).
-- Keep hooks short, about 5 to 8 words, and name one specific document pain point. Examples are Aadhaar PDF, ID photo and signature background.
-- Use a visible transformation or fix, such as same_task_before_after or deadline_story. These formats took the top two non-manual spots with avg watch of 6.2 to 6.7s, against 4.1s or less for the weakest formats.
-- Use person-in-a-deadline story hooks with a name and a time. 'Meena signed on paper at 10 PM.' got 7 shares, the most of any topic-specific reel. 'Why did Rohan miss his own interview?' held 8.1s average watch.
-- Aim at 20 to 30s with one task per reel. Every reel with avg watch of 6s or more is a single-task reel of 20 to 31s.
+- Lead with a concrete, relatable problem or outcome in the hook (e.g. 'Can one selfie become an ID photo?', 'Aadhaar PDF won't open?'). The top non-manual reels, at 359 and 301, both do this, and both are how_to hooks about ID/government-document tasks.
+- Keep reels around 20-24s with one clear task shown. The top three non-manual reels are 21s, 21s and 22s, and they average 6.2-6.7s watched, which is a high share of their length.
+- Use ID, passport and Aadhaar-style document topics (remove_background, unlock_aadhaar, passport_photo). They hold the top organic spots, though each is a single reel.
+- Use a before/after or same-task demo format. same_task_before_after leads the organic reels, and one_demo_watch_this and what_if also reach decent views.
+- Use story or question hooks that create a gap (e.g. 'Why did Rohan miss his own interview?'). That reel had the best watch time among stories at 8.1s, and it was the only reel with a comment. The signature story had 7 shares.
 
 **Avoid**
 
-- Avoid listicle or cheat-sheet reels that cover several tools, such as 'Stop paying the cyber cafe for these 5 things'. They run 32s, hold only 4.1s average watch and score 99.
-- Avoid vague, cryptic or fear-style hooks that don't say the task. 'Sign a PDF. No printer?' and '1 forward is all it takes.' scored 99 and 55. The second had the lowest watch time (3.3s) and the fewest views (82).
-- Avoid spec-number hooks like 'Your PDF is 5 MB. The form says 200 KB.' This reel got 4.1s average watch and 0 engagement. Its topic, compress_pdf_kb, is only one data point, so it is not proven bad.
-- Avoid generic manual or promo captions. 'Any PDF or photo job – one free website' got 1.7s average watch and 0 saves. The top two scores are manual posts, so those scores are probably noise, not a lesson.
-- Don't expect saves or comments from any current format. 15 of the 19 reels have 0 saves and 16 of 19 have 0 comments. Interaction is too thin to rank formats on.
+- Cheat-sheet, myth-buster and number-style formats at 25-32s. cheat_sheet_5_tools (4.1s watched) and protect_pdf (3.3s watched, 82 views) are among the lowest.
+- Hooks that state a problem as a spec or a stat rather than a person or an outcome (e.g. 'Your PDF is 5 MB. The form says 200 KB.'). It got only 4.1s watched and 0 engagement.
+- Reels longer than 29s. The 29-32s reels sit in the lower half, with the exception of the 30s Rohan story.
+- Generic or abstract hooks without a specific task, such as 'Any PDF or photo job – one free website'. It had only 1.7s watched.
+- Treating the top 'manual' scores as a template. They come from hashtag and website-promo posts, and their score comes from shares (18 on one) rather than a repeatable format.
 
 **Next Tests**
 
-- Run the same hook style on the same topic in 2 formats to separate hook from format: remove_background as how_to with same_task_before_after (359) against a deadline_story version. Currently one reel each, so the gap could be chance.
-- Rebuild the weak cheat_sheet_5_tools into 5 single-task reels of 20 to 25s, each opening on a named situation like 'Aadhaar PDF won't open?'. Check whether per-reel avg watch beats 4.1s.
-- Test a deadline_story or named-person story on a high-intent topic that has not had one yet (compress_pdf_kb or sign_pdf), with a share prompt on the last frame. Shares were the one strong signal on story reels, but 7 shares is a small sample.
+- Make 3 more ID/government-document how_to reels at ~21s (e.g. photo size for exam forms, signature resize, Aadhaar-related) using the same_task_before_after format. Check whether the 300+ scores repeat or were a one-off.
+- Re-run the Rohan-style question + story hook on a document topic that works (e.g. passport_photo or remove_background), and compare watch time and comments against the plain how_to hook.
+- Compress the weak cheat_sheet and compress_pdf_kb topics into a single ~20s before/after demo with a person-focused hook. This tests whether format and length drive the gap, or the topic.
 
 ## hinglish: results by topic
 
@@ -183,13 +185,14 @@ Reels made: 74. Posted: 64. Measured: 62.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-05 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgjtCdmpMbM/) |
-| 2026-12-04 | hinglish | id_card_print | secret_answer | Aadhaar printout nakli nahi hota | 2516 | 9.3 | 24 | 0 | 1 | 8 |  | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
-| 2026-12-04 | english | passport_photo | boss_junior | Passport photo at home? Really? | 229 | 6.6 | 4 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DghdsahTame/) |
-| 2026-12-04 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hai? | 280 | 7.7 | 6 | 0 | 0 | 0 | 272 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
+| 2026-12-05 | english | delete_pages | explainer | Extra pages in your PDF? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgkWhUkpfmW/) |
+| 2026-12-05 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 | 311 | 8.2 | 4 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgjtCdmpMbM/) |
+| 2026-12-04 | hinglish | id_card_print | secret_answer | Aadhaar printout nakli nahi hota | 2570 | 9.4 | 24 | 0 | 1 | 8 |  | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
+| 2026-12-04 | english | passport_photo | boss_junior | Passport photo at home? Really? | 234 | 6.6 | 4 | 0 | 0 | 0 | 192 | [open](https://www.instagram.com/reel/DghdsahTame/) |
+| 2026-12-04 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hai? | 284 | 7.7 | 6 | 0 | 0 | 0 | 272 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
 | 2026-12-03 | hinglish | id_card_print | secret_answer | Masked Aadhaar = poora number nahi | 297 | 7.3 | 4 | 0 | 0 | 1 | 262 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
 | 2026-12-03 | hinglish | bank_statement_excel | secret_answer | HDFC statement PDF ka password? 🔒 | 227 | 6.5 | 0 | 0 | 0 | 0 | 213 | [open](https://www.instagram.com/reel/DgfisC6BVki/) |
-| 2026-12-03 | english | sign_pdf | two_friends | Sign a PDF. No printer? | 130 | 5.3 | 0 | 0 | 0 | 0 | 99 | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
+| 2026-12-03 | english | sign_pdf | two_friends | Sign a PDF. No printer? | 131 | 5.4 | 0 | 0 | 0 | 0 | 100 | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
 | 2026-12-03 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hota | 1868 | 9.9 | 23 | 0 | 4 | 8 | 1868 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
 | 2026-12-02 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 176 | 6.6 | 4 | 0 | 0 | 0 | 146 | [open](https://www.instagram.com/reel/DgcoKyit7UU/) |
 | 2026-12-02 | english | split_pdf | one_demo_watch_this | Big PDF ke tukde kaise karein? | 174 | 5.6 | 2 | 0 | 0 | 1 | 143 | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |
@@ -205,13 +208,13 @@ Reels made: 74. Posted: 64. Measured: 62.
 | 2026-11-28 | english | remove_background | what_if | What if your photo background was white in 5 seconds? | 144 | 6.3 | 2 | 0 | 0 | 0 | 114 | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |
 | 2026-11-28 | hinglish | bank_statement_excel | secret_answer | HDFC PDF ka password kya hai? | 221 | 9.2 | 2 | 0 | 0 | 0 | 216 | [open](https://www.instagram.com/reel/DgSpaAShQjX/) |
 | 2026-11-28 | hinglish | general | magic_trick | Phone dekhe bina battery % aur exact umar? | 171 | 8.1 | 3 | 0 | 0 | 0 | 119 | [open](https://www.instagram.com/reel/DgSchH5BYeA/) |
-| 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! | 932 | 8.0 | 12 | 1 | 0 | 5 | 910 | [open](https://www.instagram.com/reel/DgSCW0BvYwF/) |
+| 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! | 933 | 8.0 | 12 | 1 | 0 | 5 | 910 | [open](https://www.instagram.com/reel/DgSCW0BvYwF/) |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hai? |  |  |  |  |  |  |  | dry run |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hota |  |  |  |  |  |  |  | dry run |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN ka password PAN number nahi hai |  |  |  |  |  |  |  | dry run |
 | 2026-11-28 | english | convert_image | did_you_know | Your iPhone photo is secretly not a JPG. | 168 | 7.1 | 2 | 0 | 0 | 0 | 130 | [open](https://www.instagram.com/reel/DgRoCPAgezW/) |
 | 2026-11-28 | hinglish | id_card_print | secret_answer | Aadhaar ka print out original jitna valid hai? | 149 | 5.3 | 1 | 0 | 0 | 0 | 105 | [open](https://www.instagram.com/reel/DgRaeCMhwbc/) |
-| 2026-11-27 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password, Aadhaar number nahi hota. | 1411 | 7.6 | 19 | 0 | 12 | 20 | 1308 | [open](https://www.instagram.com/reel/DgPsFnATBVV/) |
+| 2026-11-27 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password, Aadhaar number nahi hota. | 1413 | 7.6 | 19 | 0 | 12 | 20 | 1308 | [open](https://www.instagram.com/reel/DgPsFnATBVV/) |
 | 2026-11-27 | english | pdf_to_word | story | Priya's interview call came at 6 PM. | 122 | 7.2 | 1 | 0 | 0 | 0 | 96 | [open](https://www.instagram.com/reel/DgPDPs1MmXt/) |
 | 2026-11-27 | hinglish | id_card_print | secret_answer | Masked Aadhaar kya hota hai? | 146 | 3.1 | 2 | 0 | 0 | 0 | 93 | [open](https://www.instagram.com/reel/DgO1I2mudzS/) |
 | 2026-11-26 | hinglish | bank_statement_excel | secret_answer | HDFC bank statement PDF ka password kya hai? | 139 | 5.1 | 1 | 0 | 0 | 1 | 97 | [open](https://www.instagram.com/reel/DgNHnVtxwdX/) |

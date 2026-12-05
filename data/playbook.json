@@ -23,26 +23,26 @@
     ]
   },
   "english": {
-    "measured": 20,
-    "updated": "2026-12-04T09:58:33+00:00",
+    "measured": 21,
+    "updated": "2026-12-05T12:58:32+00:00",
     "keep": [
-      "Lead with a concrete, relatable situation or question tied to a real task. The best non-manual reels do this: 'Can one selfie become an ID photo?' (450 views, 359 score) and 'Aadhaar PDF won't open?' (364 views, 301 score).",
-      "Keep hooks short, about 5 to 8 words, and name one specific document pain point. Examples are Aadhaar PDF, ID photo and signature background.",
-      "Use a visible transformation or fix, such as same_task_before_after or deadline_story. These formats took the top two non-manual spots with avg watch of 6.2 to 6.7s, against 4.1s or less for the weakest formats.",
-      "Use person-in-a-deadline story hooks with a name and a time. 'Meena signed on paper at 10 PM.' got 7 shares, the most of any topic-specific reel. 'Why did Rohan miss his own interview?' held 8.1s average watch.",
-      "Aim at 20 to 30s with one task per reel. Every reel with avg watch of 6s or more is a single-task reel of 20 to 31s."
+      "Lead with a concrete, relatable problem or outcome in the hook (e.g. 'Can one selfie become an ID photo?', 'Aadhaar PDF won't open?'). The top non-manual reels, at 359 and 301, both do this, and both are how_to hooks about ID/government-document tasks.",
+      "Keep reels around 20-24s with one clear task shown. The top three non-manual reels are 21s, 21s and 22s, and they average 6.2-6.7s watched, which is a high share of their length.",
+      "Use ID, passport and Aadhaar-style document topics (remove_background, unlock_aadhaar, passport_photo). They hold the top organic spots, though each is a single reel.",
+      "Use a before/after or same-task demo format. same_task_before_after leads the organic reels, and one_demo_watch_this and what_if also reach decent views.",
+      "Use story or question hooks that create a gap (e.g. 'Why did Rohan miss his own interview?'). That reel had the best watch time among stories at 8.1s, and it was the only reel with a comment. The signature story had 7 shares."
     ],
     "avoid": [
-      "Avoid listicle or cheat-sheet reels that cover several tools, such as 'Stop paying the cyber cafe for these 5 things'. They run 32s, hold only 4.1s average watch and score 99.",
-      "Avoid vague, cryptic or fear-style hooks that don't say the task. 'Sign a PDF. No printer?' and '1 forward is all it takes.' scored 99 and 55. The second had the lowest watch time (3.3s) and the fewest views (82).",
-      "Avoid spec-number hooks like 'Your PDF is 5 MB. The form says 200 KB.' This reel got 4.1s average watch and 0 engagement. Its topic, compress_pdf_kb, is only one data point, so it is not proven bad.",
-      "Avoid generic manual or promo captions. 'Any PDF or photo job – one free website' got 1.7s average watch and 0 saves. The top two scores are manual posts, so those scores are probably noise, not a lesson.",
-      "Don't expect saves or comments from any current format. 15 of the 19 reels have 0 saves and 16 of 19 have 0 comments. Interaction is too thin to rank formats on."
+      "Cheat-sheet, myth-buster and number-style formats at 25-32s. cheat_sheet_5_tools (4.1s watched) and protect_pdf (3.3s watched, 82 views) are among the lowest.",
+      "Hooks that state a problem as a spec or a stat rather than a person or an outcome (e.g. 'Your PDF is 5 MB. The form says 200 KB.'). It got only 4.1s watched and 0 engagement.",
+      "Reels longer than 29s. The 29-32s reels sit in the lower half, with the exception of the 30s Rohan story.",
+      "Generic or abstract hooks without a specific task, such as 'Any PDF or photo job – one free website'. It had only 1.7s watched.",
+      "Treating the top 'manual' scores as a template. They come from hashtag and website-promo posts, and their score comes from shares (18 on one) rather than a repeatable format."
     ],
     "next_tests": [
-      "Run the same hook style on the same topic in 2 formats to separate hook from format: remove_background as how_to with same_task_before_after (359) against a deadline_story version. Currently one reel each, so the gap could be chance.",
-      "Rebuild the weak cheat_sheet_5_tools into 5 single-task reels of 20 to 25s, each opening on a named situation like 'Aadhaar PDF won't open?'. Check whether per-reel avg watch beats 4.1s.",
-      "Test a deadline_story or named-person story on a high-intent topic that has not had one yet (compress_pdf_kb or sign_pdf), with a share prompt on the last frame. Shares were the one strong signal on story reels, but 7 shares is a small sample."
+      "Make 3 more ID/government-document how_to reels at ~21s (e.g. photo size for exam forms, signature resize, Aadhaar-related) using the same_task_before_after format. Check whether the 300+ scores repeat or were a one-off.",
+      "Re-run the Rohan-style question + story hook on a document topic that works (e.g. passport_photo or remove_background), and compare watch time and comments against the plain how_to hook.",
+      "Compress the weak cheat_sheet and compress_pdf_kb topics into a single ~20s before/after demo with a person-focused hook. This tests whether format and length drive the gap, or the topic."
     ]
   }
 }

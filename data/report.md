@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-05T14:02:32+00:00
+Updated 2026-12-05T15:41:46+00:00
 
-Reels made: 74. Posted: 64. Measured: 63.
+Reels made: 75. Posted: 65. Measured: 63.
 
 ## english: results by topic
 
@@ -185,6 +185,7 @@ Reels made: 74. Posted: 64. Measured: 63.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-05 | english | delete_pages | explainer | Extra pages in your PDF? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgkWhUkpfmW/) |
 | 2026-12-05 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 | 311 | 8.2 | 4 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgjtCdmpMbM/) |
 | 2026-12-04 | hinglish | id_card_print | secret_answer | Aadhaar printout nakli nahi hota | 2572 | 9.4 | 24 | 0 | 1 | 8 |  | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
 | 2026-12-04 | english | passport_photo | boss_junior | Passport photo at home? Really? | 234 | 6.6 | 4 | 0 | 0 | 0 | 192 | [open](https://www.instagram.com/reel/DghdsahTame/) |

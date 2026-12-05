@@ -13819,7 +13819,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "language": "hinglish",
     "topic": "general",
@@ -13898,6 +13899,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 3,
+        "avg_watch_s": 8.1
+      },
+      {
+        "at": "2026-12-05T12:56:32+00:00",
+        "hours": 168,
+        "views": 171,
+        "reach": 141,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 8.1
       }
     ]

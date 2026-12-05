@@ -1,16 +1,17 @@
 # Live reel stats
 
-Updated 05 Dec 2026, 09:45 AM India time (refreshed about every 5 minutes)
+Updated 05 Dec 2026, 06:26 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-05 | Printout nakli nahi hota. UIDAI ke hisaab se lette | 2276 | +2276 | 9.2 | 19 | 0 | 1 | 7 | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
-| 2026-12-04 | Sharma Uncle shouted. Pappu panicked. Passport Pho | 231 | +2 | 6.6 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DghdsahTame/) |
-| 2026-12-04 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 271 | +10 | 7.6 | 6 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
+| 2026-12-05 | e-PAN PDF ka password = DOB, DDMMYYYY. Bina space! | 311 | +0 | 8.2 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgjtCdmpMbM/) |
+| 2026-12-05 | Printout nakli nahi hota. UIDAI ke hisaab se lette | 2570 | +294 | 9.4 | 24 | 0 | 1 | 8 | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
+| 2026-12-04 | Sharma Uncle shouted. Pappu panicked. Passport Pho | 234 | +3 | 6.6 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DghdsahTame/) |
+| 2026-12-04 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 284 | +13 | 7.7 | 6 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
 | 2026-12-04 | Masked Aadhaar: pehle 8 digit xxxx-xxxx, sirf last | 297 | +0 | 7.3 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
 | 2026-12-03 | HDFC NetBanking ya app se download kiye statement  | 227 | +0 | 6.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgfisC6BVki/) |
 | 2026-12-03 | Pappu signed on paper. The form wanted a PDF. 😅 | 131 | +0 | 5.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
-| 2026-12-03 | e-PAN ka password PAN number nahi, aapki DOB hai:  | 1868 | +1 | 9.9 | 23 | 0 | 4 | 8 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
+| 2026-12-03 | e-PAN ka password PAN number nahi, aapki DOB hai:  | 1868 | +0 | 9.9 | 23 | 0 | 4 | 8 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
 | 2026-12-02 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 176 | +0 | 6.6 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgcoKyit7UU/) |
 | 2026-12-02 | 60 pages ka PDF, portal ko chahiye sirf 5. Split P | 174 | +0 | 5.6 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |
 | 2026-12-02 | Print wala Aadhaar bhi valid hai, UIDAI ke hisaab  | 1285 | +0 | 9.3 | 10 | 0 | 4 | 3 | [open](https://www.instagram.com/reel/DgbCQFTIjqw/) |
@@ -28,7 +29,7 @@ Updated 05 Dec 2026, 09:45 AM India time (refreshed about every 5 minutes)
 | 2026-11-28 | e-PAN ka password PAN number nahi hota. Birthday D | 933 | +0 | 8.0 | 12 | 1 | 0 | 5 | [open](https://www.instagram.com/reel/DgSCW0BvYwF/) |
 | 2026-11-28 | Your iPhone photo opens fine, but the form says wr | 168 | +0 | 7.1 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgRoCPAgezW/) |
 | 2026-11-28 | Aadhaar ka print out lene se pehle doubt tha? UIDA | 149 | +0 | 5.3 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgRaeCMhwbc/) |
-| 2026-11-27 | Aadhaar PDF ka password number nahi, naam ke 4 CAP | 1411 | +0 | 7.6 | 19 | 0 | 12 | 20 | [open](https://www.instagram.com/reel/DgPsFnATBVV/) |
+| 2026-11-27 | Aadhaar PDF ka password number nahi, naam ke 4 CAP | 1413 | +2 | 7.6 | 19 | 0 | 12 | 20 | [open](https://www.instagram.com/reel/DgPsFnATBVV/) |
 | 2026-11-27 | Priya had a PDF resume, one wrong phone number and | 122 | +0 | 7.2 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgPDPs1MmXt/) |
 | 2026-11-27 | Masked Aadhaar mein sirf last 4 digit dikhte hain, | 146 | +0 | 3.1 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgO1I2mudzS/) |
 | 2026-11-26 | HDFC statement PDF khul nahi raha? NetBanking ya a | 139 | +0 | 5.1 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgNHnVtxwdX/) |
@@ -53,4 +54,3 @@ Updated 05 Dec 2026, 09:45 AM India time (refreshed about every 5 minutes)
 | 2026-11-20 | 5 photos, form mein sirf 1 PDF ka option. Ab pata  | 116 | +0 | 3.5 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Df9ImnMjua7/) |
 | 2026-11-19 | Shahad 3000 saal baad bhi theek mil sakta hai, kyu | 222 | +0 | 7.6 | 3 | 2 | 0 | 2 | [open](https://www.instagram.com/reel/Df7GVN1EsuW/) |
 | 2026-11-19 | Rohan learned it the hard way: important mails can | 144 | +0 | 8.1 | 2 | 1 | 0 | 0 | [open](https://www.instagram.com/reel/Df6etz3jcm7/) |
-| 2026-11-19 | Screenshot lena shortcut lagta hai, par form mein  | 187 | +0 | 8.8 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Df6PCtYDKsH/) |

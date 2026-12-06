@@ -17275,7 +17275,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "16:30",
     "metrics": {
@@ -17285,8 +17286,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 4,
-      "avg_watch_s": 8.7,
-      "views_last_hour": 0
+      "total_interactions": 23,
+      "avg_watch_s": 8.7
     },
     "history": [
       {
@@ -17328,6 +17329,18 @@
       {
         "at": "2026-12-04T14:55:51+00:00",
         "hours": 72,
+        "views": 1630,
+        "reach": 1364,
+        "likes": 19,
+        "comments": 0,
+        "shares": 0,
+        "saved": 4,
+        "total_interactions": 23,
+        "avg_watch_s": 8.7
+      },
+      {
+        "at": "2026-12-06T13:41:34+00:00",
+        "hours": 120,
         "views": 1630,
         "reach": 1364,
         "likes": 19,
@@ -20110,7 +20123,8 @@
     "posted_at": "2026-12-04T11:00:13+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "16:30",
     "metrics": {
@@ -20120,8 +20134,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 6.6,
-      "views_last_hour": 0
+      "total_interactions": 4,
+      "avg_watch_s": 6.6
     },
     "history": [
       {
@@ -20145,6 +20159,18 @@
         "comments": 0,
         "shares": 0,
         "saved": 0,
+        "avg_watch_s": 6.6
+      },
+      {
+        "at": "2026-12-06T13:41:35+00:00",
+        "hours": 48,
+        "views": 234,
+        "reach": 206,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 4,
         "avg_watch_s": 6.6
       }
     ]

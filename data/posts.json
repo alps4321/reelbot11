@@ -15247,7 +15247,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "19:30",
     "metrics": {
@@ -15319,6 +15320,17 @@
         "shares": 3,
         "saved": 19,
         "total_interactions": 49,
+        "avg_watch_s": 9.5
+      },
+      {
+        "at": "2026-12-06T09:56:29+00:00",
+        "hours": 168,
+        "views": 1568,
+        "reach": 1207,
+        "likes": 26,
+        "comments": 0,
+        "shares": 3,
+        "saved": 19,
         "avg_watch_s": 9.5
       }
     ]
@@ -21044,7 +21056,8 @@
     "permalink": "https://www.instagram.com/reel/DgkWhUkpfmW/",
     "posted_at": "2026-12-05T14:00:14+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "19:30",
     "metrics": {
@@ -21054,8 +21067,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 3.7,
-      "views_last_hour": 3
+      "total_interactions": 1,
+      "avg_watch_s": 3.7
     },
     "history": [
       {
@@ -21063,6 +21076,18 @@
         "hours": 6,
         "views": 127,
         "reach": 105,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 3.7
+      },
+      {
+        "at": "2026-12-06T15:43:28+00:00",
+        "hours": 24,
+        "views": 130,
+        "reach": 106,
         "likes": 1,
         "comments": 0,
         "shares": 0,

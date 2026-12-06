@@ -1,6 +1,6 @@
 # ReelBot report
 
-Updated 2026-12-06T13:41:35+00:00
+Updated 2026-12-06T15:43:28+00:00
 
 Reels made: 77. Posted: 67. Measured: 65.
 
@@ -25,6 +25,7 @@ Reels made: 77. Posted: 67. Measured: 65.
 | compress_image | 1 | 94.0 |
 | compress_pdf_kb | 1 | 92.0 |
 | resize_signature_kb | 1 | 91.0 |
+| delete_pages | 1 | 89.0 |
 | bank_statement_excel | 1 | 80.0 |
 | protect_pdf | 1 | 55.0 |
 
@@ -33,7 +34,7 @@ Reels made: 77. Posted: 67. Measured: 65.
 | hook_style | reels | avg score |
 |---|---|---|
 | manual | 3 | 302.7 |
-| how_to | 7 | 182.7 |
+| how_to | 8 | 171.0 |
 | story_open | 2 | 131.0 |
 | bold_claim | 2 | 114.5 |
 | question | 2 | 107.5 |
@@ -57,13 +58,14 @@ Reels made: 77. Posted: 67. Measured: 65.
 | two_friends | 1 | 100.0 |
 | cheat_sheet | 1 | 99.0 |
 | discovery | 1 | 92.0 |
+| explainer | 1 | 89.0 |
 | myth_buster | 1 | 55.0 |
 
 ## english: results by pace
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 11 | 161.9 |
+| natural | 12 | 155.8 |
 | calm | 2 | 107.0 |
 | brisk | 3 | 75.7 |
 
@@ -187,7 +189,7 @@ Reels made: 77. Posted: 67. Measured: 65.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-06 | hinglish | id_card_print | secret_answer | Masked Aadhaar kya hota hai? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dgmm0tvsMTF/) |
 | 2026-12-06 | hinglish | bank_statement_excel | secret_answer | HDFC PDF password account number nahi! | 743 | 8.5 | 4 | 0 | 0 | 2 |  | [open](https://www.instagram.com/reel/DglpIBxhVSk/) |
-| 2026-12-05 | english | delete_pages | explainer | Extra pages in your PDF? | 130 | 3.7 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgkWhUkpfmW/) |
+| 2026-12-05 | english | delete_pages | explainer | Extra pages in your PDF? | 130 | 3.7 | 1 | 0 | 0 | 0 | 89 | [open](https://www.instagram.com/reel/DgkWhUkpfmW/) |
 | 2026-12-05 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 | 316 | 8.2 | 4 | 0 | 0 | 0 | 300 | [open](https://www.instagram.com/reel/DgjtCdmpMbM/) |
 | 2026-12-04 | hinglish | id_card_print | secret_answer | Aadhaar printout nakli nahi hota | 2648 | 9.4 | 24 | 0 | 1 | 8 | 2842 | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
 | 2026-12-04 | english | passport_photo | boss_junior | Passport photo at home? Really? | 234 | 6.6 | 4 | 0 | 0 | 0 | 191 | [open](https://www.instagram.com/reel/DghdsahTame/) |

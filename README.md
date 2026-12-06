@@ -1,10 +1,10 @@
 # Live reel stats
 
-Updated 06 Dec 2026, 03:26 PM India time (refreshed about every 5 minutes)
+Updated 06 Dec 2026, 04:23 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 | HDFC NetBanking/app statement ka password = Custom | 743 | +595 | 8.5 | 4 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/DglpIBxhVSk/) |
+| 2026-12-06 | HDFC NetBanking/app statement ka password = Custom | 790 | +642 | 8.5 | 4 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/DglpIBxhVSk/) |
 | 2026-12-05 | 20 pages ko 3 banana hai? Printer nahi, scissors n | 130 | +3 | 3.7 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgkWhUkpfmW/) |
 | 2026-12-05 | e-PAN PDF ka password = DOB, DDMMYYYY. Bina space! | 316 | +2 | 8.2 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgjtCdmpMbM/) |
 | 2026-12-05 | Printout nakli nahi hota. UIDAI ke hisaab se lette | 2648 | +5 | 9.4 | 24 | 0 | 1 | 8 | [open](https://www.instagram.com/reel/DgivXtahL8L/) |

@@ -13725,14 +13725,14 @@
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 933,
-      "reach": 751,
+      "views": 934,
+      "reach": 752,
       "likes": 12,
       "comments": 1,
       "shares": 0,
       "saved": 5,
       "avg_watch_s": 8.0,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -14898,7 +14898,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "10:30",
     "metrics": {
@@ -14963,6 +14964,17 @@
       {
         "at": "2026-12-04T03:56:18+00:00",
         "hours": 120,
+        "views": 1723,
+        "reach": 1437,
+        "likes": 22,
+        "comments": 0,
+        "shares": 0,
+        "saved": 4,
+        "avg_watch_s": 10.2
+      },
+      {
+        "at": "2026-12-06T02:38:34+00:00",
+        "hours": 168,
         "views": 1723,
         "reach": 1437,
         "likes": 22,
@@ -16260,14 +16272,14 @@
     ],
     "slot": "22:30",
     "metrics": {
-      "views": 2069,
-      "reach": 1695,
+      "views": 2071,
+      "reach": 1696,
       "likes": 28,
       "comments": 0,
       "shares": 1,
       "saved": 17,
-      "total_interactions": 46,
-      "avg_watch_s": 9.3
+      "avg_watch_s": 9.3,
+      "views_last_hour": 2
     },
     "history": [
       {
@@ -16597,8 +16609,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 4.7
+      "avg_watch_s": 4.7,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -16935,7 +16947,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "07:30",
     "metrics": {
@@ -16988,6 +17001,17 @@
       {
         "at": "2026-12-04T03:56:13+00:00",
         "hours": 72,
+        "views": 364,
+        "reach": 305,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 6.7
+      },
+      {
+        "at": "2026-12-06T02:38:30+00:00",
+        "hours": 120,
         "views": 364,
         "reach": 305,
         "likes": 3,
@@ -18545,7 +18569,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "07:30",
     "metrics": {
@@ -18591,6 +18616,17 @@
         "shares": 4,
         "saved": 8,
         "total_interactions": 35,
+        "avg_watch_s": 9.9
+      },
+      {
+        "at": "2026-12-06T02:38:27+00:00",
+        "hours": 72,
+        "views": 1868,
+        "reach": 1526,
+        "likes": 23,
+        "comments": 0,
+        "shares": 4,
+        "saved": 8,
         "avg_watch_s": 9.9
       }
     ]
@@ -18829,7 +18865,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "13:30",
     "metrics": {
@@ -18870,6 +18907,17 @@
       {
         "at": "2026-12-05T12:56:17+00:00",
         "hours": 48,
+        "views": 131,
+        "reach": 114,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 5.4
+      },
+      {
+        "at": "2026-12-06T09:56:21+00:00",
+        "hours": 72,
         "views": 131,
         "reach": 114,
         "likes": 0,
@@ -19132,14 +19180,14 @@
     ],
     "slot": "22:30",
     "metrics": {
-      "views": 227,
-      "reach": 193,
+      "views": 228,
+      "reach": 194,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 6.5
+      "avg_watch_s": 6.5,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -19441,8 +19489,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 6,
-      "avg_watch_s": 7.2
+      "avg_watch_s": 7.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -19716,18 +19764,19 @@
     "posted_at": "2026-12-04T05:00:11+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 284,
-      "reach": 233,
+      "views": 287,
+      "reach": 235,
       "likes": 6,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 7.7,
-      "views_last_hour": 13
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -19752,6 +19801,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 6,
+        "avg_watch_s": 7.7
+      },
+      {
+        "at": "2026-12-06T09:56:18+00:00",
+        "hours": 48,
+        "views": 287,
+        "reach": 235,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 7.7
       }
     ]
@@ -20061,7 +20121,7 @@
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 6.6,
-      "views_last_hour": 3
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -20357,14 +20417,14 @@
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 2635,
-      "reach": 2086,
+      "views": 2648,
+      "reach": 2099,
       "likes": 24,
       "comments": 0,
       "shares": 1,
       "saved": 8,
-      "total_interactions": 33,
-      "avg_watch_s": 9.4
+      "avg_watch_s": 9.4,
+      "views_last_hour": 5
     },
     "history": [
       {
@@ -20657,18 +20717,19 @@
     "permalink": "https://www.instagram.com/reel/DgjtCdmpMbM/",
     "posted_at": "2026-12-05T08:00:10+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "13:30",
     "metrics": {
-      "views": 311,
-      "reach": 254,
+      "views": 316,
+      "reach": 259,
       "likes": 4,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 8.2,
-      "views_last_hour": 0
+      "views_last_hour": 2
     },
     "history": [
       {
@@ -20676,6 +20737,17 @@
         "hours": 6,
         "views": 311,
         "reach": 254,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 8.2
+      },
+      {
+        "at": "2026-12-06T09:56:14+00:00",
+        "hours": 24,
+        "views": 316,
+        "reach": 259,
         "likes": 4,
         "comments": 0,
         "shares": 0,
@@ -20950,14 +21022,14 @@
     ],
     "slot": "19:30",
     "metrics": {
-      "views": 127,
-      "reach": 105,
+      "views": 130,
+      "reach": 106,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 3.7
+      "avg_watch_s": 3.7,
+      "views_last_hour": 3
     },
     "history": [
       {
@@ -21210,7 +21282,287 @@
     "media_id": "18123914366083373",
     "permalink": "https://www.instagram.com/reel/DglpIBxhVSk/",
     "posted_at": "2026-12-06T02:00:10+00:00",
+    "checked": [
+      6
+    ],
+    "slot": "07:30",
+    "metrics": {
+      "views": 743,
+      "reach": 607,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "saved": 2,
+      "avg_watch_s": 8.5,
+      "views_last_hour": 595
+    },
+    "history": [
+      {
+        "at": "2026-12-06T09:56:13+00:00",
+        "hours": 6,
+        "views": 743,
+        "reach": 607,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 2,
+        "avg_watch_s": 8.5
+      }
+    ]
+  },
+  {
+    "id": "20261206-095846-hinglish",
+    "created_at": "2026-12-06T10:09:39+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "question",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "masked_aadhaar",
+    "idea": "",
+    "plan_reason": "testing a less-tried tool; proven formula slot; hook style: best so far; format: best so far; pace: best so far",
+    "title": "Masked Aadhaar: Pappu ka Darr",
+    "hook": "Masked Aadhaar kya hota hai?",
+    "seconds": 20.3,
+    "script": {
+      "title": "Masked Aadhaar: Pappu ka Darr",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Masked Aadhaar kya hota hai?",
+          "emphasis": [
+            "Masked Aadhaar"
+          ],
+          "voice": "मास्क्ड आधार क्या होता है?",
+          "say": "Masked Aadhaar kya hota hai?",
+          "label": "4:45 PM",
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": -0.6,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "point",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Pappu ne poora number bhej diya",
+          "emphasis": [
+            "poora number"
+          ],
+          "voice": "पप्पू ने पूरा आधार नंबर... ग्रुप में भेज दिया।",
+          "say": "Pappu ne poora Aadhaar number group mein bhej diya.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.5,
+              "look": "camera",
+              "float": {
+                "text": "1234 5678 ",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "SEND TO ALL?"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Sharma Uncle ka gussa",
+          "emphasis": [
+            "Uncle"
+          ],
+          "voice": "शर्मा अंकल चिल्लाए, जवाब आख़िर में है!",
+          "say": "Sharma Uncle chillaye, jawab aakhir mein hai!",
+          "label": null,
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.7,
+              "look": "left",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.7,
+              "look": "right"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Chinki: Masked Aadhaar lo",
+          "emphasis": [
+            "Masked Aadhaar"
+          ],
+          "voice": "चिंकी बोली... मास्क्ड आधार भेजो।",
+          "say": "Chinki boli Masked Aadhaar bhejo.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.0,
+              "look": "camera"
+            },
+            {
+              "color": "orange",
+              "pose": "stand",
+              "x": -1.0,
+              "look": "right"
+            },
+            {
+              "color": "grey",
+              "pose": "stand",
+              "x": 1.0,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Pehle 8 digits xxxx-xxxx",
+          "emphasis": [
+            "xxxx-xxxx"
+          ],
+          "voice": "इसमें पहले आठ अंक xxxx-xxxx हो जाते हैं।",
+          "say": "Isme pehle 8 digits xxxx-xxxx ho jaate hain.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": -0.35,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "xxxx-xxxx 9012"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Sirf last 4 digits dikhte hain",
+          "emphasis": [
+            "last 4"
+          ],
+          "voice": "सिर्फ़ आख़िरी चार अंक दिखते हैं। शेयर करना सेफ़ है।",
+          "say": "Sirf aakhri 4 digits dikhte hain. Share karna safe hai.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.6,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "e-Aadhaar.pdf",
+              "size": "",
+              "message": "Safe to share"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "e-Aadhaar डाउनलोड करते time चुन लो। सेव कर लो, आई लव डॉक्यूमेंट्स डॉट ए आई!",
+          "say": "e-Aadhaar download karte time chun lo. Save kar lo, ilovedocuments.ai!",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": 0.2,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Masked Aadhaar = pehle 8 digits xxxx-xxxx, sirf last 4 dikhte hain. e-Aadhaar download karte time chun sakte ho. Pappu jaisi galti mat karna! Aapne kabhi poora number bhej diya? Comment karo 👇\nilovedocuments.ai",
+      "hashtags": [
+        "#Aadhaar",
+        "#MaskedAadhaar",
+        "#Hinglish",
+        "#DigitalIndia",
+        "#Reels"
+      ]
+    },
+    "caption": "Masked Aadhaar = pehle 8 digits xxxx-xxxx, sirf last 4 dikhte hain. e-Aadhaar download karte time chun sakte ho. Pappu jaisi galti mat karna! Aapne kabhi poora number bhej diya? Comment karo 👇\nilovedocuments.ai\n\n#Aadhaar #MaskedAadhaar #Hinglish #DigitalIndia #Reels",
+    "video": "20261206-095846-hinglish.mp4",
+    "media_id": "18130468325511350",
+    "permalink": "https://www.instagram.com/reel/Dgmm0tvsMTF/",
+    "posted_at": "2026-12-06T11:00:13+00:00",
     "checked": [],
-    "slot": "07:30"
+    "slot": "16:30"
   }
 ]

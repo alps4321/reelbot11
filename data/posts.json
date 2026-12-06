@@ -20352,18 +20352,19 @@
     "permalink": "https://www.instagram.com/reel/DgivXtahL8L/",
     "posted_at": "2026-12-04T23:00:13+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 2572,
-      "reach": 2042,
+      "views": 2635,
+      "reach": 2086,
       "likes": 24,
       "comments": 0,
       "shares": 1,
       "saved": 8,
-      "avg_watch_s": 9.4,
-      "views_last_hour": 296
+      "total_interactions": 33,
+      "avg_watch_s": 9.4
     },
     "history": [
       {
@@ -20377,6 +20378,18 @@
         "saved": 8,
         "total_interactions": 33,
         "avg_watch_s": 9.3
+      },
+      {
+        "at": "2026-12-06T00:58:09+00:00",
+        "hours": 24,
+        "views": 2635,
+        "reach": 2086,
+        "likes": 24,
+        "comments": 0,
+        "shares": 1,
+        "saved": 8,
+        "total_interactions": 33,
+        "avg_watch_s": 9.4
       }
     ]
   },
@@ -20960,5 +20973,244 @@
         "avg_watch_s": 3.7
       }
     ]
+  },
+  {
+    "id": "20261206-005838-hinglish",
+    "created_at": "2026-12-06T01:09:27+00:00",
+    "language": "hinglish",
+    "topic": "bank_statement_excel",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "hdfc_statement_password",
+    "idea": "This is a dream tool for anyone whose PDF is always too big.",
+    "plan_reason": "proven tool (top 5, rotating); proven formula slot; hook style: best so far; format: new test; pace: best so far; idea from the niche scout",
+    "title": "HDFC PDF password account number nahi hota",
+    "hook": "HDFC PDF password account number nahi!",
+    "seconds": 19.4,
+    "script": {
+      "title": "HDFC PDF password account number nahi hota",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "HDFC PDF password account number nahi!",
+          "emphasis": [
+            "nahi"
+          ],
+          "voice": "HDFC PDF का पासवर्ड... अकाउंट नंबर नहीं होता!",
+          "say": "HDFC PDF ka password account number nahi hota!",
+          "label": "11:58 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Pappu: 4 baar try, 4 baar fail",
+          "emphasis": [
+            "fail"
+          ],
+          "voice": "पप्पू ने चार बार ट्राई किया। फेल!",
+          "say": "Pappu ne chaar baar try kiya. Fail!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "statement.pdf",
+              "size": "",
+              "message": "Wrong password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Jawab end mein hai",
+          "emphasis": [
+            "end mein"
+          ],
+          "voice": "शर्मा अंकल चिल्लाए, बैंक खराब है! जवाब end में है।",
+          "say": "Sharma Uncle chillaye, bank kharab hai! Jawab end mein hai.",
+          "label": null,
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": -0.6,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Customer ID = password",
+          "emphasis": [
+            "Customer ID"
+          ],
+          "voice": "चिंकी बोली... Customer ID डालो।",
+          "say": "Chinki boli Customer ID daalo.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Customer ID (NetBanking "
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "NetBanking / app wali statement",
+          "emphasis": [
+            "NetBanking",
+            "app"
+          ],
+          "voice": "ये NetBanking या app से डाउनलोड वाली स्टेटमेंट के लिए है।",
+          "say": "Ye NetBanking ya app se download wali statement ke liye hai.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": -0.7,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "statement.pdf",
+              "size": "",
+              "message": "Unlocked"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Bank Statement Converter",
+          "emphasis": [
+            "Excel"
+          ],
+          "voice": "अब Excel चाहिए? Docu, help!",
+          "say": "Ab Excel chahiye? Docu, help!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "PDF → One Excel sheet"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो। आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo. ilovedocuments.ai.",
+          "label": null,
+          "set": "sunset",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "HDFC NetBanking/app statement ka password = Customer ID. Pappu ko 4 baar lage 😅\nPDF se Excel bhi free, browser mein, no sign-up.\nTumhe kaunsa password yaad nahi aata? Comment karo!\nilovedocuments.ai",
+      "hashtags": [
+        "#HDFC",
+        "#BankStatement",
+        "#PDFtoExcel",
+        "#Hinglish",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "HDFC NetBanking/app statement ka password = Customer ID. Pappu ko 4 baar lage 😅\nPDF se Excel bhi free, browser mein, no sign-up.\nTumhe kaunsa password yaad nahi aata? Comment karo!\nilovedocuments.ai\n\n#HDFC #BankStatement #PDFtoExcel #Hinglish #ilovedocuments",
+    "video": "20261206-005838-hinglish.mp4",
+    "media_id": "18123914366083373",
+    "permalink": "https://www.instagram.com/reel/DglpIBxhVSk/",
+    "posted_at": "2026-12-06T02:00:10+00:00",
+    "checked": [],
+    "slot": "07:30"
   }
 ]

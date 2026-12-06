@@ -21615,5 +21615,290 @@
     "posted_at": "2026-12-06T11:00:13+00:00",
     "checked": [],
     "slot": "16:30"
+  },
+  {
+    "id": "20261206-155822-english",
+    "created_at": "2026-12-06T16:05:33+00:00",
+    "language": "english",
+    "topic": "compress_pdf_kb",
+    "hook_style": "how_to",
+    "format": "head_to_head_under_limit",
+    "pace": "brisk",
+    "distance": null,
+    "answer": null,
+    "idea": "Level 1: upload the PDF. Boss fight: 'File too large'.",
+    "plan_reason": "proven tool (top 5, rotating); hook style: best so far; format: new test; pace: explore; idea from the niche scout",
+    "title": "Pappu vs Chinki: PDF under 200 KB",
+    "hook": "Pappu vs Chinki: PDF under 200 KB",
+    "seconds": 15.7,
+    "script": {
+      "title": "Pappu vs Chinki: PDF under 200 KB",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Pappu vs Chinki: PDF under 200 KB",
+          "emphasis": [
+            "200 KB"
+          ],
+          "voice": "Pappu versus Chinki... who wins?",
+          "say": "Pappu vs Chinki who wins?",
+          "label": "10:40 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.7,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [
+            "200 KB"
+          ],
+          "voice": "Uncle says: under two hundred KB!",
+          "say": "Uncle says: under 200 KB!",
+          "label": null,
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": -0.9,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "form.pdf",
+              "size": "3.8 MB",
+              "message": "Max size 200 KB"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "ROUND 1",
+          "emphasis": [
+            "Round 1"
+          ],
+          "voice": "Round one: Pappu screenshots every page.",
+          "say": "Round 1: Pappu screenshots every page.",
+          "label": "ROUND 1",
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": -0.6,
+              "look": "right",
+              "float": {
+                "text": "4.5 MB",
+                "color": "#ff5a66"
+              }
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.9,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "form_screens.pdf",
+              "size": "4.5 MB",
+              "message": "Max size 200 KB"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "ROUND 2",
+          "emphasis": [
+            "Round 2"
+          ],
+          "voice": "Round two: Pappu renames it \"two hundred KB\".",
+          "say": "Round 2: Pappu renames it \"200 KB\".",
+          "label": "ROUND 2",
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.6,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.9,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "form_200KB.pdf",
+              "size": "3.8 MB",
+              "message": "Still 3.8 MB"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "ROUND 3",
+          "emphasis": [
+            "Compress PDF"
+          ],
+          "voice": "Round three... Chinki opens Compress PDF.",
+          "say": "Round 3 Chinki opens Compress PDF.",
+          "label": "ROUND 3",
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "phone",
+              "x": -0.2,
+              "look": "camera"
+            },
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -1.05,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "size_drop",
+              "file": "form.pdf",
+              "from": "3.8 MB",
+              "to": "180 KB",
+              "message": ""
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [
+            "Chinki wins"
+          ],
+          "voice": "Winner: Chinki. Free, and no sign-up.",
+          "say": "Winner: Chinki. Free, and no sign-up.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 0.7,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": -0.8,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": 0.0,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "form.pdf",
+              "size": "180 KB",
+              "message": "Ready to upload"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Save this. I love documents dot A I.",
+          "say": "Save this. ilovedocuments.ai",
+          "label": null,
+          "set": "park",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Pappu renamed the file. Chinki compressed it. Save this for your next form.\nCompress PDF runs in your browser, and your file is not uploaded.\nWhich size limit stopped you last time? Tell us in the comments.\nilovedocuments.ai",
+      "hashtags": [
+        "#compresspdf",
+        "#pdfunder200kb",
+        "#onlineform",
+        "#ilovedocuments",
+        "#india"
+      ]
+    },
+    "caption": "Pappu renamed the file. Chinki compressed it. Save this for your next form.\nCompress PDF runs in your browser, and your file is not uploaded.\nWhich size limit stopped you last time? Tell us in the comments.\nilovedocuments.ai\n\n#compresspdf #pdfunder200kb #onlineform #ilovedocuments #india",
+    "video": "20261206-155822-english.mp4",
+    "media_id": "17920506864522507",
+    "permalink": "https://www.instagram.com/reel/DgnPjfsiyw9/",
+    "posted_at": "2026-12-06T17:00:12+00:00",
+    "checked": [],
+    "slot": "22:30"
   }
 ]

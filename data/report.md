@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-06T15:43:28+00:00
+Updated 2026-12-06T17:00:13+00:00
 
-Reels made: 77. Posted: 67. Measured: 65.
+Reels made: 78. Posted: 68. Measured: 65.
 
 ## english: results by topic
 
@@ -80,25 +80,25 @@ Reels made: 77. Posted: 67. Measured: 65.
 
 **Keep**
 
-- Lead with a concrete, relatable problem or outcome in the hook (e.g. 'Can one selfie become an ID photo?', 'Aadhaar PDF won't open?'). The top non-manual reels, at 359 and 301, both do this, and both are how_to hooks about ID/government-document tasks.
-- Keep reels around 20-24s with one clear task shown. The top three non-manual reels are 21s, 21s and 22s, and they average 6.2-6.7s watched, which is a high share of their length.
-- Use ID, passport and Aadhaar-style document topics (remove_background, unlock_aadhaar, passport_photo). They hold the top organic spots, though each is a single reel.
-- Use a before/after or same-task demo format. same_task_before_after leads the organic reels, and one_demo_watch_this and what_if also reach decent views.
-- Use story or question hooks that create a gap (e.g. 'Why did Rohan miss his own interview?'). That reel had the best watch time among stories at 8.1s, and it was the only reel with a comment. The signature story had 7 shares.
+- Lead with a concrete, relatable problem or outcome in the hook that names the user's task. The top organic reels with a clear topic were 'Can one selfie become an ID photo?' (359), 'Aadhaar PDF won't open?' (301) and 'Passport photo at home? Really?' (191).
+- Use the photo/ID/government-form use cases: remove_background, unlock_aadhaar and passport_photo are the three highest-scoring non-manual reels, with 450, 364 and 234 views. This suggests the audience cares about these tasks, but each topic has only 1-2 posts.
+- Keep the hook as a short question or statement of about 5-7 words. The 3 best non-manual reels have 21-22s runtimes and hooks of 4-7 words. Short hooks may help, but the sample is too small to prove it.
+- Aim for an average watch time of at least 6.5s. Reels at 6.2-8.1s were mostly in the top half, and the 4 weakest were all below 4.2s. Watch time seems to track score loosely, so check whether it still holds with more posts.
+- Keep running the manual/CTA-style posts that drove shares (18 shares on '#ilovedocuments', 7 on the Meena signature story). Shares are the rarest signal in this data, and only these posts produced them.
 
 **Avoid**
 
-- Cheat-sheet, myth-buster and number-style formats at 25-32s. cheat_sheet_5_tools (4.1s watched) and protect_pdf (3.3s watched, 82 views) are among the lowest.
-- Hooks that state a problem as a spec or a stat rather than a person or an outcome (e.g. 'Your PDF is 5 MB. The form says 200 KB.'). It got only 4.1s watched and 0 engagement.
-- Reels longer than 29s. The 29-32s reels sit in the lower half, with the exception of the 30s Rohan story.
-- Generic or abstract hooks without a specific task, such as 'Any PDF or photo job – one free website'. It had only 1.7s watched.
-- Treating the top 'manual' scores as a template. They come from hashtag and website-promo posts, and their score comes from shares (18 on one) rather than a repeatable format.
+- Hooks that read like explainers or generic advice, such as 'Extra pages in your PDF?' (3.7s), 'Stop paying the cyber cafe for these 5 things' (4.1s) and '1 forward is all it takes.' (3.3s). Each of these held viewers for under 4.2s.
+- Cheat-sheet, myth-buster and explainer formats. All three scored below 100 and had the lowest avg watch times (3.3-4.1s). The sample is one post per format.
+- Compress/protect/delete-page utility topics. protect_pdf (55), delete_pages (89) and compress_pdf_kb (92) scored at the bottom. The cause could be topic, hook or format, and these data can't separate them.
+- Hooks with no clear viewer and no clear payoff, such as 'Any PDF or photo job – one free website 👇' (1.7s avg watch). Generic multi-tool pitches lost viewers almost at once.
+- Posts that get no engagement. jpg_to_pdf, sign_pdf, protect_pdf and compress_pdf_kb each got 0 likes. Almost nothing here got comments or saves, so there is no evidence yet that any format earns them.
 
 **Next Tests**
 
-- Make 3 more ID/government-document how_to reels at ~21s (e.g. photo size for exam forms, signature resize, Aadhaar-related) using the same_task_before_after format. Check whether the 300+ scores repeat or were a one-off.
-- Re-run the Rohan-style question + story hook on a document topic that works (e.g. passport_photo or remove_background), and compare watch time and comments against the plain how_to hook.
-- Compress the weak cheat_sheet and compress_pdf_kb topics into a single ~20s before/after demo with a person-focused hook. This tests whether format and length drive the gap, or the topic.
+- Repeat the winning topic with a different hook and format. Make a second remove_background/ID-photo reel with a how_to hook but a story format, and a second unlock_aadhaar reel with a different hook. Hold the topic constant to see whether the topic or the hook is driving views.
+- Test the same topic with a story-open hook against a how-to hook. For example, compare 'Meena signed on paper at 10 PM.' with a direct 'Sign a PDF without a printer' for the signature topic. Meena's story got 7 shares but only 130 views, so check whether a story hook gets shares and a how-to hook gets reach.
+- Add an explicit share/save CTA, such as 'send this to someone filling a form', to 2-3 of the mid-scoring reels (for example passport_photo and unlock_aadhaar). The manual CTA reel got 18 shares, so test whether a CTA lifts shares. Compare against a no-CTA reel on the same topic.
 
 ## hinglish: results by topic
 
@@ -187,6 +187,7 @@ Reels made: 77. Posted: 67. Measured: 65.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-06 | english | compress_pdf_kb | head_to_head_under_limit | Pappu vs Chinki: PDF under 200 KB |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgnPjfsiyw9/) |
 | 2026-12-06 | hinglish | id_card_print | secret_answer | Masked Aadhaar kya hota hai? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dgmm0tvsMTF/) |
 | 2026-12-06 | hinglish | bank_statement_excel | secret_answer | HDFC PDF password account number nahi! | 743 | 8.5 | 4 | 0 | 0 | 2 |  | [open](https://www.instagram.com/reel/DglpIBxhVSk/) |
 | 2026-12-05 | english | delete_pages | explainer | Extra pages in your PDF? | 130 | 3.7 | 1 | 0 | 0 | 0 | 89 | [open](https://www.instagram.com/reel/DgkWhUkpfmW/) |

@@ -12031,7 +12031,7 @@
       "shares": 12,
       "saved": 20,
       "avg_watch_s": 7.6,
-      "views_last_hour": 2
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -19201,7 +19201,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "22:30",
     "metrics": {
@@ -19211,8 +19212,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 6.5,
-      "views_last_hour": 1
+      "total_interactions": 0,
+      "avg_watch_s": 6.5
     },
     "history": [
       {
@@ -19243,6 +19244,18 @@
         "hours": 48,
         "views": 227,
         "reach": 193,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 6.5
+      },
+      {
+        "at": "2026-12-06T20:34:01+00:00",
+        "hours": 72,
+        "views": 228,
+        "reach": 194,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -19504,7 +19517,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "01:30",
     "metrics": {
@@ -19514,8 +19528,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "avg_watch_s": 7.2,
-      "views_last_hour": 0
+      "total_interactions": 6,
+      "avg_watch_s": 7.2
     },
     "history": [
       {
@@ -19544,6 +19558,18 @@
       {
         "at": "2026-12-05T20:32:12+00:00",
         "hours": 48,
+        "views": 298,
+        "reach": 254,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 6,
+        "avg_watch_s": 7.2
+      },
+      {
+        "at": "2026-12-06T20:34:01+00:00",
+        "hours": 72,
         "views": 298,
         "reach": 254,
         "likes": 4,
@@ -21613,8 +21639,34 @@
     "media_id": "18130468325511350",
     "permalink": "https://www.instagram.com/reel/Dgmm0tvsMTF/",
     "posted_at": "2026-12-06T11:00:13+00:00",
-    "checked": [],
-    "slot": "16:30"
+    "checked": [
+      6
+    ],
+    "slot": "16:30",
+    "metrics": {
+      "views": 158,
+      "reach": 136,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 1,
+      "avg_watch_s": 6.2
+    },
+    "history": [
+      {
+        "at": "2026-12-06T20:34:02+00:00",
+        "hours": 6,
+        "views": 158,
+        "reach": 136,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 1,
+        "avg_watch_s": 6.2
+      }
+    ]
   },
   {
     "id": "20261206-155822-english",

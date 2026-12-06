@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-06T17:00:13+00:00
+Updated 2026-12-06T20:34:26+00:00
 
-Reels made: 78. Posted: 68. Measured: 65.
+Reels made: 78. Posted: 68. Measured: 66.
 
 ## english: results by topic
 
@@ -188,7 +188,7 @@ Reels made: 78. Posted: 68. Measured: 65.
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-06 | english | compress_pdf_kb | head_to_head_under_limit | Pappu vs Chinki: PDF under 200 KB |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgnPjfsiyw9/) |
-| 2026-12-06 | hinglish | id_card_print | secret_answer | Masked Aadhaar kya hota hai? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dgmm0tvsMTF/) |
+| 2026-12-06 | hinglish | id_card_print | secret_answer | Masked Aadhaar kya hota hai? | 158 | 6.2 | 0 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/Dgmm0tvsMTF/) |
 | 2026-12-06 | hinglish | bank_statement_excel | secret_answer | HDFC PDF password account number nahi! | 743 | 8.5 | 4 | 0 | 0 | 2 |  | [open](https://www.instagram.com/reel/DglpIBxhVSk/) |
 | 2026-12-05 | english | delete_pages | explainer | Extra pages in your PDF? | 130 | 3.7 | 1 | 0 | 0 | 0 | 89 | [open](https://www.instagram.com/reel/DgkWhUkpfmW/) |
 | 2026-12-05 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 | 316 | 8.2 | 4 | 0 | 0 | 0 | 300 | [open](https://www.instagram.com/reel/DgjtCdmpMbM/) |

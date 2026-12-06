@@ -1,66 +1,6 @@
 [
   {
     "tool": "unlock_aadhaar",
-    "format": "hot_take_problem_callout",
-    "hook_en": "Don't send your Aadhaar PDF to anyone before you watch this.",
-    "hook_hinglish": "Aadhaar PDF kisi ko bhejne se pehle ye dekh lo.",
-    "angle": "A character can't open the locked Aadhaar PDF and tries random passwords, then the tool unlocks it. The password pattern is explained.",
-    "from": "https://www.instagram.com/reel/DftePfnxnX1/",
-    "added": "2026-11-27T13:03:47+00:00",
-    "used": 0
-  },
-  {
-    "tool": "signature_bg_remover",
-    "format": "best_under_limit_picks",
-    "hook_en": "Best signature for an online form: clean, no background, under 20 KB.",
-    "hook_hinglish": "Online form ke liye best signature: clean, bina background, 20 KB ke andar.",
-    "angle": "A job seeker's signature photo has a messy paper background and the form rejects it. The tool cleans it and a size panel shows under 20 KB.",
-    "from": "https://www.instagram.com/reel/DfE1LG4txJj/",
-    "added": "2026-11-27T13:03:47+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "numbered_free_tools_showcase",
-    "hook_en": "3 free ways to fix a form upload that keeps failing.",
-    "hook_hinglish": "Form upload baar baar fail ho raha hai? 3 free tarike jo kaam karte hain.",
-    "angle": "The narrator names three upload errors in turn (too many files, too big, wrong format) and merge PDF is the first fix, shown on a panel.",
-    "from": "https://www.instagram.com/reel/DfO_biphqjZ/",
-    "added": "2026-11-27T13:03:47+00:00",
-    "used": 0
-  },
-  {
-    "tool": "jpg_to_pdf",
-    "format": "easy_way_vs_fun_way",
-    "hook_en": "You can fight with five apps to make a PDF. Or you can do this in ten seconds.",
-    "hook_hinglish": "Ya to 5 apps se jhagda karo PDF banane ke liye. Ya ye 10 second ka kaam karo.",
-    "angle": "A character tries five apps, each with watermarks and ads, before the 3D narrator shows JPG to PDF finishing in one tap.",
-    "from": "https://www.instagram.com/reel/Df6fppGjy6i/",
-    "added": "2026-11-27T13:03:47+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "best_under_limit_picks",
-    "hook_en": "Your photo is 3 MB. The form wants 20 to 50 KB. Here are 3 ways it goes.",
-    "hook_hinglish": "Photo 3 MB ki hai, form ko 20 se 50 KB chahiye. Teen raaste, ek hi sahi.",
-    "angle": "A student tries three fixes on a photo that is too big for an exam form. Two fail and the third, the site, works on the first go.",
-    "from": "https://www.instagram.com/reel/DgKvydVBPLq/",
-    "added": "2026-11-28T04:01:07+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "deadline_story",
-    "hook_en": "The form portal changed its file limit overnight. This is what to do.",
-    "hook_hinglish": "Portal ne raat bhar mein file limit badal di. Ab kya karein?",
-    "angle": "A job seeker finds the new 200 KB limit just before the deadline. He compresses his PDF in a few seconds and submits it.",
-    "from": "https://www.instagram.com/reel/Df_fJqTo023/",
-    "added": "2026-11-28T04:01:07+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
     "format": "instant_demo_cold_open",
     "hook_en": "Your Aadhaar PDF won't open. Watch this.",
     "hook_hinglish": "Aadhaar PDF khul nahi rahi? Bas ye dekho.",
@@ -797,6 +737,66 @@
     "angle": "Two characters submit a document, one as a loose JPG and one as a clean PDF. Only the PDF gets a tick.",
     "from": "https://www.instagram.com/reel/DgjiUpkI2PH/",
     "added": "2026-12-05T12:34:42+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "looks_like_but_does_more",
+    "hook_en": "This looks like a plain PDF tool, but it fixes your upload error in 5 seconds.",
+    "hook_hinglish": "Ye ek simple PDF tool lagta hai, par ye 5 second mein tumhara upload error theek kar deta hai.",
+    "angle": "A character's 4 MB scan keeps failing on a 200 KB form limit. The tool shrinks it to 180 KB and the form accepts it.",
+    "from": "https://www.instagram.com/reel/DgkhSToRbXP/",
+    "added": "2026-12-06T09:58:00+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "looks_like_but_does_more",
+    "hook_en": "One selfie, and it turns into a passport photo that gets accepted.",
+    "hook_hinglish": "Ek selfie, aur wo ban jaati hai passport photo jo form mein accept ho jaati hai.",
+    "angle": "A student has only a phone selfie against a messy wall. The tool gives a clean white background and the right size, and the portal says accepted.",
+    "from": "https://www.instagram.com/reel/DgkhSToRbXP/",
+    "added": "2026-12-06T09:58:00+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "no_wait_instant_fix",
+    "hook_en": "Six separate documents, one file, and it takes less time than finding your pen.",
+    "hook_hinglish": "Chhe alag documents, ek file, aur pen dhundhne se kam time lagta hai.",
+    "angle": "A job seeker has the portal's single-upload rule and six scattered PDFs. The pages join in order and the upload goes through.",
+    "from": "https://www.instagram.com/reel/DgkhSToRbXP/",
+    "added": "2026-12-06T09:58:00+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "deadline_story",
+    "hook_en": "Your form is due tonight and your signature file is too big.",
+    "hook_hinglish": "Form aaj raat tak bharna hai aur signature ki file badi hai.",
+    "angle": "The clock counts down while the portal rejects the signature for being over 20 KB. The tool brings it to 15 KB, the tick appears and the form is submitted.",
+    "from": "https://www.instagram.com/reel/Dfsu4crFCdK/",
+    "added": "2026-12-06T09:58:00+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "relief_feeling_story",
+    "hook_en": "Less guessing the password, more getting your Aadhaar open.",
+    "hook_hinglish": "Password sochna kam, Aadhaar kholna zyada.",
+    "angle": "A character is stuck on the password prompt of an Aadhaar PDF. The tool opens it, and the narrator ends on the relief.",
+    "from": "https://www.instagram.com/reel/Dfsu4crFCdK/",
+    "added": "2026-12-06T09:58:00+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "before_after_upgrade",
+    "hook_en": "This bank statement went from 40 pages of PDF to one clean sheet.",
+    "hook_hinglish": "Ye bank statement 40 page ke PDF se ek saaf sheet ban gayi.",
+    "angle": "A messy statement PDF becomes sorted rows in Excel. The narrator shows the before and after side by side.",
+    "from": "https://www.instagram.com/reel/DgkhSToRbXP/",
+    "added": "2026-12-06T09:58:00+00:00",
     "used": 0
   }
 ]

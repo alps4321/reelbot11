@@ -1,12 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.4,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 0.6
-    },
-    {
       "wps": 2.19,
       "pause_s": 0.36,
       "lang": "hi",
@@ -239,10 +233,16 @@
       "pause_s": 0.32,
       "lang": "en",
       "per_k": 3.6
+    },
+    {
+      "wps": 3.29,
+      "pause_s": 0.3,
+      "lang": "en",
+      "per_k": 13.7
     }
   ],
-  "notes": "The best speaker here (Beebom) keeps a fast pace of about 4 words/s with almost no pauses, using short one-feature sentences and putting the stress on the payoff word. The others rely on visual suspense or urgency instead of talk, so our narration should stay quick and punchy and slow down only on the verdict.",
-  "updated": "2026-12-05T12:34:42+00:00",
-  "words_per_second": 3.28,
-  "pause_s": 0.34
+  "notes": "The one speaker with audio keeps a fast, steady pace with almost no pauses and stresses the action verbs and the reveal. Our narrator should do the same: crisp, with a short beat just before each reveal.",
+  "updated": "2026-12-06T09:58:00+00:00",
+  "words_per_second": 3.25,
+  "pause_s": 0.33
 }

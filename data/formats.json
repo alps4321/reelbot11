@@ -1,11 +1,5 @@
 {
   "learned": {
-    "parent_belief_story": {
-      "description": "Tell a small emotional story where a parent quietly helps a student with a form or document. Narrate it softly, and end with the tool solving the problem.",
-      "from": "https://www.instagram.com/reel/DgZYGnhh6NR/",
-      "hook_pattern": "A parent's belief makes every hard thing easy",
-      "added": "2026-12-01T21:55:51+00:00"
-    },
     "spec_stack_proof": {
       "description": "Open by asking whether this is the best tool. The narrator then quickly lists 3 or 4 hard numbers on screen panels, such as KB sizes and seconds, to prove it.",
       "from": "https://www.instagram.com/reel/DgZ3XzURnpq/",
@@ -59,6 +53,12 @@
       "from": "https://www.instagram.com/reel/DgjiUpkI2PH/",
       "hook_pattern": "Which is better, A or B? You decide before the reveal",
       "added": "2026-12-05T12:34:42+00:00"
+    },
+    "looks_like_but_does_more": {
+      "description": "Show an ordinary-looking file or tool as a character, say 'this looks like just a [normal thing]', then have the narrator reveal the extra thing it does as a quick on-screen result (size drop, page count, success tick). Repeat for 2-3 tools in one story, each in a single sentence.",
+      "from": "https://www.instagram.com/reel/DgkhSToRbXP/",
+      "hook_pattern": "Useful [things] starting from just [low price] — [N] of them that look ordinary but do more than you'd expect",
+      "added": "2026-12-06T09:58:00+00:00"
     }
   }
 }

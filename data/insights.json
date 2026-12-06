@@ -1,45 +1,5 @@
 [
   {
-    "at": "2026-11-27T13:03:47+00:00",
-    "permalink": "https://www.instagram.com/reel/DfE1LG4txJj/",
-    "why": "'Best X under a budget' answers a question people are already searching for. A clear limit (40K) narrows the choice and makes it feel personal.",
-    "hook_pattern": "Best [thing] under [limit]",
-    "structure": [
-      "Name the constraint",
-      "Show the best picks",
-      "Tell viewers to follow or save"
-    ],
-    "visual": "Product shots with a limit shown in big text.",
-    "speaking": "No speech is available, so the pace is unknown. Likely confident and brisk."
-  },
-  {
-    "at": "2026-11-27T13:03:47+00:00",
-    "permalink": "https://www.instagram.com/reel/Df6fppGjy6i/",
-    "why": "A playful tip that teases a shortcut ('where's the fun in that?') made it a light, funny post. It got far lower engagement than the others, so the humour alone probably didn't carry it.",
-    "hook_pattern": "Pro tip: there's an easy way, but here's the fun way",
-    "structure": [
-      "Wink at the easy option",
-      "Do the fun thing instead"
-    ],
-    "visual": "Brand-style playful graphics.",
-    "speaking": "No speech is available, so the pace is unknown. Likely light and tongue-in-cheek."
-  },
-  {
-    "at": "2026-11-28T04:01:07+00:00",
-    "permalink": "https://www.instagram.com/reel/DgP2UVwv0a0/",
-    "why": "It opens by naming a familiar thing (GTA) and promising something more real and more Indian than it. The route, Kashmir to Kerala, is listed as a series of vivid places that each get their own card. The narration stops on a cliffhanger, 'Ruko!', so people stay to hear the last beat.",
-    "hook_pattern": "After you try this, you'll forget [famous thing]: the real desi version of it",
-    "structure": [
-      "Bold claim that tops a famous benchmark",
-      "Start-to-end journey named with two extreme places (Kashmir to Kerala)",
-      "Quick list of three or four vivid local details, one card each",
-      "'Wait!' interrupt that teases the best part",
-      "Payoff line: the real fun is still to come"
-    ],
-    "visual": "A creator talking to camera at first, then clean cream cards. Each card has a yellow-highlighted keyword, a small screenshot panel, label chips and a bold caption underneath. It reads like a checklist",
-    "speaking": "Fast, about 3.3 words a second, with short pauses of about 0.3 s. The first word comes right at 0 s. Energetic, and the tone lifts on the place names and drops at the 'Ruko'."
-  },
-  {
     "at": "2026-11-28T04:01:07+00:00",
     "permalink": "https://www.instagram.com/reel/Dfq4kcgSro_/",
     "why": "A single curiosity-gap headline pairs a hyped name (GTA 6) with an unexpected object (a phone). The caption then asks the viewer to share it with a specific person who is about to buy one. No speech or video was available, so this reading is based on the caption alone.",
@@ -853,5 +813,47 @@
     ],
     "visual": "Product shots with spec text overlays and emoji.",
     "speaking": "Casual and curious, ending in a verdict."
+  },
+  {
+    "at": "2026-12-06T09:58:00+00:00",
+    "permalink": "https://www.instagram.com/reel/DgkhSToRbXP/",
+    "why": "The price promise ('from just Rs 500') comes first, then a quick run of gadgets. Each one has a 'looks like X, but actually does Y' twist, so the viewer keeps waiting for the next reveal. Hands-on demos and a short caption on every beat keep it easy to follow.",
+    "hook_pattern": "Useful [things] starting from just [low price] — [N] of them that look ordinary but do more than you'd expect",
+    "structure": [
+      "Price-anchored title card with the host holding a product",
+      "'This may look like X' setup",
+      "Hands-on reveal of the hidden features, one after another",
+      "Each product gets one short line on the benefit (durable, fast charge, works in the car)",
+      "Next product, same pattern, repeated 4 times",
+      "Closing line: share this with someone who needs it"
+    ],
+    "visual": "Close-up hands demoing real products on a wooden desk, with the host in a purple and blue lit studio between segments. Bold white captions highlight one key word at a time, and a price banner stays on",
+    "speaking": "Fast, about 3.3 words per second, with almost no pauses. Upbeat and enthusiastic, with stress on the action verbs ('pull', 'flip') and on the reveal."
+  },
+  {
+    "at": "2026-12-06T09:58:00+00:00",
+    "permalink": "https://www.instagram.com/reel/Dfsu4crFCdK/",
+    "why": "There is no transcript, so this is a guess from the caption. A playful line plus a named product feature ('Interactive Reports') ties a work pain to one tool. It got high views with almost no comments, so the reach likely comes from the visual or the brand.",
+    "hook_pattern": "Less [annoying chore], more [satisfying result] — with a playful image",
+    "structure": [
+      "Visual metaphor for the pain",
+      "One feature shown solving it",
+      "Result shown"
+    ],
+    "visual": "Not available. The caption suggests a flower and bouquet metaphor.",
+    "speaking": "No speech available."
+  },
+  {
+    "at": "2026-12-06T09:58:00+00:00",
+    "permalink": "https://www.instagram.com/reel/Df0ASIAEvVB/",
+    "why": "A named person and a 'journey' promise make the viewer curious about how someone got there. The reach is a brand-account effect, and the likes and comments are low for the views.",
+    "hook_pattern": "Meet [person], who went from [start] to [success] — here's how",
+    "structure": [
+      "Name the person",
+      "Frame the journey",
+      "Point to the full story"
+    ],
+    "visual": "Not available.",
+    "speaking": "No speech available."
   }
 ]

@@ -1,29 +1,5 @@
 {
   "learned": {
-    "spec_stack_proof": {
-      "description": "Open by asking whether this is the best tool. The narrator then quickly lists 3 or 4 hard numbers on screen panels, such as KB sizes and seconds, to prove it.",
-      "from": "https://www.instagram.com/reel/DgZ3XzURnpq/",
-      "hook_pattern": "The best X in the world? Y has the specs to back it up",
-      "added": "2026-12-01T21:55:51+00:00"
-    },
-    "no_wait_instant_fix": {
-      "description": "Open on a character stuck at a specific stressful moment, such as a form closing at midnight. The narrator says they don't need to wait for anyone, and the tool fixes it in one visible step.",
-      "from": "https://www.instagram.com/reel/DgcUcZzsAy8/",
-      "hook_pattern": "Stuck on [specific painful moment]? You don't have to wait until [later] to fix it",
-      "added": "2026-12-03T03:02:09+00:00"
-    },
-    "free_and_instant_promise": {
-      "description": "Have the narrator promise two things up front, free and instant. Let the 3D characters prove both with a timer and a price tag showing zero.",
-      "from": "https://www.instagram.com/reel/DgcUcZzsAy8/",
-      "hook_pattern": "Free, instant, and no [middleman or waiting] needed for [pain]",
-      "added": "2026-12-03T03:02:09+00:00"
-    },
-    "cross_and_tick_verdict": {
-      "description": "Open with two ways of doing a task, one marked with a cross and one with a tick. The narrator states the verdict firmly, then a character shows why on a panel with sizes and errors.",
-      "from": "https://www.instagram.com/reel/Dgccv8aR1hC/",
-      "hook_pattern": "[Popular option] ❌ [Better option] ✅",
-      "added": "2026-12-03T03:02:09+00:00"
-    },
     "head_to_head_under_limit": {
       "description": "Put two methods side by side, such as a slow way against our tool, within a hard limit like 50 KB or 5 minutes. Run 3 short rounds on screen and let the narrator announce the winner.",
       "from": "https://www.instagram.com/reel/DgcoyM-I1BW/",
@@ -59,6 +35,30 @@
       "from": "https://www.instagram.com/reel/DgkhSToRbXP/",
       "hook_pattern": "Useful [things] starting from just [low price] — [N] of them that look ordinary but do more than you'd expect",
       "added": "2026-12-06T09:58:00+00:00"
+    },
+    "real_life_as_game": {
+      "description": "Tell the story as if the character is inside a video game: show a game HUD, a quest title and a 'mission complete' beat, and have the narrator treat a boring form task as a level to clear.",
+      "from": "https://www.instagram.com/reel/DgmsCcksAJE/",
+      "hook_pattern": "My [day/plan]: [real thing] + [famous game/thing]! (real life shown as the game)",
+      "added": "2026-12-06T12:34:03+00:00"
+    },
+    "too_good_to_be_legal": {
+      "description": "Open with the narrator saying our tool feels like it should be banned or paid for, then let the characters demonstrate each claim on a panel (size drops, file opens, success tick) in quick beats.",
+      "from": "https://www.instagram.com/reel/Dgmum3Jycwr/",
+      "hook_pattern": "This [ordinary thing] should be illegal! (then prove each claim with a demo)",
+      "added": "2026-12-06T12:34:03+00:00"
+    },
+    "client_called_quick_fix": {
+      "description": "Start with a character getting a sudden call asking for a change to a file, then have the narrator walk through the one-tool fix before the deadline.",
+      "from": "https://www.instagram.com/reel/DfvRKT_GfOm/",
+      "hook_pattern": "The [boss/client] called, and [document] needs changes. Here's the quick fix.",
+      "added": "2026-12-06T12:34:03+00:00"
+    },
+    "three_checks_before_you_upload": {
+      "description": "Have the narrator warn about the one mistake people make before submitting a form, then show three numbered checks as panels (size, format, name) with a tick on each.",
+      "from": "https://www.instagram.com/reel/DfrPgZ4vTS0/",
+      "hook_pattern": "Don't make the mistake of [common choice] before [action]: check these N things",
+      "added": "2026-12-06T12:34:03+00:00"
     }
   }
 }

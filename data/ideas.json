@@ -1,66 +1,6 @@
 [
   {
     "tool": "unlock_aadhaar",
-    "format": "instant_demo_cold_open",
-    "hook_en": "Your Aadhaar PDF won't open. Watch this.",
-    "hook_hinglish": "Aadhaar PDF khul nahi rahi? Bas ye dekho.",
-    "angle": "The reel opens on the locked file and the error. In seconds the narrator unlocks it and the success panel appears.",
-    "from": "https://www.instagram.com/reel/Dfq4kcgSro_/",
-    "added": "2026-11-28T04:01:07+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "explainer",
-    "hook_en": "A signature with one odd problem: it is too sharp for the form.",
-    "hook_hinglish": "Signature mein ek ajeeb problem: form ko 10 se 20 KB chahiye.",
-    "angle": "A narrator explains why a scanned signature is too big, then shrinks it to 10 to 20 KB and shows that it still looks clean.",
-    "from": "https://www.instagram.com/reel/DfrdlF0PB3V/",
-    "added": "2026-11-28T04:01:07+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "numbered_free_tools_showcase",
-    "hook_en": "Merge your Aadhaar, marksheet and photo into one PDF. Wait, not like that.",
-    "hook_hinglish": "Aadhaar, marksheet aur photo ek PDF mein joddo. Ruko, aise nahi.",
-    "angle": "A character joins files badly, in the wrong order. A 'Ruko' beat stops the story and the tool puts them right in one pass.",
-    "from": "https://www.instagram.com/reel/DgP2UVwv0a0/",
-    "added": "2026-11-28T04:01:07+00:00",
-    "used": 0
-  },
-  {
-    "tool": "remove_background",
-    "format": "what_if",
-    "hook_en": "What if your passport photo had a clean white background in 5 seconds?",
-    "hook_hinglish": "Agar passport photo ka background 5 second mein saaf white ho jaye toh?",
-    "angle": "A character is rejected at a photo studio queue because of a messy background. The 3D story then shows the fix running free in the browser.",
-    "from": "https://www.instagram.com/reel/Dfq4kcgSro_/",
-    "added": "2026-11-28T04:01:07+00:00",
-    "used": 1
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "looks_basic_hidden_power",
-    "hook_en": "This looks like a plain PDF page, but it can shrink under 200 KB before your form deadline.",
-    "hook_hinglish": "Ye ek simple PDF lagti hai, par deadline se pehle 200 KB ke neeche aa sakti hai.",
-    "angle": "A 5 MB scan gets rejected by the exam portal. The character drops it to 180 KB in one tap, and the success panel shows the size.",
-    "from": "https://www.instagram.com/reel/DgSK2aCBHYw/",
-    "added": "2026-11-28T12:17:14+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "instant_demo_cold_open",
-    "hook_en": "Your signature is 2 MB. The form wants 10 to 20 KB. Watch this.",
-    "hook_hinglish": "Signature 2 MB ki hai, form ko 10 se 20 KB chahiye. Ye dekho.",
-    "angle": "Open on the red 'file too large' error. The character fixes it in one tap and the size panel shows 14 KB.",
-    "from": "https://www.instagram.com/reel/DgSK2aCBHYw/",
-    "added": "2026-11-28T12:17:14+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
     "format": "secret_answer",
     "hook_en": "The Aadhaar PDF password isn't random. Most people never notice the pattern.",
     "hook_hinglish": "Aadhaar PDF ka password random nahi hota. Zyada log pattern notice hi nahi karte.",
@@ -797,6 +737,66 @@
     "angle": "A messy statement PDF becomes sorted rows in Excel. The narrator shows the before and after side by side.",
     "from": "https://www.instagram.com/reel/DgkhSToRbXP/",
     "added": "2026-12-06T09:58:00+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "too_good_to_be_legal",
+    "hook_en": "This free tool should be illegal. It fixes a photo rejected for size in 3 seconds.",
+    "hook_hinglish": "Ye free tool toh illegal hona chahiye. 3 second mein photo ka size theek kar deta hai.",
+    "angle": "A student's photo is rejected as 'above 50 KB'. The narrator calls the tool unfairly easy while the panel shows 2 MB shrinking to 45 KB with a green tick.",
+    "from": "https://www.instagram.com/reel/Dgmum3Jycwr/",
+    "added": "2026-12-06T12:34:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "real_life_as_game",
+    "hook_en": "Level 1: upload the PDF. Boss fight: 'File too large'.",
+    "hook_hinglish": "Level 1: PDF upload karo. Boss fight: 'File too large'.",
+    "angle": "A low-poly hero moves through a game map with a HUD and a minimap, meets the 'size error' boss and beats it by compressing the PDF to under 200 KB.",
+    "from": "https://www.instagram.com/reel/DgmsCcksAJE/",
+    "added": "2026-12-06T12:34:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "client_called_quick_fix",
+    "hook_en": "The recruiter called: they want ONE PDF, not five.",
+    "hook_hinglish": "Recruiter ka call aaya: unhe 5 nahi, ek hi PDF chahiye.",
+    "angle": "A job seeker has marksheets, an ID and a resume as separate files. The phone rings, the deadline is in an hour, and the files merge into one tidy PDF.",
+    "from": "https://www.instagram.com/reel/DfvRKT_GfOm/",
+    "added": "2026-12-06T12:34:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "signature_bg_remover",
+    "format": "three_checks_before_you_upload",
+    "hook_en": "Before you upload your signature, check these 3 things or the form will reject it.",
+    "hook_hinglish": "Signature upload karne se pehle ye 3 cheezein check karo, warna form reject kar dega.",
+    "angle": "Three panels show a white background, a size of 10-20 KB and a clear scan. The character fails two of them and then fixes them to get the success tick.",
+    "from": "https://www.instagram.com/reel/DfrPgZ4vTS0/",
+    "added": "2026-12-06T12:34:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "too_good_to_be_legal",
+    "hook_en": "Your Aadhaar PDF has a password you can't remember? This should be illegal.",
+    "hook_hinglish": "Aadhaar PDF ka password yaad nahi? Ye toh illegal hona chahiye.",
+    "angle": "A character is locked out of a downloaded Aadhaar PDF at a deadline. The narrator is shocked at how simple the unlock is, and the PDF opens on screen.",
+    "from": "https://www.instagram.com/reel/Dgmum3Jycwr/",
+    "added": "2026-12-06T12:34:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "real_life_as_game",
+    "hook_en": "My Sunday plan: passport photo + zero studio visits.",
+    "hook_hinglish": "Mera Sunday plan: passport photo + studio ka zero chakkar.",
+    "angle": "A low-poly character walks past a studio in a game-camera view with a quest title on top. The Passport Photo Maker finishes the 'mission' at home and shows the 'mission complete' panel.",
+    "from": "https://www.instagram.com/reel/DgmsCcksAJE/",
+    "added": "2026-12-06T12:34:03+00:00",
     "used": 0
   }
 ]

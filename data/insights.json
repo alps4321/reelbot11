@@ -1,58 +1,6 @@
 [
   {
     "at": "2026-11-28T04:01:07+00:00",
-    "permalink": "https://www.instagram.com/reel/Dfq4kcgSro_/",
-    "why": "A single curiosity-gap headline pairs a hyped name (GTA 6) with an unexpected object (a phone). The caption then asks the viewer to share it with a specific person who is about to buy one. No speech or video was available, so this reading is based on the caption alone.",
-    "hook_pattern": "[Hyped brand/name] Special Edition [everyday object]? 🤯",
-    "structure": [
-      "Surprising product or object reveal",
-      "Show the standout feature",
-      "Share prompt aimed at a specific buyer"
-    ],
-    "visual": "Not available. The caption alone suggests a product-first reveal.",
-    "speaking": "Not available."
-  },
-  {
-    "at": "2026-11-28T04:01:07+00:00",
-    "permalink": "https://www.instagram.com/reel/DgKvydVBPLq/",
-    "why": "A price band (30,000 to 60,000) frames a ranked 'best' list for a viewer with a known budget. Specific numbers make the promise concrete and make the reel easy to save. No speech or video was available, so this reading is based on the caption alone.",
-    "hook_pattern": "The best [thing] between [low number] and [high number]",
-    "structure": [
-      "State the budget or limit",
-      "Run through ranked picks",
-      "Say which pick is best for whom"
-    ],
-    "visual": "Not available.",
-    "speaking": "Not available."
-  },
-  {
-    "at": "2026-11-28T04:01:07+00:00",
-    "permalink": "https://www.instagram.com/reel/DfrdlF0PB3V/",
-    "why": "It names one unusual feature (a cooling fan in a phone) in the headline, so the viewer gets the whole point in a few words. The emoji shows surprise. No speech or video was available, so this reading is based on the caption alone.",
-    "hook_pattern": "[Product] with [one odd feature] 😦",
-    "structure": [
-      "Name the odd feature",
-      "Show why it matters",
-      "Show the result"
-    ],
-    "visual": "Not available.",
-    "speaking": "Not available."
-  },
-  {
-    "at": "2026-11-28T04:01:07+00:00",
-    "permalink": "https://www.instagram.com/reel/Df_fJqTo023/",
-    "why": "'New Rule' creates urgency: something just changed and the viewer may be affected. The caption lists exact vehicle classes (BS 1 to BS 6), so the right viewer instantly sees it is about them, and tags them to share. No speech or video was available, so this reading is based on the caption alone.",
-    "hook_pattern": "New rule for [exact group]: here is what changes",
-    "structure": [
-      "Announce the change",
-      "Say exactly who is affected",
-      "Say what to do next"
-    ],
-    "visual": "Not available.",
-    "speaking": "Not available."
-  },
-  {
-    "at": "2026-11-28T04:01:07+00:00",
     "permalink": "https://www.instagram.com/reel/DfXQp-_sNoz/",
     "why": "There is no caption, speech or video to read, so no reason for its performance can be drawn from it.",
     "hook_pattern": "Not available",
@@ -855,5 +803,64 @@
     ],
     "visual": "Not available.",
     "speaking": "No speech available."
+  },
+  {
+    "at": "2026-12-06T12:34:03+00:00",
+    "permalink": "https://www.instagram.com/reel/DgmsCcksAJE/",
+    "why": "It puts a fantasy (a video game, GTA6) onto real life with one on-screen line and a game-style minimap overlay. Viewers get the joke at once and rewatch the walk-up to the car. It is also a creator with a huge following showing a car people want.",
+    "hook_pattern": "My [day/plan]: [real thing] + [famous game/thing]! (real life shown as the game)",
+    "structure": [
+      "On-screen title states the joke in one line",
+      "Walk toward the hero object from behind, as in a game camera",
+      "Game HUD overlay (minimap, prompt ring) stays on screen",
+      "Interact with the object (open the door)",
+      "End on the payoff without a pitch"
+    ],
+    "visual": "Third-person shot from behind, a bright yellow car against a plain road, a serif title at the top and a GTA-style minimap in the corner.",
+    "speaking": "No speech. Music and the visuals carry it, and the pace is slow and confident."
+  },
+  {
+    "at": "2026-12-06T12:34:03+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgmum3Jycwr/",
+    "why": "A bold, slightly shocking claim ('this should be illegal') opens at 0.0 s, and every claim after it is proved on screen straight away (drone comparison, water splash, phone being pushed). The fast cuts and word-by-word captions keep people watching.",
+    "hook_pattern": "This [ordinary thing] should be illegal! (then prove each claim with a demo)",
+    "structure": [
+      "Outrageous claim in the first words, with a title card",
+      "Name the product and its one big spec (25,000 RPM)",
+      "Compare it with something powerful (a drone)",
+      "Run a quick stunt for each claim (pushing, drying, splashing)",
+      "Give a practical spec (battery)",
+      "Close with a share line"
+    ],
+    "visual": "Close-up handheld demos with a bold caption box, coloured backlighting that changes per scene, and highlighted keywords in the subtitles.",
+    "speaking": "Fast, about 4 words a second, with almost no pauses (0.9 per 10 s). Excited and loud on 'powerful', and the stress falls on the numbers."
+  },
+  {
+    "at": "2026-12-06T12:34:03+00:00",
+    "permalink": "https://www.instagram.com/reel/DfvRKT_GfOm/",
+    "why": "It is a relatable work scenario ('the client called, the contract needs updates') that ends in a quick fix, so the viewer sees the pain and the relief. Its engagement per 1,000 followers is good for a brand account.",
+    "hook_pattern": "The [boss/client] called, and [document] needs changes. Here's the quick fix.",
+    "structure": [
+      "Show the trigger (a client call)",
+      "Show the document that needs editing",
+      "Fix it in a few steps",
+      "Show the finished, updated document"
+    ],
+    "visual": "Short screen-recording style or a stylised office scene around a document.",
+    "speaking": "No speech, so it relies on a caption and on music."
+  },
+  {
+    "at": "2026-12-06T12:34:03+00:00",
+    "permalink": "https://www.instagram.com/reel/DfrPgZ4vTS0/",
+    "why": "A buying-guide hook that promises a short list ('3 things to check') and warns against a common mistake (price and brand only). It speaks to a seasonal worry (pollution season) and makes people save the reel.",
+    "hook_pattern": "Don't make the mistake of [common choice] before [action]: check these N things",
+    "structure": [
+      "Season or situation hook",
+      "Name the common mistake",
+      "Count out 3 checks",
+      "Close with a save-worthy summary"
+    ],
+    "visual": "Product shots with numbered text cards.",
+    "speaking": "Calm and explanatory, with a clear pause between each numbered point."
   }
 ]

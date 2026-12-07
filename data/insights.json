@@ -1,96 +1,5 @@
 [
   {
-    "at": "2026-11-28T04:01:07+00:00",
-    "permalink": "https://www.instagram.com/reel/DfXQp-_sNoz/",
-    "why": "There is no caption, speech or video to read, so no reason for its performance can be drawn from it.",
-    "hook_pattern": "Not available",
-    "structure": [
-      "Not available"
-    ],
-    "visual": "Not available.",
-    "speaking": "Not available."
-  },
-  {
-    "at": "2026-11-28T12:17:14+00:00",
-    "permalink": "https://www.instagram.com/reel/DgSK2aCBHYw/",
-    "why": "It opens with a bold claim that a basic-looking phone beats a Pro Max. A hands-on object then keeps changing, with a visible swap of the keypad, so every few seconds there is something new to see. The 'easy part' pivot adds a second surprise partway through.",
-    "hook_pattern": "This looks like a basic [thing] but it can do what even a [premium thing] cannot",
-    "structure": [
-      "Contrarian claim: it looks basic but beats the premium option",
-      "Quick proof of the basics (size, apps, games)",
-      "Pivot: 'but that's the easy part' and the hidden trick",
-      "Reveal of the swap or transformation",
-      "Three variants, each with one benefit",
-      "Closing line aimed at a specific type of person"
-    ],
-    "visual": "Close hand-held shots of the product on a clean desk. Short bold captions with one highlighted word, and a presenter cutaway at the pivot.",
-    "speaking": "Fast at about 4.3 words per second, with few pauses. Upbeat and confident, and the stress lands on the key noun of each sentence."
-  },
-  {
-    "at": "2026-11-29T04:32:35+00:00",
-    "permalink": "https://www.instagram.com/reel/DgST1YLIsZL/",
-    "why": "It opens on a shame many students feel (can't speak English) and names the exact moments it hurts: feeling inferior, and freezing at work when the manager speaks English. Viewers see themselves in it, so they comment and share.",
-    "hook_pattern": "[Skill] kaise seekhe? Bahut saare students ki ye problem hai ki [specific embarrassing moment]",
-    "structure": [
-      "Question hook that names the skill",
-      "Say the problem is widespread so the viewer feels less alone",
-      "Describe the moment of failure",
-      "Name the emotional cost (inferior, small)",
-      "Raise the stakes at the workplace or job",
-      "Implied promise of a solution"
-    ],
-    "visual": "A single teacher talking straight to camera, with simple text on screen and no b-roll.",
-    "speaking": "Fast, about 3 words per second, with few pauses. The tone is earnest and empathetic, like an elder sibling explaining a problem."
-  },
-  {
-    "at": "2026-11-29T04:32:35+00:00",
-    "permalink": "https://www.instagram.com/reel/DgSSZPnP2Q0/",
-    "why": "It speaks to a decision the viewer is actually making (wait for the next phone or buy now). It gives clear verdicts fast, with specs as proof. It performed weakly, probably because the voice is a dense spec dump with no emotion or visual change.",
-    "hook_pattern": "Waiting for [next thing]? Don't [buy/do X] before you know this",
-    "structure": [
-      "Waiting-or-buying question",
-      "Warning not to act yet",
-      "Quick list of what changes and what stays the same",
-      "Price or timing verdict",
-      "Comment prompt (not usable for us)"
-    ],
-    "visual": "Phone and spec visuals with text overlays, with cuts on each spec.",
-    "speaking": "Dense and monotone, with long pauses of about 3.5 s and no emphasis. This is the weak point to avoid."
-  },
-  {
-    "at": "2026-11-29T04:32:35+00:00",
-    "permalink": "https://www.instagram.com/reel/DgT3SERR4h-/",
-    "why": "The price ceiling in the first sentence ('under 5000') frames the whole reel as a bargain. It then makes one item feel special with sensory details (the 'mechanical heart beating', the transparent back). Each feature is paired with a benefit.",
-    "hook_pattern": "Under [limit], this might be the best [thing] you can get",
-    "structure": [
-      "Price or limit claim",
-      "Look at the design",
-      "Hidden feature revealed (skeleton dial)",
-      "Benefit in plain words (no battery)",
-      "Material and durability specs",
-      "Price comparison to similar products",
-      "Call to action"
-    ],
-    "visual": "Close-up product shots, a flip to show the back, and the wrist in motion.",
-    "speaking": "Steady, confident and conversational. The phrase 'I mean' recurs for emphasis and there are few pauses."
-  },
-  {
-    "at": "2026-11-29T04:32:35+00:00",
-    "permalink": "https://www.instagram.com/reel/DgT2rcTRN8X/",
-    "why": "It is the same script as Reel 3 with a different hook (disbelief at the price). It puts the contrast late ('starts from 10,000, this costs 5000'), which makes the value land as a payoff.",
-    "hook_pattern": "You won't believe how [premium thing] is this [cheap/small]",
-    "structure": [
-      "Disbelief hook",
-      "Design showcase",
-      "Hidden mechanism",
-      "Material specs",
-      "Price contrast with the usual cost",
-      "Follow call to action"
-    ],
-    "visual": "Product close-ups on repeat, with the price reveal near the end.",
-    "speaking": "Same easy, confident explainer tone. Dropping the 'under 5000' anchor probably weakened the hook."
-  },
-  {
     "at": "2026-11-29T04:32:35+00:00",
     "permalink": "https://www.instagram.com/reel/DgSQlhVNOFg/",
     "why": "It mostly doesn't work. It is a plain sale announcement with a code, no story and no speech, and it got low engagement. The only pull is urgency ('SALE IS LIVE'). The lesson is that discounts alone don't earn shares.",
@@ -862,5 +771,87 @@
     ],
     "visual": "Product shots with numbered text cards.",
     "speaking": "Calm and explanatory, with a clear pause between each numbered point."
+  },
+  {
+    "at": "2026-12-07T04:27:49+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgkrp0wRfXg/",
+    "why": "A bold exaggeration ('so much travel that a luxury A380 feels like an Uber') flips a status symbol into something mundane, so it reads as a flex and a joke at once. The relatable comparison makes the claim instantly understood, and the creator's large, loyal audience drives likes.",
+    "hook_pattern": "I do X so often that [impressive thing] feels like [mundane thing]",
+    "structure": [
+      "Exaggerated familiarity claim as the hook",
+      "Show the impressive thing treated casually",
+      "Pay off with the mundane comparison",
+      "Short branded sign-off"
+    ],
+    "visual": "Glossy first-person travel footage of a premium cabin, with a short caption carrying the joke.",
+    "speaking": "Casual, deadpan, unhurried. The comparison lands on the last beat."
+  },
+  {
+    "at": "2026-12-07T04:27:49+00:00",
+    "permalink": "https://www.instagram.com/reel/Df2gLaciAnS/",
+    "why": "It opens on a familiar work panic, a client calling for last-minute contract changes, and promises the tool will take the effort away. The problem is recognisable within a second.",
+    "hook_pattern": "[Authority figure] called and [document] needs changes. Here is the quick fix.",
+    "structure": [
+      "Client or boss request lands",
+      "Stress moment",
+      "Tool does the heavy lifting on screen",
+      "Calm finished document"
+    ],
+    "visual": "Screen-recorded document editing with clean, minimal UI and short text overlays.",
+    "speaking": "Light, reassuring and brisk, with a small pause before the fix."
+  },
+  {
+    "at": "2026-12-07T04:27:49+00:00",
+    "permalink": "https://www.instagram.com/reel/Df5FqEQii4m/",
+    "why": "A running character with an 'inner voice' makes the product feel like part of a mini sitcom, so viewers follow a persona and not a feature list. The product shows up as the thing that quietly saves the day.",
+    "hook_pattern": "Meet [character] and the voice in their head who keeps [relatable struggle] going",
+    "structure": [
+      "Introduce the character and the inner voice",
+      "Small comic conflict",
+      "Tool resolves it",
+      "Teaser for the next episode"
+    ],
+    "visual": "Sketch-style acting with a character and a voiced thought, then a quick product cutaway.",
+    "speaking": "Playful two-voice banter with comic timing and short pauses before punchlines."
+  },
+  {
+    "at": "2026-12-07T04:27:49+00:00",
+    "permalink": "https://www.instagram.com/reel/DgKKAR3vIOr/",
+    "why": "It ties itself to a timely buying moment (November deals) and a clear question, 'planning to upgrade?', so people who are in decision mode save it for later.",
+    "hook_pattern": "Planning to [do the big thing]? [This month] has [useful finds]",
+    "structure": [
+      "Seasonal trigger question",
+      "Quick list of options",
+      "Why now",
+      "Save-worthy recap"
+    ],
+    "visual": "Product shots with price and spec text overlays.",
+    "speaking": "Brisk, list-like and informative, with even emphasis."
+  },
+  {
+    "at": "2026-12-07T04:27:49+00:00",
+    "permalink": "https://www.instagram.com/reel/DgfcvYtRlr9/",
+    "why": "With no caption, the video carries itself and viewers watch to the end to understand it. It is a personality-led, visual-first reel that holds attention through curiosity.",
+    "hook_pattern": "A visual curiosity gap with no explanation upfront",
+    "structure": [
+      "Striking opening visual",
+      "Slow reveal",
+      "Payoff on the last beat"
+    ],
+    "visual": "Creator-led talking-head footage with minimal text.",
+    "speaking": "Calm, personal, with deliberate pauses."
+  },
+  {
+    "at": "2026-12-07T04:27:49+00:00",
+    "permalink": "https://www.instagram.com/reel/DgSuG2WBjfy/",
+    "why": "The label 'Authority Maxxing pt 1' uses a trendy named concept and a series hook, so viewers expect value and come back for part 2. The numbering signals a worthwhile series.",
+    "hook_pattern": "[Trendy named concept] pt 1: how to look like an authority",
+    "structure": [
+      "Name the concept",
+      "Give the first rule",
+      "Hint at part 2"
+    ],
+    "visual": "Direct-to-camera talking head with bold text.",
+    "speaking": "Confident, direct and punchy, with emphasis on key terms."
   }
 ]

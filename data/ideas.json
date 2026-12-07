@@ -1,75 +1,5 @@
 [
   {
-    "tool": "unlock_aadhaar",
-    "format": "secret_answer",
-    "hook_en": "The Aadhaar PDF password isn't random. Most people never notice the pattern.",
-    "hook_hinglish": "Aadhaar PDF ka password random nahi hota. Zyada log pattern notice hi nahi karte.",
-    "angle": "A student is stuck on a locked e-Aadhaar. The narrator explains the password pattern, then the tool opens the file.",
-    "from": "https://www.instagram.com/reel/DgRgdboo53q/",
-    "added": "2026-11-28T12:17:14+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "best_under_limit_picks",
-    "hook_en": "Skip the studio. One selfie becomes a passport photo in the right size.",
-    "hook_hinglish": "Studio mat jao. Ek selfie se sahi size ki passport photo ban jaati hai.",
-    "angle": "Two low-poly characters: one queues at a photo studio, the other makes the photo at home. The panel shows the finished size and background.",
-    "from": "https://www.instagram.com/reel/Df9xeXHhQMt/",
-    "added": "2026-11-28T12:17:14+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "deadline_story",
-    "hook_en": "Last date is tonight, and the form wants all your documents in one PDF.",
-    "hook_hinglish": "Aaj last date hai, aur form ko saare documents ek hi PDF mein chahiye.",
-    "angle": "A job seeker has five separate scans and the clock is ticking. They merge them in order, upload, and the success panel appears.",
-    "from": "https://www.instagram.com/reel/DfKEqrrx7Iw/",
-    "added": "2026-11-28T12:17:14+00:00",
-    "used": 0
-  },
-  {
-    "tool": "bank_statement_excel",
-    "format": "two_jobs_one_tool_explainer",
-    "hook_en": "One tool turns a bank statement PDF into Excel, so you stop retyping every row.",
-    "hook_hinglish": "Ek tool bank statement PDF ko Excel bana deta hai, ab har row retype mat karo.",
-    "angle": "A student needs a statement in Excel for a loan form. Typing rows by hand is slow, and the tool does it in seconds.",
-    "from": "https://www.instagram.com/reel/Dfoy2U9uEck/",
-    "added": "2026-11-28T12:17:14+00:00",
-    "used": 0
-  },
-  {
-    "tool": "remove_background",
-    "format": "looks_basic_hidden_power",
-    "hook_en": "This looks like a messy photo, but one tap gives it a clean white background.",
-    "hook_hinglish": "Ye photo messy lagti hai, par ek tap mein background ekdum clean white ho jaata hai.",
-    "angle": "A job seeker's selfie has a cluttered room behind them. The background vanishes and the profile photo is ready for the application.",
-    "from": "https://www.instagram.com/reel/DgSK2aCBHYw/",
-    "added": "2026-11-28T12:17:14+00:00",
-    "used": 1
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "struggle_to_win_story",
-    "hook_en": "Your form got rejected because of a 3 KB signature. Here's the fix.",
-    "hook_hinglish": "Sirf 3 KB ki signature ki wajah se tera form reject ho gaya? Ye fix dekh.",
-    "angle": "A student's exam form bounces with a 'signature too large' error minutes before the deadline. He resizes it to the 10-20 KB range and submits, and the narrator names how his stomach dropped.",
-    "from": "https://www.instagram.com/reel/DgST1YLIsZL/",
-    "added": "2026-11-29T04:32:35+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "best_under_limit_picks",
-    "hook_en": "Under 50 KB, this is the best way to shrink your form photo.",
-    "hook_hinglish": "50 KB ke andar photo chahiye? Ye hai sabse aasaan tareeka.",
-    "angle": "A 2 MB selfie is squeezed to under 50 KB while the narrator shows how clear it stays, then the upload turns green.",
-    "from": "https://www.instagram.com/reel/DgT3SERR4h-/",
-    "added": "2026-11-29T04:32:35+00:00",
-    "used": 0
-  },
-  {
     "tool": "compress_pdf_kb",
     "format": "blind_ab_test_reveal",
     "hook_en": "Two PDFs: one is 4 MB, one is 90 KB. Can you tell which is which?",
@@ -797,6 +727,76 @@
     "angle": "A low-poly character walks past a studio in a game-camera view with a quest title on top. The Passport Photo Maker finishes the 'mission' at home and shows the 'mission complete' panel.",
     "from": "https://www.instagram.com/reel/DgmsCcksAJE/",
     "added": "2026-12-06T12:34:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "client_called_quick_fix",
+    "hook_en": "The portal said 'max 200 KB' and my PDF was 4 MB. Five minutes left.",
+    "hook_hinglish": "Portal bola max 200 KB, aur mera PDF 4 MB ka tha. Bas paanch minute bache the.",
+    "angle": "A job seeker panics over an upload limit just before the deadline, shrinks the PDF, and sees the green success panel.",
+    "from": "https://www.instagram.com/reel/Df2gLaciAnS/",
+    "added": "2026-12-07T04:27:49+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "three_checks_before_you_upload",
+    "hook_en": "Three things to check before you upload your signature, or the form rejects it.",
+    "hook_hinglish": "Signature upload karne se pehle ye teen cheezein check kar lo, warna form reject kar dega.",
+    "angle": "A student's form is rejected repeatedly. The narrator walks through size, background and format, and the 10-20 KB fix finally gets accepted.",
+    "from": "https://www.instagram.com/reel/DgKKAR3vIOr/",
+    "added": "2026-12-07T04:27:49+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "inner_voice_dialogue",
+    "hook_en": "My brain said 'just send the 6 files separately.' My inner voice said 'please don't.'",
+    "hook_hinglish": "Dimaag bola 6 files alag alag bhej do. Inner voice bola please mat karo.",
+    "angle": "A character argues with their own inner voice about emailing six separate PDFs, then merges them into one neat file and the voice approves.",
+    "from": "https://www.instagram.com/reel/Df5FqEQii4m/",
+    "added": "2026-12-07T04:27:49+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "slow_reveal_story",
+    "hook_en": "This photo got rejected three times. Can you spot why before the end?",
+    "hook_hinglish": "Ye photo teen baar reject hui. End tak bata sakte ho kyun?",
+    "angle": "The narrator reveals the clues one at a time: background, size, and shadows. The Passport Photo Maker then produces an accepted photo.",
+    "from": "https://www.instagram.com/reel/DgfcvYtRlr9/",
+    "added": "2026-12-07T04:27:49+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "so_routine_it_feels_ordinary",
+    "hook_en": "I've opened so many Aadhaar PDFs that the password prompt feels like a doorbell.",
+    "hook_hinglish": "Itne Aadhaar PDF khole hain ki password prompt ab doorbell jaisa lagta hai.",
+    "angle": "A character who once struggled with the locked file now opens it casually, and the narrator explains the routine in a calm, brisk voice.",
+    "from": "https://www.instagram.com/reel/Dgkrp0wRfXg/",
+    "added": "2026-12-07T04:27:49+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "named_concept_series",
+    "hook_en": "Paperwork Maxxing, part 1: turn a messy bank statement into a clean sheet.",
+    "hook_hinglish": "Paperwork Maxxing part 1: messy bank statement ko clean Excel sheet mein badlo.",
+    "angle": "A character levels up their paperwork habits, and rule one is converting the statement. The reel ends by hinting at rule two.",
+    "from": "https://www.instagram.com/reel/DgSuG2WBjfy/",
+    "added": "2026-12-07T04:27:49+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "seasonal_checklist_drop",
+    "hook_en": "Applying for exams this month? Here are 3 files you'll need ready as PDFs.",
+    "hook_hinglish": "Is mahine exam form bhar rahe ho? Ye 3 files PDF mein ready rakho.",
+    "angle": "A student counts off their marksheet, ID and photo as they turn each JPG into a PDF, and the site name is on screen. The CTA is to save this for your next form.",
+    "from": "https://www.instagram.com/reel/DgKKAR3vIOr/",
+    "added": "2026-12-07T04:27:49+00:00",
     "used": 0
   }
 ]

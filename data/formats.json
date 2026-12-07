@@ -1,35 +1,5 @@
 {
   "learned": {
-    "head_to_head_under_limit": {
-      "description": "Put two methods side by side, such as a slow way against our tool, within a hard limit like 50 KB or 5 minutes. Run 3 short rounds on screen and let the narrator announce the winner.",
-      "from": "https://www.instagram.com/reel/DgcoyM-I1BW/",
-      "hook_pattern": "[A] vs [B]: the two [things] to beat under [budget or limit]?",
-      "added": "2026-12-03T03:02:09+00:00"
-    },
-    "race_to_finish_line": {
-      "description": "Stage a race between two characters to finish a task, one using the long way and one using our tool. The narrator commentates like a sports host and ends at the finish line with the success panel.",
-      "from": "https://www.instagram.com/reel/Df2aupPgSbi/",
-      "hook_pattern": "Which [option] wins this round? Now it's your turn to take it across the finish line",
-      "added": "2026-12-03T03:02:09+00:00"
-    },
-    "relief_feeling_story": {
-      "description": "Open with the narrator naming the relief feeling, such as the moment the upload finally goes through. Then let the character act out the sigh of relief once the tool succeeds.",
-      "from": "https://www.instagram.com/reel/DgP2YoytqI-/",
-      "hook_pattern": "No better feeling than [relieved emotional moment]",
-      "added": "2026-12-03T03:02:09+00:00"
-    },
-    "before_after_upgrade": {
-      "description": "Show the old painful way in the first beats, then the upgrade as a one-click result. Narrate each annoyance and its fix in the same sentence, and end on a one-line tagline.",
-      "from": "https://www.instagram.com/reel/DgfOjPLIkHQ/",
-      "hook_pattern": "[Trusted thing] just got a lot smarter, and here is what changed",
-      "added": "2026-12-04T04:50:22+00:00"
-    },
-    "blind_ab_verdict": {
-      "description": "Narrate two anonymous panels, 'File A' and 'File B', where one is the bad version (blurry, too big, rejected) and one is the fixed version. Have the narrator ask which one the portal will accept, then reveal the answer with a tick and a cross within the same reel.",
-      "from": "https://www.instagram.com/reel/DgjiUpkI2PH/",
-      "hook_pattern": "Which is better, A or B? You decide before the reveal",
-      "added": "2026-12-05T12:34:42+00:00"
-    },
     "looks_like_but_does_more": {
       "description": "Show an ordinary-looking file or tool as a character, say 'this looks like just a [normal thing]', then have the narrator reveal the extra thing it does as a quick on-screen result (size drop, page count, success tick). Repeat for 2-3 tools in one story, each in a single sentence.",
       "from": "https://www.instagram.com/reel/DgkhSToRbXP/",
@@ -59,6 +29,36 @@
       "from": "https://www.instagram.com/reel/DfrPgZ4vTS0/",
       "hook_pattern": "Don't make the mistake of [common choice] before [action]: check these N things",
       "added": "2026-12-06T12:34:03+00:00"
+    },
+    "so_routine_it_feels_ordinary": {
+      "description": "Tell a story where a character has done the tricky file task so many times that it now feels as routine as an everyday errand, and let the narrator land the mundane comparison on the final beat.",
+      "from": "https://www.instagram.com/reel/Dgkrp0wRfXg/",
+      "hook_pattern": "I do X so often that [impressive thing] feels like [mundane thing]",
+      "added": "2026-12-07T04:27:49+00:00"
+    },
+    "inner_voice_dialogue": {
+      "description": "Let the narrator voice a character's inner thoughts arguing with the character's actions as they sort out a document problem. The tool settles the argument on screen.",
+      "from": "https://www.instagram.com/reel/Df5FqEQii4m/",
+      "hook_pattern": "Meet [character] and the voice in their head who keeps [relatable struggle] going",
+      "added": "2026-12-07T04:27:49+00:00"
+    },
+    "seasonal_checklist_drop": {
+      "description": "Tie the story to a deadline season, such as form-filling or exam-application time. A character works through a short checklist of file fixes while the narrator counts them off.",
+      "from": "https://www.instagram.com/reel/DgKKAR3vIOr/",
+      "hook_pattern": "Planning to [do the big thing]? [This month] has [useful finds]",
+      "added": "2026-12-07T04:27:49+00:00"
+    },
+    "slow_reveal_story": {
+      "description": "Open with a mysterious on-screen result, such as a file that will not upload, and let the narrator reveal the cause step by step until the fix lands at the end.",
+      "from": "https://www.instagram.com/reel/DgfcvYtRlr9/",
+      "hook_pattern": "A visual curiosity gap with no explanation upfront",
+      "added": "2026-12-07T04:27:49+00:00"
+    },
+    "named_concept_series": {
+      "description": "Give a small file habit a catchy name and let the narrator walk a character through rule one, ending with a promise of rule two in the next reel.",
+      "from": "https://www.instagram.com/reel/DgSuG2WBjfy/",
+      "hook_pattern": "[Trendy named concept] pt 1: how to look like an authority",
+      "added": "2026-12-07T04:27:49+00:00"
     }
   }
 }

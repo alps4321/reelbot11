@@ -15591,7 +15591,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "04:30",
     "metrics": {
@@ -15663,6 +15664,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 1,
+        "avg_watch_s": 5.5
+      },
+      {
+        "at": "2026-12-06T19:00:45+00:00",
+        "hours": 168,
+        "views": 154,
+        "reach": 138,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 5.5
       }
     ]
@@ -16284,14 +16296,14 @@
     ],
     "slot": "22:30",
     "metrics": {
-      "views": 2071,
-      "reach": 1696,
+      "views": 2072,
+      "reach": 1697,
       "likes": 28,
       "comments": 0,
       "shares": 1,
       "saved": 17,
       "avg_watch_s": 9.3,
-      "views_last_hour": 2
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -17298,8 +17310,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 4,
-      "total_interactions": 23,
-      "avg_watch_s": 8.7
+      "avg_watch_s": 8.7,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -17620,7 +17632,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "04:30",
     "metrics": {
@@ -17679,6 +17692,17 @@
         "shares": 4,
         "saved": 3,
         "total_interactions": 17,
+        "avg_watch_s": 9.3
+      },
+      {
+        "at": "2026-12-07T01:08:03+00:00",
+        "hours": 120,
+        "views": 1285,
+        "reach": 1000,
+        "likes": 10,
+        "comments": 0,
+        "shares": 4,
+        "saved": 3,
         "avg_watch_s": 9.3
       }
     ]
@@ -19212,8 +19236,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 6.5
+      "avg_watch_s": 6.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -19528,8 +19552,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 6,
-      "avg_watch_s": 7.2
+      "avg_watch_s": 7.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -19820,8 +19844,8 @@
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 287,
-      "reach": 235,
+      "views": 288,
+      "reach": 236,
       "likes": 6,
       "comments": 0,
       "shares": 0,
@@ -20166,14 +20190,14 @@
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 234,
-      "reach": 206,
+      "views": 235,
+      "reach": 207,
       "likes": 4,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 4,
-      "avg_watch_s": 6.6
+      "avg_watch_s": 6.6,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -20477,18 +20501,19 @@
     "posted_at": "2026-12-04T23:00:13+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 2648,
-      "reach": 2099,
+      "views": 2653,
+      "reach": 2103,
       "likes": 24,
       "comments": 0,
       "shares": 1,
       "saved": 8,
       "avg_watch_s": 9.4,
-      "views_last_hour": 5
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -20513,6 +20538,17 @@
         "shares": 1,
         "saved": 8,
         "total_interactions": 33,
+        "avg_watch_s": 9.4
+      },
+      {
+        "at": "2026-12-07T01:07:58+00:00",
+        "hours": 48,
+        "views": 2652,
+        "reach": 2102,
+        "likes": 24,
+        "comments": 0,
+        "shares": 1,
+        "saved": 8,
         "avg_watch_s": 9.4
       }
     ]
@@ -20793,7 +20829,7 @@
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 8.2,
-      "views_last_hour": 2
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -21093,8 +21129,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 3.7
+      "avg_watch_s": 3.7,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -21360,18 +21396,19 @@
     "permalink": "https://www.instagram.com/reel/DglpIBxhVSk/",
     "posted_at": "2026-12-06T02:00:10+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 743,
-      "reach": 607,
-      "likes": 4,
+      "views": 1098,
+      "reach": 922,
+      "likes": 8,
       "comments": 0,
       "shares": 0,
       "saved": 2,
-      "avg_watch_s": 8.5,
-      "views_last_hour": 595
+      "avg_watch_s": 8.1,
+      "views_last_hour": 7
     },
     "history": [
       {
@@ -21384,6 +21421,17 @@
         "shares": 0,
         "saved": 2,
         "avg_watch_s": 8.5
+      },
+      {
+        "at": "2026-12-07T04:26:31+00:00",
+        "hours": 24,
+        "views": 1098,
+        "reach": 922,
+        "likes": 8,
+        "comments": 0,
+        "shares": 0,
+        "saved": 2,
+        "avg_watch_s": 8.1
       }
     ]
   },
@@ -21644,14 +21692,14 @@
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 158,
-      "reach": 136,
+      "views": 159,
+      "reach": 138,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 1,
-      "avg_watch_s": 6.2
+      "avg_watch_s": 6.3,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -21950,7 +21998,291 @@
     "media_id": "17920506864522507",
     "permalink": "https://www.instagram.com/reel/DgnPjfsiyw9/",
     "posted_at": "2026-12-06T17:00:12+00:00",
+    "checked": [
+      6
+    ],
+    "slot": "22:30",
+    "metrics": {
+      "views": 114,
+      "reach": 100,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "avg_watch_s": 4.7,
+      "views_last_hour": 0
+    },
+    "history": [
+      {
+        "at": "2026-12-07T01:07:55+00:00",
+        "hours": 6,
+        "views": 114,
+        "reach": 99,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "20261207-042907-hinglish",
+    "created_at": "2026-12-07T04:41:00+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "aadhaar_all_forms_valid",
+    "idea": "There is a hidden way to edit a PDF without retyping it, and it's at the end",
+    "plan_reason": "proven tool (top 5, rotating); proven formula slot; hook style: explore; format: new test; pace: best so far; idea from the niche scout",
+    "title": "Aadhaar printout bekaar nahi hota",
+    "hook": "Aadhaar printout bekaar nahi hota",
+    "seconds": 17.4,
+    "script": {
+      "title": "Aadhaar printout bekaar nahi hota",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Aadhaar printout bekaar nahi hota",
+          "emphasis": [
+            "bekaar nahi"
+          ],
+          "voice": "आधार प्रिंट आउट बेकार नहीं होता!",
+          "say": "Aadhaar print out bekaar nahi hota!",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera",
+              "float": {
+                "text": "e-Aadhaar",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [
+            "PVC"
+          ],
+          "voice": "पप्पू बोला, PVC ही असली है।",
+          "say": "Pappu bola, PVC hi asli hai.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "talk",
+              "x": -0.7,
+              "look": "right"
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "PVC hi asli?"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [
+            "end mein"
+          ],
+          "voice": "चिंकी बोली, रुको। जवाब एंड में है।",
+          "say": "Chinki boli, ruko. Jawab end mein hai.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.0,
+              "look": "camera"
+            },
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -1.0,
+              "look": "right"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "UIDAI: e-Aadhaar = Equally Valid",
+          "emphasis": [
+            "Equally Valid"
+          ],
+          "voice": "UIDAI कहता है... प्रिंट आउट भी valid!",
+          "say": "UIDAI kehta hai print out bhi valid!",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Letter, PVC, e-Aadhaar, "
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [
+            "dheere se"
+          ],
+          "voice": "अंकल ने धीरे से पूछा, प्रिंट कैसे?",
+          "say": "Uncle ne dheere se poocha, print kaise?",
+          "label": null,
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": -0.6,
+              "look": "right",
+              "tie": true,
+              "float": {
+                "text": "?",
+                "color": "#ffd24a"
+              }
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "ID Card Print: Front + Back, 1 A4",
+          "emphasis": [
+            "1 A4"
+          ],
+          "voice": "डोकू, हेल्प! फ्रंट बैक एक A4 पर।",
+          "say": "Docu, help! Front back ek A4 par.",
+          "label": null,
+          "set": "office",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.8,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "point",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "aadhaar.pdf",
+              "size": "",
+              "message": "1 A4 page ready"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो। आई लव डॉक्यूमेंट्स डॉट ए आई पर।",
+          "say": "Save kar lo. ilovedocuments.ai par.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Aadhaar ka print out nakli nahi hota. UIDAI ke hisaab se e-Aadhaar bhi utna hi valid hai. Front-back ek A4 pe print karna ho to ID Card Print try karo.\nPappu jaisa kabhi confuse hue ho? Comment karo!\nilovedocuments.ai",
+      "hashtags": [
+        "#Aadhaar",
+        "#eAadhaar",
+        "#UIDAI",
+        "#IDCard",
+        "#PDFTools"
+      ]
+    },
+    "caption": "Aadhaar ka print out nakli nahi hota. UIDAI ke hisaab se e-Aadhaar bhi utna hi valid hai. Front-back ek A4 pe print karna ho to ID Card Print try karo.\nPappu jaisa kabhi confuse hue ho? Comment karo!\nilovedocuments.ai\n\n#Aadhaar #eAadhaar #UIDAI #IDCard #PDFTools",
+    "video": "20261207-042907-hinglish.mp4",
+    "media_id": "18149350369591419",
+    "permalink": "https://www.instagram.com/reel/DgomAi-TYy_/",
+    "posted_at": "2026-12-07T05:30:13+00:00",
     "checked": [],
-    "slot": "22:30"
+    "slot": "11:00"
   }
 ]

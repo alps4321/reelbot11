@@ -95,6 +95,14 @@
  ],
  "decisions": [
   {
+   "id": "posting_hours",
+   "order": -1,
+   "question": "Move the daily reels to the morning: 7:30 am Hinglish, 10:30 am Hinglish, 4:30 pm English?",
+   "why": "In the timing test, Hinglish myth-buster reels posted 4:30-10:30 am got 1,100-2,663 views; the same answers at 1:30 am or 1:30 pm got 212-389. English reels were flat (114-364) at every hour; 4:30 pm was their second-best.",
+   "recommend": "Yes",
+   "effect": "config.yaml posting.times becomes 07:30, 10:30, 16:30 (Hinglish, Hinglish, English) and both Hinglish slots use the checked-answer formula. Claude's daily checks move with them."
+  },
+  {
    "id": "niche_watchlist",
    "order": 0,
    "question": "Replace the scout's watch list with creators in our own niche?",
@@ -147,9 +155,9 @@
   {
    "id": "s_hours",
    "order": -1,
-   "move": "Round-the-clock timing test, 29 Nov - 6 Dec",
-   "why": "Your call on 28 Nov. Still 3 reels a day, but at rotating hours (1:30, 4:30, 7:30, 10:30 am, 1:30, 4:30, 7:30, 10:30 pm IST): each hour gets 3 reels (2 Hinglish, 1 English). On 7 Dec we compare first-24h views, watch time, shares and saves per hour and keep the best 3.",
-   "status": "Running"
+   "move": "Timing test result (28 Nov - 6 Dec): mornings win",
+   "why": "26 test reels. Hinglish checked-answer reels with the 'myth-buster' hook did best between 4:30 and 10:30 am IST (1,100-2,663 views; the same answer posted at 1:30 am or 1:30 pm got 212-389). The same answer + same hook was compared at two hours 4 times, and the morning won all 4. 1:30 am is the weakest hour. 'Question' hooks were hit-or-miss at every hour (160-2,072), and English reels stayed at 114-364 at every hour. Low certainty: 2-3 reels per hour.",
+   "status": "Done"
   },
   {
    "id": "s_magic",

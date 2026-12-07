@@ -17940,7 +17940,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "10:30",
     "metrics": {
@@ -17950,8 +17951,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "avg_watch_s": 5.6,
-      "views_last_hour": 0
+      "total_interactions": 3,
+      "avg_watch_s": 5.6
     },
     "history": [
       {
@@ -17991,6 +17992,18 @@
       {
         "at": "2026-12-05T06:58:06+00:00",
         "hours": 72,
+        "views": 174,
+        "reach": 150,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 3,
+        "avg_watch_s": 5.6
+      },
+      {
+        "at": "2026-12-07T06:28:15+00:00",
+        "hours": 120,
         "views": 174,
         "reach": 150,
         "likes": 2,
@@ -19840,7 +19853,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "10:30",
     "metrics": {
@@ -19850,8 +19864,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 7.7,
-      "views_last_hour": 0
+      "total_interactions": 6,
+      "avg_watch_s": 7.7
     },
     "history": [
       {
@@ -19887,6 +19901,18 @@
         "comments": 0,
         "shares": 0,
         "saved": 0,
+        "avg_watch_s": 7.7
+      },
+      {
+        "at": "2026-12-07T06:28:16+00:00",
+        "hours": 72,
+        "views": 288,
+        "reach": 236,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 6,
         "avg_watch_s": 7.7
       }
     ]
@@ -22284,5 +22310,254 @@
     "posted_at": "2026-12-07T05:30:13+00:00",
     "checked": [],
     "slot": "11:00"
+  },
+  {
+    "id": "20261207-062825-english",
+    "created_at": "2026-12-07T06:34:46+00:00",
+    "language": "english",
+    "topic": "edit_pdf",
+    "hook_style": "story_open",
+    "format": "deadline_story",
+    "pace": "natural",
+    "distance": null,
+    "answer": null,
+    "idea": "",
+    "plan_reason": "testing a less-tried tool; hook style: explore; format: best so far; pace: explore",
+    "title": "Pappu's 11:58 PM Edit PDF Panic",
+    "hook": "Pappu had 2 minutes. Form stuck.",
+    "seconds": 17.1,
+    "script": {
+      "title": "Pappu's 11:58 PM Edit PDF Panic",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Pappu had 2 minutes. Form stuck.",
+          "emphasis": [
+            "2 minutes"
+          ],
+          "voice": "Pappu had two minutes left... and one tiny mistake.",
+          "say": "Pappu had 2 minutes left. And one tiny mistake.",
+          "label": "11:58 PM",
+          "set": "night",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "11:58 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "11:58 PM",
+          "emphasis": [],
+          "voice": "His name was spelled wrong in the PDF.",
+          "say": "His name was spelled wrong in the PDF.",
+          "label": "11:58 PM",
+          "set": "night",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.6,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "form.pdf",
+              "size": "310 KB",
+              "message": "Name mismatch"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "11:59 PM",
+          "emphasis": [],
+          "voice": "He tried a marker on the screen.",
+          "say": "He tried a marker on the screen.",
+          "label": "11:59 PM",
+          "set": "night",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "point",
+              "x": -0.5,
+              "look": "right",
+              "float": {
+                "text": "Marker?",
+                "color": "#ff5a66"
+              }
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "11:59 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "11:59 PM",
+          "emphasis": [],
+          "voice": "Chinki said, Docu, help him.",
+          "say": "Chinki said, \"Docu, help him.\"",
+          "label": "11:59 PM",
+          "set": "night",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": -0.2,
+              "look": "left"
+            },
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -1.05,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Edit PDF"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "11:59 PM",
+          "emphasis": [],
+          "voice": "Open Edit PDF... add text, and fix it.",
+          "say": "Open Edit PDF. Add text, fix it.",
+          "label": "11:59 PM",
+          "set": "night",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": -0.4,
+              "look": "right"
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "size_drop",
+              "file": "form.pdf",
+              "from": "310 KB",
+              "to": "142 KB",
+              "message": ""
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "11:59:53 PM",
+          "emphasis": [],
+          "voice": "Uploaded with seven seconds to spare.",
+          "say": "Uploaded with 7 seconds to spare.",
+          "label": "11:59:53 PM",
+          "set": "night",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.3,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "form.pdf",
+              "size": "142 KB",
+              "message": "Uploaded"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Save this. I love documents dot A I.",
+          "say": "Save this. ilovedocuments.ai",
+          "label": null,
+          "set": "night",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Pappu fixed his PDF with seconds left. Edit PDF adds text, images and highlights, free, on your device. Save it for your next form. Comment: which form was your last-minute panic? ilovedocuments.ai",
+      "hashtags": [
+        "#PDF",
+        "#EditPDF",
+        "#OnlineForm",
+        "#ilovedocuments",
+        "#India"
+      ]
+    },
+    "caption": "Pappu fixed his PDF with seconds left. Edit PDF adds text, images and highlights, free, on your device. Save it for your next form. Comment: which form was your last-minute panic? ilovedocuments.ai\n\n#PDF #EditPDF #OnlineForm #ilovedocuments #India",
+    "video": "20261207-062825-english.mp4",
+    "media_id": "17971372602229561",
+    "permalink": "https://www.instagram.com/reel/DgozBuCpvfs/",
+    "posted_at": "2026-12-07T07:30:11+00:00",
+    "checked": [],
+    "slot": "13:00"
   }
 ]

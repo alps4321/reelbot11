@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-07T05:30:13+00:00
+Updated 2026-12-07T07:30:12+00:00
 
-Reels made: 79. Posted: 69. Measured: 67.
+Reels made: 80. Posted: 70. Measured: 67.
 
 ## english: results by topic
 
@@ -187,6 +187,7 @@ Reels made: 79. Posted: 69. Measured: 67.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-07 | english | edit_pdf | deadline_story | Pappu had 2 minutes. Form stuck. |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgozBuCpvfs/) |
 | 2026-12-07 | hinglish | id_card_print | secret_answer | Aadhaar printout bekaar nahi hota |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgomAi-TYy_/) |
 | 2026-12-06 | english | compress_pdf_kb | head_to_head_under_limit | Pappu vs Chinki: PDF under 200 KB | 114 | 4.7 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgnPjfsiyw9/) |
 | 2026-12-06 | hinglish | id_card_print | secret_answer | Masked Aadhaar kya hota hai? | 159 | 6.3 | 0 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/Dgmm0tvsMTF/) |

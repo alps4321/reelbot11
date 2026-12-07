@@ -1,15 +1,15 @@
 # Live reel stats
 
-Updated 07 Dec 2026, 06:38 AM India time (refreshed about every 5 minutes)
+Updated 07 Dec 2026, 09:56 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 | Pappu renamed the file. Chinki compressed it. Save | 114 | +47 | 4.7 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgnPjfsiyw9/) |
-| 2026-12-06 | Masked Aadhaar = pehle 8 digits xxxx-xxxx, sirf la | 158 | +0 | 6.2 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dgmm0tvsMTF/) |
-| 2026-12-06 | HDFC NetBanking/app statement ka password = Custom | 1091 | +38 | 8.1 | 8 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/DglpIBxhVSk/) |
+| 2026-12-06 | Pappu renamed the file. Chinki compressed it. Save | 114 | +0 | 4.7 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgnPjfsiyw9/) |
+| 2026-12-06 | Masked Aadhaar = pehle 8 digits xxxx-xxxx, sirf la | 159 | +1 | 6.3 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dgmm0tvsMTF/) |
+| 2026-12-06 | HDFC NetBanking/app statement ka password = Custom | 1098 | +7 | 8.1 | 8 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/DglpIBxhVSk/) |
 | 2026-12-05 | 20 pages ko 3 banana hai? Printer nahi, scissors n | 130 | +0 | 3.7 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgkWhUkpfmW/) |
 | 2026-12-05 | e-PAN PDF ka password = DOB, DDMMYYYY. Bina space! | 316 | +0 | 8.2 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgjtCdmpMbM/) |
-| 2026-12-05 | Printout nakli nahi hota. UIDAI ke hisaab se lette | 2652 | +0 | 9.4 | 24 | 0 | 1 | 8 | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
+| 2026-12-05 | Printout nakli nahi hota. UIDAI ke hisaab se lette | 2653 | +1 | 9.4 | 24 | 0 | 1 | 8 | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
 | 2026-12-04 | Sharma Uncle shouted. Pappu panicked. Passport Pho | 235 | +0 | 6.6 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DghdsahTame/) |
 | 2026-12-04 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 288 | +0 | 7.7 | 6 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
 | 2026-12-04 | Masked Aadhaar: pehle 8 digit xxxx-xxxx, sirf last | 298 | +0 | 7.2 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |

@@ -1,6 +1,6 @@
 # ReelBot report
 
-Updated 2026-12-07T15:42:42+00:00
+Updated 2026-12-07T19:39:43+00:00
 
 Reels made: 81. Posted: 71. Measured: 70.
 
@@ -23,7 +23,7 @@ Reels made: 81. Posted: 71. Measured: 70.
 | cheat_sheet_5_tools | 1 | 99.0 |
 | pdf_to_word | 1 | 96.0 |
 | compress_image | 1 | 94.0 |
-| compress_pdf_kb | 1 | 92.0 |
+| compress_pdf_kb | 2 | 92.0 |
 | resize_signature_kb | 1 | 91.0 |
 | delete_pages | 1 | 88.0 |
 | bank_statement_excel | 1 | 80.0 |
@@ -34,7 +34,7 @@ Reels made: 81. Posted: 71. Measured: 70.
 | hook_style | reels | avg score |
 |---|---|---|
 | manual | 3 | 302.7 |
-| how_to | 8 | 170.9 |
+| how_to | 9 | 162.1 |
 | story_open | 2 | 131.0 |
 | bold_claim | 2 | 114.5 |
 | question | 2 | 107.5 |
@@ -58,6 +58,7 @@ Reels made: 81. Posted: 71. Measured: 70.
 | two_friends | 1 | 100.0 |
 | cheat_sheet | 1 | 99.0 |
 | discovery | 1 | 92.0 |
+| head_to_head_under_limit | 1 | 92.0 |
 | explainer | 1 | 88.0 |
 | myth_buster | 1 | 55.0 |
 
@@ -67,7 +68,7 @@ Reels made: 81. Posted: 71. Measured: 70.
 |---|---|---|
 | natural | 12 | 155.8 |
 | calm | 2 | 107.0 |
-| brisk | 3 | 75.7 |
+| brisk | 4 | 79.8 |
 
 ## english: results by distance
 
@@ -187,10 +188,10 @@ Reels made: 81. Posted: 71. Measured: 70.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 178 | 8.8 | 0 | 0 | 0 | 2 |  | [open](https://www.instagram.com/reel/DgpdEgGtMTV/) |
+| 2026-12-07 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 194 | 8.4 | 0 | 0 | 0 | 2 |  | [open](https://www.instagram.com/reel/DgpdEgGtMTV/) |
 | 2026-12-07 | english | edit_pdf | deadline_story | Pappu had 2 minutes. Form stuck. | 119 | 5.7 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgozBuCpvfs/) |
 | 2026-12-07 | hinglish | id_card_print | secret_answer | Aadhaar printout bekaar nahi hota | 197 | 6.8 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgomAi-TYy_/) |
-| 2026-12-06 | english | compress_pdf_kb | head_to_head_under_limit | Pappu vs Chinki: PDF under 200 KB | 114 | 4.7 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgnPjfsiyw9/) |
+| 2026-12-06 | english | compress_pdf_kb | head_to_head_under_limit | Pappu vs Chinki: PDF under 200 KB | 115 | 4.7 | 0 | 0 | 0 | 0 | 92 | [open](https://www.instagram.com/reel/DgnPjfsiyw9/) |
 | 2026-12-06 | hinglish | id_card_print | secret_answer | Masked Aadhaar kya hota hai? | 160 | 6.2 | 0 | 0 | 0 | 1 | 134 | [open](https://www.instagram.com/reel/Dgmm0tvsMTF/) |
 | 2026-12-06 | hinglish | bank_statement_excel | secret_answer | HDFC PDF password account number nahi! | 1100 | 8.1 | 8 | 0 | 0 | 2 | 1029 | [open](https://www.instagram.com/reel/DglpIBxhVSk/) |
 | 2026-12-05 | english | delete_pages | explainer | Extra pages in your PDF? | 130 | 3.7 | 1 | 0 | 0 | 0 | 88 | [open](https://www.instagram.com/reel/DgkWhUkpfmW/) |

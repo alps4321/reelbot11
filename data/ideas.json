@@ -1,75 +1,5 @@
 [
   {
-    "tool": "compress_pdf_kb",
-    "format": "blind_ab_test_reveal",
-    "hook_en": "Two PDFs: one is 4 MB, one is 90 KB. Can you tell which is which?",
-    "hook_hinglish": "Do PDF hain: ek 4 MB ka, ek 90 KB ka. Batao kaun sa kaun sa hai?",
-    "angle": "The narrator shows both documents side by side and asks viewers to guess. The reveal is that the compressed one looks identical and uploads in seconds.",
-    "from": "https://www.instagram.com/reel/DfmYEEpSddZ/",
-    "added": "2026-11-29T04:32:35+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "looks_basic_hidden_power",
-    "hook_en": "That Aadhaar PDF looks locked and useless, but it opens in one step.",
-    "hook_hinglish": "Ye Aadhaar PDF locked aur bekaar lagti hai, par ek step mein khul jaati hai.",
-    "angle": "A character is stuck at a password prompt on a downloaded Aadhaar PDF, then the tool opens it and the panel shows success.",
-    "from": "https://www.instagram.com/reel/DgT2rcTRN8X/",
-    "added": "2026-11-29T04:32:35+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "wait_or_do_it_now_verdict",
-    "hook_en": "Uploading 6 separate PDFs one by one? Stop. Do this first.",
-    "hook_hinglish": "6 alag PDF ek-ek karke upload kar rahe ho? Ruko. Pehle ye karo.",
-    "angle": "A job seeker hesitates between six clumsy uploads and one merged file. The narrator weighs time and rejection risk, and the verdict is merge.",
-    "from": "https://www.instagram.com/reel/DgSSZPnP2Q0/",
-    "added": "2026-11-29T04:32:35+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "struggle_to_win_story",
-    "hook_en": "Studio wants Rs 200 for a passport photo. You already have one on your phone.",
-    "hook_hinglish": "Studio 200 rupaye maang raha hai passport photo ke liye. Photo tere phone mein hi hai.",
-    "angle": "A job seeker rushes to a studio queue, then makes a correctly sized passport photo from a phone selfie in seconds.",
-    "from": "https://www.instagram.com/reel/DgST1YLIsZL/",
-    "added": "2026-11-29T04:32:35+00:00",
-    "used": 0
-  },
-  {
-    "tool": "bank_statement_excel",
-    "format": "looks_basic_hidden_power",
-    "hook_en": "A boring bank statement PDF is hiding a clean Excel sheet.",
-    "hook_hinglish": "Ye boring bank statement PDF ke andar ek saaf Excel sheet chhupi hai.",
-    "angle": "A tangled statement PDF becomes tidy rows and columns, and the narrator shows the hidden power of sorting and totals.",
-    "from": "https://www.instagram.com/reel/DgT3SERR4h-/",
-    "added": "2026-11-29T04:32:35+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "guess_the_number_reveal",
-    "hook_en": "This photo was 4 MB. The form wanted under 50 KB. Guess what it became.",
-    "hook_hinglish": "Photo 4 MB ki thi. Form ko chahiye tha 50 KB se kam. Guess karo kitni hui?",
-    "angle": "A student's photo is rejected by a government form; the narrator teases the size, then reveals the tiny number on a big panel.",
-    "from": "https://www.instagram.com/reel/DfcGpp7O6ap/",
-    "added": "2026-11-29T12:31:03+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "best_under_limit_picks",
-    "hook_en": "Best way to get a PDF under 200 KB without it going blurry?",
-    "hook_hinglish": "PDF ko 200 KB ke neeche kaise laaye bina blur kiye?",
-    "angle": "A job seeker tries three ways to shrink a scanned PDF; only one fits under the portal limit and stays readable.",
-    "from": "https://www.instagram.com/reel/Dfbb0lQIWUE/",
-    "added": "2026-11-29T12:31:03+00:00",
-    "used": 0
-  },
-  {
     "tool": "merge_pdf",
     "format": "inner_voice_skit",
     "hook_en": "The voice in your head at 11:50 PM: 'Why are there five separate PDFs?'",
@@ -797,6 +727,76 @@
     "angle": "A student counts off their marksheet, ID and photo as they turn each JPG into a PDF, and the site name is on screen. The CTA is to save this for your next form.",
     "from": "https://www.instagram.com/reel/DgKKAR3vIOr/",
     "added": "2026-12-07T04:27:49+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "best_under_budget_list",
+    "hook_en": "Photo rejected? Three size limits, one free fix.",
+    "hook_hinglish": "Photo reject ho gayi? 3 size limits, ek free fix.",
+    "angle": "A student faces three portals that each ask for a different photo size (20 KB, 50 KB, 100 KB). The narrator resizes for each one.",
+    "from": "https://www.instagram.com/reel/DgpWp_bOqoD/",
+    "added": "2026-12-07T14:11:52+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "wait_or_buy_now",
+    "hook_en": "Deadline in 1 hour. Wait for the new portal or compress now?",
+    "hook_hinglish": "Deadline 1 ghante mein. Naye portal ka wait karein ya abhi compress karein?",
+    "angle": "A job seeker watches an upload fail at 5 MB. They compress the PDF under 1 MB and submit with minutes to spare.",
+    "from": "https://www.instagram.com/reel/DgovEfpOIHR/",
+    "added": "2026-12-07T14:11:52+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "one_for_everyone_lineup",
+    "hook_en": "Marksheet, Aadhaar, photo. One file, one click.",
+    "hook_hinglish": "Marksheet, Aadhaar, photo. Ek file, ek click.",
+    "angle": "A row of loose documents sits on a table and the narrator merges them into one PDF the portal accepts.",
+    "from": "https://www.instagram.com/reel/DgpmZjEyxxH/",
+    "added": "2026-12-07T14:11:52+00:00",
+    "used": 0
+  },
+  {
+    "tool": "signature_bg_remover",
+    "format": "riddle_with_a_twist",
+    "hook_en": "What do a white sheet and a rejected signature have in common?",
+    "hook_hinglish": "Safed paper aur reject hui signature mein kya common hai?",
+    "angle": "A signature photo with a messy paper background fails. The narrator removes the background and the form accepts it.",
+    "from": "https://www.instagram.com/reel/Df70-PYlTai/",
+    "added": "2026-12-07T14:11:52+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "doubt_to_instant_fix",
+    "hook_en": "Stuck on 40 pages of bank statement? Here's the instant fix.",
+    "hook_hinglish": "40 page ka bank statement samajh nahi aa raha? Ye lo instant fix.",
+    "angle": "A character is lost in a long statement PDF. It becomes a clean Excel sheet in seconds.",
+    "from": "https://www.instagram.com/reel/DgpPbONBwVE/",
+    "added": "2026-12-07T14:11:52+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "result_first_trick",
+    "hook_en": "My Aadhaar PDF just opened. Here's the one trick.",
+    "hook_hinglish": "Meri Aadhaar PDF khul gayi. Ye raha ek trick.",
+    "angle": "The reel opens on an unlocked Aadhaar PDF with a green tick. The narrator then explains the password pattern and the tool.",
+    "from": "https://www.instagram.com/reel/DgXkcVDs_M6/",
+    "added": "2026-12-07T14:11:52+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "best_under_budget_list",
+    "hook_en": "Best free way to turn phone photos into one PDF. Save this.",
+    "hook_hinglish": "Phone photos ko ek PDF banane ka best free tarika. Save kar lo.",
+    "angle": "A character photographs five certificates on their phone. The tool puts them into one PDF in order, ready for upload.",
+    "from": "https://www.instagram.com/reel/DgpWp_bOqoD/",
+    "added": "2026-12-07T14:11:52+00:00",
     "used": 0
   }
 ]

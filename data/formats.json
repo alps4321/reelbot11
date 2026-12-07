@@ -1,41 +1,5 @@
 {
   "learned": {
-    "looks_like_but_does_more": {
-      "description": "Show an ordinary-looking file or tool as a character, say 'this looks like just a [normal thing]', then have the narrator reveal the extra thing it does as a quick on-screen result (size drop, page count, success tick). Repeat for 2-3 tools in one story, each in a single sentence.",
-      "from": "https://www.instagram.com/reel/DgkhSToRbXP/",
-      "hook_pattern": "Useful [things] starting from just [low price] — [N] of them that look ordinary but do more than you'd expect",
-      "added": "2026-12-06T09:58:00+00:00"
-    },
-    "real_life_as_game": {
-      "description": "Tell the story as if the character is inside a video game: show a game HUD, a quest title and a 'mission complete' beat, and have the narrator treat a boring form task as a level to clear.",
-      "from": "https://www.instagram.com/reel/DgmsCcksAJE/",
-      "hook_pattern": "My [day/plan]: [real thing] + [famous game/thing]! (real life shown as the game)",
-      "added": "2026-12-06T12:34:03+00:00"
-    },
-    "too_good_to_be_legal": {
-      "description": "Open with the narrator saying our tool feels like it should be banned or paid for, then let the characters demonstrate each claim on a panel (size drops, file opens, success tick) in quick beats.",
-      "from": "https://www.instagram.com/reel/Dgmum3Jycwr/",
-      "hook_pattern": "This [ordinary thing] should be illegal! (then prove each claim with a demo)",
-      "added": "2026-12-06T12:34:03+00:00"
-    },
-    "client_called_quick_fix": {
-      "description": "Start with a character getting a sudden call asking for a change to a file, then have the narrator walk through the one-tool fix before the deadline.",
-      "from": "https://www.instagram.com/reel/DfvRKT_GfOm/",
-      "hook_pattern": "The [boss/client] called, and [document] needs changes. Here's the quick fix.",
-      "added": "2026-12-06T12:34:03+00:00"
-    },
-    "three_checks_before_you_upload": {
-      "description": "Have the narrator warn about the one mistake people make before submitting a form, then show three numbered checks as panels (size, format, name) with a tick on each.",
-      "from": "https://www.instagram.com/reel/DfrPgZ4vTS0/",
-      "hook_pattern": "Don't make the mistake of [common choice] before [action]: check these N things",
-      "added": "2026-12-06T12:34:03+00:00"
-    },
-    "so_routine_it_feels_ordinary": {
-      "description": "Tell a story where a character has done the tricky file task so many times that it now feels as routine as an everyday errand, and let the narrator land the mundane comparison on the final beat.",
-      "from": "https://www.instagram.com/reel/Dgkrp0wRfXg/",
-      "hook_pattern": "I do X so often that [impressive thing] feels like [mundane thing]",
-      "added": "2026-12-07T04:27:49+00:00"
-    },
     "inner_voice_dialogue": {
       "description": "Let the narrator voice a character's inner thoughts arguing with the character's actions as they sort out a document problem. The tool settles the argument on screen.",
       "from": "https://www.instagram.com/reel/Df5FqEQii4m/",
@@ -59,6 +23,42 @@
       "from": "https://www.instagram.com/reel/DgSuG2WBjfy/",
       "hook_pattern": "[Trendy named concept] pt 1: how to look like an authority",
       "added": "2026-12-07T04:27:49+00:00"
+    },
+    "one_for_everyone_lineup": {
+      "description": "Narrate a 3D scene where a row of file types or documents sits on a table, and the narrator goes along the row saying which tool fits each one. Finish by admitting one honest limit.",
+      "from": "https://www.instagram.com/reel/DgpmZjEyxxH/",
+      "hook_pattern": "The reason I love [thing]... there's one for everyone",
+      "added": "2026-12-07T14:11:52+00:00"
+    },
+    "wait_or_buy_now": {
+      "description": "Tell a story where a character has to choose between waiting and fixing a file problem right now with one tool. Show the cost of waiting as a missed deadline panel.",
+      "from": "https://www.instagram.com/reel/DgovEfpOIHR/",
+      "hook_pattern": "Would you wait for [new thing] or pick one of these right now at [budget]?",
+      "added": "2026-12-07T14:11:52+00:00"
+    },
+    "best_under_budget_list": {
+      "description": "Narrate a short 3D story where a character needs the best free tool for each of three form jobs. Each job gets one panel with a label and a size or result. End with the save prompt.",
+      "from": "https://www.instagram.com/reel/DgpWp_bOqoD/",
+      "hook_pattern": "Best [category] under [budget] — send this to someone buying one",
+      "added": "2026-12-07T14:11:52+00:00"
+    },
+    "doubt_to_instant_fix": {
+      "description": "Open on a character stuck at the last step of a form, then narrate the instant free fix and end on a short catchphrase line.",
+      "from": "https://www.instagram.com/reel/DgpPbONBwVE/",
+      "hook_pattern": "[Pain point], solved instantly and free, [catchphrase]",
+      "added": "2026-12-07T14:11:52+00:00"
+    },
+    "riddle_with_a_twist": {
+      "description": "Have the narrator ask a riddle about two things that seem opposite, such as a rejected photo and an approved one. Answer it with a twist that leads into the tool.",
+      "from": "https://www.instagram.com/reel/Df70-PYlTai/",
+      "hook_pattern": "What do [two opposites] have in common? [Funny twist]",
+      "added": "2026-12-07T14:11:52+00:00"
+    },
+    "result_first_trick": {
+      "description": "Show the finished result first, such as an accepted upload with a green tick. Then narrate the one trick behind it. Do not offer to send anything. End with save this for your next form.",
+      "from": "https://www.instagram.com/reel/DgXkcVDs_M6/",
+      "hook_pattern": "Here's the exact prompt/trick I use for [result]",
+      "added": "2026-12-07T14:11:52+00:00"
     }
   }
 }

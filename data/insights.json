@@ -1,89 +1,5 @@
 [
   {
-    "at": "2026-11-29T04:32:35+00:00",
-    "permalink": "https://www.instagram.com/reel/DgSQlhVNOFg/",
-    "why": "It mostly doesn't work. It is a plain sale announcement with a code, no story and no speech, and it got low engagement. The only pull is urgency ('SALE IS LIVE'). The lesson is that discounts alone don't earn shares.",
-    "hook_pattern": "SALE IS LIVE + code",
-    "structure": [
-      "Alarm emoji and sale banner",
-      "Code on screen",
-      "Hashtags"
-    ],
-    "visual": "Graphic promo card with big text.",
-    "speaking": "No narration, which is the opposite of our approach."
-  },
-  {
-    "at": "2026-11-29T04:32:35+00:00",
-    "permalink": "https://www.instagram.com/reel/DfmYEEpSddZ/",
-    "why": "The A/B blind test gives viewers a job: pick a winner. Hiding the answer for 24 hours drives comments and return visits. Pitting two rivals against each other starts a debate.",
-    "hook_pattern": "Blind test: A or B, which is better? Answer comes later",
-    "structure": [
-      "Name the contest",
-      "Show A and B results side by side",
-      "Ask for a pick",
-      "Delay the reveal"
-    ],
-    "visual": "Split screen or alternating A and B outputs with big labels.",
-    "speaking": "Short and neutral, so the viewer judges for themselves."
-  },
-  {
-    "at": "2026-11-29T12:31:03+00:00",
-    "permalink": "https://www.instagram.com/reel/DfcGpp7O6ap/",
-    "why": "A trusted tech personality turns a boring utility (a recharge plan) into a clear, concrete promise: unlimited data at a stated price tier. The price-tier hashtags show a number-led offer that viewers instantly compare with what they pay now.",
-    "hook_pattern": "Here is the exact thing you pay for, now at a number so low you will check your own bill",
-    "structure": [
-      "Name the everyday cost the viewer already pays",
-      "Show the new number big on screen",
-      "Show what is included in plain words",
-      "Make the viewer compare with their own situation",
-      "Close on a simple next step"
-    ],
-    "visual": "Presenter-led, bold price numbers, short punchy cuts, brand colours",
-    "speaking": "Fast, confident, upbeat; the number is stressed and followed by a short pause"
-  },
-  {
-    "at": "2026-11-29T12:31:03+00:00",
-    "permalink": "https://www.instagram.com/reel/Df7TKADhjVv/",
-    "why": "It borrows the most hyped topic of the moment (GTA 6) and attaches a playful, joke-style twist ('phone review'), so curiosity and humour both pull the viewer in. A familiar cultural hook needs no explanation, which is why it earned high likes and shares.",
-    "hook_pattern": "Reviewing [hyped thing everyone is waiting for] but with a surprising twist",
-    "structure": [
-      "Name the hyped thing with a wink",
-      "Set up a mock-serious review",
-      "Land the twist or joke",
-      "Quick verdict"
-    ],
-    "visual": "Fast comedic cuts, gaming-style visuals, meme energy",
-    "speaking": "Deadpan then excited, short sentences, a beat before the punchline"
-  },
-  {
-    "at": "2026-11-29T12:31:03+00:00",
-    "permalink": "https://www.instagram.com/reel/Df4gPn2Rl3e/",
-    "why": "It reacts to a shared event and explicitly asks viewers to send it to the friends they will share the experience with, which drives shares. The emotional reaction is the content.",
-    "hook_pattern": "Reacting to [big shared moment], send this to the people you will go through it with",
-    "structure": [
-      "Show the big moment",
-      "Show a big reaction",
-      "Name who should see this",
-      "Short wrap"
-    ],
-    "visual": "Screen footage of the event with a reaction face and emoji-heavy captions",
-    "speaking": "Excited, high energy, rising pitch"
-  },
-  {
-    "at": "2026-11-29T12:31:03+00:00",
-    "permalink": "https://www.instagram.com/reel/Dfz_CpvFNOr/",
-    "why": "It dramatises a relatable inner monologue, the feeling of not knowing what to do next, with a character voicing the self-doubt. Relatable comedy brings views even without a hard sell.",
-    "hook_pattern": "The voice in your head when [relatable stuck moment]",
-    "structure": [
-      "Person stuck on a task",
-      "Inner voice gives silly advice",
-      "Escalation",
-      "Light resolution"
-    ],
-    "visual": "Skit with a person and a voiceover for the inner voice",
-    "speaking": "Dry, comedic, two distinct voices"
-  },
-  {
     "at": "2026-11-29T12:31:03+00:00",
     "permalink": "https://www.instagram.com/reel/Dfbb0lQIWUE/",
     "why": "A superlative question plus an explicit price ceiling ('under 1 lakh') makes the viewer curious about whether it is worth it. The limit frames a clear decision.",
@@ -853,5 +769,88 @@
     ],
     "visual": "Direct-to-camera talking head with bold text.",
     "speaking": "Confident, direct and punchy, with emphasis on key terms."
+  },
+  {
+    "at": "2026-12-07T14:11:52+00:00",
+    "permalink": "https://www.instagram.com/reel/DgpmZjEyxxH/",
+    "why": "The line-up of Macs on a table shows the whole range in one shot, so the \"something for everyone\" promise is visible straight away. The talk is quick and casual, like a friend walking you through a shelf. Engagement is very low for his follower count, so this is a weak example. The useful part is th",
+    "hook_pattern": "The reason I love [thing]... there's one for everyone",
+    "structure": [
+      "Open on a row of options already laid out",
+      "Name the first option and its main trait",
+      "Move along the row, one line per option",
+      "Admit one honest downside (still pricey)",
+      "End on a verdict that fits all the options"
+    ],
+    "visual": "One static medium shot of a presenter behind a row of laptops on a wooden table, a blue studio wall, small hand gestures.",
+    "speaking": "Fast, about 3 words per second, with no pauses. Casual, warm, conversational."
+  },
+  {
+    "at": "2026-12-07T14:11:52+00:00",
+    "permalink": "https://www.instagram.com/reel/DgovEfpOIHR/",
+    "why": "It names a concrete budget (around 75K) and sets a clear choice: wait or buy now. That is a decision the viewer already faces. The caption is stuffed with searchable phrases.",
+    "hook_pattern": "Would you wait for [new thing] or pick one of these right now at [budget]?",
+    "structure": [
+      "State the budget and the dilemma",
+      "Show the options side by side",
+      "Give a one-line pick for each",
+      "Ask which one the viewer would choose"
+    ],
+    "visual": "Product shots of phones side by side, with text naming the price.",
+    "speaking": "Not available, since the reel had no speech. Probably a short, direct comparison."
+  },
+  {
+    "at": "2026-12-07T14:11:52+00:00",
+    "permalink": "https://www.instagram.com/reel/DgpWp_bOqoD/",
+    "why": "A ranked \"best under 40k\" list is something people save and send to friends. It has a clear price filter and a share prompt in the caption. It had by far the strongest numbers here, with 168k views and 5.3k likes.",
+    "hook_pattern": "Best [category] under [budget] — send this to someone buying one",
+    "structure": [
+      "Name the budget in the first second",
+      "Show the picks one after another with a label for each use",
+      "Give the winner for each use",
+      "Prompt a save or share"
+    ],
+    "visual": "Quick cuts of product shots with large text labels such as camera, gaming, and overall.",
+    "speaking": "Not available, since the reel had no speech. Likely fast, one line per pick."
+  },
+  {
+    "at": "2026-12-07T14:11:52+00:00",
+    "permalink": "https://www.instagram.com/reel/DgpPbONBwVE/",
+    "why": "It gives a free, instant answer to a student pain point, doubts and exam prep. The catchphrase \"Pass hai? Full use karo!\" gives it a repeatable hook. It got weak engagement, so treat it as a tone reference only.",
+    "hook_pattern": "[Pain point], solved instantly and free, [catchphrase]",
+    "structure": [
+      "Show the student's doubt",
+      "Reveal the free tool",
+      "Show the instant result",
+      "Close with a catchphrase"
+    ],
+    "visual": "Promotional student scenes with the tool interface and bold Hinglish text.",
+    "speaking": "Not available, since the reel had no speech. Probably upbeat and brisk."
+  },
+  {
+    "at": "2026-12-07T14:11:52+00:00",
+    "permalink": "https://www.instagram.com/reel/Df70-PYlTai/",
+    "why": "A funny, relatable line about people standing too close sets up a story. The curiosity gap keeps people watching to see how it resolves, and it got 62k views from a brand account.",
+    "hook_pattern": "What do [two opposites] have in common? [Funny twist]",
+    "structure": [
+      "Pose a riddle-style question",
+      "Answer it with a humorous twist",
+      "Tie it to the product story"
+    ],
+    "visual": "A short comic scene with characters standing too close, then a product link.",
+    "speaking": "Not available, since the reel had no speech. Probably a playful, dry delivery."
+  },
+  {
+    "at": "2026-12-07T14:11:52+00:00",
+    "permalink": "https://www.instagram.com/reel/DgXkcVDs_M6/",
+    "why": "It is a simple tip format with a curiosity hook. Its call to action, \"comment for the prompt\", is one we cannot use because we cannot send replies.",
+    "hook_pattern": "Here's the exact prompt/trick I use for [result]",
+    "structure": [
+      "Show the result first",
+      "Hint at the trick",
+      "Reveal it"
+    ],
+    "visual": "Screen recording showing the result before the method.",
+    "speaking": "Not available, since the reel had no speech."
   }
 ]

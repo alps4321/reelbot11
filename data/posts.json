@@ -23046,5 +23046,249 @@
         "avg_watch_s": 8.4
       }
     ]
+  },
+  {
+    "id": "20261208-042837-hinglish",
+    "created_at": "2026-12-08T04:36:03+00:00",
+    "language": "hinglish",
+    "topic": "unlock_pdf",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "epan_password",
+    "idea": "My Aadhaar PDF just opened. Here's the one trick.",
+    "plan_reason": "winner day: unlock_aadhaar has the best average score; proven formula slot; hook style: best so far; format: best so far; pace: best so far; idea from the niche scout",
+    "title": "e-PAN password PAN number nahi hota",
+    "hook": "e-PAN password PAN number nahi!",
+    "seconds": 18.7,
+    "script": {
+      "title": "e-PAN password PAN number nahi hota",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "e-PAN password PAN number nahi!",
+          "emphasis": [
+            "PAN number nahi"
+          ],
+          "voice": "ई-पैन का पासवर्ड... पैन नंबर नहीं होता!",
+          "say": "e-PAN ka password PAN number nahi hota!",
+          "label": "9:40 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera",
+              "float": {
+                "text": "PAN123?",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Pappu ke 5 try fail",
+          "emphasis": [
+            "fail"
+          ],
+          "voice": "पप्पू के पाँच try फेल। जवाब end में है।",
+          "say": "Pappu ke 5 try fail. Jawab end mein hai.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "e-PAN.pdf",
+              "size": "180 KB",
+              "message": "Wrong password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Naam? Mobile? Sab galat!",
+          "emphasis": [
+            "galat"
+          ],
+          "voice": "शर्मा अंकल चिल्लाए, नाम डालो!",
+          "say": "Sharma Uncle chillaye, naam daalo!",
+          "label": null,
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.7,
+              "look": "left",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.8,
+              "look": "right"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Password = DOB, DDMMYYYY",
+          "emphasis": [
+            "DOB",
+            "DDMMYYYY"
+          ],
+          "voice": "चिंकी बोली... जन्मतारीख, DDMMYYYY।",
+          "say": "Chinki boli janamtarikh, DDMMYYYY.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "DOB = DDMMYYYY"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "15 Aug 1990 = 15081990",
+          "emphasis": [
+            "15081990"
+          ],
+          "voice": "पंद्रह अगस्त नाइनटी, यानी 15081990।",
+          "say": "15 August 1990 yaani 15081990.",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": -0.9,
+              "look": "right"
+            },
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": 0.9,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "15 Aug 1990 -> 15081990"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Docu ne unlock kar diya!",
+          "emphasis": [
+            "unlock"
+          ],
+          "voice": "पप्पू बोला, डॉक्यू, हेल्प! Unlock PDF से पासवर्ड हटाओ।",
+          "say": "Pappu bola, Docu, help! Unlock PDF se password hatao.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "e-PAN.pdf",
+              "size": "180 KB",
+              "message": "Unlocked"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो। आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo. ilovedocuments.ai.",
+          "label": null,
+          "set": "park",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "e-PAN PDF ka password PAN number nahi, apni date of birth hai, DDMMYYYY mein. Save kar lo next form ke liye.\nAapka e-PAN password kaunsa try hua? Comment mein batao.\nilovedocuments.ai",
+      "hashtags": [
+        "#ePAN",
+        "#PANcard",
+        "#PDFpassword",
+        "#hinglish",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "e-PAN PDF ka password PAN number nahi, apni date of birth hai, DDMMYYYY mein. Save kar lo next form ke liye.\nAapka e-PAN password kaunsa try hua? Comment mein batao.\nilovedocuments.ai\n\n#ePAN #PANcard #PDFpassword #hinglish #ilovedocuments",
+    "video": "20261208-042837-hinglish.mp4",
+    "media_id": "17914911129307024",
+    "permalink": "https://www.instagram.com/reel/DgrKPTRq8Z7/",
+    "posted_at": "2026-12-08T05:30:12+00:00",
+    "checked": [],
+    "slot": "11:00"
   }
 ]

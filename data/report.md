@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-08T02:02:29+00:00
+Updated 2026-12-08T05:30:13+00:00
 
-Reels made: 81. Posted: 71. Measured: 70.
+Reels made: 82. Posted: 72. Measured: 70.
 
 ## english: results by topic
 
@@ -188,6 +188,7 @@ Reels made: 81. Posted: 71. Measured: 70.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-08 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgrKPTRq8Z7/) |
 | 2026-12-07 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 194 | 8.4 | 0 | 0 | 0 | 2 |  | [open](https://www.instagram.com/reel/DgpdEgGtMTV/) |
 | 2026-12-07 | english | edit_pdf | deadline_story | Pappu had 2 minutes. Form stuck. | 119 | 5.7 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgozBuCpvfs/) |
 | 2026-12-07 | hinglish | id_card_print | secret_answer | Aadhaar printout bekaar nahi hota | 197 | 6.8 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgomAi-TYy_/) |

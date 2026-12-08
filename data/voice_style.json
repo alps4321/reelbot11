@@ -241,8 +241,8 @@
       "per_k": 0.0
     }
   ],
-  "notes": "The one reel here with speech was fast and unbroken, at about 3 words per second. It sounded like a friend talking, not a presenter. For our narration, use short punchy lines, a slight pause before the reveal, and stress the key number or file size.",
-  "updated": "2026-12-07T14:11:52+00:00",
+  "notes": "With no transcripts available, this is inferred: the strongest speakers keep a quick, conversational pace, open with the hook in the first second, and pause briefly before the reveal. For inner-voice or riddle formats, use two clearly different tones and put stress on the number or the result.",
+  "updated": "2026-12-08T04:27:14+00:00",
   "words_per_second": 3.25,
   "pause_s": 0.33
 }

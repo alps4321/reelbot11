@@ -1,66 +1,6 @@
 [
   {
     "tool": "merge_pdf",
-    "format": "inner_voice_skit",
-    "hook_en": "The voice in your head at 11:50 PM: 'Why are there five separate PDFs?'",
-    "hook_hinglish": "Raat 11:50 pe dimaag ki awaaz: 'Ye paanch alag PDF kyun hain?'",
-    "angle": "A candidate panics before a midnight deadline while the inner voice spirals, then merges five files into one calmly.",
-    "from": "https://www.instagram.com/reel/Dfz_CpvFNOr/",
-    "added": "2026-11-29T12:31:03+00:00",
-    "used": 0
-  },
-  {
-    "tool": "signature_bg_remover",
-    "format": "wait_or_do_it_now_verdict",
-    "hook_en": "Reviewing the most awkward way to add your signature to a form: the verdict is in.",
-    "hook_hinglish": "Form pe signature lagane ka sabse ajeeb tareeka review kiya: verdict ye raha.",
-    "angle": "A character tries printing, signing and rescanning; the narrator gives a deadpan verdict, then shows the instant cleaned signature.",
-    "from": "https://www.instagram.com/reel/Df7TKADhjVv/",
-    "added": "2026-11-29T12:31:03+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "two_friends",
-    "hook_en": "Two friends downloaded Aadhaar. Only one could open it.",
-    "hook_hinglish": "Do doston ne Aadhaar download kiya. Khula sirf ek ka.",
-    "angle": "One friend is stuck on the password prompt while the other shows the fix, so the viewer saves it for a friend.",
-    "from": "https://www.instagram.com/reel/Df4gPn2Rl3e/",
-    "added": "2026-11-29T12:31:03+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "inner_voice_skit",
-    "hook_en": "He almost skipped the photo studio line, and then found this.",
-    "hook_hinglish": "Wo photo studio ki line se bhaagne wala tha, phir ye mila.",
-    "angle": "A tired student's inner coach talks them out of paying for a studio and into making the passport photo at home.",
-    "from": "https://www.instagram.com/reel/Df5EsZfnIiy/",
-    "added": "2026-11-29T12:31:03+00:00",
-    "used": 1
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "forget_the_hype_name_at_end",
-    "hook_en": "Forget GTA 6. This free tool will save your form deadline. I'll show the name at the end.",
-    "hook_hinglish": "GTA 6 chhodo, ye free tool aapki form deadline bacha lega. Naam end mein dikhaunga.",
-    "angle": "A 3D student has a 4 MB PDF and a 200 KB limit. Three tries fail and the name stays locked. At the end it unlocks and the file drops to 180 KB.",
-    "from": "https://www.instagram.com/reel/DgVclw1zOr9/",
-    "added": "2026-11-30T04:28:15+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "trend_in_real_life",
-    "hook_en": "Life is an open-world game, and the form photo is level one.",
-    "hook_hinglish": "Life ek open-world game hai, aur form ki photo hai level one.",
-    "angle": "A character gets a 'photo too large' error as the boss. They use the tool to shrink it to 20-50 KB and the level is cleared.",
-    "from": "https://www.instagram.com/reel/DgSWh-Msbs8/",
-    "added": "2026-11-30T04:28:15+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
     "format": "comeback_tease_reveal",
     "hook_en": "The form rejection is coming back. Watch till the end to see how to stop it.",
     "hook_hinglish": "Form reject hone wala hai phir se. End tak dekho, rokne ka tareeka milega.",
@@ -797,6 +737,66 @@
     "angle": "A character photographs five certificates on their phone. The tool puts them into one PDF in order, ready for upload.",
     "from": "https://www.instagram.com/reel/DgpWp_bOqoD/",
     "added": "2026-12-07T14:11:52+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "deadline_story",
+    "hook_en": "The form closes at midnight and your signature is 240 KB. The limit is 20.",
+    "hook_hinglish": "Form raat 12 baje band hai aur signature 240 KB ki hai. Limit sirf 20 KB hai.",
+    "angle": "A student races the clock with an oversized signature file. An error panel flashes, then the file shrinks to 18 KB and a success panel appears.",
+    "from": "https://www.instagram.com/reel/DgPrve8t2hc/",
+    "added": "2026-12-08T04:27:14+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "inner_voice_dialogue",
+    "hook_en": "My inner voice said, 'Just upload it.' The portal said, 'File too large.'",
+    "hook_hinglish": "Mere dimaag ne kaha, 'Bas upload kar de.' Portal ne kaha, 'File bahut badi hai.'",
+    "angle": "A job seeker argues with a cheeky inner voice over a 6 MB PDF. The inner voice eventually admits it needs to be compressed.",
+    "from": "https://www.instagram.com/reel/Df3WCZhDb00/",
+    "added": "2026-12-08T04:27:14+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "riddle_with_a_twist",
+    "hook_en": "Mirror, mirror on the wall, why was my photo rejected after all?",
+    "hook_hinglish": "Mirror mirror batao zara, meri photo reject kyun hui bhala?",
+    "angle": "A character asks a mirror why the form rejected their photo. The answer is wrong size and background, and the Passport Photo Maker fixes both.",
+    "from": "https://www.instagram.com/reel/Df7uo6IFXeH/",
+    "added": "2026-12-08T04:27:14+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "result_first_trick",
+    "hook_en": "One PDF, ten documents, zero upload errors. Here's how.",
+    "hook_hinglish": "Ek PDF, das documents, zero upload error. Aise kiya.",
+    "angle": "Start on the single clean merged file with a success panel, then rewind to ten scattered files and show the merge.",
+    "from": "https://www.instagram.com/reel/DgpeXv_vkgq/",
+    "added": "2026-12-08T04:27:14+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "doubt_to_instant_fix",
+    "hook_en": "Can a bank statement PDF really turn into Excel? Watch this.",
+    "hook_hinglish": "Kya bank statement PDF sach mein Excel ban sakta hai? Dekho.",
+    "angle": "A character doubts it can be done and tries it. The rows appear neatly in a spreadsheet panel.",
+    "from": "https://www.instagram.com/reel/DgpeXv_vkgq/",
+    "added": "2026-12-08T04:27:14+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "two_friends",
+    "hook_en": "My friend couldn't open his Aadhaar PDF. The password was hiding in plain sight.",
+    "hook_hinglish": "Dost ka Aadhaar PDF khul hi nahi raha tha. Password toh saamne hi tha.",
+    "angle": "One friend is stuck at a password prompt and the other explains the pattern behind it. The file opens and a success panel shows.",
+    "from": "https://www.instagram.com/reel/Df3WCZhDb00/",
+    "added": "2026-12-08T04:27:14+00:00",
     "used": 0
   }
 ]

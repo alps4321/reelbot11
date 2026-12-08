@@ -1,63 +1,5 @@
 [
   {
-    "at": "2026-11-29T12:31:03+00:00",
-    "permalink": "https://www.instagram.com/reel/Dfbb0lQIWUE/",
-    "why": "A superlative question plus an explicit price ceiling ('under 1 lakh') makes the viewer curious about whether it is worth it. The limit frames a clear decision.",
-    "hook_pattern": "Best [thing] ever? Under [budget or limit]",
-    "structure": [
-      "Superlative question",
-      "Show the standout feature",
-      "Price or limit check",
-      "Who should buy"
-    ],
-    "visual": "Product close-ups, spec overlays, clean cuts",
-    "speaking": "Enthusiastic, clear, spec words stressed"
-  },
-  {
-    "at": "2026-11-29T12:31:03+00:00",
-    "permalink": "https://www.instagram.com/reel/Df5EsZfnIiy/",
-    "why": "It frames a person as a hero who did not quit, with an inner coach voice pushing them. The underdog emotional arc keeps people watching to the end.",
-    "hook_pattern": "He almost quit, but the voice in his head would not let him",
-    "structure": [
-      "Struggle",
-      "Doubt",
-      "Inner coach pushes",
-      "Win"
-    ],
-    "visual": "Cinematic story clips with voiceover",
-    "speaking": "Warm, encouraging, slower, with emotional emphasis"
-  },
-  {
-    "at": "2026-11-30T04:28:15+00:00",
-    "permalink": "https://www.instagram.com/reel/DgVclw1zOr9/",
-    "why": "It borrows the buzz around a huge launch (GTA 6) and promises something better, then holds back the name until the end, so people stay to the last second. The quick list of perks (open city, custom cars, flying) keeps each beat short.",
-    "hook_pattern": "Forget [hyped thing], this [free/small thing] beats it. I'll tell you the name at the end.",
-    "structure": [
-      "Hook that dismisses a hyped thing",
-      "Promise that the name comes at the end",
-      "Rapid list of 4-5 perks",
-      "Tease 'the real fun is...'",
-      "Quality and size proof (graphics, 50 lakh downloads)",
-      "Reveal and call to action"
-    ],
-    "visual": "The creator sits at a desk in the first second, then the video switches to a cream-coloured card layout. A bold two-line caption with yellow highlights sits on top, a row of topic chips sits above it,",
-    "speaking": "Fast at about 2.7 words per second, with short pauses (about 0.3 s) between perks. Casual, excited Hindi with the key words stressed."
-  },
-  {
-    "at": "2026-11-30T04:28:15+00:00",
-    "permalink": "https://www.instagram.com/reel/DgIEBaRxd62/",
-    "why": "'It's coming back' plus 'watch till the end' creates curiosity, and tagging a favourite creator adds comments. The topic is a known event that fans have been waiting for.",
-    "hook_pattern": "It's coming back... watch till the end to see what.",
-    "structure": [
-      "Teaser line with an emoji",
-      "Ask the viewer to tag or watch to the end",
-      "Build-up of visuals",
-      "Reveal"
-    ],
-    "visual": "Cinematic montage of known faces with a big title and a reveal at the end.",
-    "speaking": "Not available (no speech). The caption is punchy, in capitals, with an emoji."
-  },
-  {
     "at": "2026-11-30T04:28:15+00:00",
     "permalink": "https://www.instagram.com/reel/DfXc7EBsJmz/",
     "why": "A named product launch with a hashtag cluster. It draws views from a big existing audience and a topic people are searching for, not from a clever hook.",
@@ -852,5 +794,60 @@
     ],
     "visual": "Screen recording showing the result before the method.",
     "speaking": "Not available, since the reel had no speech."
+  },
+  {
+    "at": "2026-12-08T04:27:14+00:00",
+    "permalink": "https://www.instagram.com/reel/DgpeXv_vkgq/",
+    "why": "It massively outperformed its account's norm (17 per 1,000 followers against 2.6 or lower elsewhere), but there is no transcript, so the exact reason can't be confirmed. The likely drivers are a short, personality-led clip from a creator with a loyal audience and a clear one-idea payoff.",
+    "hook_pattern": "A personal, one-idea opener that promises a quick payoff in the first second, e.g. 'One small thing that changed how I do X'",
+    "structure": [
+      "Instant visual or spoken hook in the first second",
+      "One clear problem or idea",
+      "Fast demonstration or payoff",
+      "Short closing line the viewer can save"
+    ],
+    "visual": "Likely a creator on camera or screen with tight cuts. The transcript is missing, so this is inferred.",
+    "speaking": "Likely quick, direct and conversational, with no filler. This is inferred."
+  },
+  {
+    "at": "2026-12-08T04:27:14+00:00",
+    "permalink": "https://www.instagram.com/reel/Df3WCZhDb00/",
+    "why": "The caption sets up a person talking with their own inner voice. That turns a dry topic into a relatable two-sided conversation, though the engagement was modest at 2.6 per 1,000 followers.",
+    "hook_pattern": "[Person] and their inner voice, a conversation the viewer recognises from their own head",
+    "structure": [
+      "Character states a plan or worry",
+      "Inner voice pushes back or teases",
+      "Escalating exchange",
+      "Resolution that lands the point"
+    ],
+    "visual": "Likely two voices or personas sharing one frame, with the inner voice shown as a separate element.",
+    "speaking": "Two clearly different tones: a nervous or confident main voice and a dry, teasing inner voice."
+  },
+  {
+    "at": "2026-12-08T04:27:14+00:00",
+    "permalink": "https://www.instagram.com/reel/Df7uo6IFXeH/",
+    "why": "The mirror-and-confidence framing is a playful visual metaphor, and the 'most confident' line gives the viewer an identity to react to. Engagement was low, so treat it as a style cue and not a proven winner.",
+    "hook_pattern": "Mirror, mirror on the wall, who's the most [trait] of them all?",
+    "structure": [
+      "Fairy-tale style question",
+      "Reveal of the answer",
+      "Short proof",
+      "Pointer to more"
+    ],
+    "visual": "A mirror or reflection motif with a person speaking to themselves.",
+    "speaking": "Theatrical, sing-song opening, then a straightforward reveal."
+  },
+  {
+    "at": "2026-12-08T04:27:14+00:00",
+    "permalink": "https://www.instagram.com/reel/DgPrve8t2hc/",
+    "why": "The urgency of a time-boxed offer ('12-1 AM', a code) gives a reason to act now. Its 2.6 per 1,000 followers is modest, and it relies on a promo we can't copy.",
+    "hook_pattern": "Only tonight, a short window, a specific time",
+    "structure": [
+      "Alert about the deadline",
+      "Window and what is on offer",
+      "Reminder to act"
+    ],
+    "visual": "Bold text and alert emojis announcing the time window.",
+    "speaking": "Urgent, punchy and short."
   }
 ]

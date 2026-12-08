@@ -1,65 +1,5 @@
 [
   {
-    "tool": "merge_pdf",
-    "format": "comeback_tease_reveal",
-    "hook_en": "The form rejection is coming back. Watch till the end to see how to stop it.",
-    "hook_hinglish": "Form reject hone wala hai phir se. End tak dekho, rokne ka tareeka milega.",
-    "angle": "A job seeker uploads 5 separate PDFs and the portal accepts only one. The error returns three times and the last beat merges them into a single file.",
-    "from": "https://www.instagram.com/reel/DgIEBaRxd62/",
-    "added": "2026-11-30T04:28:15+00:00",
-    "used": 0
-  },
-  {
-    "tool": "remove_background",
-    "format": "wait_or_do_it_now_verdict",
-    "hook_en": "Is a free background remover actually worth the hype?",
-    "hook_hinglish": "Kya free background remover sach mein hype ke laayak hai?",
-    "angle": "A character tests the tool on a messy-background selfie, then on a blurry one, and gives a clear verdict on the clean result.",
-    "from": "https://www.instagram.com/reel/DgIGN7LPtdi/",
-    "added": "2026-11-30T04:28:15+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "forget_the_hype_name_at_end",
-    "hook_en": "Forget guessing your Aadhaar password. This takes 10 seconds, and the name is at the end.",
-    "hook_hinglish": "Aadhaar ka password guess karna chhodo. Ye 10 second leta hai, naam end mein.",
-    "angle": "A character types wrong passwords while a counter ticks, then the locked name card opens and the PDF unlocks.",
-    "from": "https://www.instagram.com/reel/DgVclw1zOr9/",
-    "added": "2026-11-30T04:28:15+00:00",
-    "used": 1
-  },
-  {
-    "tool": "passport_photo",
-    "format": "launch_announcement",
-    "hook_en": "New for you: a passport photo, made without a studio.",
-    "hook_hinglish": "Naya aaya hai: passport photo bina studio ke.",
-    "angle": "A character is about to pay for a studio, then unveils the tool, and a clean photo with the right size appears on the panel.",
-    "from": "https://www.instagram.com/reel/DfXc7EBsJmz/",
-    "added": "2026-11-30T04:28:15+00:00",
-    "used": 1
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "hidden_find_price_gap",
-    "hook_en": "Other sites charge you to shrink a PDF. This one does it free, in seconds.",
-    "hook_hinglish": "Baaki sites PDF chhota karne ke paise lete hain. Ye free mein seconds mein kar deta hai.",
-    "angle": "A student pays at a cyber cafe to compress a 4 MB PDF to 200 KB. His friend shows him the free site and the price panel drops from Rs 30 to Rs 0.",
-    "from": "https://www.instagram.com/reel/DgW8n1Wxe-W/",
-    "added": "2026-11-30T14:23:20+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "deadline_story",
-    "hook_en": "Form closes tonight, and your signature is too big. Fix it in 10 seconds.",
-    "hook_hinglish": "Form aaj raat band hai aur signature ki size bahut badi hai. 10 second mein fix karo.",
-    "angle": "A job seeker gets a 'signature must be 10-20 KB' error at 11:50 PM. He resizes it, the error panel turns green, and the form is submitted.",
-    "from": "https://www.instagram.com/reel/DgXIF8vh9aZ/",
-    "added": "2026-11-30T14:23:20+00:00",
-    "used": 0
-  },
-  {
     "tool": "passport_photo",
     "format": "three_tricks_countdown",
     "hook_en": "3 photo mistakes that get your exam form rejected, and one free fix.",
@@ -798,5 +738,65 @@
     "from": "https://www.instagram.com/reel/Df3WCZhDb00/",
     "added": "2026-12-08T04:27:14+00:00",
     "used": 1
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "guess_the_price_reveal",
+    "hook_en": "A cyber cafe charged him 50 rupees to resize one photo. Guess what it costs here.",
+    "hook_hinglish": "Cyber cafe ne ek photo resize karne ka 50 rupaye liya. Guess karo yahan kitna lagta hai?",
+    "angle": "A student pays at a cafe for a 20-50 KB photo, then the narrator asks you to guess the price and reveals it's free in seconds.",
+    "from": "https://www.instagram.com/reel/DgsENRwRSwC/",
+    "added": "2026-12-08T14:54:55+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "escalating_leak_reveal",
+    "hook_en": "This one free tool just fixed your 'file too large' error, and it gets better.",
+    "hook_hinglish": "Ye ek free tool ne tera 'file too large' error theek kar diya, aur isse bhi accha hai.",
+    "angle": "A PDF stuck at 4 MB shrinks to 200 KB. Then the same tool also merges and also locks, with a size number on screen at each step.",
+    "from": "https://www.instagram.com/reel/DgsBul1SPd5/",
+    "added": "2026-12-08T14:54:55+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "scam_alert_warning",
+    "hook_en": "Never send your Aadhaar to a random 'job agent'. Here is the safe way to open and share it.",
+    "hook_hinglish": "Kisi random 'job agent' ko Aadhaar mat bhejna. Safe tarika ye hai.",
+    "angle": "A job seeker gets a pushy request for their Aadhaar PDF. The narrator names the red flag, then shows the safe unlock step on screen.",
+    "from": "https://www.instagram.com/reel/DgsF01QieAn/",
+    "added": "2026-12-08T14:54:55+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "best_under_budget_list",
+    "hook_en": "5 free fixes for your form before the deadline, all at zero rupees.",
+    "hook_hinglish": "Deadline se pehle form ke 5 free fix, sab zero rupaye mein.",
+    "angle": "A narrator counts five document problems with a file-size number each, and merge PDF is the surprise at number 3.",
+    "from": "https://www.instagram.com/reel/DgrT8gSuhmB/",
+    "added": "2026-12-08T14:54:55+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "result_first_trick",
+    "hook_en": "Your signature upload keeps failing. Here is the final accepted version first.",
+    "hook_hinglish": "Tera signature upload fail hota hai. Pehle final accepted version dekh.",
+    "angle": "Open on a green 'Accepted, 18 KB' panel. Then rewind to the red error and show the resize step.",
+    "from": "https://www.instagram.com/reel/DgsBul1SPd5/",
+    "added": "2026-12-08T14:54:55+00:00",
+    "used": 0
+  },
+  {
+    "tool": "remove_background",
+    "format": "wait_or_buy_now",
+    "hook_en": "Do you pay a studio for a white-background photo, or fix it free in a minute?",
+    "hook_hinglish": "Studio ko paise dene hain ya white background wali photo ek minute mein free banani hai?",
+    "angle": "A character is about to book a studio, and the narrator weighs cost and time against a free background removal.",
+    "from": "https://www.instagram.com/reel/DgrT8gSuhmB/",
+    "added": "2026-12-08T14:54:55+00:00",
+    "used": 0
   }
 ]

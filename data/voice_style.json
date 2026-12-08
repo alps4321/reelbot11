@@ -1,30 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.38,
-      "pause_s": 0.34,
-      "lang": "en",
-      "per_k": 4.8
-    },
-    {
-      "wps": 1.68,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 0.6
-    },
-    {
-      "wps": 3.79,
-      "pause_s": 0.61,
-      "lang": "hi",
-      "per_k": 0.6
-    },
-    {
-      "wps": 2.39,
-      "pause_s": 4.82,
-      "lang": "hi",
-      "per_k": 0.5
-    },
-    {
       "wps": 4.06,
       "pause_s": 0.0,
       "lang": "hi",
@@ -239,10 +215,34 @@
       "pause_s": 0.0,
       "lang": "hi",
       "per_k": 0.0
+    },
+    {
+      "wps": 4.02,
+      "pause_s": 0.3,
+      "lang": "en",
+      "per_k": 11.3
+    },
+    {
+      "wps": 3.6,
+      "pause_s": 0.38,
+      "lang": "hi",
+      "per_k": 1.3
+    },
+    {
+      "wps": 3.09,
+      "pause_s": 0.38,
+      "lang": "en",
+      "per_k": 0.0
+    },
+    {
+      "wps": 3.08,
+      "pause_s": 0.4,
+      "lang": "en",
+      "per_k": 0.0
     }
   ],
-  "notes": "With no transcripts available, this is inferred: the strongest speakers keep a quick, conversational pace, open with the hook in the first second, and pause briefly before the reveal. For inner-voice or riddle formats, use two clearly different tones and put stress on the number or the result.",
-  "updated": "2026-12-08T04:27:14+00:00",
+  "notes": "The best speakers here move fast, about 3 to 4 words per second, with almost no pauses. They lean on the numbers and 'even crazier' escalations, then drop into one deliberate pause just before the payoff, such as a price. The tone stays confident and conversational, with one light joke or reassurance at the end.",
+  "updated": "2026-12-08T14:54:55+00:00",
   "words_per_second": 3.25,
-  "pause_s": 0.33
+  "pause_s": 0.32
 }

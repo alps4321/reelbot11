@@ -1,87 +1,5 @@
 [
   {
-    "at": "2026-11-30T04:28:15+00:00",
-    "permalink": "https://www.instagram.com/reel/DfXc7EBsJmz/",
-    "why": "A named product launch with a hashtag cluster. It draws views from a big existing audience and a topic people are searching for, not from a clever hook.",
-    "hook_pattern": "[Hot product name] is here.",
-    "structure": [
-      "Product reveal",
-      "Feature shots",
-      "Hashtags"
-    ],
-    "visual": "Clean product shots with a short title.",
-    "speaking": "Not available."
-  },
-  {
-    "at": "2026-11-30T04:28:15+00:00",
-    "permalink": "https://www.instagram.com/reel/DgSWh-Msbs8/",
-    "why": "It reframes a trending topic (GTA 6) as a life metaphor ('life is an open-world game'), which gives an easy, shareable emotional angle on top of a trending topic.",
-    "hook_pattern": "Why limit [trend] when you can live it in real life?",
-    "structure": [
-      "Trend hook",
-      "Real-life twist",
-      "Relatable line"
-    ],
-    "visual": "Real-life footage that mimics the trend.",
-    "speaking": "Not available."
-  },
-  {
-    "at": "2026-11-30T04:28:15+00:00",
-    "permalink": "https://www.instagram.com/reel/DgU1Ye1N1os/",
-    "why": "A short sale message with a code and a 'LIVE' alert creates urgency.",
-    "hook_pattern": "[Sale/offer] is live, use the code.",
-    "structure": [
-      "Urgent alert",
-      "Code",
-      "Hashtags"
-    ],
-    "visual": "Not available.",
-    "speaking": "Not available."
-  },
-  {
-    "at": "2026-11-30T04:28:15+00:00",
-    "permalink": "https://www.instagram.com/reel/DgIGN7LPtdi/",
-    "why": "A question-style hook ('is it worth the hype?') plus a product name gets search traffic. It sets up a verdict.",
-    "hook_pattern": "Is [product] actually worth the hype?",
-    "structure": [
-      "Question hook",
-      "Review points",
-      "Verdict"
-    ],
-    "visual": "Not available.",
-    "speaking": "Not available."
-  },
-  {
-    "at": "2026-11-30T14:23:20+00:00",
-    "permalink": "https://www.instagram.com/reel/DgW8n1Wxe-W/",
-    "why": "It leads with a superlative and a concrete price promise, then adds one vivid, surprising image (a mechanical heart beating). Each feature is tied to a viewer benefit. The reveal of Rs 5,000 against the usual Rs 10,000 gives a clear before and after number.",
-    "hook_pattern": "This is the most affordable [thing] from [trusted place]",
-    "structure": [
-      "Superlative hook that names the product and the place",
-      "Looks-premium claim with one vivid metaphor",
-      "Flip or peek reveal of a hidden feature",
-      "Benefit explained against regular alternatives",
-      "Price gap reveal: normally X, this one Y",
-      "Follow for more hidden finds"
-    ],
-    "visual": "Close product shots with slow rotations, a flip to the back, and the strap swapped. The price is shown on screen.",
-    "speaking": "Fast, steady, confident, about 2.9 words per second with short pauses. It starts at once, with emphasis on 'premium', 'conversation starter' and the prices."
-  },
-  {
-    "at": "2026-11-30T14:23:20+00:00",
-    "permalink": "https://www.instagram.com/reel/DgWw3szxRsH/",
-    "why": "It hooks on a trending, culturally loved topic (a Ramayan game) with a casual 'you won't believe what's happening' tone. It is short and gets to the point straight away, so viewers watch to the end.",
-    "hook_pattern": "Bhai, aajkal kuch bhi ho raha hai: someone made [familiar trending thing] into [unexpected form]",
-    "structure": [
-      "Casual amazed opener",
-      "Name the unexpected mashup",
-      "One line on how it works",
-      "Familiar story or comfort anchor"
-    ],
-    "visual": "Gameplay or screen capture of the surprising thing with bold captions.",
-    "speaking": "Fast, excited, informal, with no pauses and an instant start. About 4 words per second."
-  },
-  {
     "at": "2026-11-30T14:23:20+00:00",
     "permalink": "https://www.instagram.com/reel/DgXDpNrxGIv/",
     "why": "A personal emotional confession ('this website made me emotional') creates curiosity about what the site is. The hook is the feeling, not the feature. The reel is very short.",
@@ -849,5 +767,97 @@
     ],
     "visual": "Bold text and alert emojis announcing the time window.",
     "speaking": "Urgent, punchy and short."
+  },
+  {
+    "at": "2026-12-08T14:54:55+00:00",
+    "permalink": "https://www.instagram.com/reel/DgsBul1SPd5/",
+    "why": "It opens with a big claim (\"leaked completely, you've never seen this before\") and then keeps raising the stakes with \"it gets better\". Each spec is a short, concrete number (7 inch, 6000 mAh, 200 MP), so the viewer always has a reason to hear one more. The closing joke about starting an SIP gives t",
+    "hook_pattern": "[Big thing] has leaked completely and you've never seen a [thing] like this before",
+    "structure": [
+      "Shock claim that the thing has leaked",
+      "First look at the design",
+      "Biggest change, explained simply",
+      "Escalation with 'and it gets better', carrying a big number",
+      "One more upgrade with a number",
+      "Answer to the obvious question, why this name",
+      "Cheeky sign-off joke"
+    ],
+    "visual": "Leak renders and the product shown from several angles. Large on-screen spec numbers. Fast cuts that follow each sentence.",
+    "speaking": "Fast, about 4 words per second, with very few pauses. Excited, confident tone. Stress falls on the numbers and on 'Yes' and 'Seriously'. The joke is delivered dry."
+  },
+  {
+    "at": "2026-12-08T14:54:55+00:00",
+    "permalink": "https://www.instagram.com/reel/DgsF01QieAn/",
+    "why": "It is a short, urgent warning (20 s) that protects the viewer from losing money. It names real scam situations (a stranger asking for money for a job) and says what the screen will show. The privacy line adds trust.",
+    "hook_pattern": "New alert on [app you use daily] warns you before the scam happens",
+    "structure": [
+      "Warning that a new protective feature exists",
+      "Scenario: unknown number asks for money for a job",
+      "What the alert shows on screen",
+      "How it works and why it's private",
+      "Closing reassurance"
+    ],
+    "visual": "Screen recording of the app with the alert popup, plus a headline text card. The caption uses emoji for urgency.",
+    "speaking": "Quick and clear, about 3.6 words per second, in Hindi. Serious, helpful tone with no jokes."
+  },
+  {
+    "at": "2026-12-08T14:54:55+00:00",
+    "permalink": "https://www.instagram.com/reel/DgsENRwRSwC/",
+    "why": "It stacks surprising features and then withholds the price. It makes the viewer guess ('20,000? 15,000?') and then reveals a much lower number. The price gap between 25,000 and 12,000 is the payoff.",
+    "hook_pattern": "This affordable [thing] is loaded with features and the price will blow your mind",
+    "structure": [
+      "Promise of a surprising price",
+      "Normal features",
+      "Unexpected extras that escalate ('what's crazy is...')",
+      "Reference price others charge",
+      "Guess the price",
+      "Real price reveal",
+      "Follow for more finds"
+    ],
+    "visual": "Close-up demos of each feature, with the price shown last as a large number.",
+    "speaking": "Conversational, about 3 words per second. A pause before the price and a rising 'even crazier'. The voice drops for the final number."
+  },
+  {
+    "at": "2026-12-08T14:54:55+00:00",
+    "permalink": "https://www.instagram.com/reel/DgsD5CHSdgN/",
+    "why": "This is a near-duplicate of the chair reel. It uses the same price-reveal structure and the same 'hidden finds' promise, so the pattern is consistent.",
+    "hook_pattern": "This affordable [thing] is loaded with features and the price will blow your mind",
+    "structure": [
+      "Price promise",
+      "Features",
+      "Escalating extras",
+      "Reference price",
+      "Guess",
+      "Reveal",
+      "Follow"
+    ],
+    "visual": "Product demo shots with price text at the end.",
+    "speaking": "Same as the other chair reel: conversational, with a pause before the reveal."
+  },
+  {
+    "at": "2026-12-08T14:54:55+00:00",
+    "permalink": "https://www.instagram.com/reel/DgrgeLxB200/",
+    "why": "There is no speech to analyse. The caption points to exam practice (PYQs, mock tests), so it works for aspirants who want something to practise on. Its low engagement suggests a bare ad does little.",
+    "hook_pattern": "Practice real exam questions in the app and start now",
+    "structure": [
+      "Question or exam content shown",
+      "Pointer to the app to practise"
+    ],
+    "visual": "Likely a question card or a still graphic, based on the caption. Frames were not examined.",
+    "speaking": "No narration, so no speaking style to learn. A weak model for us because we always narrate."
+  },
+  {
+    "at": "2026-12-08T14:54:55+00:00",
+    "permalink": "https://www.instagram.com/reel/DgrT8gSuhmB/",
+    "why": "It uses a budget list (under ₹30,000) with a time anchor (December) and a price-hike worry. That gives viewers a reason to act now, and the list makes the reel easy to save.",
+    "hook_pattern": "5 best [things] under [budget] before [price or deadline change]",
+    "structure": [
+      "Budget and date in the hook",
+      "List of 5 picks",
+      "Each with a short verdict",
+      "Reminder of the deadline"
+    ],
+    "visual": "Numbered product cards, probably. No speech was available and the frames were not examined.",
+    "speaking": "No narration available."
   }
 ]

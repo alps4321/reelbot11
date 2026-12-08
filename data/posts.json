@@ -22472,18 +22472,19 @@
     "permalink": "https://www.instagram.com/reel/DgomAi-TYy_/",
     "posted_at": "2026-12-07T05:30:13+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "11:00",
     "metrics": {
-      "views": 197,
-      "reach": 155,
+      "views": 201,
+      "reach": 159,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 6.8,
-      "views_last_hour": 6
+      "total_interactions": 2,
+      "avg_watch_s": 6.7
     },
     "history": [
       {
@@ -22497,6 +22498,18 @@
         "saved": 0,
         "total_interactions": 2,
         "avg_watch_s": 6.8
+      },
+      {
+        "at": "2026-12-08T06:27:56+00:00",
+        "hours": 24,
+        "views": 201,
+        "reach": 159,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "avg_watch_s": 6.7
       }
     ]
   },
@@ -23290,5 +23303,287 @@
     "posted_at": "2026-12-08T05:30:12+00:00",
     "checked": [],
     "slot": "11:00"
+  },
+  {
+    "id": "20261208-062821-english",
+    "created_at": "2026-12-08T06:37:16+00:00",
+    "language": "english",
+    "topic": "unlock_aadhaar",
+    "hook_style": "how_to",
+    "format": "deadline_story",
+    "pace": "natural",
+    "distance": null,
+    "answer": null,
+    "idea": "My friend couldn't open his Aadhaar PDF. The password was hiding in plain sight.",
+    "plan_reason": "winner day: unlock_aadhaar has the best average score; hook style: best so far; format: best so far; pace: best so far; idea from the niche scout",
+    "title": "Pappu and the Aadhaar PDF password",
+    "hook": "Aadhaar PDF won't open?",
+    "seconds": 21.9,
+    "script": {
+      "title": "Pappu and the Aadhaar PDF password",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Aadhaar PDF won't open?",
+          "emphasis": [
+            "won't open"
+          ],
+          "voice": "Pappu's Aadhaar PDF won't open... why?",
+          "say": "Pappu's Aadhaar PDF won't open why?",
+          "label": "11:52 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "11:52 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "11:54 PM",
+          "emphasis": [],
+          "voice": "He types his phone number. Wrong.",
+          "say": "He types his phone number. Wrong.",
+          "label": "11:54 PM",
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": -0.6,
+              "look": "right",
+              "float": {
+                "text": "98765...",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "aadhaar.pdf",
+              "size": "310 KB",
+              "message": "Wrong password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "11:56 PM",
+          "emphasis": [],
+          "voice": "Then his name. Then Sharma Uncle yells.",
+          "say": "Then his name. Then Sharma Uncle yells.",
+          "label": "11:56 PM",
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.8,
+              "look": "right"
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "11:56 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "11:57 PM",
+          "emphasis": [],
+          "voice": "Chinki says, it's no big secret.",
+          "say": "Chinki says, it's no big secret.",
+          "label": "11:57 PM",
+          "set": "bedroom",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -1.0,
+              "look": "right"
+            },
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.2,
+              "look": "left"
+            },
+            {
+              "color": "grey",
+              "pose": "stand",
+              "x": 1.1,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "First 4 letters + birth year",
+          "emphasis": [
+            "RAHU1998"
+          ],
+          "voice": "First four letters, capital... plus birth year.",
+          "say": "First 4 letters in CAPITAL + birth year",
+          "label": null,
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": -0.35,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Rahul, 1998 = RAHU1998"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Unlock Aadhaar PDF",
+          "emphasis": [
+            "Unlock"
+          ],
+          "voice": "Docu, help! Open Unlock Aadhaar PDF on I love documents dot A I.",
+          "say": "Docu, help! Open Unlock Aadhaar PDF on ilovedocuments.ai",
+          "label": "11:59 PM",
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": -0.7,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Unlock Aadhaar PDF"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Unlocked!",
+          "emphasis": [
+            "Unlocked"
+          ],
+          "voice": "It opens. Eleven fifty-nine. Pappu cheers.",
+          "say": "It opens. 11:59. Pappu cheers.",
+          "label": "11:59 PM",
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.8,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "stand",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "aadhaar.pdf",
+              "size": "310 KB",
+              "message": "Unlocked"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Uncle quietly asks, how? Save this.",
+          "say": "Uncle quietly asks, \"how?\" Save this.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": 0.2,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Pappu ka Aadhaar PDF khula 1 minute pehle! Password: pehle 4 letters CAPITAL mein + birth year. Save this for your next form. Aapka password kya tha? Comment karo.\nilovedocuments.ai",
+      "hashtags": [
+        "#Aadhaar",
+        "#eAadhaar",
+        "#PDFtips",
+        "#OnlineForm",
+        "#India"
+      ]
+    },
+    "caption": "Pappu ka Aadhaar PDF khula 1 minute pehle! Password: pehle 4 letters CAPITAL mein + birth year. Save this for your next form. Aapka password kya tha? Comment karo.\nilovedocuments.ai\n\n#Aadhaar #eAadhaar #PDFtips #OnlineForm #India",
+    "video": "20261208-062821-english.mp4",
+    "media_id": "18038527715911929",
+    "permalink": "https://www.instagram.com/reel/DgrYG7CseSv/",
+    "posted_at": "2026-12-08T07:30:13+00:00",
+    "checked": [],
+    "slot": "13:00"
   }
 ]

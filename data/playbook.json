@@ -1,25 +1,25 @@
 {
   "hinglish": {
-    "measured": 44,
-    "updated": "2026-12-07T12:28:19+00:00",
+    "measured": 45,
+    "updated": "2026-12-08T12:28:22+00:00",
     "keep": [
-      "Contrarian or direct-question hooks that name the exact document and the surprising fact, e.g. 'Aadhaar printout nakli nahi hota', 'e-PAN PDF ka password kya hai?', 'Masked Aadhaar full number nahi hota'. The top 6 reels all follow this pattern.",
-      "Stay on the Aadhaar and e-PAN password and print/masked topics (unlock_aadhaar, unlock_pdf, id_card_print). They take the top 7 slots with 1,500–2,650 views and 24–28 likes on the best ones.",
-      "Use the secret_answer format with a short hook. Almost all strong reels use it, and the hook is usually under about 8 words with an emoji (🔐🔒) on some of the top ones.",
-      "Aim for saves and shares as well as views. The password reels get the most saves (24, 19, 17) and shares (18 on the Aadhaar password reel, 12 on the contrarian Aadhaar password one), so keep the answer worth saving.",
-      "Keep avg watch at about 9s or more. The top reels hold 8–10s, while weak ones fall to 2–4s."
+      "Use secret_answer format with a concrete Indian-document hook (Aadhaar/e-PAN/PDF password). The top 3 reels are all this and the weakest are too, so the format is not enough alone; the specific hook wording separates them.",
+      "Contrarian hooks that correct a myth in one short line, e.g. 'Aadhaar printout nakli nahi hota' (score 2850, 9.4s watch), 'e-PAN password PAN number nahi hota' (1868) and 'Masked Aadhaar full number nahi hota' (1750). These are 3 of the top 5.",
+      "Question hooks with a lock emoji or a very short phrasing, e.g. 'Aadhaar PDF ka password kya hai? 🔐' (2286, 24 saves, 18 shares) and 'e-PAN PDF ka password kya hai? 🔒' (2006, 17 saves). Saves and shares are highest on the password topics, so they have utility value.",
+      "Keep hooks short, about 5-8 words, with simple Hinglish and no extra framing. The best hooks are punchy statements or questions, and the weak ones are often longer formal phrasings.",
+      "Stay on the Aadhaar/e-PAN password and print/masked topics. They hold 8 of the top 10 and consistently get 8-10s average watch time."
     ],
     "avoid": [
-      "Generic or definition hooks like 'Masked Aadhaar kya hota hai?' and 'Masked Aadhaar download kaise karte hain?'. They get 146–245 views and 3–6s average watch.",
-      "Bank-statement (HDFC) password hooks in question or problem form. Most of them get 80–220 views with 0–1 saves and 2–5s watch. The one contrarian HDFC reel reached 1,098 views, but another contrarian HDFC reel got only 212.",
-      "Long, wordy question hooks, such as 'HDFC bank statement PDF ka password kya hai?' and 'Kya Aadhaar ka print out original jitna valid hai?'. They get 100–460 views.",
-      "Weakly related or off-niche topics: how-to tutorials (image_to_pdf, pdf_to_excel), the 'Egypt honey' story, the battery-percentage magic trick, and the 'charging 100%' tip. All get under 450 views and almost no engagement.",
-      "Reposting the same hook with only small wording changes. 'Aadhaar PDF ka password kya hota hai?' ranges from 99 to 2,286 views, and 'e-PAN PDF ka password kya hai?' from 299 to 2,072. Other factors beyond hook wording are driving the gap, so don't treat wording alone as the cause."
+      "Formal or long question phrasings like 'Kya Aadhaar ka print out original jitna valid hai?', 'HDFC bank statement PDF ka password kya hai?' and 'Masked Aadhaar download kaise karte hain?'. These get under 500 views and 2-7s watch.",
+      "Generic how-to or utility-explainer hooks such as 'Photos ko ek PDF kaise banayein?', 'PDF ka table Excel mein kaise layein?' and 'Masked Aadhaar kya hota hai?'. They sit at the bottom with 2-6s watch and almost no saves.",
+      "Off-topic or mismatched hooks: the charging tip on a resize_image_kb reel (348), the Egypt honey story on an unlock_pdf reel (200), the battery/age magic trick (119) and the generic 'Most people think...' English myth hook (157). They don't match the account's document-help audience.",
+      "HDFC statement password reels, which are weak in almost every variant (80-216, apart from one at 1029). This is a niche topic with low reach.",
+      "Near-duplicate re-posts of the same hook, e.g. 'Aadhaar PDF ka password kya hota hai?' appears many times at 99-146. Repeats of the same wording underperform the first emoji-led version."
     ],
     "next_tests": [
-      "Check what separates the strong and weak runs of the same hook, such as 'Aadhaar PDF ka password kya hota hai?' (99 to 2,286 views). Hold the hook fixed and vary only one factor at a time, for example the first-second visual, the audio, or the posting time, to find what drives the gap.",
-      "Test contrarian hooks on topics that are adjacent but not yet proven, such as 'PAN card PDF password', 'Aadhaar PDF password isn't your Aadhaar number' and 'bank statement password' (one reel per topic). Compare each against the Aadhaar and e-PAN contrarian reels, which sit at 1,300–2,650 views.",
-      "Test a no-emoji contrarian hook against an emoji version on the same topic, such as 'e-PAN password PAN number nahi hota' (1,868 views) against 'e-PAN password PAN number nahi!' (910 views), to see whether the longer, clearer phrasing or the emoji matters. Most of the data is one post per variant, so treat any result as unproven until it repeats."
+      "Hold the topic constant (id_card_print or unlock_aadhaar) and test contrarian against question hooks with matched length and emoji. The winners are confounded by topic and posting differences, and the sample is small, so this is unproven.",
+      "Test a contrarian hook on HDFC/bank statement, such as 'HDFC password account number nahi', against the 1029 outlier. This checks whether the contrarian effect carries to a weak topic or whether that was a one-off.",
+      "Test whether the 🔐/🔒 emoji drives the lift by posting the same question hook with and without it. The two best question hooks used it, but one emoji version scored only 299, so one reel cannot settle this."
     ]
   },
   "english": {

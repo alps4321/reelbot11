@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-08T07:30:14+00:00
+Updated 2026-12-08T13:30:15+00:00
 
-Reels made: 83. Posted: 73. Measured: 70.
+Reels made: 84. Posted: 74. Measured: 71.
 
 ## english: results by topic
 
@@ -18,6 +18,7 @@ Reels made: 83. Posted: 73. Measured: 70.
 | convert_image | 1 | 130.0 |
 | resize_image_kb | 1 | 119.0 |
 | word_to_pdf | 1 | 114.0 |
+| edit_pdf | 1 | 109.0 |
 | jpg_to_pdf | 1 | 101.0 |
 | sign_pdf | 1 | 100.0 |
 | cheat_sheet_5_tools | 1 | 99.0 |
@@ -35,7 +36,7 @@ Reels made: 83. Posted: 73. Measured: 70.
 |---|---|---|
 | manual | 3 | 302.7 |
 | how_to | 9 | 162.1 |
-| story_open | 2 | 131.0 |
+| story_open | 3 | 123.7 |
 | bold_claim | 2 | 114.5 |
 | question | 2 | 107.5 |
 | problem | 2 | 98.0 |
@@ -48,8 +49,8 @@ Reels made: 83. Posted: 73. Measured: 70.
 |---|---|---|
 | same_task_before_after | 1 | 359.0 |
 | manual | 3 | 302.7 |
-| deadline_story | 2 | 210.0 |
 | boss_junior | 1 | 191.0 |
+| deadline_story | 3 | 176.3 |
 | one_demo_watch_this | 1 | 143.0 |
 | did_you_know | 1 | 130.0 |
 | what_if | 1 | 114.0 |
@@ -66,7 +67,7 @@ Reels made: 83. Posted: 73. Measured: 70.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 12 | 155.8 |
+| natural | 13 | 152.2 |
 | calm | 2 | 107.0 |
 | brisk | 4 | 79.8 |
 
@@ -110,7 +111,7 @@ Reels made: 83. Posted: 73. Measured: 70.
 | passport_photo | 1 | 971.0 |
 | unlock_aadhaar | 7 | 844.1 |
 | unlock_pdf | 8 | 731.4 |
-| id_card_print | 14 | 678.3 |
+| id_card_print | 14 | 678.4 |
 | resize_image_kb | 1 | 348.0 |
 | resize_photo_kb | 1 | 325.0 |
 | bank_statement_excel | 7 | 277.0 |
@@ -125,7 +126,7 @@ Reels made: 83. Posted: 73. Measured: 70.
 |---|---|---|
 | contrarian | 12 | 1026.1 |
 | manual | 2 | 648.0 |
-| question | 19 | 583.0 |
+| question | 19 | 583.1 |
 | problem | 7 | 333.1 |
 | story_open | 1 | 200.0 |
 | how_to | 1 | 170.0 |
@@ -164,46 +165,47 @@ Reels made: 83. Posted: 73. Measured: 70.
 
 **Keep**
 
-- Contrarian or direct-question hooks that name the exact document and the surprising fact, e.g. 'Aadhaar printout nakli nahi hota', 'e-PAN PDF ka password kya hai?', 'Masked Aadhaar full number nahi hota'. The top 6 reels all follow this pattern.
-- Stay on the Aadhaar and e-PAN password and print/masked topics (unlock_aadhaar, unlock_pdf, id_card_print). They take the top 7 slots with 1,500–2,650 views and 24–28 likes on the best ones.
-- Use the secret_answer format with a short hook. Almost all strong reels use it, and the hook is usually under about 8 words with an emoji (🔐🔒) on some of the top ones.
-- Aim for saves and shares as well as views. The password reels get the most saves (24, 19, 17) and shares (18 on the Aadhaar password reel, 12 on the contrarian Aadhaar password one), so keep the answer worth saving.
-- Keep avg watch at about 9s or more. The top reels hold 8–10s, while weak ones fall to 2–4s.
+- Use secret_answer format with a concrete Indian-document hook (Aadhaar/e-PAN/PDF password). The top 3 reels are all this and the weakest are too, so the format is not enough alone; the specific hook wording separates them.
+- Contrarian hooks that correct a myth in one short line, e.g. 'Aadhaar printout nakli nahi hota' (score 2850, 9.4s watch), 'e-PAN password PAN number nahi hota' (1868) and 'Masked Aadhaar full number nahi hota' (1750). These are 3 of the top 5.
+- Question hooks with a lock emoji or a very short phrasing, e.g. 'Aadhaar PDF ka password kya hai? 🔐' (2286, 24 saves, 18 shares) and 'e-PAN PDF ka password kya hai? 🔒' (2006, 17 saves). Saves and shares are highest on the password topics, so they have utility value.
+- Keep hooks short, about 5-8 words, with simple Hinglish and no extra framing. The best hooks are punchy statements or questions, and the weak ones are often longer formal phrasings.
+- Stay on the Aadhaar/e-PAN password and print/masked topics. They hold 8 of the top 10 and consistently get 8-10s average watch time.
 
 **Avoid**
 
-- Generic or definition hooks like 'Masked Aadhaar kya hota hai?' and 'Masked Aadhaar download kaise karte hain?'. They get 146–245 views and 3–6s average watch.
-- Bank-statement (HDFC) password hooks in question or problem form. Most of them get 80–220 views with 0–1 saves and 2–5s watch. The one contrarian HDFC reel reached 1,098 views, but another contrarian HDFC reel got only 212.
-- Long, wordy question hooks, such as 'HDFC bank statement PDF ka password kya hai?' and 'Kya Aadhaar ka print out original jitna valid hai?'. They get 100–460 views.
-- Weakly related or off-niche topics: how-to tutorials (image_to_pdf, pdf_to_excel), the 'Egypt honey' story, the battery-percentage magic trick, and the 'charging 100%' tip. All get under 450 views and almost no engagement.
-- Reposting the same hook with only small wording changes. 'Aadhaar PDF ka password kya hota hai?' ranges from 99 to 2,286 views, and 'e-PAN PDF ka password kya hai?' from 299 to 2,072. Other factors beyond hook wording are driving the gap, so don't treat wording alone as the cause.
+- Formal or long question phrasings like 'Kya Aadhaar ka print out original jitna valid hai?', 'HDFC bank statement PDF ka password kya hai?' and 'Masked Aadhaar download kaise karte hain?'. These get under 500 views and 2-7s watch.
+- Generic how-to or utility-explainer hooks such as 'Photos ko ek PDF kaise banayein?', 'PDF ka table Excel mein kaise layein?' and 'Masked Aadhaar kya hota hai?'. They sit at the bottom with 2-6s watch and almost no saves.
+- Off-topic or mismatched hooks: the charging tip on a resize_image_kb reel (348), the Egypt honey story on an unlock_pdf reel (200), the battery/age magic trick (119) and the generic 'Most people think...' English myth hook (157). They don't match the account's document-help audience.
+- HDFC statement password reels, which are weak in almost every variant (80-216, apart from one at 1029). This is a niche topic with low reach.
+- Near-duplicate re-posts of the same hook, e.g. 'Aadhaar PDF ka password kya hota hai?' appears many times at 99-146. Repeats of the same wording underperform the first emoji-led version.
 
 **Next Tests**
 
-- Check what separates the strong and weak runs of the same hook, such as 'Aadhaar PDF ka password kya hota hai?' (99 to 2,286 views). Hold the hook fixed and vary only one factor at a time, for example the first-second visual, the audio, or the posting time, to find what drives the gap.
-- Test contrarian hooks on topics that are adjacent but not yet proven, such as 'PAN card PDF password', 'Aadhaar PDF password isn't your Aadhaar number' and 'bank statement password' (one reel per topic). Compare each against the Aadhaar and e-PAN contrarian reels, which sit at 1,300–2,650 views.
-- Test a no-emoji contrarian hook against an emoji version on the same topic, such as 'e-PAN password PAN number nahi hota' (1,868 views) against 'e-PAN password PAN number nahi!' (910 views), to see whether the longer, clearer phrasing or the emoji matters. Most of the data is one post per variant, so treat any result as unproven until it repeats.
+- Hold the topic constant (id_card_print or unlock_aadhaar) and test contrarian against question hooks with matched length and emoji. The winners are confounded by topic and posting differences, and the sample is small, so this is unproven.
+- Test a contrarian hook on HDFC/bank statement, such as 'HDFC password account number nahi', against the 1029 outlier. This checks whether the contrarian effect carries to a weak topic or whether that was a one-off.
+- Test whether the 🔐/🔒 emoji drives the lift by posting the same question hook with and without it. The two best question hooks used it, but one emoji version scored only 299, so one reel cannot settle this.
 
 ## Reels
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-08 | hinglish | bank_statement_excel | secret_answer | HDFC statement ka password kya hai? 🔐 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgsBfjgKPE9/) |
 | 2026-12-08 | english | unlock_aadhaar | deadline_story | Aadhaar PDF won't open? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgrYG7CseSv/) |
-| 2026-12-08 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgrKPTRq8Z7/) |
+| 2026-12-08 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! | 234 | 7.2 | 3 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgrKPTRq8Z7/) |
 | 2026-12-07 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 194 | 8.4 | 0 | 0 | 0 | 2 |  | [open](https://www.instagram.com/reel/DgpdEgGtMTV/) |
-| 2026-12-07 | english | edit_pdf | deadline_story | Pappu had 2 minutes. Form stuck. | 119 | 5.7 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgozBuCpvfs/) |
+| 2026-12-07 | english | edit_pdf | deadline_story | Pappu had 2 minutes. Form stuck. | 127 | 5.7 | 3 | 0 | 0 | 0 | 109 | [open](https://www.instagram.com/reel/DgozBuCpvfs/) |
 | 2026-12-07 | hinglish | id_card_print | secret_answer | Aadhaar printout bekaar nahi hota | 201 | 6.7 | 2 | 0 | 0 | 0 | 180 | [open](https://www.instagram.com/reel/DgomAi-TYy_/) |
 | 2026-12-06 | english | compress_pdf_kb | head_to_head_under_limit | Pappu vs Chinki: PDF under 200 KB | 115 | 4.7 | 0 | 0 | 0 | 0 | 92 | [open](https://www.instagram.com/reel/DgnPjfsiyw9/) |
-| 2026-12-06 | hinglish | id_card_print | secret_answer | Masked Aadhaar kya hota hai? | 160 | 6.2 | 0 | 0 | 0 | 1 | 134 | [open](https://www.instagram.com/reel/Dgmm0tvsMTF/) |
+| 2026-12-06 | hinglish | id_card_print | secret_answer | Masked Aadhaar kya hota hai? | 161 | 6.2 | 0 | 0 | 0 | 1 | 135 | [open](https://www.instagram.com/reel/Dgmm0tvsMTF/) |
 | 2026-12-06 | hinglish | bank_statement_excel | secret_answer | HDFC PDF password account number nahi! | 1101 | 8.1 | 8 | 0 | 0 | 2 | 1029 | [open](https://www.instagram.com/reel/DglpIBxhVSk/) |
 | 2026-12-05 | english | delete_pages | explainer | Extra pages in your PDF? | 130 | 3.7 | 1 | 0 | 0 | 0 | 88 | [open](https://www.instagram.com/reel/DgkWhUkpfmW/) |
-| 2026-12-05 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 | 316 | 8.2 | 4 | 0 | 0 | 0 | 299 | [open](https://www.instagram.com/reel/DgjtCdmpMbM/) |
+| 2026-12-05 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 | 317 | 8.2 | 4 | 0 | 0 | 0 | 299 | [open](https://www.instagram.com/reel/DgjtCdmpMbM/) |
 | 2026-12-04 | hinglish | id_card_print | secret_answer | Aadhaar printout nakli nahi hota | 2667 | 9.4 | 24 | 0 | 1 | 8 | 2850 | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
 | 2026-12-04 | english | passport_photo | boss_junior | Passport photo at home? Really? | 235 | 6.6 | 4 | 0 | 0 | 0 | 191 | [open](https://www.instagram.com/reel/DghdsahTame/) |
 | 2026-12-04 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hai? | 288 | 7.7 | 6 | 0 | 0 | 0 | 278 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
 | 2026-12-03 | hinglish | id_card_print | secret_answer | Masked Aadhaar = poora number nahi | 298 | 7.2 | 4 | 0 | 0 | 1 | 260 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
 | 2026-12-03 | hinglish | bank_statement_excel | secret_answer | HDFC statement PDF ka password? 🔒 | 228 | 6.5 | 0 | 0 | 0 | 0 | 213 | [open](https://www.instagram.com/reel/DgfisC6BVki/) |
-| 2026-12-03 | english | sign_pdf | two_friends | Sign a PDF. No printer? | 131 | 5.4 | 0 | 0 | 0 | 0 | 100 | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
+| 2026-12-03 | english | sign_pdf | two_friends | Sign a PDF. No printer? | 132 | 5.4 | 0 | 0 | 0 | 0 | 100 | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
 | 2026-12-03 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hota | 1868 | 9.9 | 22 | 0 | 4 | 8 | 1868 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
 | 2026-12-02 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 176 | 6.6 | 4 | 0 | 0 | 0 | 146 | [open](https://www.instagram.com/reel/DgcoKyit7UU/) |
 | 2026-12-02 | english | split_pdf | one_demo_watch_this | Big PDF ke tukde kaise karein? | 174 | 5.6 | 2 | 0 | 0 | 1 | 143 | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |

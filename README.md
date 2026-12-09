@@ -1,12 +1,12 @@
 # Live reel stats
 
-Updated 09 Dec 2026, 09:56 AM India time (refreshed about every 5 minutes)
+Updated 09 Dec 2026, 10:38 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | HDFC NetBanking ya app se download ki statement ka | 271 | +18 | 7.3 | 3 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgsBfjgKPE9/) |
+| 2026-12-08 | HDFC NetBanking ya app se download ki statement ka | 275 | +22 | 7.5 | 3 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgsBfjgKPE9/) |
 | 2026-12-08 | Pappu ka Aadhaar PDF khula 1 minute pehle! Passwor | 170 | +0 | 5.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgrYG7CseSv/) |
-| 2026-12-08 | e-PAN PDF ka password PAN number nahi, apni date o | 251 | +10 | 7.4 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgrKPTRq8Z7/) |
+| 2026-12-08 | e-PAN PDF ka password PAN number nahi, apni date o | 252 | +11 | 7.4 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgrKPTRq8Z7/) |
 | 2026-12-07 | Aadhaar PDF ka password: pehle 4 letters CAPITAL + | 300 | +0 | 8.3 | 0 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/DgpdEgGtMTV/) |
 | 2026-12-07 | Pappu fixed his PDF with seconds left. Edit PDF ad | 127 | +0 | 5.6 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgozBuCpvfs/) |
 | 2026-12-07 | Aadhaar ka print out nakli nahi hota. UIDAI ke his | 202 | +0 | 6.7 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgomAi-TYy_/) |

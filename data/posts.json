@@ -18013,7 +18013,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "10:30",
     "metrics": {
@@ -18084,6 +18085,17 @@
         "saved": 1,
         "total_interactions": 3,
         "avg_watch_s": 5.6
+      },
+      {
+        "at": "2026-12-09T04:26:28+00:00",
+        "hours": 168,
+        "views": 176,
+        "reach": 152,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "avg_watch_s": 5.5
       }
     ]
   },
@@ -19990,7 +20002,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "10:30",
     "metrics": {
@@ -20000,8 +20013,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 7.7,
-      "views_last_hour": 0
+      "total_interactions": 6,
+      "avg_watch_s": 7.7
     },
     "history": [
       {
@@ -20044,6 +20057,18 @@
         "hours": 72,
         "views": 288,
         "reach": 236,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 6,
+        "avg_watch_s": 7.7
+      },
+      {
+        "at": "2026-12-09T06:27:55+00:00",
+        "hours": 120,
+        "views": 290,
+        "reach": 238,
         "likes": 6,
         "comments": 0,
         "shares": 0,
@@ -22600,7 +22625,8 @@
     "posted_at": "2026-12-07T05:30:13+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "11:00",
     "metrics": {
@@ -22610,8 +22636,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 6.7,
-      "views_last_hour": 0
+      "total_interactions": 2,
+      "avg_watch_s": 6.7
     },
     "history": [
       {
@@ -22631,6 +22657,18 @@
         "hours": 24,
         "views": 201,
         "reach": 159,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "avg_watch_s": 6.7
+      },
+      {
+        "at": "2026-12-09T06:27:55+00:00",
+        "hours": 48,
+        "views": 202,
+        "reach": 160,
         "likes": 2,
         "comments": 0,
         "shares": 0,
@@ -23455,18 +23493,19 @@
     "permalink": "https://www.instagram.com/reel/DgrKPTRq8Z7/",
     "posted_at": "2026-12-08T05:30:12+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "11:00",
     "metrics": {
-      "views": 251,
-      "reach": 210,
+      "views": 252,
+      "reach": 212,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 7.4,
-      "views_last_hour": 10
+      "views_last_hour": 11
     },
     "history": [
       {
@@ -23480,6 +23519,17 @@
         "saved": 0,
         "total_interactions": 4,
         "avg_watch_s": 7.2
+      },
+      {
+        "at": "2026-12-09T05:08:40+00:00",
+        "hours": 24,
+        "views": 252,
+        "reach": 212,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 7.4
       }
     ]
   },
@@ -24060,14 +24110,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 271,
-      "reach": 222,
+      "views": 275,
+      "reach": 223,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "avg_watch_s": 7.3,
-      "views_last_hour": 18
+      "avg_watch_s": 7.5,
+      "views_last_hour": 22
     },
     "history": [
       {
@@ -24349,5 +24399,252 @@
     "posted_at": "2026-12-09T05:30:14+00:00",
     "checked": [],
     "slot": "11:00"
+  },
+  {
+    "id": "20261209-062828-english",
+    "created_at": "2026-12-09T06:37:27+00:00",
+    "language": "english",
+    "topic": "resize_image",
+    "hook_style": "story_open",
+    "format": "best_under_budget_list",
+    "pace": "natural",
+    "distance": null,
+    "answer": null,
+    "idea": "",
+    "plan_reason": "testing a less-tried tool; hook style: explore; format: new test; pace: best so far",
+    "title": "Pappu's photo, three forms",
+    "hook": "Will Pappu's photo fit three forms?",
+    "seconds": 15.6,
+    "script": {
+      "title": "Pappu's photo, three forms",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Will Pappu's photo fit three forms?",
+          "emphasis": [
+            "three forms"
+          ],
+          "voice": "Will Pappu's photo fit three forms?",
+          "say": "Will Pappu's photo fit three forms?",
+          "label": "11:40 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "11:40 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "He stretches it. Looks like halwa.",
+          "say": "He stretches it. Looks like halwa.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.6,
+              "look": "camera",
+              "float": {
+                "text": "Halwa?!",
+                "color": "#ff5a66"
+              }
+            },
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "photo.jpg",
+              "size": "2.4 MB",
+              "message": "Wrong size"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Chinki says... Resize Image. Docu, help!",
+          "say": "Chinki says Resize Image. Docu, help!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 1.05,
+              "look": "left"
+            },
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Resize Image"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "FORM 1",
+          "emphasis": [],
+          "voice": "Form one: 200 by 230 pixels.",
+          "say": "Form one: 200 by 230 pixels.",
+          "label": "FORM 1",
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "200 × 230 px"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "FORM 2",
+          "emphasis": [],
+          "voice": "Form two: 4.5 centimetres tall.",
+          "say": "Form two: 4.5 cm tall.",
+          "label": "FORM 2",
+          "set": "exam",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": -0.5,
+              "look": "right"
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "3.5 × 4.5 cm"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "FORM 3",
+          "emphasis": [],
+          "voice": "Form three: two by two inches.",
+          "say": "Form three: 2 by 2 inches.",
+          "label": "FORM 3",
+          "set": "office",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "photo.jpg",
+              "size": "",
+              "message": "Resized"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Save this. I love documents dot A I.",
+          "say": "Save this. ilovedocuments.ai",
+          "label": null,
+          "set": "park",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "wave",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Pappu stretched his photo and got halwa. Resize Image fixes pixels, cm and inches. Free, no sign-up, no watermark, and it works in your browser. Which form size troubles you most? Comment below. Save this for your next form. ilovedocuments.ai",
+      "hashtags": [
+        "#ResizeImage",
+        "#OnlineForm",
+        "#PhotoSize",
+        "#ilovedocuments",
+        "#ReelsIndia"
+      ]
+    },
+    "caption": "Pappu stretched his photo and got halwa. Resize Image fixes pixels, cm and inches. Free, no sign-up, no watermark, and it works in your browser. Which form size troubles you most? Comment below. Save this for your next form. ilovedocuments.ai\n\n#ResizeImage #OnlineForm #PhotoSize #ilovedocuments #ReelsIndia",
+    "video": "20261209-062828-english.mp4",
+    "media_id": "18130942903999375",
+    "permalink": "https://www.instagram.com/reel/Dgt87O7Poba/",
+    "posted_at": "2026-12-09T07:30:14+00:00",
+    "checked": [],
+    "slot": "13:00"
   }
 ]

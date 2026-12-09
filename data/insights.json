@@ -1,93 +1,5 @@
 [
   {
-    "at": "2026-12-01T04:30:26+00:00",
-    "permalink": "https://www.instagram.com/reel/DgXViO6PdSh/",
-    "why": "At 7.5 seconds it is short enough to be watched in full, and it opens by speaking straight to a problem the viewer has (a slow TV full of ads). The 'Fix your Slow...' caption makes the payoff clear.",
-    "hook_pattern": "Fix your slow [device] in 7 seconds",
-    "structure": [
-      "Direct address: 'look at this TV'",
-      "Name the pain (slow, full of ads)",
-      "Hint that a fix exists"
-    ],
-    "visual": "Not checked: only the first frame sheet was opened. The reel is a creator talking to camera.",
-    "speaking": "Quick and conversational, with no pauses, as if talking to a friend."
-  },
-  {
-    "at": "2026-12-01T04:30:26+00:00",
-    "permalink": "https://www.instagram.com/reel/DgW0fpNxqB3/",
-    "why": "'Don't recharge before watching this' warns the viewer that they may lose money right now. The steps are short and practical, so the reel feels worth saving.",
-    "hook_pattern": "Don't [do the routine thing] before you watch this",
-    "structure": [
-      "Warning that doing it now costs you",
-      "Step 1: choose your state/option",
-      "Step 2: filter or sort by the thing that matters",
-      "Step 3: pick the best result",
-      "Payoff: you got the cheaper or better one"
-    ],
-    "visual": "Not checked: only the first frame sheet was opened. The reel is a screen walkthrough with the creator speaking over it.",
-    "speaking": "Calm, steady and instructional, about 2 words per second, with each step stated plainly."
-  },
-  {
-    "at": "2026-12-01T04:30:26+00:00",
-    "permalink": "https://www.instagram.com/reel/DgXnlSfvGza/",
-    "why": "The 'few hours left' caption with a code creates urgency. No speech was available, so the rest cannot be analysed.",
-    "hook_pattern": "Few hours left: [offer] ends tonight",
-    "structure": [
-      "Time-limited offer stated",
-      "Code shown",
-      "Reason to act now"
-    ],
-    "visual": "Not checked: no frames viewed.",
-    "speaking": "No speech available."
-  },
-  {
-    "at": "2026-12-01T21:55:51+00:00",
-    "permalink": "https://www.instagram.com/reel/DgZ6KTYhvgh/",
-    "why": "A provocative, absurd opening line ('throw away your dogs and cats') makes the viewer curious right away. After that, each beat shows one new, visible behavior, so there is always a fresh reason to keep watching. Big highlighted captions and a fast 4 words per second pace keep it moving.",
-    "hook_pattern": "Throw away your X because this Y can do things you can't imagine",
-    "structure": [
-      "Bold, slightly outrageous claim in the first second",
-      "Title card on screen: 'This Pet Breaks All Rules!'",
-      "Feature 1 shown live (follows you around)",
-      "Feature 2 (reacts to gestures)",
-      "Feature 3 (reacts to petting)",
-      "Feature 4 (a funny trick, play dead)",
-      "Payoff joke: all this without a single treat",
-      "Follow CTA"
-    ],
-    "visual": "Close, low-angle shots of the product in motion. A red-and-white title card. Word-by-word karaoke captions with the key word highlighted in a purple box. A person reacts and smiles on camera.",
-    "speaking": "Fast, energetic and playful, with almost no pauses. Emphasis lands on the verbs. Jokes are delivered deadpan."
-  },
-  {
-    "at": "2026-12-01T21:55:51+00:00",
-    "permalink": "https://www.instagram.com/reel/DgXENOMxpjk/",
-    "why": "A short 14-second reel built around a single demo: a trending topic (AI) plus a quick 'watch this' proof. The Hinglish tone feels like a friend talking, and the short length encourages a full watch.",
-    "hook_pattern": "Bhai, [trending thing] ne [common thing] ko bhi [surprising result] kar diya, dekho",
-    "structure": [
-      "Casual attention grab ('bhai')",
-      "Name the trend (AI is doing everything now)",
-      "One live demo",
-      "Quick reaction"
-    ],
-    "visual": "Hands-on phone demo, close-up and unpolished, with a reaction.",
-    "speaking": "Fast, casual Hindi-English, with no pauses and a friend-like tone."
-  },
-  {
-    "at": "2026-12-01T21:55:51+00:00",
-    "permalink": "https://www.instagram.com/reel/DgaZFJrgR1c/",
-    "why": "It builds trust by saying 'this is not sponsored'. It then backs the claim with proof on screen: the old invoice for 12,000 next to the new price of 8,199. The viewer sees the saving as a concrete number, and a stop-scrolling opener adds urgency.",
-    "hook_pattern": "Stop scrolling: this is the best X deal right now, and it's not sponsored",
-    "structure": [
-      "Stop-scrolling hook with a persistent '40% OFF' title card",
-      "Honesty line: we bought it ourselves",
-      "Proof: old invoice vs. new price",
-      "Feature list, quick",
-      "Verdict: an easy pick at this price"
-    ],
-    "visual": "A presenter sits beside the product. Screen recordings show the invoice and the product page. Highlighted captions pick out the numbers.",
-    "speaking": "Measured and explanatory at about 3 words per second, with a confident, conversational tone. The price numbers are stressed."
-  },
-  {
     "at": "2026-12-01T21:55:51+00:00",
     "permalink": "https://www.instagram.com/reel/DgZpDv6BoO-/",
     "why": "The reel has no speech and promises a list of what's coming next month. That teases curiosity about the upcoming phones, and it did well (13.9 per 1,000 followers), probably because people save and share what's coming next.",
@@ -858,5 +770,90 @@
     ],
     "visual": "A fun, festive transformation of faces or characters into cartoon turkeys.",
     "speaking": "None."
+  },
+  {
+    "at": "2026-12-09T17:20:30+00:00",
+    "permalink": "https://www.instagram.com/reel/DguH35VSKok/",
+    "why": "It opens on a price tease and pays it off at the end. It stacks features in rising order (armrest, then massager, then speakers, then 'even crazier'), and each feature shows on screen with a bold keyword caption. Viewers stay to learn the price.",
+    "hook_pattern": "This [cheap thing] has [surprising features], and the price? [tease, reveal last]",
+    "structure": [
+      "Product plus a price tease in the first second",
+      "Quick feature 1, shown on screen",
+      "Features that get more surprising each time ('but what's crazy is...')",
+      "Anchor: what it normally costs",
+      "Ask the viewer to guess the price",
+      "Reveal the real, much lower price",
+      "Short follow line"
+    ],
+    "visual": "Vertical, fast cuts every 2 to 3 seconds. A person demos each feature on the real product. Bold bottom captions with the keyword highlighted in a coloured box. A comedic explosion cutout in the openin",
+    "speaking": "Fast, energetic, with rising emphasis on 'crazy' and 'even crazier'. A short pause before the price reveal."
+  },
+  {
+    "at": "2026-12-09T17:20:30+00:00",
+    "permalink": "https://www.instagram.com/reel/DgueVmZR6or/",
+    "why": "The caption promises a free app with a clear list of benefits (auto captions, background remover, no watermark). Both 'free' and the feature list pull in saves. The comment-for-link CTA drove 21k comments, but we cannot copy it.",
+    "hook_pattern": "Free [tool] that does [3 things paid tools charge for]",
+    "structure": [
+      "Name the free tool and its category",
+      "List the paid-grade features",
+      "Show a quick result",
+      "Ask for an action"
+    ],
+    "visual": "A screen-style demo of the app with a feature list in the caption.",
+    "speaking": "Not available (no speech data)."
+  },
+  {
+    "at": "2026-12-09T17:20:30+00:00",
+    "permalink": "https://www.instagram.com/reel/DguFdhrvwzP/",
+    "why": "A big, news-style launch of a hyped product, with a 'batao aapko kaisa laga' question that invites opinions in the comments. Hinglish tone matches the audience. Topical timing helped it reach 2.1M views.",
+    "hook_pattern": "[Big new thing] just launched in India, tell me what you think",
+    "structure": [
+      "Topical launch hook",
+      "First-look visuals",
+      "Question to the viewer"
+    ],
+    "visual": "Product-first look with hashtags. No speech data.",
+    "speaking": "Casual Hinglish."
+  },
+  {
+    "at": "2026-12-09T17:20:30+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgu1cd3ycoO/",
+    "why": "It opens with a superlative ('best phone of the year') and then runs a dense stream of specs and surprising comparisons ('runs like Candy Crush'). The relatable comparisons make the numbers stick, but the 100-second length limits who finishes it.",
+    "hook_pattern": "This is the best [thing] of the year, and it's [absurd claim]",
+    "structure": [
+      "Superlative claim",
+      "Reveal the name",
+      "Spec stack with relatable comparisons",
+      "Camera and extras",
+      "Verdict"
+    ],
+    "visual": "Product close-ups with big spec captions.",
+    "speaking": "Fast (3.7 words/s) with almost no pauses, steady and confident."
+  },
+  {
+    "at": "2026-12-09T17:20:30+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgtw3avBrkS/",
+    "why": "Weak: the news hook ('major AI upgrade') is generic and keyword-stuffed, and it got only 1.5k views. It is a counter-example: a hook with no person, no stakes and no payoff gets ignored.",
+    "hook_pattern": "[Brand] just got a MAJOR upgrade",
+    "structure": [
+      "Generic news hook",
+      "Feature list"
+    ],
+    "visual": "No speech data.",
+    "speaking": "Not available."
+  },
+  {
+    "at": "2026-12-09T17:20:30+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgt_2LJNcQo/",
+    "why": "Weak: it opens on a pain ('people with worse English got ahead of you'), but it is a course sales pitch and it ends on a price question. Only 0.3 engagement per 1,000 followers. It shows that a pain-point hook alone is not enough without a quick payoff.",
+    "hook_pattern": "Someone less skilled than you got ahead because of [one gap]",
+    "structure": [
+      "Pain: others overtook you",
+      "Name the gap",
+      "Pitch a paid course",
+      "Price question"
+    ],
+    "visual": "Talking head, no speech data beyond the transcript.",
+    "speaking": "Fast and earnest, no pauses."
   }
 ]

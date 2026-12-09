@@ -1,24 +1,6 @@
 {
   "samples": [
     {
-      "wps": 5.11,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 0.0
-    },
-    {
-      "wps": 4.19,
-      "pause_s": 0.28,
-      "lang": "en",
-      "per_k": 10.6
-    },
-    {
-      "wps": 2.26,
-      "pause_s": 0.45,
-      "lang": "hi",
-      "per_k": 5.6
-    },
-    {
       "wps": 4.03,
       "pause_s": 0.35,
       "lang": "en",
@@ -239,10 +221,28 @@
       "pause_s": 0.32,
       "lang": "en",
       "per_k": 1.4
+    },
+    {
+      "wps": 3.73,
+      "pause_s": 0.26,
+      "lang": "en",
+      "per_k": 9.6
+    },
+    {
+      "wps": 2.9,
+      "pause_s": 0.36,
+      "lang": "en",
+      "per_k": 16.2
+    },
+    {
+      "wps": 3.55,
+      "pause_s": 0.27,
+      "lang": "hi",
+      "per_k": 0.3
     }
   ],
-  "notes": "The best speakers keep a quick pace (about 3.5 words/s) with short pauses before key reveals. They put emphasis on the tool's name and the payoff, and they stay warm and sincere rather than salesy.",
-  "updated": "2026-12-09T04:27:46+00:00",
+  "notes": "The strongest speakers talk fast and keep the energy rising, then stop for a beat right before the reveal (the price, the result). They stress one keyword per sentence ('crazy', 'free'), and that same word is highlighted in the caption.",
+  "updated": "2026-12-09T17:20:30+00:00",
   "words_per_second": 3.25,
   "pause_s": 0.32
 }

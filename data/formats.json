@@ -1,23 +1,5 @@
 {
   "learned": {
-    "named_concept_series": {
-      "description": "Give a small file habit a catchy name and let the narrator walk a character through rule one, ending with a promise of rule two in the next reel.",
-      "from": "https://www.instagram.com/reel/DgSuG2WBjfy/",
-      "hook_pattern": "[Trendy named concept] pt 1: how to look like an authority",
-      "added": "2026-12-07T04:27:49+00:00"
-    },
-    "one_for_everyone_lineup": {
-      "description": "Narrate a 3D scene where a row of file types or documents sits on a table, and the narrator goes along the row saying which tool fits each one. Finish by admitting one honest limit.",
-      "from": "https://www.instagram.com/reel/DgpmZjEyxxH/",
-      "hook_pattern": "The reason I love [thing]... there's one for everyone",
-      "added": "2026-12-07T14:11:52+00:00"
-    },
-    "wait_or_buy_now": {
-      "description": "Tell a story where a character has to choose between waiting and fixing a file problem right now with one tool. Show the cost of waiting as a missed deadline panel.",
-      "from": "https://www.instagram.com/reel/DgovEfpOIHR/",
-      "hook_pattern": "Would you wait for [new thing] or pick one of these right now at [budget]?",
-      "added": "2026-12-07T14:11:52+00:00"
-    },
     "best_under_budget_list": {
       "description": "Narrate a short 3D story where a character needs the best free tool for each of three form jobs. Each job gets one panel with a label and a size or result. End with the save prompt.",
       "from": "https://www.instagram.com/reel/DgpWp_bOqoD/",
@@ -59,6 +41,24 @@
       "from": "https://www.instagram.com/reel/DgsENRwRSwC/",
       "hook_pattern": "This affordable [thing] is loaded with features and the price will blow your mind",
       "added": "2026-12-08T14:54:55+00:00"
+    },
+    "honest_confession_then_fix": {
+      "description": "Open with a character admitting a real, embarrassing file failure in the narrator's voice. Then show the one-step tool fix and the clean result on a success panel.",
+      "from": "https://www.instagram.com/reel/DgtEAkATogi/",
+      "hook_pattern": "Admit the painful truth first ('It's been the hardest year...'), then reveal the fix by name.",
+      "added": "2026-12-09T04:27:46+00:00"
+    },
+    "named_audience_callout": {
+      "description": "The narrator opens by naming the exact viewer, such as an SSC or bank-form aspirant. A 3D character in that situation then gets the tool fix.",
+      "from": "https://www.instagram.com/reel/DgsCShIhG0b/",
+      "hook_pattern": "If you make content for [specific audience], this is your chance to [earn/gain].",
+      "added": "2026-12-09T04:27:46+00:00"
+    },
+    "funny_transformation": {
+      "description": "Show a messy file turning into a clean one in front of the viewer. The narrator describes the transformation playfully.",
+      "from": "https://www.instagram.com/reel/DgNfGW1IFy-/",
+      "hook_pattern": "We turned [people/things] into [funny seasonal object].",
+      "added": "2026-12-09T04:27:46+00:00"
     }
   }
 }

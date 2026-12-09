@@ -1,75 +1,5 @@
 [
   {
-    "at": "2026-11-30T14:23:20+00:00",
-    "permalink": "https://www.instagram.com/reel/DgXDpNrxGIv/",
-    "why": "A personal emotional confession ('this website made me emotional') creates curiosity about what the site is. The hook is the feeling, not the feature. The reel is very short.",
-    "hook_pattern": "I found a [website/tool] that made me a little emotional",
-    "structure": [
-      "Confession of a feeling",
-      "Hint at a dream or wish coming true",
-      "Reveal the site"
-    ],
-    "visual": "Screen recording of the site with a reaction overlay.",
-    "speaking": "Quick and intimate, with a soft emotional tone and no pauses."
-  },
-  {
-    "at": "2026-11-30T14:23:20+00:00",
-    "permalink": "https://www.instagram.com/reel/DgWjQb3tBuK/",
-    "why": "It uses a hard deadline ('last day') and a coupon code to push action now. It only suits those who already know the brand, so it is a weaker format for us.",
-    "hook_pattern": "Last day: [offer] ends tonight",
-    "structure": [
-      "Deadline banner",
-      "Offer and code",
-      "Action prompt"
-    ],
-    "visual": "Static promo graphics with a countdown.",
-    "speaking": "No speech."
-  },
-  {
-    "at": "2026-11-30T14:23:20+00:00",
-    "permalink": "https://www.instagram.com/reel/DgXCYAHxYdn/",
-    "why": "A numbered promise ('3 crazy features') sets clear expectations and makes viewers wait for all three. Emoji and keywords add to the curiosity.",
-    "hook_pattern": "3 crazy [things] on [product] you need to see",
-    "structure": [
-      "Number promise",
-      "Feature 1 demo",
-      "Feature 2 demo",
-      "Feature 3 demo"
-    ],
-    "visual": "Camera sample clips with feature labels.",
-    "speaking": "No speech."
-  },
-  {
-    "at": "2026-11-30T14:23:20+00:00",
-    "permalink": "https://www.instagram.com/reel/DgXIF8vh9aZ/",
-    "why": "The offer is stacked with a free bonus and an urgent cutoff time (tonight at 12). Loss-aversion language ('price will go up') drives the urgency.",
-    "hook_pattern": "Only until midnight: get [bonus] free",
-    "structure": [
-      "Bonus claim",
-      "Code",
-      "Cutoff warning",
-      "Closing push"
-    ],
-    "visual": "Promo card with bold text.",
-    "speaking": "No speech."
-  },
-  {
-    "at": "2026-12-01T04:30:26+00:00",
-    "permalink": "https://www.instagram.com/reel/DgX9RJPTmfn/",
-    "why": "It opens with a mystery: the #1 phone is hidden behind a '?' box and promised as the biggest surprise, so viewers stay to the end to learn which phone it is. The countdown from #5 to #1 gives a fixed length and a clear sense of progress, and the big captions with highlighted keywords make each spec ",
-    "hook_pattern": "Top N [things] coming [soon]: and the #1 is a secret that is revealed last",
-    "structure": [
-      "Mystery hook: 5 items are named, and the #1 slot shows a '?' with a 'biggest surprise' tag",
-      "Count down from #5, each item on its own card",
-      "Each card shows 2-3 headline numbers (battery, camera, price)",
-      "The tease is repeated just before the finale ('wait for the real bomb')",
-      "#1 is revealed with the price and a confirmed date",
-      "Question for the viewer: which one would you pick?"
-    ],
-    "visual": "Cream infographic cards with a bold black outline and yellow highlighter on key words, a big rank number, a product image, and spec chips. A '?' box covers the #1 slot, and a word-by-word caption sits",
-    "speaking": "Fast, about 3 words per second, with almost no pauses. Energetic and punchy, and numbers are stressed."
-  },
-  {
     "at": "2026-12-01T04:30:26+00:00",
     "permalink": "https://www.instagram.com/reel/DgXViO6PdSh/",
     "why": "At 7.5 seconds it is short enough to be watched in full, and it opens by speaking straight to a problem the viewer has (a slow TV full of ads). The 'Fix your Slow...' caption makes the payoff clear.",
@@ -859,5 +789,74 @@
     ],
     "visual": "Numbered product cards, probably. No speech was available and the frames were not examined.",
     "speaking": "No narration available."
+  },
+  {
+    "at": "2026-12-09T04:27:46+00:00",
+    "permalink": "https://www.instagram.com/reel/DgtEAkATogi/",
+    "why": "It opens with an honest admission ('hardest year'), which creates curiosity and trust. It then gives a clear promise and a one-prompt demo with a fast payoff ('a couple of minutes, it's done'). The viewer sees the problem, the fix and the result in one run.",
+    "hook_pattern": "Admit the painful truth first ('It's been the hardest year...'), then reveal the fix by name.",
+    "structure": [
+      "Vulnerable confession as the hook",
+      "What went wrong, in plain words",
+      "Rebuild and breakthrough, with the tool named",
+      "Live demo: one big request becomes finished work in minutes",
+      "Quick list of other uses",
+      "Warm close and invitation to try it"
+    ],
+    "visual": "A presenter on a sofa with a bold on-screen caption. It cuts to press clippings and a stage, then to product UI and team b-roll. The look is clean and soft.",
+    "speaking": "Fast (about 3.6 words/s) with short, natural pauses. The tone is sincere and confident, with a slight lift on 'Meet Cora'."
+  },
+  {
+    "at": "2026-12-09T04:27:46+00:00",
+    "permalink": "https://www.instagram.com/reel/DgsHHZluQJU/",
+    "why": "A scary, time-limited claim ('band?', 'before 31st December') plus a share prompt triggers fear of missing out and sharing. It speaks to family and friends, so people send it on. The reach is far higher than the engagement of the other reels.",
+    "hook_pattern": "[Popular app] getting banned? Share this before [date].",
+    "structure": [
+      "Alarming question in the headline",
+      "Deadline pressure",
+      "Keyword-rich rule explanation",
+      "Share nudge"
+    ],
+    "visual": "Bold headline text over news-style imagery, with app logos and a shocked-face emoji tone.",
+    "speaking": "No speech is available. The text is urgent and punchy."
+  },
+  {
+    "at": "2026-12-09T04:27:46+00:00",
+    "permalink": "https://www.instagram.com/reel/DgsCShIhG0b/",
+    "why": "The audience is narrow and clearly named (government exam aspirants) and the offer is concrete: earn by sharing knowledge. It got few likes, so the pitch is weak for a general viewer. It is a useful pattern for targeting but a poor pattern for hooks.",
+    "hook_pattern": "If you make content for [specific audience], this is your chance to [earn/gain].",
+    "structure": [
+      "Name the audience",
+      "Offer",
+      "Call to action"
+    ],
+    "visual": "Branded promotional graphic with Hindi and English text.",
+    "speaking": "No speech is available. The tone is promotional."
+  },
+  {
+    "at": "2026-12-09T04:27:46+00:00",
+    "permalink": "https://www.instagram.com/reel/DgsNOYjB5h0/",
+    "why": "There is no speech or caption, so it probably works through a visual hook alone. It does about 6.6 per 1,000 followers, better than the other no-speech creator reels. We can't verify the details.",
+    "hook_pattern": "Silent visual surprise that makes the viewer watch to the end.",
+    "structure": [
+      "Eye-catching first frame",
+      "Visual change",
+      "Payoff"
+    ],
+    "visual": "Unknown, because the video is not available.",
+    "speaking": "None."
+  },
+  {
+    "at": "2026-12-09T04:27:46+00:00",
+    "permalink": "https://www.instagram.com/reel/DgNfGW1IFy-/",
+    "why": "It turns people into turkeys, which is playful, seasonal and surprising. The metaphor is simple and the reel reads as warm and shareable.",
+    "hook_pattern": "We turned [people/things] into [funny seasonal object].",
+    "structure": [
+      "Playful transformation",
+      "Cute payoff",
+      "Short thankful caption"
+    ],
+    "visual": "A fun, festive transformation of faces or characters into cartoon turkeys.",
+    "speaking": "None."
   }
 ]

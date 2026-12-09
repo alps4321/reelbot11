@@ -1,12 +1,6 @@
 {
   "samples": [
     {
-      "wps": 4.06,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 0.3
-    },
-    {
       "wps": 5.11,
       "pause_s": 0.0,
       "lang": "hi",
@@ -239,10 +233,16 @@
       "pause_s": 0.4,
       "lang": "en",
       "per_k": 0.0
+    },
+    {
+      "wps": 3.59,
+      "pause_s": 0.32,
+      "lang": "en",
+      "per_k": 1.4
     }
   ],
-  "notes": "The best speakers here move fast, about 3 to 4 words per second, with almost no pauses. They lean on the numbers and 'even crazier' escalations, then drop into one deliberate pause just before the payoff, such as a price. The tone stays confident and conversational, with one light joke or reassurance at the end.",
-  "updated": "2026-12-08T14:54:55+00:00",
+  "notes": "The best speakers keep a quick pace (about 3.5 words/s) with short pauses before key reveals. They put emphasis on the tool's name and the payoff, and they stay warm and sincere rather than salesy.",
+  "updated": "2026-12-09T04:27:46+00:00",
   "words_per_second": 3.25,
   "pause_s": 0.32
 }

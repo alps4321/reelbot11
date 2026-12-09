@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-09T13:30:12+00:00
+Updated 2026-12-09T18:02:37+00:00
 
-Reels made: 87. Posted: 77. Measured: 74.
+Reels made: 87. Posted: 77. Measured: 75.
 
 ## english: results by topic
 
@@ -109,12 +109,12 @@ Reels made: 87. Posted: 77. Measured: 74.
 | compress_pdf_kb | 1 | 1293.0 |
 | pdf_to_word | 1 | 1237.0 |
 | passport_photo | 1 | 971.0 |
-| unlock_aadhaar | 8 | 776.1 |
+| unlock_aadhaar | 8 | 776.0 |
 | id_card_print | 14 | 678.4 |
 | unlock_pdf | 9 | 675.6 |
 | resize_image_kb | 1 | 348.0 |
 | resize_photo_kb | 1 | 325.0 |
-| bank_statement_excel | 7 | 277.0 |
+| bank_statement_excel | 8 | 277.1 |
 | pdf_to_jpg | 1 | 157.0 |
 | general | 1 | 119.0 |
 | pdf_to_excel | 1 | 85.0 |
@@ -126,7 +126,7 @@ Reels made: 87. Posted: 77. Measured: 74.
 |---|---|---|
 | contrarian | 13 | 964.8 |
 | manual | 2 | 648.0 |
-| question | 20 | 568.9 |
+| question | 21 | 555.0 |
 | problem | 7 | 333.1 |
 | story_open | 1 | 200.0 |
 | how_to | 1 | 170.0 |
@@ -140,7 +140,7 @@ Reels made: 87. Posted: 77. Measured: 74.
 |---|---|---|
 | what_if | 1 | 1293.0 |
 | manual | 2 | 648.0 |
-| secret_answer | 40 | 623.1 |
+| secret_answer | 41 | 614.7 |
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
@@ -150,7 +150,7 @@ Reels made: 87. Posted: 77. Measured: 74.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 29 | 719.6 |
+| natural | 30 | 704.9 |
 | brisk | 11 | 280.1 |
 | calm | 3 | 229.3 |
 
@@ -158,7 +158,7 @@ Reels made: 87. Posted: 77. Measured: 74.
 
 | distance | reels | avg score |
 |---|---|---|
-| near | 39 | 552.8 |
+| near | 40 | 545.9 |
 | far | 2 | 274.0 |
 
 ## hinglish: what the bot has learned
@@ -190,12 +190,12 @@ Reels made: 87. Posted: 77. Measured: 74.
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-09 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya? 🔐 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgumBkWo5yK/) |
-| 2026-12-09 | english | resize_image | best_under_budget_list | Will Pappu's photo fit three forms? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dgt87O7Poba/) |
+| 2026-12-09 | english | resize_image | best_under_budget_list | Will Pappu's photo fit three forms? | 111 | 3.5 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dgt87O7Poba/) |
 | 2026-12-09 | hinglish | id_card_print | secret_answer | Masked Aadhaar mein mask nahi lagta! | 422 | 6.3 | 0 | 0 | 1 | 0 |  | [open](https://www.instagram.com/reel/DgtvhoYouuC/) |
-| 2026-12-08 | hinglish | bank_statement_excel | secret_answer | HDFC statement ka password kya hai? 🔐 | 275 | 7.5 | 3 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DgsBfjgKPE9/) |
+| 2026-12-08 | hinglish | bank_statement_excel | secret_answer | HDFC statement ka password kya hai? 🔐 | 294 | 7.3 | 3 | 0 | 0 | 1 | 278 | [open](https://www.instagram.com/reel/DgsBfjgKPE9/) |
 | 2026-12-08 | english | unlock_aadhaar | deadline_story | Aadhaar PDF won't open? | 170 | 5.5 | 0 | 0 | 0 | 0 | 128 | [open](https://www.instagram.com/reel/DgrYG7CseSv/) |
 | 2026-12-08 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! | 252 | 7.4 | 3 | 0 | 0 | 0 | 229 | [open](https://www.instagram.com/reel/DgrKPTRq8Z7/) |
-| 2026-12-07 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 300 | 8.3 | 0 | 0 | 0 | 4 | 300 | [open](https://www.instagram.com/reel/DgpdEgGtMTV/) |
+| 2026-12-07 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 300 | 8.3 | 0 | 0 | 0 | 4 | 299 | [open](https://www.instagram.com/reel/DgpdEgGtMTV/) |
 | 2026-12-07 | english | edit_pdf | deadline_story | Pappu had 2 minutes. Form stuck. | 127 | 5.6 | 3 | 0 | 0 | 0 | 108 | [open](https://www.instagram.com/reel/DgozBuCpvfs/) |
 | 2026-12-07 | hinglish | id_card_print | secret_answer | Aadhaar printout bekaar nahi hota | 202 | 6.7 | 2 | 0 | 0 | 0 | 181 | [open](https://www.instagram.com/reel/DgomAi-TYy_/) |
 | 2026-12-06 | english | compress_pdf_kb | head_to_head_under_limit | Pappu vs Chinki: PDF under 200 KB | 116 | 4.6 | 0 | 0 | 0 | 0 | 92 | [open](https://www.instagram.com/reel/DgnPjfsiyw9/) |

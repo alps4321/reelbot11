@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-08T23:36:10+00:00
+Updated 2026-12-09T05:30:14+00:00
 
-Reels made: 84. Posted: 74. Measured: 73.
+Reels made: 85. Posted: 75. Measured: 73.
 
 ## english: results by topic
 
@@ -165,61 +165,62 @@ Reels made: 84. Posted: 74. Measured: 73.
 
 **Keep**
 
-- Use secret_answer format with a concrete Indian-document hook (Aadhaar/e-PAN/PDF password). The top 3 reels are all this and the weakest are too, so the format is not enough alone; the specific hook wording separates them.
-- Contrarian hooks that correct a myth in one short line, e.g. 'Aadhaar printout nakli nahi hota' (score 2850, 9.4s watch), 'e-PAN password PAN number nahi hota' (1868) and 'Masked Aadhaar full number nahi hota' (1750). These are 3 of the top 5.
-- Question hooks with a lock emoji or a very short phrasing, e.g. 'Aadhaar PDF ka password kya hai? 🔐' (2286, 24 saves, 18 shares) and 'e-PAN PDF ka password kya hai? 🔒' (2006, 17 saves). Saves and shares are highest on the password topics, so they have utility value.
-- Keep hooks short, about 5-8 words, with simple Hinglish and no extra framing. The best hooks are punchy statements or questions, and the weak ones are often longer formal phrasings.
-- Stay on the Aadhaar/e-PAN password and print/masked topics. They hold 8 of the top 10 and consistently get 8-10s average watch time.
+- Contrarian or myth-busting hooks on Aadhaar/e-PAN topics did best: 'Aadhaar printout nakli nahi hota' (2714 views, 9.4s watch) and 'e-PAN password PAN number nahi hota' (1869 views, 9.9s). They were not uniformly strong, though: 'Aadhaar print out fake nahi hota!' got only 389 views.
+- Short, specific question hooks about a named document's password did well when the wording was tight: 'Aadhaar PDF ka password kya hota hai? 🔐' (1972 views, 24 saves, 18 shares) and 'e-PAN PDF ka password kya hai? 🔒' (2074 views, 17 saves). Both ran about 0 to 23s and used a lock emoji. This is a small sample, and the same Aadhaar question without the emoji scored 300, 146 and 131 in other runs, so the emoji or other uncontrolled factors may matter more than the wording.
+- Stay on topics people save and share: Aadhaar and e-PAN password, and Aadhaar print and masked Aadhaar validity. Saves ran 9 to 24 on the top posts, against 0 to 4 on most weak ones.
+- Keep the hook short and in plain hinglish with the exact document or bank name in the first words, such as Aadhaar, e-PAN or HDFC. Top hooks run about 5 to 8 words.
+- Hold average watch time near 9s or more. Nearly all top-10 reels sit at 8.2 to 10.2s, and nearly all reels at 5s or less sit in the bottom half.
 
 **Avoid**
 
-- Formal or long question phrasings like 'Kya Aadhaar ka print out original jitna valid hai?', 'HDFC bank statement PDF ka password kya hai?' and 'Masked Aadhaar download kaise karte hain?'. These get under 500 views and 2-7s watch.
-- Generic how-to or utility-explainer hooks such as 'Photos ko ek PDF kaise banayein?', 'PDF ka table Excel mein kaise layein?' and 'Masked Aadhaar kya hota hai?'. They sit at the bottom with 2-6s watch and almost no saves.
-- Off-topic or mismatched hooks: the charging tip on a resize_image_kb reel (348), the Egypt honey story on an unlock_pdf reel (200), the battery/age magic trick (119) and the generic 'Most people think...' English myth hook (157). They don't match the account's document-help audience.
-- HDFC statement password reels, which are weak in almost every variant (80-216, apart from one at 1029). This is a niche topic with low reach.
-- Near-duplicate re-posts of the same hook, e.g. 'Aadhaar PDF ka password kya hota hai?' appears many times at 99-146. Repeats of the same wording underperform the first emoji-led version.
+- Repeating the same hook wording across posts. 'Aadhaar PDF ka password kya hota hai?' appears at least four times with scores from 300 down to 99. Identical hooks give very uneven results, so the gap between posts is probably not caused by the hook text.
+- Longer or more formal question hooks such as 'Kya Aadhaar ka print out original jitna valid hai?' (384), 'HDFC bank statement PDF ka password kya hai?' (97, 80) and 'Masked Aadhaar kya hota hai?' (93 to 144). All have low watch time, 2.2 to 7.1s.
+- Generic definition or how-to hooks ('Masked Aadhaar kya hota hai?', 'Masked Aadhaar download kaise karte hain?', 'Photos ko ek PDF kaise banayein?', 'PDF ka table Excel mein kaise layein?'). They sit at the bottom with watch time of 3.1 to 4.6s and almost no engagement.
+- Off-topic or mismatched hooks: the Egypt honey story under unlock_pdf (200), the battery and age magic trick (119), and 'Charging 100% tak mat karo' under resize_image_kb (348). None of them delivers on the topic the account is known for.
+- HDFC and bank-statement password hooks. Nine posts scored 80 to 216 with one outlier at 1029, and several have watch time of 2.2 to 5.1s.
 
 **Next Tests**
 
-- Hold the topic constant (id_card_print or unlock_aadhaar) and test contrarian against question hooks with matched length and emoji. The winners are confounded by topic and posting differences, and the sample is small, so this is unproven.
-- Test a contrarian hook on HDFC/bank statement, such as 'HDFC password account number nahi', against the 1029 outlier. This checks whether the contrarian effect carries to a weak topic or whether that was a one-off.
-- Test whether the 🔐/🔒 emoji drives the lift by posting the same question hook with and without it. The two best question hooks used it, but one emoji version scored only 299, so one reel cannot settle this.
+- Run a controlled test of the lock emoji. Post the same 'Aadhaar PDF ka password kya hota hai?' hook with and without 🔐 on the same topic, at similar times and with similar length. The current evidence is confounded, because the emoji version scored 2286 and the plain versions 131 to 300.
+- Test contrarian hooks on e-PAN and masked Aadhaar with varied, non-repeated wording, such as 'e-PAN password PAN number nahi hota'. Check whether the 1750 to 1868 range holds, or whether the one weak 'fake nahi hota' post (389) is the more typical result. Keep the hook length and format the same so wording is the only change.
+- Compare the format of the HDFC posts with the format of the top Aadhaar posts. Retest HDFC with a contrarian hook and a clear payoff in the first 3 seconds, such as the actual password rule, to see whether watch time rises above 8s. If it stays near 5s or below after 3 or more posts, drop the topic.
 
 ## Reels
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | hinglish | bank_statement_excel | secret_answer | HDFC statement ka password kya hai? 🔐 | 257 | 7.2 | 3 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DgsBfjgKPE9/) |
+| 2026-12-09 | hinglish | id_card_print | secret_answer | Masked Aadhaar mein mask nahi lagta! |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgtvhoYouuC/) |
+| 2026-12-08 | hinglish | bank_statement_excel | secret_answer | HDFC statement ka password kya hai? 🔐 | 271 | 7.3 | 3 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DgsBfjgKPE9/) |
 | 2026-12-08 | english | unlock_aadhaar | deadline_story | Aadhaar PDF won't open? | 170 | 5.5 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgrYG7CseSv/) |
-| 2026-12-08 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! | 234 | 7.2 | 3 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgrKPTRq8Z7/) |
+| 2026-12-08 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! | 251 | 7.4 | 3 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgrKPTRq8Z7/) |
 | 2026-12-07 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 300 | 8.3 | 0 | 0 | 0 | 4 | 300 | [open](https://www.instagram.com/reel/DgpdEgGtMTV/) |
-| 2026-12-07 | english | edit_pdf | deadline_story | Pappu had 2 minutes. Form stuck. | 127 | 5.7 | 3 | 0 | 0 | 0 | 109 | [open](https://www.instagram.com/reel/DgozBuCpvfs/) |
-| 2026-12-07 | hinglish | id_card_print | secret_answer | Aadhaar printout bekaar nahi hota | 201 | 6.7 | 2 | 0 | 0 | 0 | 180 | [open](https://www.instagram.com/reel/DgomAi-TYy_/) |
+| 2026-12-07 | english | edit_pdf | deadline_story | Pappu had 2 minutes. Form stuck. | 127 | 5.6 | 3 | 0 | 0 | 0 | 109 | [open](https://www.instagram.com/reel/DgozBuCpvfs/) |
+| 2026-12-07 | hinglish | id_card_print | secret_answer | Aadhaar printout bekaar nahi hota | 202 | 6.7 | 2 | 0 | 0 | 0 | 180 | [open](https://www.instagram.com/reel/DgomAi-TYy_/) |
 | 2026-12-06 | english | compress_pdf_kb | head_to_head_under_limit | Pappu vs Chinki: PDF under 200 KB | 116 | 4.6 | 0 | 0 | 0 | 0 | 92 | [open](https://www.instagram.com/reel/DgnPjfsiyw9/) |
 | 2026-12-06 | hinglish | id_card_print | secret_answer | Masked Aadhaar kya hota hai? | 161 | 6.2 | 0 | 0 | 0 | 1 | 135 | [open](https://www.instagram.com/reel/Dgmm0tvsMTF/) |
-| 2026-12-06 | hinglish | bank_statement_excel | secret_answer | HDFC PDF password account number nahi! | 1101 | 8.1 | 8 | 0 | 0 | 2 | 1029 | [open](https://www.instagram.com/reel/DglpIBxhVSk/) |
+| 2026-12-06 | hinglish | bank_statement_excel | secret_answer | HDFC PDF password account number nahi! | 1102 | 8.1 | 8 | 0 | 0 | 2 | 1029 | [open](https://www.instagram.com/reel/DglpIBxhVSk/) |
 | 2026-12-05 | english | delete_pages | explainer | Extra pages in your PDF? | 131 | 3.7 | 1 | 0 | 0 | 0 | 88 | [open](https://www.instagram.com/reel/DgkWhUkpfmW/) |
 | 2026-12-05 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 | 317 | 8.2 | 4 | 0 | 0 | 0 | 299 | [open](https://www.instagram.com/reel/DgjtCdmpMbM/) |
-| 2026-12-04 | hinglish | id_card_print | secret_answer | Aadhaar printout nakli nahi hota | 2667 | 9.4 | 24 | 0 | 1 | 8 | 2850 | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
-| 2026-12-04 | english | passport_photo | boss_junior | Passport photo at home? Really? | 235 | 6.6 | 4 | 0 | 0 | 0 | 191 | [open](https://www.instagram.com/reel/DghdsahTame/) |
-| 2026-12-04 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hai? | 288 | 7.7 | 6 | 0 | 0 | 0 | 278 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
-| 2026-12-03 | hinglish | id_card_print | secret_answer | Masked Aadhaar = poora number nahi | 299 | 7.2 | 4 | 0 | 0 | 1 | 260 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
+| 2026-12-04 | hinglish | id_card_print | secret_answer | Aadhaar printout nakli nahi hota | 2714 | 9.4 | 25 | 0 | 1 | 9 | 2850 | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
+| 2026-12-04 | english | passport_photo | boss_junior | Passport photo at home? Really? | 236 | 6.6 | 4 | 0 | 0 | 0 | 191 | [open](https://www.instagram.com/reel/DghdsahTame/) |
+| 2026-12-04 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hai? | 290 | 7.7 | 6 | 0 | 0 | 0 | 278 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
+| 2026-12-03 | hinglish | id_card_print | secret_answer | Masked Aadhaar = poora number nahi | 301 | 7.2 | 4 | 0 | 0 | 1 | 260 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
 | 2026-12-03 | hinglish | bank_statement_excel | secret_answer | HDFC statement PDF ka password? 🔒 | 229 | 6.5 | 0 | 0 | 0 | 0 | 213 | [open](https://www.instagram.com/reel/DgfisC6BVki/) |
 | 2026-12-03 | english | sign_pdf | two_friends | Sign a PDF. No printer? | 132 | 5.4 | 0 | 0 | 0 | 0 | 100 | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
-| 2026-12-03 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hota | 1868 | 9.9 | 22 | 0 | 4 | 8 | 1868 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
-| 2026-12-02 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 176 | 6.6 | 4 | 0 | 0 | 0 | 146 | [open](https://www.instagram.com/reel/DgcoKyit7UU/) |
-| 2026-12-02 | english | split_pdf | one_demo_watch_this | Big PDF ke tukde kaise karein? | 174 | 5.6 | 2 | 0 | 0 | 1 | 143 | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |
+| 2026-12-03 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hota | 1869 | 9.9 | 22 | 0 | 4 | 8 | 1868 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
+| 2026-12-02 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 177 | 6.6 | 4 | 0 | 0 | 0 | 146 | [open](https://www.instagram.com/reel/DgcoKyit7UU/) |
+| 2026-12-02 | english | split_pdf | one_demo_watch_this | Big PDF ke tukde kaise karein? | 176 | 5.5 | 2 | 0 | 0 | 1 | 143 | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |
 | 2026-12-01 | hinglish | id_card_print | secret_answer | Print wala Aadhaar valid nahi? 🤔 | 1286 | 9.3 | 10 | 0 | 4 | 3 | 1254 | [open](https://www.instagram.com/reel/DgbCQFTIjqw/) |
 | 2026-12-01 | hinglish | id_card_print | secret_answer | Aadhaar ki copy kisko bhi dete ho? | 1630 | 8.7 | 19 | 0 | 0 | 4 | 1476 | [open](https://www.instagram.com/reel/DgZvEqRpQNw/) |
 | 2026-12-01 | english | unlock_aadhaar | deadline_story | Aadhaar PDF won't open? | 364 | 6.7 | 3 | 0 | 0 | 0 | 301 | [open](https://www.instagram.com/reel/DgYxUxkgZ9c/) |
 | 2026-11-30 | hinglish | bank_statement_excel | secret_answer | HDFC statement password DOB nahi! 🔒 | 212 | 4.7 | 0 | 0 | 0 | 0 | 164 | [open](https://www.instagram.com/reel/DgYHzShogJm/) |
 | 2026-11-30 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? 🔒 | 2074 | 9.3 | 28 | 0 | 1 | 17 | 2006 | [open](https://www.instagram.com/reel/DgX0QqsB56y/) |
 | 2026-11-30 | hinglish | id_card_print | secret_answer | Aadhaar print out fake nahi hota! | 389 | 8.4 | 0 | 0 | 0 | 0 | 392 | [open](https://www.instagram.com/reel/DgW1ipJxixI/) |
-| 2026-11-29 | english | resize_image_kb | deadline_story | Pappu has 2 minutes. Will it upload? | 154 | 5.5 | 1 | 0 | 0 | 0 | 119 | [open](https://www.instagram.com/reel/DgV39YMx-Vj/) |
+| 2026-11-29 | english | resize_image_kb | deadline_story | Pappu has 2 minutes. Will it upload? | 155 | 5.5 | 1 | 0 | 0 | 0 | 119 | [open](https://www.instagram.com/reel/DgV39YMx-Vj/) |
 | 2026-11-29 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya? | 1569 | 9.5 | 25 | 0 | 3 | 19 | 1661 | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |
 | 2026-11-29 | hinglish | id_card_print | secret_answer | Masked Aadhaar full number nahi hota | 1723 | 10.2 | 22 | 0 | 0 | 4 | 1750 | [open](https://www.instagram.com/reel/DgT_htcTRWq/) |
 | 2026-11-28 | english | remove_background | what_if | What if your photo background was white in 5 seconds? | 144 | 6.3 | 2 | 0 | 0 | 0 | 114 | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |
-| 2026-11-28 | hinglish | bank_statement_excel | secret_answer | HDFC PDF ka password kya hai? | 221 | 9.2 | 2 | 0 | 0 | 0 | 216 | [open](https://www.instagram.com/reel/DgSpaAShQjX/) |
+| 2026-11-28 | hinglish | bank_statement_excel | secret_answer | HDFC PDF ka password kya hai? | 222 | 9.2 | 2 | 0 | 0 | 0 | 216 | [open](https://www.instagram.com/reel/DgSpaAShQjX/) |
 | 2026-11-28 | hinglish | general | magic_trick | Phone dekhe bina battery % aur exact umar? | 171 | 8.1 | 3 | 0 | 0 | 0 | 119 | [open](https://www.instagram.com/reel/DgSchH5BYeA/) |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! | 935 | 8.0 | 12 | 1 | 0 | 5 | 910 | [open](https://www.instagram.com/reel/DgSCW0BvYwF/) |
 | 2026-11-28 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi hai? |  |  |  |  |  |  |  | dry run |
@@ -231,11 +232,11 @@ Reels made: 84. Posted: 74. Measured: 73.
 | 2026-11-27 | english | pdf_to_word | story | Priya's interview call came at 6 PM. | 122 | 7.2 | 1 | 0 | 0 | 0 | 96 | [open](https://www.instagram.com/reel/DgPDPs1MmXt/) |
 | 2026-11-27 | hinglish | id_card_print | secret_answer | Masked Aadhaar kya hota hai? | 146 | 3.1 | 2 | 0 | 0 | 0 | 93 | [open](https://www.instagram.com/reel/DgO1I2mudzS/) |
 | 2026-11-26 | hinglish | bank_statement_excel | secret_answer | HDFC bank statement PDF ka password kya hai? | 139 | 5.1 | 1 | 0 | 0 | 1 | 97 | [open](https://www.instagram.com/reel/DgNHnVtxwdX/) |
-| 2026-11-26 | english | compress_image | story | Meera did everything right. Except one thing. | 116 | 7.9 | 1 | 0 | 0 | 0 | 94 | [open](https://www.instagram.com/reel/DgMeYcXzcfb/) |
+| 2026-11-26 | english | compress_image | story | Meera did everything right. Except one thing. | 117 | 7.9 | 1 | 0 | 0 | 0 | 94 | [open](https://www.instagram.com/reel/DgMeYcXzcfb/) |
 | 2026-11-26 | hinglish | unlock_pdf | secret_answer | PAN card PDF ka password kya hai? | 212 | 4.2 | 3 | 0 | 0 | 1 | 147 | [open](https://www.instagram.com/reel/DgMQ4HUB-s5/) |
 | 2026-11-25 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 146 | 3.9 | 1 | 0 | 0 | 1 | 99 | [open](https://www.instagram.com/reel/DgKizPitu-w/) |
 | 2026-11-25 | english | protect_pdf | myth_buster | 1 forward is all it takes. | 82 | 3.3 | 0 | 0 | 0 | 1 | 55 | [open](https://www.instagram.com/reel/DgJ5V8oK93k/) |
-| 2026-11-25 | hinglish | id_card_print | secret_answer | Kya Aadhaar ka print out valid hai? | 371 | 6.4 | 3 | 0 | 0 | 3 | 304 | [open](https://www.instagram.com/reel/DgJrs6eF2Qp/) |
+| 2026-11-25 | hinglish | id_card_print | secret_answer | Kya Aadhaar ka print out valid hai? | 372 | 6.3 | 3 | 0 | 0 | 3 | 304 | [open](https://www.instagram.com/reel/DgJrs6eF2Qp/) |
 | 2026-11-24 | hinglish | id_card_print | secret_answer | Masked Aadhaar download kaise karte hain? | 245 | 3.8 | 4 | 0 | 1 | 0 | 170 | [open](https://www.instagram.com/reel/DgH-IJBEvo4/) |
 | 2026-11-24 | english | compress_pdf_kb | discovery | Your PDF is 5 MB. The form says 200 KB. | 138 | 4.1 | 0 | 0 | 0 | 0 | 92 | [open](https://www.instagram.com/reel/DgHUoOsjNcV/) |
 | 2026-11-24 | hinglish | bank_statement_excel | secret_answer | HDFC statement PDF ka password kya hota hai? | 197 | 4.7 | 2 | 0 | 0 | 1 | 140 | [open](https://www.instagram.com/reel/DgHJjTRjdJo/) |

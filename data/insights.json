@@ -1,77 +1,5 @@
 [
   {
-    "at": "2026-12-03T03:02:09+00:00",
-    "permalink": "https://www.instagram.com/reel/DgcoyM-I1BW/",
-    "why": "It frames a head-to-head comparison inside a clear budget limit ('under ₹30,000') and promises to cover only what matters. The Indian price anchor and the 'two to beat' framing make the choice feel simple.",
-    "hook_pattern": "[A] vs [B]: the two [things] to beat under [budget or limit]?",
-    "structure": [
-      "Name both contenders and the limit",
-      "Say you compare only what matters",
-      "Go through 3 to 4 rounds",
-      "Name the winner"
-    ],
-    "visual": "Split-screen comparison with spec rows and a winner highlight",
-    "speaking": "Brisk, list-like, upbeat, with a pause before the winner"
-  },
-  {
-    "at": "2026-12-03T03:02:09+00:00",
-    "permalink": "https://www.instagram.com/reel/Df2aupPgSbi/",
-    "why": "It turns a plain task into a game with a race and a finish line: 'which design wins this round?', then a direct challenge to the viewer. Playful framing and the viewer's role as player keep people watching.",
-    "hook_pattern": "Which [option] wins this round? Now it's your turn to take it across the finish line",
-    "structure": [
-      "Pose a which-wins question",
-      "Show the race or round",
-      "Hand over the challenge to the viewer",
-      "Finish line moment"
-    ],
-    "visual": "Race-themed visuals, bright colors, a finish line",
-    "speaking": "Playful and energetic, with a rising tone before the challenge"
-  },
-  {
-    "at": "2026-12-03T03:02:09+00:00",
-    "permalink": "https://www.instagram.com/reel/DgP2YoytqI-/",
-    "why": "A personal homecoming moment gets a huge audience because the creator already has trust and a large following. The emotion of returning home is what spreads, not information. I couldn't verify more because there is no speech or video available.",
-    "hook_pattern": "No better feeling than [relieved emotional moment]",
-    "structure": [
-      "State the feeling",
-      "Show the moment",
-      "Celebrate"
-    ],
-    "visual": "Personal footage, celebratory mood (inferred from the caption only)",
-    "speaking": "Warm and short (inferred)"
-  },
-  {
-    "at": "2026-12-04T04:50:22+00:00",
-    "permalink": "https://www.instagram.com/reel/DgeHc_XPPll/",
-    "why": "It opens with a hidden-cost shock (₹15,000 more, quietly) and then proves it with one animated chart panel at a time. Each number lands on screen as it is spoken, so the claim feels checked, not just said.",
-    "hook_pattern": "Quietly, [thing you use] now costs ₹X more than before",
-    "structure": [
-      "Shock number in the first second",
-      "Cause named in one line (RAM and storage)",
-      "Chart panel with before and after numbers",
-      "Bigger drop revealed in a dark highlight card",
-      "Ask the viewer to act while there is still time"
-    ],
-    "visual": "Presenter cut-out on the left, cream infographic cards on the right. Yellow highlighted keywords, bold chart bars, a red percentage sticker.",
-    "speaking": "Fast (2.8 words/s) with short pauses. Flat, newsy tone, and every number is stressed."
-  },
-  {
-    "at": "2026-12-04T04:50:22+00:00",
-    "permalink": "https://www.instagram.com/reel/DgfGKm_BORy/",
-    "why": "A bold, unusual claim (you have never seen a keyboard like this) gets a visual payoff within seconds. Then one feature per sentence, each shown in a close-up, with a promise of more tomorrow.",
-    "hook_pattern": "You have never seen [a familiar thing] like this before",
-    "structure": [
-      "Extreme claim hook",
-      "Show the object in a striking close-up",
-      "One feature per sentence, each with its own shot",
-      "Surprise reaction word ('What?')",
-      "Who it is for",
-      "Follow for tomorrow's video"
-    ],
-    "visual": "Saturated red and purple lighting, hand-held close-ups, a person at a desk, bold white captions with the current word highlighted in purple.",
-    "speaking": "Very fast (4.1 words/s), punchy, with exaggerated emphasis on words like 'insane' and 'crazy'. Few pauses."
-  },
-  {
     "at": "2026-12-04T04:50:22+00:00",
     "permalink": "https://www.instagram.com/reel/DgfOjPLIkHQ/",
     "why": "It starts from a trusted fact (number one, 10 lakh users) and then reveals an upgrade. The features are taken one at a time, each framed as removing one annoyance. A brand-style closing line gives it a clean ending.",
@@ -851,5 +779,78 @@
     ],
     "visual": "Unknown. Not verified.",
     "speaking": "Punchy and witty, with a pause before the second half of the line."
+  },
+  {
+    "at": "2026-12-10T18:53:18+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgxd9oPPhzV/",
+    "why": "It opens on one huge number, then every 3 seconds shows a new proof (laptop, watch, 7 ports, 23W). Each fact gets its own visual and a highlighted caption, so it stays watchable with no sound. It still has weak engagement, because the CTA is a comment-for-link.",
+    "hook_pattern": "One giant number on screen, then 'it will do X, Y and Z for you'",
+    "structure": [
+      "Giant number or claim fills the screen",
+      "Rapid list of what it can do, one object per line",
+      "Spec callouts (7 outputs, built-in cables, 23W)",
+      "Quirky extra (torch) then the price",
+      "CTA"
+    ],
+    "visual": "Dark moody product shots. A big yellow number or word fills the top. Karaoke-style captions highlight the key word at the bottom. The scene changes every 2-3 seconds.",
+    "speaking": "Fast, about 3.5 words per second, with short pauses. Each sentence is a quick list item and the tone is excited."
+  },
+  {
+    "at": "2026-12-10T18:53:18+00:00",
+    "permalink": "https://www.instagram.com/reel/DgxQxZoyp6i/",
+    "why": "It leads with the newest thing ('first phone of the year') and keeps promising bigger upgrades. The final reveal, a bigger model, feels like a payoff for staying to the end.",
+    "hook_pattern": "This is the first/newest X of the year and you are going to love it",
+    "structure": [
+      "Novelty claim",
+      "Look and feel",
+      "Core specs",
+      "Standout feature demo ('how cool is that?')",
+      "Bigger sibling reveal",
+      "Date and giveaway"
+    ],
+    "visual": "Product footage with a spec overlay, in a polished tech-review style.",
+    "speaking": "Fast and enthusiastic with few pauses. It uses rhetorical questions and the phrase 'Yes,' for emphasis."
+  },
+  {
+    "at": "2026-12-10T18:53:18+00:00",
+    "permalink": "https://www.instagram.com/reel/DgxJeaRRKGd/",
+    "why": "It names the audience ('if you are a student') and promises saved money, then scrolls through a real list. The share CTA fits a student audience.",
+    "hook_pattern": "If you are a student, this website will save you a lot of money",
+    "structure": [
+      "Audience callout",
+      "Money-saving promise",
+      "Scroll through examples with brand names",
+      "Click-through proof",
+      "Share with friends"
+    ],
+    "visual": "Presenter in a small picture-in-picture box, with a fast screen recording of the website filling the frame.",
+    "speaking": "Conversational Hinglish at a steady pace, with a simple direct close."
+  },
+  {
+    "at": "2026-12-10T18:53:18+00:00",
+    "permalink": "https://www.instagram.com/reel/DgxDQ8xxUF-/",
+    "why": "The urgent 'before January 1st' deadline and the 'share with family' ask create fear of missing out on a money-related change. It earned 899k views and 37 engagement per 1,000 followers, the highest here.",
+    "hook_pattern": "IMPORTANT update: know this before [date]",
+    "structure": [
+      "Urgent warning headline",
+      "Deadline",
+      "What changes for you",
+      "Share ask"
+    ],
+    "visual": "Not available (no frames provided).",
+    "speaking": "Not available, since there was no speech."
+  },
+  {
+    "at": "2026-12-10T18:53:18+00:00",
+    "permalink": "https://www.instagram.com/reel/DgwueR0Tone/",
+    "why": "The emotional, human gesture (a gift to someone in need) from a trusted figure draws shares and comments. The topic matters to people more than the product does.",
+    "hook_pattern": "[Trusted person] did [unexpected kind thing]",
+    "structure": [
+      "Human act of kindness in the title",
+      "Emotional visual",
+      "Reaction"
+    ],
+    "visual": "Not available (no frames provided).",
+    "speaking": "Not available, since there was no speech."
   }
 ]

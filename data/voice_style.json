@@ -1,24 +1,6 @@
 {
   "samples": [
     {
-      "wps": 4.03,
-      "pause_s": 0.35,
-      "lang": "en",
-      "per_k": 3.5
-    },
-    {
-      "wps": 3.08,
-      "pause_s": 0.32,
-      "lang": "en",
-      "per_k": 2.0
-    },
-    {
-      "wps": 1.85,
-      "pause_s": 0.44,
-      "lang": "hi",
-      "per_k": 0.8
-    },
-    {
       "wps": 3.12,
       "pause_s": 0.34,
       "lang": "en",
@@ -239,10 +221,28 @@
       "pause_s": 0.27,
       "lang": "hi",
       "per_k": 0.3
+    },
+    {
+      "wps": 3.52,
+      "pause_s": 0.38,
+      "lang": "hi",
+      "per_k": 4.5
+    },
+    {
+      "wps": 3.63,
+      "pause_s": 0.27,
+      "lang": "en",
+      "per_k": 3.7
+    },
+    {
+      "wps": 3.11,
+      "pause_s": 0.26,
+      "lang": "hi",
+      "per_k": 0.4
     }
   ],
-  "notes": "The speakers I could infer anything about keep short lines and leave a pause between beats, like the one-line-per-card pacing in the whiteboard reel. A warm, direct tone works best, and the key word (a number, size or error) gets a slight stress before a beat of silence.",
-  "updated": "2026-12-10T04:27:24+00:00",
+  "notes": "The best speakers keep a quick pace of about 3.5 words per second with very short pauses (0.3 s or less), and they start talking at 0.0 s with no intro. They stress one number or keyword per line, and the on-screen caption highlights that same word. We should copy this with short punchy lines, a pause before the reveal, and a calm, clear close that says to save this for your next form.",
+  "updated": "2026-12-10T18:53:18+00:00",
   "words_per_second": 3.25,
   "pause_s": 0.32
 }

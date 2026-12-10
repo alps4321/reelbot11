@@ -19062,7 +19062,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "13:30",
     "metrics": {
@@ -19132,6 +19133,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 0,
+        "avg_watch_s": 5.4
+      },
+      {
+        "at": "2026-12-10T04:26:24+00:00",
+        "hours": 168,
+        "views": 132,
+        "reach": 115,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 5.4
       }
     ]
@@ -21083,7 +21095,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "13:30",
     "metrics": {
@@ -21093,8 +21106,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 8.2,
-      "views_last_hour": 0
+      "total_interactions": 4,
+      "avg_watch_s": 8.2
     },
     "history": [
       {
@@ -21134,6 +21147,18 @@
       {
         "at": "2026-12-08T12:28:06+00:00",
         "hours": 72,
+        "views": 317,
+        "reach": 260,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 4,
+        "avg_watch_s": 8.2
+      },
+      {
+        "at": "2026-12-10T12:27:57+00:00",
+        "hours": 120,
         "views": 317,
         "reach": 260,
         "likes": 4,
@@ -23016,18 +23041,19 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 127,
-      "reach": 111,
+      "views": 128,
+      "reach": 112,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 5.6,
-      "views_last_hour": 0
+      "total_interactions": 3,
+      "avg_watch_s": 5.6
     },
     "history": [
       {
@@ -23058,6 +23084,18 @@
         "hours": 48,
         "views": 127,
         "reach": 111,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 3,
+        "avg_watch_s": 5.6
+      },
+      {
+        "at": "2026-12-10T12:27:58+00:00",
+        "hours": 72,
+        "views": 128,
+        "reach": 112,
         "likes": 3,
         "comments": 0,
         "shares": 0,
@@ -23942,18 +23980,19 @@
     "posted_at": "2026-12-08T07:30:13+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 171,
-      "reach": 151,
+      "views": 172,
+      "reach": 152,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 5.5,
-      "views_last_hour": 0
+      "total_interactions": 0,
+      "avg_watch_s": 5.5
     },
     "history": [
       {
@@ -23973,6 +24012,18 @@
         "hours": 24,
         "views": 170,
         "reach": 150,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 5.5
+      },
+      {
+        "at": "2026-12-10T12:27:59+00:00",
+        "hours": 48,
+        "views": 172,
+        "reach": 152,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -24838,18 +24889,19 @@
     "permalink": "https://www.instagram.com/reel/Dgt87O7Poba/",
     "posted_at": "2026-12-09T07:30:14+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 111,
-      "reach": 97,
+      "views": 113,
+      "reach": 99,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 3.5,
-      "views_last_hour": 0
+      "total_interactions": 2,
+      "avg_watch_s": 3.6
     },
     "history": [
       {
@@ -24863,6 +24915,18 @@
         "saved": 0,
         "total_interactions": 2,
         "avg_watch_s": 3.5
+      },
+      {
+        "at": "2026-12-10T12:28:00+00:00",
+        "hours": 24,
+        "views": 113,
+        "reach": 99,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "avg_watch_s": 3.6
       }
     ]
   },
@@ -25408,8 +25472,34 @@
     "media_id": "18479337547141176",
     "permalink": "https://www.instagram.com/reel/DgwUHoDy_-S/",
     "posted_at": "2026-12-10T05:30:10+00:00",
-    "checked": [],
-    "slot": "11:00"
+    "checked": [
+      6
+    ],
+    "slot": "11:00",
+    "metrics": {
+      "views": 753,
+      "reach": 553,
+      "likes": 7,
+      "comments": 0,
+      "shares": 3,
+      "saved": 4,
+      "total_interactions": 14,
+      "avg_watch_s": 9.7
+    },
+    "history": [
+      {
+        "at": "2026-12-10T12:28:01+00:00",
+        "hours": 6,
+        "views": 753,
+        "reach": 553,
+        "likes": 7,
+        "comments": 0,
+        "shares": 3,
+        "saved": 4,
+        "total_interactions": 14,
+        "avg_watch_s": 9.7
+      }
+    ]
   },
   {
     "id": "20261210-062842-english",
@@ -25640,5 +25730,258 @@
     "posted_at": "2026-12-10T07:30:09+00:00",
     "checked": [],
     "slot": "13:00"
+  },
+  {
+    "id": "20261210-122824-hinglish",
+    "created_at": "2026-12-10T12:42:42+00:00",
+    "language": "hinglish",
+    "topic": "unlock_pdf",
+    "hook_style": "question",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "epan_password",
+    "idea": "",
+    "plan_reason": "proven tool (top 5, rotating); proven formula slot; hook style: best so far; format: explore; pace: best so far",
+    "title": "Pappu aur e-PAN ka password",
+    "hook": "e-PAN PDF ka password kya hai?",
+    "seconds": 19.9,
+    "script": {
+      "title": "Pappu aur e-PAN ka password",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "e-PAN PDF ka password kya hai?",
+          "emphasis": [
+            "password"
+          ],
+          "voice": "ई-पैन पीडीएफ का पासवर्ड क्या है...",
+          "say": "e-PAN PDF ka password kya hai?",
+          "label": "11:58 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "11:58 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Pappu ne PAN number daala",
+          "emphasis": [
+            "PAN number"
+          ],
+          "voice": "पप्पू ने पैन नंबर डाला। लॉक!",
+          "say": "Pappu ne PAN number dala. Locked!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": -0.6,
+              "look": "right",
+              "float": {
+                "text": "ABCDE1234F",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "e-PAN.pdf",
+              "size": "120 KB",
+              "message": "Wrong password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Jawab end mein hai",
+          "emphasis": [
+            "end mein"
+          ],
+          "voice": "फिर नाम डाला। फिर लॉक! जवाब end में है।",
+          "say": "Phir naam dala. Phir locked! Jawab end mein hai.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "yell",
+              "x": -0.7,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Sharma Uncle: Kitna time lagega?!",
+          "emphasis": [
+            "time"
+          ],
+          "voice": "शर्मा अंकल चिल्लाए, जल्दी खोलो!",
+          "say": "Sharma Uncle chillaye, jaldi kholo!",
+          "label": null,
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.6,
+              "look": "left",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.8,
+              "look": "right"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Chinki: DOB, DDMMYYYY",
+          "emphasis": [
+            "DDMMYYYY"
+          ],
+          "voice": "चिंकी बोली... जन्म तारीख, DDMMYYYY, बिना space।",
+          "say": "Chinki boli janm tareekh, DDMMYYYY, bina space.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 1.05,
+              "look": "left"
+            },
+            {
+              "color": "orange",
+              "pose": "sit",
+              "x": 0.2,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "15 Aug 1990 → 15081990"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "15081990 = Open!",
+          "emphasis": [
+            "15081990"
+          ],
+          "voice": "पंद्रह अगस्त नाइंटीन नाइंटी, पंद्रह शून्य आठ उन्निस सौ नब्बे। खुल गया!",
+          "say": "15 August 1990 ka 15081990. Khul gaya!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.5,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 0.6,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "e-PAN.pdf",
+              "size": "120 KB",
+              "message": "Opened"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो। आई लव डॉक्यूमेंट्स डॉट ए आई। डॉक्यू ने कर दिया!",
+          "say": "Save kar lo. ilovedocuments.ai. Docu ne kar diya!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "e-PAN ka password = DOB as DDMMYYYY. Save kar lo! 🔒\nPappu ne PAN number try kiya, kaam nahi aaya 😅\nAapka DOB wala password kaisa raha? Comment karo.\nilovedocuments.ai",
+      "hashtags": [
+        "#ePAN",
+        "#PANcard",
+        "#PDFpassword",
+        "#UnlockPDF",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "e-PAN ka password = DOB as DDMMYYYY. Save kar lo! 🔒\nPappu ne PAN number try kiya, kaam nahi aaya 😅\nAapka DOB wala password kaisa raha? Comment karo.\nilovedocuments.ai\n\n#ePAN #PANcard #PDFpassword #UnlockPDF #ilovedocuments",
+    "video": "20261210-122824-hinglish.mp4",
+    "media_id": "18138714826782386",
+    "permalink": "https://www.instagram.com/reel/DgxLhXUiIHk/",
+    "posted_at": "2026-12-10T13:30:11+00:00",
+    "checked": [],
+    "slot": "19:00"
   }
 ]

@@ -18741,7 +18741,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "07:30",
     "metrics": {
@@ -18810,6 +18811,17 @@
         "shares": 4,
         "saved": 8,
         "total_interactions": 34,
+        "avg_watch_s": 9.9
+      },
+      {
+        "at": "2026-12-09T18:56:48+00:00",
+        "hours": 168,
+        "views": 1869,
+        "reach": 1528,
+        "likes": 22,
+        "comments": 0,
+        "shares": 4,
+        "saved": 8,
         "avg_watch_s": 9.9
       }
     ]
@@ -20728,18 +20740,19 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 2714,
-      "reach": 2148,
+      "views": 2742,
+      "reach": 2169,
       "likes": 25,
       "comments": 0,
       "shares": 1,
       "saved": 9,
-      "avg_watch_s": 9.4,
-      "views_last_hour": 9
+      "total_interactions": 35,
+      "avg_watch_s": 9.4
     },
     "history": [
       {
@@ -20787,6 +20800,18 @@
         "shares": 1,
         "saved": 8,
         "total_interactions": 33,
+        "avg_watch_s": 9.4
+      },
+      {
+        "at": "2026-12-10T03:04:39+00:00",
+        "hours": 120,
+        "views": 2742,
+        "reach": 2169,
+        "likes": 25,
+        "comments": 0,
+        "shares": 1,
+        "saved": 9,
+        "total_interactions": 35,
         "avg_watch_s": 9.4
       }
     ]

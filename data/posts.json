@@ -22702,7 +22702,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "11:00",
     "metrics": {
@@ -22712,8 +22713,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 6.7,
-      "views_last_hour": 0
+      "total_interactions": 2,
+      "avg_watch_s": 6.7
     },
     "history": [
       {
@@ -22743,6 +22744,18 @@
       {
         "at": "2026-12-09T06:27:55+00:00",
         "hours": 48,
+        "views": 202,
+        "reach": 160,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "avg_watch_s": 6.7
+      },
+      {
+        "at": "2026-12-10T06:28:11+00:00",
+        "hours": 72,
         "views": 202,
         "reach": 160,
         "likes": 2,
@@ -23596,7 +23609,8 @@
     "posted_at": "2026-12-08T05:30:12+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "11:00",
     "metrics": {
@@ -23606,8 +23620,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 7.3,
-      "views_last_hour": 0
+      "total_interactions": 4,
+      "avg_watch_s": 7.3
     },
     "history": [
       {
@@ -23632,6 +23646,18 @@
         "shares": 0,
         "saved": 0,
         "avg_watch_s": 7.4
+      },
+      {
+        "at": "2026-12-10T06:28:12+00:00",
+        "hours": 48,
+        "views": 253,
+        "reach": 214,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 4,
+        "avg_watch_s": 7.3
       }
     ]
   },
@@ -24526,7 +24552,8 @@
     "permalink": "https://www.instagram.com/reel/DgtvhoYouuC/",
     "posted_at": "2026-12-09T05:30:14+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "11:00",
     "metrics": {
@@ -24536,8 +24563,8 @@
       "comments": 0,
       "shares": 1,
       "saved": 0,
-      "avg_watch_s": 6.3,
-      "views_last_hour": 3
+      "total_interactions": 1,
+      "avg_watch_s": 6.3
     },
     "history": [
       {
@@ -24545,6 +24572,18 @@
         "hours": 6,
         "views": 422,
         "reach": 367,
+        "likes": 0,
+        "comments": 0,
+        "shares": 1,
+        "saved": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 6.3
+      },
+      {
+        "at": "2026-12-10T06:28:13+00:00",
+        "hours": 24,
+        "views": 428,
+        "reach": 376,
         "likes": 0,
         "comments": 0,
         "shares": 1,
@@ -25371,5 +25410,235 @@
     "posted_at": "2026-12-10T05:30:10+00:00",
     "checked": [],
     "slot": "11:00"
+  },
+  {
+    "id": "20261210-062842-english",
+    "created_at": "2026-12-10T06:41:25+00:00",
+    "language": "english",
+    "topic": "excel_to_pdf",
+    "hook_style": "problem",
+    "format": "doubt_to_instant_fix",
+    "pace": "natural",
+    "distance": null,
+    "answer": null,
+    "idea": "",
+    "plan_reason": "testing a less-tried tool; hook style: explore; format: new test; pace: best so far",
+    "title": "Pappu and the Excel Sheet",
+    "hook": "Excel sheet won't fit one page?",
+    "seconds": 19.0,
+    "script": {
+      "title": "Pappu and the Excel Sheet",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Excel sheet won't fit one page?",
+          "emphasis": [
+            "one page"
+          ],
+          "voice": "Pappu's sheet is too wide for the form... what now?",
+          "say": "Pappu's sheet is too wide for the form what now?",
+          "label": "11:52 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "He takes a photo of the screen.",
+          "say": "He takes a photo of the screen.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "The upload says, file not accepted.",
+          "say": "The upload says, file not accepted.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "sheet.jpg",
+              "size": "3 MB",
+              "message": "Only PDF allowed"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "His cousin Chinki walks in. One line.",
+          "say": "His cousin Chinki walks in. One line.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.8,
+              "look": "right"
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Use Excel to PDF on I love documents dot A I.",
+          "say": "Use Excel to PDF on ilovedocuments.ai.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "talk",
+              "x": 0.2,
+              "look": "right"
+            },
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 1.05,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Excel to PDF"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Free. No sign-up. No watermark... done.",
+          "say": "Free. No sign-up. No watermark done.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.8,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.8,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "sheet.pdf",
+              "size": "120 KB",
+              "message": "PDF ready"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Docu did it. Save this for your next form.",
+          "say": "Docu did it. Save this for your next form.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "wave",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Excel sheet to clean PDF, free and instantly. Pappu learned it the hard way.\nWhich file do you struggle with? Tell us in the comments.\nilovedocuments.ai",
+      "hashtags": [
+        "#exceltopdf",
+        "#pdftools",
+        "#onlineform",
+        "#freetools",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "Excel sheet to clean PDF, free and instantly. Pappu learned it the hard way.\nWhich file do you struggle with? Tell us in the comments.\nilovedocuments.ai\n\n#exceltopdf #pdftools #onlineform #freetools #ilovedocuments",
+    "video": "20261210-062842-english.mp4",
+    "media_id": "18121883465002743",
+    "permalink": "https://www.instagram.com/reel/DgwiLCzJzIc/",
+    "posted_at": "2026-12-10T07:30:09+00:00",
+    "checked": [],
+    "slot": "13:00"
   }
 ]

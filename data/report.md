@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-10T05:30:11+00:00
+Updated 2026-12-10T07:30:10+00:00
 
-Reels made: 88. Posted: 78. Measured: 76.
+Reels made: 89. Posted: 79. Measured: 76.
 
 ## english: results by topic
 
@@ -82,25 +82,25 @@ Reels made: 88. Posted: 78. Measured: 76.
 
 **Keep**
 
-- Lead with a concrete, relatable problem or outcome in the hook. The best non-manual reels do this: 'Can one selfie become an ID photo?' (score 359, 450 views, the most views of any reel), "Aadhaar PDF won't open?" (301) and 'Passport photo at home? Really?' (191).
-- Photo and ID tasks (remove_background, passport_photo, unlock_aadhaar) hold the top non-manual spots. Their views were 236 to 450, against a typical 115 to 150 for other topics. Keep making reels on these Indian form and document pain points.
-- Keep the length around 20 to 22s for how_to reels. The top how_to reels ran 21 to 22s and held 6.2 to 6.7s average watch. Longer 30s+ reels did not clearly beat them on views.
-- Include a plain call to action or a mention of the website. The two top reels were manual posts that pointed to the site or tools, and they got the shares (18) and saves. This is weak evidence, because manual posts differ in other ways too.
-- Use a short hook that is a question or states the problem, and name the specific task (a selfie, an Aadhaar PDF, a passport photo). Reels with a concrete named task averaged higher views than vague ones like 'Extra pages in your PDF?' (131 views, 3.7s watch).
+- Lead with a concrete, relatable pain point or scenario in the hook tied to an Indian form/document task (e.g. 'Can one selfie become an ID photo?', 'Aadhaar PDF won't open?'). The top non-manual reels (359, 301) both did this and reached 400 and 306 people.
+- Use the how_to hook style with a visual transformation or before/after (remove_background same_task_before_after, 450 views, the highest of any reel). Remove_background also placed 3rd and 13th, so the topic is consistently above average.
+- Keep the video around 20-24s. Of the five best non-manual reels, four run 20-22s and one 24s. The 30s+ ones all sit in the bottom half except the word_to_pdf story, which only reached the middle (114).
+- Aim for avg watch of 6s or more. The top non-manual reels hold 6.2-7.1s, while the bottom ones are at 3.3-4.1s. Open with the payoff or the problem in the first second so viewers stay.
+- Add a direct CTA or shareable angle. The two best-scoring reels were manual posts with a hook that invited shares (18 shares) or a website pointer (6 likes, 1 save). Among the generated reels, only signature_bg_remover (story_open) got shares (7).
 
 **Avoid**
 
-- Number and size-limit framings and generic hooks, such as '1 forward is all it takes' (82 views, 3.3s watch), 'Your PDF is 5 MB. The form says 200 KB.' (4.1s) and 'Pappu vs Chinki' (4.6s). They had the lowest watch times and views.
-- The myth_buster, cheat_sheet and explainer formats. They had the weakest average watch (3.3s, 4.1s and 3.7s) and almost no engagement. The cheat_sheet reel at 32s only got 2 saves.
-- Long reels of 29 to 32s with no payoff, such as cheat_sheet (32s) and jpg_to_pdf (31s). They got 0 to 2 saves or shares and no likes or comments.
-- Hooks that start with character names and no problem, such as 'Meera did everything right. Except one thing.' and 'Pappu had 2 minutes. Form stuck.'. They got only 117 to 127 views, and shares and saves were near zero.
-- Vague promotional hooks such as 'Any PDF or photo job – one free website 👇'. It had the shortest watch (1.7s) of all the reels.
+- Abstract or generic claims with no visible task. Bottom reels such as protect_pdf ('1 forward is all it takes.', 83 views, 3.3s watch) and delete_pages ('Extra pages in your PDF?', 3.7s) give no concrete scenario.
+- Listicle or cheat-sheet formats ('Stop paying the cyber cafe for these 5 things': 32s, 4.1s watch). Long runtimes of 29-32s tend to lose viewers early.
+- Compress_pdf_kb in both formats tested (contrarian/discovery and head_to_head) scored 92 and 92 with 4.1-4.6s watch time. The topic or the number-heavy hook is not pulling viewers in.
+- Named-character openers where the stakes are not clear (e.g. 'Meera did everything right. Except one thing.', 'Pappu has 2 minutes. Will it upload?'). They land in the 94-119 range, below the plain problem hooks.
+- Hooks with no emotional or practical trigger, such as 'Sign a PDF. No printer?' (100 score, 0 engagement) or 'How do you send 4 photos as one PDF?' (0 likes, 0 saves). Neither gets any likes, shares or saves.
 
 **Next Tests**
 
-- Make 2 or 3 more reels in the proven 'Can X become Y?' or 'X won't open?' hook style on new tasks (for example, a signature as a PNG, or a photo at the right KB size). Compare views and watch time against the selfie-to-ID reel (450 views, 6.2s). This tests whether that hook style works beyond one topic.
-- Repost the same remove_background or passport_photo content with a different format (before/after vs how_to) and a different hook. Hold the topic and length (about 21s) fixed so you can see whether format or topic is driving views.
-- Add an explicit 'send this to someone filling a form' share prompt, or a website pointer, to a 20 to 22s how_to reel. Then see whether shares go above 0. Only the manual posts have gained shares so far (18 and 7), and with so few posts it is unproven whether the prompt was the cause.
+- Repeat the winning remove_background/ID-photo before-after format on a sibling topic (passport_photo, resize_signature_kb) with the same 'Can one X become Y?' hook, kept at about 20s. Compare views and avg watch against the 450-view baseline.
+- Re-run unlock_aadhaar with a new hook and format. The same hook, 'Aadhaar PDF won't open?', scored 301 and 128, so the variance may come from the post itself rather than the hook. Test whether a different first 2 seconds or posting time makes the difference.
+- Test an explicit share/save CTA ('send this to someone filling a form') at the end of a generated 20s reel. The manual posts got 18 shares and 1 save, and generated reels almost never get shares, so this is unproven for generated content.
 
 ## hinglish: results by topic
 
@@ -110,8 +110,8 @@ Reels made: 88. Posted: 78. Measured: 76.
 | pdf_to_word | 1 | 1237.0 |
 | passport_photo | 1 | 971.0 |
 | unlock_aadhaar | 8 | 776.0 |
-| id_card_print | 14 | 678.4 |
-| unlock_pdf | 9 | 675.6 |
+| unlock_pdf | 9 | 675.4 |
+| id_card_print | 15 | 657.6 |
 | resize_image_kb | 1 | 348.0 |
 | resize_photo_kb | 1 | 325.0 |
 | bank_statement_excel | 8 | 277.1 |
@@ -124,7 +124,7 @@ Reels made: 88. Posted: 78. Measured: 76.
 
 | hook_style | reels | avg score |
 |---|---|---|
-| contrarian | 13 | 964.8 |
+| contrarian | 14 | 922.0 |
 | manual | 2 | 648.0 |
 | question | 21 | 555.0 |
 | problem | 7 | 333.1 |
@@ -140,7 +140,7 @@ Reels made: 88. Posted: 78. Measured: 76.
 |---|---|---|
 | what_if | 1 | 1293.0 |
 | manual | 2 | 648.0 |
-| secret_answer | 41 | 614.7 |
+| secret_answer | 42 | 608.8 |
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
@@ -150,7 +150,7 @@ Reels made: 88. Posted: 78. Measured: 76.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 30 | 704.9 |
+| natural | 31 | 693.9 |
 | brisk | 11 | 280.1 |
 | calm | 3 | 229.3 |
 
@@ -158,7 +158,7 @@ Reels made: 88. Posted: 78. Measured: 76.
 
 | distance | reels | avg score |
 |---|---|---|
-| near | 40 | 545.9 |
+| near | 41 | 541.5 |
 | far | 2 | 274.0 |
 
 ## hinglish: what the bot has learned
@@ -188,13 +188,14 @@ Reels made: 88. Posted: 78. Measured: 76.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-10 | english | excel_to_pdf | doubt_to_instant_fix | Excel sheet won't fit one page? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgwiLCzJzIc/) |
 | 2026-12-10 | hinglish | id_card_print | secret_answer | Aadhaar printout nakli nahi hota! |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgwUHoDy_-S/) |
 | 2026-12-09 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya? 🔐 | 210 | 6.9 | 1 | 0 | 0 | 2 |  | [open](https://www.instagram.com/reel/DgumBkWo5yK/) |
 | 2026-12-09 | english | resize_image | best_under_budget_list | Will Pappu's photo fit three forms? | 111 | 3.5 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dgt87O7Poba/) |
-| 2026-12-09 | hinglish | id_card_print | secret_answer | Masked Aadhaar mein mask nahi lagta! | 428 | 6.3 | 0 | 0 | 1 | 0 |  | [open](https://www.instagram.com/reel/DgtvhoYouuC/) |
+| 2026-12-09 | hinglish | id_card_print | secret_answer | Masked Aadhaar mein mask nahi lagta! | 428 | 6.3 | 0 | 0 | 1 | 0 | 366 | [open](https://www.instagram.com/reel/DgtvhoYouuC/) |
 | 2026-12-08 | hinglish | bank_statement_excel | secret_answer | HDFC statement ka password kya hai? 🔐 | 295 | 7.3 | 3 | 0 | 0 | 1 | 278 | [open](https://www.instagram.com/reel/DgsBfjgKPE9/) |
 | 2026-12-08 | english | unlock_aadhaar | deadline_story | Aadhaar PDF won't open? | 171 | 5.5 | 0 | 0 | 0 | 0 | 128 | [open](https://www.instagram.com/reel/DgrYG7CseSv/) |
-| 2026-12-08 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! | 253 | 7.3 | 3 | 0 | 0 | 0 | 229 | [open](https://www.instagram.com/reel/DgrKPTRq8Z7/) |
+| 2026-12-08 | hinglish | unlock_pdf | secret_answer | e-PAN password PAN number nahi! | 253 | 7.3 | 3 | 0 | 0 | 0 | 228 | [open](https://www.instagram.com/reel/DgrKPTRq8Z7/) |
 | 2026-12-07 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 300 | 8.3 | 0 | 0 | 0 | 4 | 299 | [open](https://www.instagram.com/reel/DgpdEgGtMTV/) |
 | 2026-12-07 | english | edit_pdf | deadline_story | Pappu had 2 minutes. Form stuck. | 127 | 5.6 | 3 | 0 | 0 | 0 | 108 | [open](https://www.instagram.com/reel/DgozBuCpvfs/) |
 | 2026-12-07 | hinglish | id_card_print | secret_answer | Aadhaar printout bekaar nahi hota | 202 | 6.7 | 2 | 0 | 0 | 0 | 181 | [open](https://www.instagram.com/reel/DgomAi-TYy_/) |

@@ -19739,7 +19739,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "01:30",
     "metrics": {
@@ -19810,6 +19811,17 @@
         "shares": 0,
         "saved": 1,
         "total_interactions": 6,
+        "avg_watch_s": 7.2
+      },
+      {
+        "at": "2026-12-10T08:07:47+00:00",
+        "hours": 168,
+        "views": 301,
+        "reach": 256,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
         "avg_watch_s": 7.2
       }
     ]

@@ -1,24 +1,26 @@
 # Live reel stats
 
-Updated 10 Dec 2026, 09:56 AM India time (refreshed about every 5 minutes)
+Updated 10 Dec 2026, 01:37 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | Aadhaar PDF ka password: naam ke pehle 4 CAPITAL l | 210 | +6 | 6.9 | 1 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/DgumBkWo5yK/) |
-| 2026-12-09 | Pappu stretched his photo and got halwa. Resize Im | 111 | +0 | 3.5 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgt87O7Poba/) |
-| 2026-12-09 | Masked Aadhaar = pehle 8 digit xxxx-xxxx, sirf aak | 428 | +3 | 6.3 | 0 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/DgtvhoYouuC/) |
-| 2026-12-08 | HDFC NetBanking ya app se download ki statement ka | 295 | +1 | 7.3 | 3 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgsBfjgKPE9/) |
-| 2026-12-08 | Pappu ka Aadhaar PDF khula 1 minute pehle! Passwor | 171 | +0 | 5.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgrYG7CseSv/) |
-| 2026-12-08 | e-PAN PDF ka password PAN number nahi, apni date o | 253 | +0 | 7.3 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgrKPTRq8Z7/) |
-| 2026-12-07 | Aadhaar PDF ka password: pehle 4 letters CAPITAL + | 300 | +0 | 8.3 | 0 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/DgpdEgGtMTV/) |
-| 2026-12-07 | Pappu fixed his PDF with seconds left. Edit PDF ad | 127 | +0 | 5.6 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgozBuCpvfs/) |
-| 2026-12-07 | Aadhaar ka print out nakli nahi hota. UIDAI ke his | 202 | +0 | 6.7 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgomAi-TYy_/) |
+| 2026-12-10 | Excel sheet to clean PDF, free and instantly. Papp | 32 | +0 | 2.5 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgwiLCzJzIc/) |
+| 2026-12-10 | Printout wala Aadhaar nakli nahi hota. UIDAI ke hi | 328 | +0 | 8.5 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgwUHoDy_-S/) |
+| 2026-12-09 | Aadhaar PDF ka password: naam ke pehle 4 CAPITAL l | 211 | +1 | 6.9 | 1 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/DgumBkWo5yK/) |
+| 2026-12-09 | Pappu stretched his photo and got halwa. Resize Im | 112 | +1 | 3.7 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgt87O7Poba/) |
+| 2026-12-09 | Masked Aadhaar = pehle 8 digit xxxx-xxxx, sirf aak | 429 | +1 | 6.3 | 0 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/DgtvhoYouuC/) |
+| 2026-12-08 | HDFC NetBanking ya app se download ki statement ka | 296 | +1 | 7.3 | 3 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgsBfjgKPE9/) |
+| 2026-12-08 | Pappu ka Aadhaar PDF khula 1 minute pehle! Passwor | 172 | +1 | 5.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgrYG7CseSv/) |
+| 2026-12-08 | e-PAN PDF ka password PAN number nahi, apni date o | 254 | +1 | 7.3 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgrKPTRq8Z7/) |
+| 2026-12-07 | Aadhaar PDF ka password: pehle 4 letters CAPITAL + | 301 | +1 | 8.3 | 0 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/DgpdEgGtMTV/) |
+| 2026-12-07 | Pappu fixed his PDF with seconds left. Edit PDF ad | 128 | +1 | 5.6 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgozBuCpvfs/) |
+| 2026-12-07 | Aadhaar ka print out nakli nahi hota. UIDAI ke his | 203 | +1 | 6.7 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgomAi-TYy_/) |
 | 2026-12-06 | Pappu renamed the file. Chinki compressed it. Save | 116 | +0 | 4.6 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgnPjfsiyw9/) |
 | 2026-12-06 | Masked Aadhaar = pehle 8 digits xxxx-xxxx, sirf la | 161 | +0 | 6.2 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dgmm0tvsMTF/) |
 | 2026-12-06 | HDFC NetBanking/app statement ka password = Custom | 1102 | +0 | 8.1 | 8 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/DglpIBxhVSk/) |
 | 2026-12-05 | 20 pages ko 3 banana hai? Printer nahi, scissors n | 131 | +0 | 3.7 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgkWhUkpfmW/) |
 | 2026-12-05 | e-PAN PDF ka password = DOB, DDMMYYYY. Bina space! | 317 | +0 | 8.2 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgjtCdmpMbM/) |
-| 2026-12-05 | Printout nakli nahi hota. UIDAI ke hisaab se lette | 2742 | +0 | 9.4 | 25 | 0 | 1 | 9 | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
+| 2026-12-05 | Printout nakli nahi hota. UIDAI ke hisaab se lette | 2749 | +7 | 9.4 | 25 | 0 | 1 | 9 | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
 | 2026-12-04 | Sharma Uncle shouted. Pappu panicked. Passport Pho | 236 | +0 | 6.6 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DghdsahTame/) |
 | 2026-12-04 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 290 | +0 | 7.7 | 6 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
 | 2026-12-04 | Masked Aadhaar: pehle 8 digit xxxx-xxxx, sirf last | 301 | +0 | 7.2 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
@@ -52,5 +54,3 @@ Updated 10 Dec 2026, 09:56 AM India time (refreshed about every 5 minutes)
 | 2026-11-25 | A plain PDF can be forwarded by anyone who gets it | 83 | +1 | 3.3 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgJ5V8oK93k/) |
 | 2026-11-25 | e-Aadhaar ka print out bhi original jitna valid ha | 372 | +0 | 6.3 | 3 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DgJrs6eF2Qp/) |
 | 2026-11-24 | Masked Aadhaar mein pehle 8 digits xxxx-xxxx ho ja | 245 | +0 | 3.8 | 4 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/DgH-IJBEvo4/) |
-| 2026-11-24 | A 5 MB scan can fit a 200 KB limit. Check the text | 138 | +0 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgHUoOsjNcV/) |
-| 2026-11-24 | HDFC NetBanking ya app se statement download kiya  | 197 | +0 | 4.7 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgHJjTRjdJo/) |

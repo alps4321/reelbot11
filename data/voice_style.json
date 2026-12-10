@@ -241,8 +241,8 @@
       "per_k": 0.3
     }
   ],
-  "notes": "The strongest speakers talk fast and keep the energy rising, then stop for a beat right before the reveal (the price, the result). They stress one keyword per sentence ('crazy', 'free'), and that same word is highlighted in the caption.",
-  "updated": "2026-12-09T17:20:30+00:00",
+  "notes": "The speakers I could infer anything about keep short lines and leave a pause between beats, like the one-line-per-card pacing in the whiteboard reel. A warm, direct tone works best, and the key word (a number, size or error) gets a slight stress before a beat of silence.",
+  "updated": "2026-12-10T04:27:24+00:00",
   "words_per_second": 3.25,
   "pause_s": 0.32
 }

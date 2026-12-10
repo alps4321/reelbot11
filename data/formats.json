@@ -1,11 +1,5 @@
 {
   "learned": {
-    "best_under_budget_list": {
-      "description": "Narrate a short 3D story where a character needs the best free tool for each of three form jobs. Each job gets one panel with a label and a size or result. End with the save prompt.",
-      "from": "https://www.instagram.com/reel/DgpWp_bOqoD/",
-      "hook_pattern": "Best [category] under [budget] — send this to someone buying one",
-      "added": "2026-12-07T14:11:52+00:00"
-    },
     "doubt_to_instant_fix": {
       "description": "Open on a character stuck at the last step of a form, then narrate the instant free fix and end on a short catchphrase line.",
       "from": "https://www.instagram.com/reel/DgpPbONBwVE/",
@@ -59,6 +53,12 @@
       "from": "https://www.instagram.com/reel/DgNfGW1IFy-/",
       "hook_pattern": "We turned [people/things] into [funny seasonal object].",
       "added": "2026-12-09T04:27:46+00:00"
+    },
+    "easy_vs_hard_contrast": {
+      "description": "Narrate one line about something easy, then the same line about the painful form task. Then show the tool making the painful one equally easy.",
+      "from": "https://www.instagram.com/reel/DgP2HI9OYqm/",
+      "hook_pattern": "[Doing the hard thing] is easy. Making [the other thing] should be too.",
+      "added": "2026-12-10T04:27:24+00:00"
     }
   }
 }

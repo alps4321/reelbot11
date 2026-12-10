@@ -1,65 +1,5 @@
 [
   {
-    "tool": "merge_pdf",
-    "format": "three_tricks_countdown",
-    "hook_en": "Upcoming exam forms? Get these 3 PDF things ready before the date.",
-    "hook_hinglish": "Aane wale exam forms? Date se pehle ye 3 PDF kaam ready rakho.",
-    "angle": "The character counts down 3 jobs before a form deadline: merge your documents into one file, check the size, then save it. Each one gets a panel, and the story ends with the single merged file.",
-    "from": "https://www.instagram.com/reel/DgZpDv6BoO-/",
-    "added": "2026-12-01T21:55:51+00:00",
-    "used": 0
-  },
-  {
-    "tool": "jpg_to_pdf",
-    "format": "parent_belief_story",
-    "hook_en": "Papa stayed up with me while I fixed my form. This is what got it done.",
-    "hook_hinglish": "Papa mere saath jage jab main form theek kar raha tha. Isi se kaam hua.",
-    "angle": "A father sits next to his daughter late at night as her scanned JPG pages get rejected. The character turns them into one PDF, the upload goes through, and the father smiles.",
-    "from": "https://www.instagram.com/reel/DgZYGnhh6NR/",
-    "added": "2026-12-01T21:55:51+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "absurd_claim_feature_run",
-    "hook_en": "Throw away the studio visit, because this site makes your passport photo free.",
-    "hook_hinglish": "Studio jaana band karo, kyunki ye site passport photo free mein bana deti hai.",
-    "angle": "A job seeker is about to pay for a studio print. The character shows 3 surprising things in a row: the background fixed, the size correct, and the sheet ready to print. The punchline is that no studio was needed.",
-    "from": "https://www.instagram.com/reel/DgZ6KTYhvgh/",
-    "added": "2026-12-01T21:55:51+00:00",
-    "used": 1
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "head_to_head_under_limit",
-    "hook_en": "Two ways to get a PDF under 100 KB. Only one finishes before the form closes.",
-    "hook_hinglish": "PDF ko 100 KB ke neeche lane ke do tareeke. Form band hone se pehle sirf ek poora hota hai.",
-    "angle": "Two characters race to shrink the same PDF under the portal limit. One keeps trying and failing while the other finishes in one step.",
-    "from": "https://www.instagram.com/reel/DgcoyM-I1BW/",
-    "added": "2026-12-03T03:02:09+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "cross_and_tick_verdict",
-    "hook_en": "Screenshot of your photo ❌ Resize to 20-50 KB ✅",
-    "hook_hinglish": "Photo ka screenshot ❌ 20-50 KB mein resize ✅",
-    "angle": "A student uploads a screenshot and gets a blurry-photo error. The narrator shows the right way, with the size panel turning green.",
-    "from": "https://www.instagram.com/reel/Dgccv8aR1hC/",
-    "added": "2026-12-03T03:02:09+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "no_wait_instant_fix",
-    "hook_en": "Signature rejected at 11 PM? You don't have to wait until morning to fix it.",
-    "hook_hinglish": "Raat 11 baje signature reject ho gaya? Subah tak ruknay ki zaroorat nahi hai.",
-    "angle": "A job seeker gets a size error on the signature upload the night before the deadline. The signature goes to 10-20 KB in one step and the form is submitted.",
-    "from": "https://www.instagram.com/reel/DgcUcZzsAy8/",
-    "added": "2026-12-03T03:02:09+00:00",
-    "used": 0
-  },
-  {
     "tool": "jpg_to_pdf",
     "format": "race_to_finish_line",
     "hook_en": "Which friend submits the form first? One has a laptop, one has only a phone.",
@@ -797,6 +737,66 @@
     "angle": "Open on the single merged file. Then rewind and show the chaos of five files and how one tool made them one.",
     "from": "https://www.instagram.com/reel/DguH35VSKok/",
     "added": "2026-12-09T17:20:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "doubt_to_instant_fix",
+    "hook_en": "Big file or small file, your upload shouldn't stop your application.",
+    "hook_hinglish": "File badi ho ya choti, upload ki wajah se application mat rokna.",
+    "angle": "A student's PDF is rejected with a 'file too large' error on the deadline day. The low-poly narrator walks through compressing it under the limit, and the success panel shows the new size in KB.",
+    "from": "https://www.instagram.com/reel/Dgul3SdBH8Z/",
+    "added": "2026-12-10T04:27:24+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "honest_confession_then_fix",
+    "hook_en": "I'm from a tiny town, and my photo got rejected four times.",
+    "hook_hinglish": "Main chhote se shehar se hoon, aur meri photo chaar baar reject hui.",
+    "angle": "A character confesses a wrong photo size cost them time on an exam form. They resize it to 20-50 KB and it finally uploads.",
+    "from": "https://www.instagram.com/reel/DgvNMS1N-Ta/",
+    "added": "2026-12-10T04:27:24+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "easy_vs_hard_contrast",
+    "hook_en": "Taking a photo of your marksheet is easy. Uploading it as a PDF should be too.",
+    "hook_hinglish": "Marksheet ki photo lena easy hai. Usse PDF mein upload karna bhi easy hona chahiye.",
+    "angle": "A character snaps a photo easily but is blocked by a 'PDF only' error. The tool converts the JPG in seconds.",
+    "from": "https://www.instagram.com/reel/DgP2HI9OYqm/",
+    "added": "2026-12-10T04:27:24+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "named_audience_callout",
+    "hook_en": "Some forms just reject your signature for no reason.",
+    "hook_hinglish": "Kuch forms bina wajah aapka signature reject kar dete hain.",
+    "angle": "An aspirant's signature scan is 400 KB and the form wants 10-20 KB. The narrator shrinks it and the success panel confirms the new size.",
+    "from": "https://www.instagram.com/reel/Dgu6C3Jy3Ux/",
+    "added": "2026-12-10T04:27:24+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "result_first_trick",
+    "hook_en": "One PDF, every document, upload done. Here's how.",
+    "hook_hinglish": "Ek PDF, saare documents, upload done. Ye raha tareeka.",
+    "angle": "Open on a success panel showing one merged file. Rewind to a character with five separate PDFs and a one-file limit, then show the merge.",
+    "from": "https://www.instagram.com/reel/Dguw-DIMMdA/",
+    "added": "2026-12-10T04:27:24+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "doubt_to_instant_fix",
+    "hook_en": "Your Aadhaar PDF won't open, and the password isn't what you think.",
+    "hook_hinglish": "Aapka Aadhaar PDF nahi khul raha, aur password woh nahi jo aap sochte ho.",
+    "angle": "A job seeker is stuck on a locked Aadhaar PDF just before a verification step. The narrator shows the tool unlocking it so they can continue.",
+    "from": "https://www.instagram.com/reel/Dgul3SdBH8Z/",
+    "added": "2026-12-10T04:27:24+00:00",
     "used": 0
   }
 ]

@@ -1,89 +1,5 @@
 [
   {
-    "at": "2026-12-01T21:55:51+00:00",
-    "permalink": "https://www.instagram.com/reel/DgZpDv6BoO-/",
-    "why": "The reel has no speech and promises a list of what's coming next month. That teases curiosity about the upcoming phones, and it did well (13.9 per 1,000 followers), probably because people save and share what's coming next.",
-    "hook_pattern": "[Month] mein aane wale X? (upcoming list tease)",
-    "structure": [
-      "Question-style caption hook",
-      "Countdown of upcoming items",
-      "Hashtag-driven discovery"
-    ],
-    "visual": "Not visible. Likely product renders or footage. Unknown.",
-    "speaking": "No narration in this reel, so there is nothing to learn here for voice."
-  },
-  {
-    "at": "2026-12-01T21:55:51+00:00",
-    "permalink": "https://www.instagram.com/reel/DgZYGnhh6NR/",
-    "why": "It is an emotional father-and-child story about support and sticking with it, aimed at exam aspirants. The feeling it creates is why people watch and share it. The full version is promised through the highlights link.",
-    "hook_pattern": "A parent's belief makes every hard thing easy",
-    "structure": [
-      "Emotional scene",
-      "Struggle shown",
-      "Parent's support",
-      "Dream becomes possible"
-    ],
-    "visual": "Not visible. A narrative scene in a cinematic or dramatic style.",
-    "speaking": "No usable speech. Likely music-led and emotional."
-  },
-  {
-    "at": "2026-12-01T21:55:51+00:00",
-    "permalink": "https://www.instagram.com/reel/DgZ3XzURnpq/",
-    "why": "It makes a superlative claim ('the best in the world') and backs it with a quick burst of numbers: 8400mAh, 120W, 16GB, 1TB. A spec stack gives the viewer a reason to trust the claim.",
-    "hook_pattern": "The best X in the world? Y has the specs to back it up",
-    "structure": [
-      "Superlative question hook",
-      "Spec stack on screen",
-      "Visual proof of the feature",
-      "Verdict"
-    ],
-    "visual": "Product close-ups with spec overlays. Not fully visible.",
-    "speaking": "No usable speech. Likely music-led with text callouts."
-  },
-  {
-    "at": "2026-12-03T03:02:09+00:00",
-    "permalink": "https://www.instagram.com/reel/DgcUcZzsAy8/",
-    "why": "It names a relatable student pain, a doubt at night with no one to ask, and promises an instant free fix. Its low engagement suggests the generic, ad-like delivery is the weak part, so the pain-to-free-fix pattern is worth reusing with a concrete story.",
-    "hook_pattern": "Stuck on [specific painful moment]? You don't have to wait until [later] to fix it",
-    "structure": [
-      "Name the painful moment",
-      "Say the wait is not needed",
-      "Show the free instant fix",
-      "Describe the benefit",
-      "Soft call to act"
-    ],
-    "visual": "Branded promo visuals with the product screen and text overlays",
-    "speaking": "Even, ad-like, friendly; little variation in pace or emphasis"
-  },
-  {
-    "at": "2026-12-03T03:02:09+00:00",
-    "permalink": "https://www.instagram.com/reel/DgcUcZzsAy8/",
-    "why": "Same source as above, read for its offer: the word 'free' and the 'anytime, anywhere' line remove the cost and timing barriers, which suits students on tight budgets.",
-    "hook_pattern": "Free, instant, and no [middleman or waiting] needed for [pain]",
-    "structure": [
-      "Pain",
-      "Free and instant promise",
-      "Proof by demo",
-      "Reassurance"
-    ],
-    "visual": "Product UI with captions",
-    "speaking": "Calm, reassuring, steady"
-  },
-  {
-    "at": "2026-12-03T03:02:09+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgccv8aR1hC/",
-    "why": "It uses a bold cross-and-tick verdict ('Ultra ❌ Pro ✅') that makes a stark choice in under two seconds, then asks viewers to share with friends. The verdict format invites debate and sharing.",
-    "hook_pattern": "[Popular option] ❌ [Better option] ✅",
-    "structure": [
-      "Show the verdict with cross and tick",
-      "Give the reason for the choice",
-      "Show visual proof",
-      "Ask the viewer to share"
-    ],
-    "visual": "Large cross and tick marks over a product visual, short punchy captions",
-    "speaking": "Fast, confident, declarative, with a clear stress on the verdict word"
-  },
-  {
     "at": "2026-12-03T03:02:09+00:00",
     "permalink": "https://www.instagram.com/reel/DgcoyM-I1BW/",
     "why": "It frames a head-to-head comparison inside a clear budget limit ('under ₹30,000') and promises to cover only what matters. The Indian price anchor and the 'two to beat' framing make the choice feel simple.",
@@ -855,5 +771,85 @@
     ],
     "visual": "Talking head, no speech data beyond the transcript.",
     "speaking": "Fast and earnest, no pauses."
+  },
+  {
+    "at": "2026-12-10T04:27:24+00:00",
+    "permalink": "https://www.instagram.com/reel/DgvNMS1N-Ta/",
+    "why": "The frames show a teacher on a rooftop holding handwritten whiteboard cards that tell her own origin story, from a small village to teaching. The personal, first-person story is the draw. Engagement was still low (1.2 per 1,000 followers), so it works as a pattern more than as a proven hit.",
+    "hook_pattern": "Hi, I'm [name], from a tiny [place]. I knew from childhood that [struggle].",
+    "structure": [
+      "Introduce yourself on a card",
+      "Name the small, humble origin",
+      "State the early struggle or need",
+      "Show the turning point",
+      "Show the result earned through effort"
+    ],
+    "visual": "One person on a rooftop against open sky, holding a whiteboard with handwritten Hinglish lines. The framing never changes and the card text changes every few seconds.",
+    "speaking": "Calm, warm, unhurried. It appears to run one short line per card, with a smile and pauses between lines."
+  },
+  {
+    "at": "2026-12-10T04:27:24+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgul3SdBH8Z/",
+    "why": "It speaks to a student's fear that a doubt will stall their prep, and it offers an instant free AI helper. The caption states the benefits directly: ask, understand, get a plan, free. This is inferred from the caption only, because no frames or speech were available. Engagement was low (1.1 per 1,00",
+    "hook_pattern": "Big doubt or small doubt, don't let your prep stop.",
+    "structure": [
+      "Name the doubt that stalls prep",
+      "Show the instant helper",
+      "List what it does (answers, concepts, plan)",
+      "Stress free and anytime",
+      "Tell viewers to try it"
+    ],
+    "visual": "Not visible. The caption suggests an AI-generated or app-demo style.",
+    "speaking": "Reassuring and direct, in Hindi with English tool words. Inferred from the caption."
+  },
+  {
+    "at": "2026-12-10T04:27:24+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgu6C3Jy3Ux/",
+    "why": "It has by far the best engagement here (3.7 per 1,000 followers, 203k views). The caption sells a mood ('some evenings just hit different') rather than information, and the creator's large audience carries it. The content itself was not visible, so I can't say more.",
+    "hook_pattern": "Some [moments] just hit different...",
+    "structure": [
+      "Set a mood in one line",
+      "Show a relatable moment",
+      "Let it breathe",
+      "Close on a feeling"
+    ],
+    "visual": "Unknown. No frames or speech were available.",
+    "speaking": "Unknown. The caption is short and atmospheric."
+  },
+  {
+    "at": "2026-12-10T04:27:24+00:00",
+    "permalink": "https://www.instagram.com/reel/Dguw-DIMMdA/",
+    "why": "It has modest numbers (2.4 per 1,000 followers) and no caption or speech, so I can't explain why it works. I won't guess at its content.",
+    "hook_pattern": "Unknown. No caption or speech was available.",
+    "structure": [
+      "Unknown"
+    ],
+    "visual": "Unknown. No frames were verified.",
+    "speaking": "Unknown."
+  },
+  {
+    "at": "2026-12-10T04:27:24+00:00",
+    "permalink": "https://www.instagram.com/reel/DgtkbZsB22N/",
+    "why": "Same situation as the other @iamchrischung reel: no caption or speech was available, so there is not enough evidence to explain it.",
+    "hook_pattern": "Unknown.",
+    "structure": [
+      "Unknown"
+    ],
+    "visual": "Unknown.",
+    "speaking": "Unknown."
+  },
+  {
+    "at": "2026-12-10T04:27:24+00:00",
+    "permalink": "https://www.instagram.com/reel/DgP2HI9OYqm/",
+    "why": "The caption is a short two-part line that sets up a contrast: buying is easy, so making people buy should be too. It pairs a familiar truth with a promise of ease. Engagement was low (1.1 per 1,000 followers).",
+    "hook_pattern": "[Doing the hard thing] is easy. Making [the other thing] should be too.",
+    "structure": [
+      "State the easy thing",
+      "Contrast it with the hard thing",
+      "Promise that the tool makes it easy",
+      "Show the demo"
+    ],
+    "visual": "Unknown. Not verified.",
+    "speaking": "Punchy and witty, with a pause before the second half of the line."
   }
 ]

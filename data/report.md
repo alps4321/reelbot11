@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-11T05:56:06+00:00
+Updated 2026-12-11T07:30:11+00:00
 
-Reels made: 91. Posted: 81. Measured: 79.
+Reels made: 92. Posted: 82. Measured: 79.
 
 ## english: results by topic
 
@@ -84,25 +84,25 @@ Reels made: 91. Posted: 81. Measured: 79.
 
 **Keep**
 
-- Lead with a concrete, relatable pain point or scenario in the hook tied to an Indian form/document task (e.g. 'Can one selfie become an ID photo?', 'Aadhaar PDF won't open?'). The top non-manual reels (359, 301) both did this and reached 400 and 306 people.
-- Use the how_to hook style with a visual transformation or before/after (remove_background same_task_before_after, 450 views, the highest of any reel). Remove_background also placed 3rd and 13th, so the topic is consistently above average.
-- Keep the video around 20-24s. Of the five best non-manual reels, four run 20-22s and one 24s. The 30s+ ones all sit in the bottom half except the word_to_pdf story, which only reached the middle (114).
-- Aim for avg watch of 6s or more. The top non-manual reels hold 6.2-7.1s, while the bottom ones are at 3.3-4.1s. Open with the payoff or the problem in the first second so viewers stay.
-- Add a direct CTA or shareable angle. The two best-scoring reels were manual posts with a hook that invited shares (18 shares) or a website pointer (6 likes, 1 save). Among the generated reels, only signature_bg_remover (story_open) got shares (7).
+- Lead with a concrete, relatable pain point or specific question in the hook (e.g. "Aadhaar PDF won't open?", "Can one selfie become an ID photo?"). These how_to hooks make up 3 of the top 5 non-manual reels, with 301, 359 and 191 scores. Evidence is thin, since each topic has only one or two posts.
+- Pick everyday document tasks that people urgently need: remove_background (ID photo), unlock_aadhaar and passport_photo. These topics beat the PDF-utility topics such as delete_pages, protect_pdf and compress_pdf_kb.
+- Keep the format short, about 20-22s. The top non-manual reels run 20-22s. The 30s+ formats (word_to_pdf 30s, jpg_to_pdf 31s, cheat_sheet 32s) score 99-114. Only 3 reels are over 30s, so this is a weak signal.
+- Show a visible before/after or a single clear outcome. same_task_before_after is the best non-manual format at 359, with 6.2s average watch and 2 saves.
+- Story or question hooks with a named character can hold attention. word_to_pdf (8.1s), compress_image (7.9s) and pdf_to_word (7.2s) have the best average watch among the story posts. That watch time did not turn into shares or saves, so treat it as retention only.
 
 **Avoid**
 
-- Abstract or generic claims with no visible task. Bottom reels such as protect_pdf ('1 forward is all it takes.', 83 views, 3.3s watch) and delete_pages ('Extra pages in your PDF?', 3.7s) give no concrete scenario.
-- Listicle or cheat-sheet formats ('Stop paying the cyber cafe for these 5 things': 32s, 4.1s watch). Long runtimes of 29-32s tend to lose viewers early.
-- Compress_pdf_kb in both formats tested (contrarian/discovery and head_to_head) scored 92 and 92 with 4.1-4.6s watch time. The topic or the number-heavy hook is not pulling viewers in.
-- Named-character openers where the stakes are not clear (e.g. 'Meera did everything right. Except one thing.', 'Pappu has 2 minutes. Will it upload?'). They land in the 94-119 range, below the plain problem hooks.
-- Hooks with no emotional or practical trigger, such as 'Sign a PDF. No printer?' (100 score, 0 engagement) or 'How do you send 4 photos as one PDF?' (0 likes, 0 saves). Neither gets any likes, shares or saves.
+- Weak hooks that open on a generic offer or on abstract claims, such as "Extra pages in your PDF?", "1 forward is all it takes." and "Stop paying the cyber cafe for these 5 things". These have the lowest average watch, between 3.3s and 4.1s.
+- Long list or cheat-sheet formats (cheat_sheet 32s, best_under_budget_list). Both score low, with average watch of 4.1s and 3.6s.
+- Niche PDF-utility topics with a size-limit angle (compress_pdf_kb, protect_pdf, delete_pages, resize_image). All scored 55-92, with 0 shares and almost no saves.
+- Hooks that name a character but give no payoff or problem, such as "Pappu vs Chinki" and "Will Pappu's photo fit three forms?". They average 3.6-4.6s of watch.
+- Treating the top scores as proof. The two highest-scoring reels are manual posts ("#ilovedocuments" and a website plug). Their score comes from 18 shares on 254 views and 352 views from the same audience, which looks like a social or in-group effect. It does not show that a hook style works. There are 0 comments across nearly all reels, and views are 55-450, so the sample is small.
 
 **Next Tests**
 
-- Repeat the winning remove_background/ID-photo before-after format on a sibling topic (passport_photo, resize_signature_kb) with the same 'Can one X become Y?' hook, kept at about 20s. Compare views and avg watch against the 450-view baseline.
-- Re-run unlock_aadhaar with a new hook and format. The same hook, 'Aadhaar PDF won't open?', scored 301 and 128, so the variance may come from the post itself rather than the hook. Test whether a different first 2 seconds or posting time makes the difference.
-- Test an explicit share/save CTA ('send this to someone filling a form') at the end of a generated 20s reel. The manual posts got 18 shares and 1 save, and generated reels almost never get shares, so this is unproven for generated content.
+- Make 2-3 more ID-photo or selfie reels (remove_background, passport_photo) with the "Can one selfie become...?" hook. Hold length at about 20s. This checks whether the topic and hook repeat their lead or whether it was a one-off.
+- Re-run the same topic (unlock_aadhaar) with the same how_to hook in a different format, such as a before/after. Compare against the two existing deadline_story posts, which scored 301 and 129 on the same hook. This isolates format from hook.
+- Add an explicit share or save prompt ("send this to someone filling a form") to a how_to reel. The manual posts got shares (18, 7) while most reels got 0. This tests whether a call to action can bring in shares.
 
 ## hinglish: results by topic
 
@@ -191,6 +191,7 @@ Reels made: 91. Posted: 81. Measured: 79.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-11 | english | id_card_print | result_first_trick | Front and back on ONE page? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DgzHWVkAZn9/) |
 | 2026-12-11 | hinglish | bank_statement_excel | secret_answer | HDFC password DOB nahi hota! |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dgy48c_TXA4/) |
 | 2026-12-10 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? | 1941 | 9.3 | 21 | 0 | 3 | 17 |  | [open](https://www.instagram.com/reel/DgxLhXUiIHk/) |
 | 2026-12-10 | english | excel_to_pdf | doubt_to_instant_fix | Excel sheet won't fit one page? | 160 | 4.9 | 5 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DgwiLCzJzIc/) |

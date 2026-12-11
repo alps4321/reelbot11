@@ -26456,5 +26456,255 @@
     "posted_at": "2026-12-11T05:30:11+00:00",
     "checked": [],
     "slot": "11:00"
+  },
+  {
+    "id": "20261211-062833-english",
+    "created_at": "2026-12-11T06:44:45+00:00",
+    "language": "english",
+    "topic": "id_card_print",
+    "hook_style": "how_to",
+    "format": "result_first_trick",
+    "pace": "calm",
+    "distance": null,
+    "answer": null,
+    "idea": "",
+    "plan_reason": "winner day: id_card_print has the best average score; hook style: best so far; format: new test; pace: explore",
+    "title": "Print ID card front and back on one A4 page",
+    "hook": "Front and back on ONE page?",
+    "seconds": 27.0,
+    "script": {
+      "title": "Print ID card front and back on one A4 page",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Front and back on ONE page?",
+          "emphasis": [
+            "ONE page"
+          ],
+          "voice": "Pappu printed his ID card twice... why?",
+          "say": "Pappu printed his ID card twice why?",
+          "label": "5:40 PM",
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Two pages. Two sheets. Sharma Uncle was not happy.",
+          "say": "Two pages. Two sheets. Sharma Uncle was not happy.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.8,
+              "look": "right"
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "id-card.pdf",
+              "size": "",
+              "message": "Form wants 1 page"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Pappu tried to paste them together. Total mess.",
+          "say": "Pappu tried to paste them together. Total mess.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera",
+              "float": {
+                "text": "Glue?!",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Chinki said, just one line.",
+          "say": "Chinki said, just one line.",
+          "label": null,
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": -0.6,
+              "look": "right"
+            },
+            {
+              "color": "orange",
+              "pose": "stand",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Open I love documents dot A I. Pick ID Card Print.",
+          "say": "Open ilovedocuments.ai. Pick ID Card Print.",
+          "label": null,
+          "set": "office",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "phone",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "ID Card Print"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Add front. Add back... Both land on one A4 page.",
+          "say": "Add front. Add back Both land on one A4 page.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.7,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": 0.7,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "id-card-a4.pdf",
+              "size": "",
+              "message": "Front + back on A4"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Sharma Uncle quietly asked, how did you do that?",
+          "say": "Sharma Uncle quietly asked, how did you do that?",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": 0.0,
+              "look": "camera",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Save this for your next form.",
+          "say": "Save this for your next form.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "wave",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Front and back on one A4 page. Easy. Who needs this trick? Tell us in the comments. ilovedocuments.ai",
+      "hashtags": [
+        "#IDCard",
+        "#A4Print",
+        "#OnlineForms",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "Front and back on one A4 page. Easy. Who needs this trick? Tell us in the comments. ilovedocuments.ai\n\n#IDCard #A4Print #OnlineForms #ilovedocuments",
+    "video": "20261211-062833-english.mp4",
+    "media_id": "18104028497654383",
+    "permalink": "https://www.instagram.com/reel/DgzHWVkAZn9/",
+    "posted_at": "2026-12-11T07:30:10+00:00",
+    "checked": [],
+    "slot": "13:00"
   }
 ]

@@ -10447,7 +10447,7 @@
       "shares": 0,
       "saved": 1,
       "avg_watch_s": 4.2,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -11082,7 +11082,7 @@
       "shares": 0,
       "saved": 1,
       "avg_watch_s": 5.1,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -15949,7 +15949,7 @@
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 8.4,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -17360,7 +17360,7 @@
       "shares": 0,
       "saved": 4,
       "avg_watch_s": 8.7,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -18746,14 +18746,14 @@
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 1869,
+      "views": 1870,
       "reach": 1528,
       "likes": 22,
       "comments": 0,
       "shares": 4,
       "saved": 8,
       "avg_watch_s": 9.9,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -21775,18 +21775,19 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 1102,
+      "views": 1103,
       "reach": 926,
       "likes": 8,
       "comments": 0,
       "shares": 0,
       "saved": 2,
-      "avg_watch_s": 8.1,
-      "views_last_hour": 0
+      "total_interactions": 10,
+      "avg_watch_s": 8.1
     },
     "history": [
       {
@@ -21832,6 +21833,18 @@
         "comments": 0,
         "shares": 0,
         "saved": 2,
+        "avg_watch_s": 8.1
+      },
+      {
+        "at": "2026-12-11T04:28:25+00:00",
+        "hours": 120,
+        "views": 1103,
+        "reach": 926,
+        "likes": 8,
+        "comments": 0,
+        "shares": 0,
+        "saved": 2,
+        "total_interactions": 10,
         "avg_watch_s": 8.1
       }
     ]
@@ -26111,5 +26124,286 @@
         "avg_watch_s": 9.3
       }
     ]
+  },
+  {
+    "id": "20261211-042850-hinglish",
+    "created_at": "2026-12-11T04:38:51+00:00",
+    "language": "hinglish",
+    "topic": "bank_statement_excel",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "hdfc_statement_password",
+    "idea": "",
+    "plan_reason": "winner day: unlock_pdf has the best average score; proven formula slot; hook style: best so far; format: new test; pace: best so far",
+    "title": "HDFC statement password: Customer ID",
+    "hook": "HDFC password DOB nahi hota!",
+    "seconds": 19.9,
+    "script": {
+      "title": "HDFC statement password: Customer ID",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "HDFC password DOB nahi hota!",
+          "emphasis": [
+            "DOB",
+            "nahi"
+          ],
+          "voice": "HDFC statement का password DOB नहीं होता...",
+          "say": "HDFC statement ka password DOB nahi hota",
+          "label": "11:58 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera",
+              "float": {
+                "text": "DOB?",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Name? Phone? Sab fail!",
+          "emphasis": [
+            "fail"
+          ],
+          "voice": "पप्पू ने नाम, फ़ोन नंबर, सब डाला।",
+          "say": "Pappu ne naam, phone number, sab daala.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": -0.5,
+              "look": "right",
+              "float": {
+                "text": "Wrong pass",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "statement.pdf",
+              "size": "310 KB",
+              "message": "Wrong password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Answer end mein hai",
+          "emphasis": [
+            "end mein"
+          ],
+          "voice": "सब गलत। जवाब end में है।",
+          "say": "Sab galat. Answer end mein hai.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.6,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.7,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Sharma Uncle: Hisaab kab?!",
+          "emphasis": [
+            "Hisaab"
+          ],
+          "voice": "शर्मा अंकल बोले, हिसाब कब मिलेगा?",
+          "say": "Sharma Uncle bole, hisaab kab milega?",
+          "label": "NEXT MORNING",
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.6,
+              "look": "left",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.7,
+              "look": "right"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Chinki: Customer ID.",
+          "emphasis": [
+            "Customer ID"
+          ],
+          "voice": "चिंकी बोली... NetBanking वाला Customer ID।",
+          "say": "Chinki boli NetBanking wala Customer ID.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": -0.2,
+              "look": "camera"
+            },
+            {
+              "color": "orange",
+              "pose": "stand",
+              "x": -1.05,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Password = Customer ID"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "NetBanking/app download only",
+          "emphasis": [
+            "NetBanking"
+          ],
+          "voice": "ये NetBanking या app वाली statement के लिए है।",
+          "say": "Ye NetBanking ya app wali statement ke liye hai.",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": -0.6,
+              "look": "right"
+            },
+            {
+              "color": "grey",
+              "pose": "stand",
+              "x": 0.7,
+              "look": "left",
+              "tie": true,
+              "float": {
+                "text": "Oh!",
+                "color": "#ffd24a"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "statement.pdf",
+              "size": "310 KB",
+              "message": "Unlocked"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Docu ne Excel bana diya!",
+          "emphasis": [
+            "Excel"
+          ],
+          "voice": "फिर Docu ने एक Excel sheet बना दी।",
+          "say": "Phir Docu ne ek Excel sheet bana di.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "cheer",
+              "x": 0.0,
+              "look": "camera",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Save कर लो। आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo. ilovedocuments.ai.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "wave",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "HDFC NetBanking ya app se download ki statement ka password: Customer ID (NetBanking numeric User ID). Credit card ya e-mail statement ka format alag ho sakta hai.\nPappu ka DOB try karna band! 😄 Save kar lo.\nComment karo: kaunsa password aap try kar chuke ho?\nilovedocuments.ai",
+      "hashtags": [
+        "#HDFC",
+        "#BankStatement",
+        "#PDFPassword",
+        "#Excel",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "HDFC NetBanking ya app se download ki statement ka password: Customer ID (NetBanking numeric User ID). Credit card ya e-mail statement ka format alag ho sakta hai.\nPappu ka DOB try karna band! 😄 Save kar lo.\nComment karo: kaunsa password aap try kar chuke ho?\nilovedocuments.ai\n\n#HDFC #BankStatement #PDFPassword #Excel #ilovedocuments",
+    "video": "20261211-042850-hinglish.mp4",
+    "media_id": "17941472454411281",
+    "permalink": "https://www.instagram.com/reel/Dgy48c_TXA4/",
+    "posted_at": "2026-12-11T05:30:11+00:00",
+    "checked": [],
+    "slot": "11:00"
   }
 ]

@@ -11403,7 +11403,7 @@
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 3.1,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -12024,14 +12024,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 1413,
+      "views": 1414,
       "reach": 1152,
       "likes": 19,
       "comments": 0,
       "shares": 12,
       "saved": 20,
       "avg_watch_s": 7.6,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -12358,7 +12358,7 @@
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 5.2,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -12658,7 +12658,7 @@
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 7.1,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -13732,7 +13732,7 @@
       "shares": 0,
       "saved": 5,
       "avg_watch_s": 8.0,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -13838,7 +13838,7 @@
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 8.0,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -14580,7 +14580,7 @@
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 6.3,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -15252,7 +15252,7 @@
     ],
     "slot": "19:30",
     "metrics": {
-      "views": 1571,
+      "views": 1573,
       "reach": 1207,
       "likes": 25,
       "comments": 0,
@@ -16309,14 +16309,14 @@
     ],
     "slot": "22:30",
     "metrics": {
-      "views": 2074,
-      "reach": 1699,
+      "views": 2075,
+      "reach": 1700,
       "likes": 28,
       "comments": 0,
       "shares": 1,
       "saved": 17,
       "avg_watch_s": 9.3,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -16659,7 +16659,7 @@
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 4.7,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -17698,14 +17698,14 @@
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 1286,
+      "views": 1288,
       "reach": 1001,
       "likes": 10,
       "comments": 0,
       "shares": 4,
       "saved": 3,
       "avg_watch_s": 9.3,
-      "views_last_hour": 0
+      "views_last_hour": 2
     },
     "history": [
       {
@@ -18380,14 +18380,14 @@
     ],
     "slot": "19:30",
     "metrics": {
-      "views": 177,
-      "reach": 156,
+      "views": 179,
+      "reach": 158,
       "likes": 4,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 6.6,
-      "views_last_hour": 0
+      "views_last_hour": 2
     },
     "history": [
       {
@@ -19067,14 +19067,14 @@
     ],
     "slot": "13:30",
     "metrics": {
-      "views": 132,
-      "reach": 115,
+      "views": 133,
+      "reach": 116,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 5.4,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -19403,14 +19403,14 @@
     ],
     "slot": "22:30",
     "metrics": {
-      "views": 229,
-      "reach": 195,
+      "views": 230,
+      "reach": 196,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 6.5,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -19744,14 +19744,14 @@
     ],
     "slot": "01:30",
     "metrics": {
-      "views": 301,
-      "reach": 256,
+      "views": 302,
+      "reach": 257,
       "likes": 4,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "avg_watch_s": 7.2,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -20447,18 +20447,19 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 236,
-      "reach": 208,
+      "views": 237,
+      "reach": 209,
       "likes": 4,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 6.6,
-      "views_last_hour": 0
+      "avg_watch_s": 6.5,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -20519,6 +20520,17 @@
         "saved": 0,
         "total_interactions": 4,
         "avg_watch_s": 6.6
+      },
+      {
+        "at": "2026-12-11T01:30:43+00:00",
+        "hours": 168,
+        "views": 237,
+        "reach": 209,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 6.5
       }
     ]
   },
@@ -20793,14 +20805,14 @@
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 2742,
-      "reach": 2169,
+      "views": 2768,
+      "reach": 2185,
       "likes": 25,
       "comments": 0,
       "shares": 1,
       "saved": 9,
-      "avg_watch_s": 9.4,
-      "views_last_hour": 0
+      "avg_watch_s": 9.5,
+      "views_last_hour": 10
     },
     "history": [
       {
@@ -21136,14 +21148,14 @@
     ],
     "slot": "13:30",
     "metrics": {
-      "views": 317,
-      "reach": 260,
+      "views": 318,
+      "reach": 261,
       "likes": 4,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 4,
-      "avg_watch_s": 8.2
+      "avg_watch_s": 8.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -21482,8 +21494,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 3.7
+      "avg_watch_s": 3.7,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -21798,8 +21810,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 2,
-      "total_interactions": 10,
-      "avg_watch_s": 8.1
+      "avg_watch_s": 8.1,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -22117,17 +22129,18 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 161,
-      "reach": 141,
+      "views": 165,
+      "reach": 144,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "avg_watch_s": 6.2,
+      "avg_watch_s": 6.1,
       "views_last_hour": 0
     },
     "history": [
@@ -22178,6 +22191,17 @@
         "saved": 1,
         "total_interactions": 1,
         "avg_watch_s": 6.2
+      },
+      {
+        "at": "2026-12-11T12:26:15+00:00",
+        "hours": 120,
+        "views": 165,
+        "reach": 144,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "avg_watch_s": 6.1
       }
     ]
   },
@@ -22471,8 +22495,8 @@
     ],
     "slot": "22:30",
     "metrics": {
-      "views": 116,
-      "reach": 102,
+      "views": 118,
+      "reach": 104,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -22794,14 +22818,14 @@
     ],
     "slot": "11:00",
     "metrics": {
-      "views": 202,
-      "reach": 160,
+      "views": 207,
+      "reach": 165,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 2,
-      "avg_watch_s": 6.7
+      "avg_watch_s": 6.7,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -23108,14 +23132,14 @@
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 128,
-      "reach": 112,
+      "views": 130,
+      "reach": 114,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 3,
-      "avg_watch_s": 5.6
+      "avg_watch_s": 5.6,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -23419,14 +23443,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 303,
-      "reach": 248,
+      "views": 305,
+      "reach": 249,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 4,
-      "total_interactions": 4,
-      "avg_watch_s": 8.2
+      "avg_watch_s": 8.2,
+      "views_last_hour": 2
     },
     "history": [
       {
@@ -23734,8 +23758,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 4,
-      "avg_watch_s": 7.2
+      "avg_watch_s": 7.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -24069,18 +24093,19 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 172,
-      "reach": 152,
+      "views": 177,
+      "reach": 156,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 5.5
+      "avg_watch_s": 5.5,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -24117,6 +24142,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 0,
+        "avg_watch_s": 5.5
+      },
+      {
+        "at": "2026-12-11T12:26:10+00:00",
+        "hours": 72,
+        "views": 177,
+        "reach": 156,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 5.5
       }
     ]
@@ -24398,8 +24434,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 4,
-      "avg_watch_s": 7.4
+      "avg_watch_s": 7.4,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -24716,8 +24752,8 @@
       "comments": 0,
       "shares": 1,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 6.4
+      "avg_watch_s": 6.4,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -25004,18 +25040,19 @@
     "posted_at": "2026-12-09T07:30:14+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 113,
-      "reach": 99,
+      "views": 119,
+      "reach": 103,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 2,
-      "avg_watch_s": 3.6
+      "avg_watch_s": 3.8,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -25041,6 +25078,17 @@
         "saved": 0,
         "total_interactions": 2,
         "avg_watch_s": 3.6
+      },
+      {
+        "at": "2026-12-11T12:26:06+00:00",
+        "hours": 48,
+        "views": 119,
+        "reach": 103,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 3.8
       }
     ]
   },
@@ -25287,14 +25335,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 229,
-      "reach": 195,
+      "views": 230,
+      "reach": 196,
       "likes": 1,
       "comments": 0,
       "shares": 1,
       "saved": 2,
-      "total_interactions": 4,
-      "avg_watch_s": 7.0
+      "avg_watch_s": 7.0,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -25605,14 +25653,14 @@
     ],
     "slot": "11:00",
     "metrics": {
-      "views": 1779,
-      "reach": 1460,
+      "views": 1787,
+      "reach": 1468,
       "likes": 19,
       "comments": 0,
       "shares": 9,
       "saved": 11,
-      "total_interactions": 39,
-      "avg_watch_s": 9.8
+      "avg_watch_s": 9.8,
+      "views_last_hour": 14
     },
     "history": [
       {
@@ -25869,18 +25917,19 @@
     "permalink": "https://www.instagram.com/reel/DgwiLCzJzIc/",
     "posted_at": "2026-12-10T07:30:09+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 160,
-      "reach": 150,
-      "likes": 5,
+      "views": 164,
+      "reach": 152,
+      "likes": 6,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 6,
-      "avg_watch_s": 4.9
+      "avg_watch_s": 5.1,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -25894,6 +25943,17 @@
         "saved": 1,
         "total_interactions": 6,
         "avg_watch_s": 4.9
+      },
+      {
+        "at": "2026-12-11T12:26:04+00:00",
+        "hours": 24,
+        "views": 164,
+        "reach": 152,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "avg_watch_s": 5.1
       }
     ]
   },
@@ -26152,14 +26212,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 1941,
-      "reach": 1588,
+      "views": 1968,
+      "reach": 1608,
       "likes": 21,
       "comments": 0,
       "shares": 3,
       "saved": 17,
-      "total_interactions": 43,
-      "avg_watch_s": 9.3
+      "avg_watch_s": 9.3,
+      "views_last_hour": 21
     },
     "history": [
       {
@@ -26454,8 +26514,33 @@
     "media_id": "17941472454411281",
     "permalink": "https://www.instagram.com/reel/Dgy48c_TXA4/",
     "posted_at": "2026-12-11T05:30:11+00:00",
-    "checked": [],
-    "slot": "11:00"
+    "checked": [
+      6
+    ],
+    "slot": "11:00",
+    "metrics": {
+      "views": 284,
+      "reach": 244,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "avg_watch_s": 5.9,
+      "views_last_hour": 0
+    },
+    "history": [
+      {
+        "at": "2026-12-11T12:26:02+00:00",
+        "hours": 6,
+        "views": 284,
+        "reach": 244,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 5.9
+      }
+    ]
   },
   {
     "id": "20261211-062833-english",
@@ -26705,6 +26790,303 @@
     "permalink": "https://www.instagram.com/reel/DgzHWVkAZn9/",
     "posted_at": "2026-12-11T07:30:10+00:00",
     "checked": [],
-    "slot": "13:00"
+    "slot": "13:00",
+    "metrics": {
+      "views": 157,
+      "reach": 146,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "avg_watch_s": 6.9,
+      "views_last_hour": 0
+    }
+  },
+  {
+    "id": "20261211-122848-hinglish",
+    "created_at": "2026-12-11T12:36:25+00:00",
+    "language": "hinglish",
+    "topic": "unlock_aadhaar",
+    "hook_style": "question",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "aadhaar_password",
+    "idea": "",
+    "plan_reason": "winner day: id_card_print has the best average score; proven formula slot; hook style: explore; format: new test; pace: best so far",
+    "title": "Aadhaar PDF ka password: Pappu ki galti",
+    "hook": "Aadhaar PDF ka password kya hota hai?",
+    "seconds": 21.1,
+    "script": {
+      "title": "Aadhaar PDF ka password: Pappu ki galti",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Aadhaar PDF ka password kya hota hai?",
+          "emphasis": [
+            "password"
+          ],
+          "voice": "आधार पीडीएफ का पासवर्ड क्या होता है?...",
+          "say": "Aadhaar PDF ka password kya hota hai?",
+          "label": "LAST DATE AAJ",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Phone number? Galat!",
+          "emphasis": [
+            "Galat"
+          ],
+          "voice": "पप्पू ने मोबाइल नंबर डाला। गलत!",
+          "say": "Pappu ne mobile number daala. Galat!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "aadhaar.pdf",
+              "size": "310 KB",
+              "message": "Wrong password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Aaj last date hai!",
+          "emphasis": [
+            "last date"
+          ],
+          "voice": "अंकल चिल्लाए, आज लास्ट डेट है!",
+          "say": "Uncle chillaye, aaj last date hai!",
+          "label": "11:58 PM",
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": -0.8,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "11:58 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Answer bas ek line",
+          "emphasis": [
+            "ek line"
+          ],
+          "voice": "चिंकी बोली, आंसर बस एक लाइन है।",
+          "say": "Chinki boli, answer bas ek line hai.",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "4 CAPITAL letters + saal",
+          "emphasis": [
+            "CAPITAL"
+          ],
+          "voice": "पहले चार लेटर्स कैपिटल, फिर साल।",
+          "say": "Pehle 4 letters CAPITAL, phir saal.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": -0.35,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "4 CAPITAL letters + YYYY"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "SURESH, 1990 = SURE1990",
+          "emphasis": [
+            "SURE1990"
+          ],
+          "voice": "सुरेश कुमार, 1990... SURE1990।",
+          "say": "Suresh Kumar, 1990 SURE1990.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.9,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "aadhaar.pdf",
+              "size": "",
+              "message": "Password sahi"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Beta, dobara bolna?",
+          "emphasis": [
+            "dobara"
+          ],
+          "voice": "अंकल धीरे से बोले, बेटा, दोबारा बोलना?",
+          "say": "Uncle dheere se bole, beta, dobara bolna?",
+          "label": null,
+          "set": "office",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": -0.6,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Unlock Aadhaar PDF",
+          "emphasis": [
+            "Unlock"
+          ],
+          "voice": "या आई लव डॉक्यूमेंट्स डॉट ए आई पर अनलॉक करो।",
+          "say": "Ya ilovedocuments.ai par Unlock Aadhaar PDF.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": -0.9,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Unlock Aadhaar PDF"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो, अगले फॉर्म के लिए।",
+          "say": "Save kar lo, agle form ke liye.",
+          "label": null,
+          "set": "park",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Aadhaar PDF ka password: naam ke pehle 4 letters CAPITAL + janam ka saal. Suresh Kumar, 1990 = SURE1990. Save kar lo, agle form mein kaam aayega. Aapka naam kya hai? Comment mein apna password format likho!\nilovedocuments.ai",
+      "hashtags": [
+        "#aadhaar",
+        "#eaadhaar",
+        "#pdfpassword",
+        "#ilovedocuments",
+        "#savethis"
+      ]
+    },
+    "caption": "Aadhaar PDF ka password: naam ke pehle 4 letters CAPITAL + janam ka saal. Suresh Kumar, 1990 = SURE1990. Save kar lo, agle form mein kaam aayega. Aapka naam kya hai? Comment mein apna password format likho!\nilovedocuments.ai\n\n#aadhaar #eaadhaar #pdfpassword #ilovedocuments #savethis",
+    "video": "20261211-122848-hinglish.mp4",
+    "media_id": "18185517505429907",
+    "permalink": "https://www.instagram.com/reel/DgzvmA3hW7T/",
+    "posted_at": "2026-12-11T13:30:12+00:00",
+    "checked": [],
+    "slot": "19:00"
   }
 ]

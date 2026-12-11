@@ -1,25 +1,25 @@
 {
   "hinglish": {
-    "measured": 50,
-    "updated": "2026-12-11T04:28:37+00:00",
+    "measured": 51,
+    "updated": "2026-12-11T12:28:22+00:00",
     "keep": [
-      "Contrarian 'X nahi hota' hooks on Aadhaar/e-PAN identity topics lead the list: the 'Aadhaar printout nakli nahi hota' reel scored 2850 and 'e-PAN password PAN number nahi hota' scored 1868. Weaker contrarian versions exist, but the top results lean this way.",
-      "Stay on Aadhaar and e-PAN password and print topics (unlock_aadhaar, unlock_pdf, id_card_print). They took 7 of the top 8 slots, and the Aadhaar PDF password reels also have the best saves (24, 20, 19) and shares (18, 12).",
-      "Keep the hook short and plain Hinglish, with a 🔐 or 🔒 emoji on question hooks. The 🔐 question 'Aadhaar PDF ka password kya hota hai? 🔐' scored 2286, while the same wording without the emoji scored 299, 146 and 131. This is a small sample with many confounds, so treat it as a lead and not a rule.",
-      "Use the secret_answer format with a concrete, checkable claim in the first line. It is the format on almost every reel with over 1,000 views, and the top reels hold avg_watch around 9-10s.",
-      "Optimise for saves and shares as well as views. Reels with high saves and shares on password and ID topics (24 saves, 18 shares) are the practical-utility ones to repeat."
+      "Use the secret_answer format with a contrarian or direct-question hook on a concrete Indian document topic. The top 6 reels are all secret_answer, on Aadhaar printout, e-PAN password, masked Aadhaar or Aadhaar PDF password.",
+      "Make the hook a short, specific, surprising claim. Examples are 'Aadhaar printout nakli nahi hota', 'e-PAN password PAN number nahi hota' and 'Masked Aadhaar full number nahi hota'. Contrarian hooks hold avg_watch at about 9.5–10.2s on the best reels.",
+      "Stay on id_card_print, unlock_aadhaar and unlock_pdf. They take the top 7 slots, and their best reels have 1,500–2,800 views against about 100–300 for most other topics.",
+      "Keep the hook in plain Hinglish with a clear object (Aadhaar, e-PAN). Use at most one emoji, or none. The top hooks are short and about one idea.",
+      "Write hooks that invite saves or shares. Top reels have 9–24 saves and up to 18 shares, for example the Aadhaar PDF password question with 24 saves and 18 shares."
     ],
     "avoid": [
-      "Generic, off-niche or non-utility hooks: the Egypt honey story (200), the battery/age magic trick (119) and 'Charging 100% tak mat karo' (348) all landed near the bottom.",
-      "Plain definitional or how-to question hooks such as 'Masked Aadhaar kya hota hai?' (93-144) and 'Masked Aadhaar download kaise karte hain?' (170, avg watch 3.8s). They lose viewers early.",
-      "Long, formal or repeated wording such as 'HDFC bank statement PDF ka password kya hai?' (80-97, avg watch 2.2-5.1s) and 'Kya Aadhaar ka print out original jitna valid hai?' (105-384). The same Aadhaar hook text also ranges from 99 to 2286 across posts, so wording alone does not explain the gap.",
-      "Low-signal topics with single posts and 116-123 views: image_to_pdf, pdf_to_excel, and the broad 'ek hi website kaafi hai' manual hook. One post each is too little to rule these topics out.",
-      "Reels with 0-1 total interactions and no saves, such as 'Aadhaar print out fake nahi hota!' (392), 'Masked Aadhaar mein mask nahi lagta!' (366) and the HDFC DOB hook (164). Several contrarian hooks also flopped, so contrarian framing alone is not enough."
+      "Avoid generic or definition hooks like 'Masked Aadhaar kya hota hai?'. These reels have 3.1–6.1s avg_watch and 0–2 likes.",
+      "Avoid hooks that mention 'print out' or 'valid' in a long question form. 'Kya Aadhaar ka print out original jitna valid hai?' and its variants got 105–384 views. The short contrarian version of the same topic got 1,700–2,800.",
+      "Avoid off-topic or novelty content like the Egypt honey did_you_know, the battery % magic trick, charging 100%, or the PDF-to-photo myth. All of these have 119–348 score and no sign of a following.",
+      "Avoid the HDFC statement and bank_statement_excel hooks. Most are below 300 score, and the best, at 1,029, is the only one near the top. The 'password kya hai?' versions of this topic stay at 80–285.",
+      "Avoid thin utility hooks such as 'Photos ko ek PDF kaise banayein?', 'PDF ka table Excel mein kaise layein?' and 'Masked Aadhaar download kaise karte hain?'. Their avg_watch is 3.4–3.8s and they get few views."
     ],
     "next_tests": [
-      "Re-post the top hooks ('Aadhaar printout nakli nahi hota', 'Aadhaar PDF ka password kya hota hai? 🔐') with only the emoji changed or removed, to separate the emoji effect from topic, timing and luck. The same text has scored 131 to 2286.",
-      "Run HDFC and bank-statement password reels with the contrarian pattern that worked on e-PAN: 'HDFC PDF password account number nahi hota' with no emoji and no DOB wording. The one decent bank reel (1029) was contrarian, and the only unproven part is whether it holds up with more posts.",
-      "Test whether the first-line hook or the reveal timing drives avg watch time. Keep hook and topic fixed and vary only the first 3 seconds, with the answer shown in the first 2s versus 5s. Watch time ranges from 2.2s to 10.2s on near-identical hooks, and views_last_hour is near 0 for almost every reel, so these are all mature numbers."
+      "Hold topic, script and length fixed (about 20s) and test contrarian against question hooks on one topic. Use unlock_aadhaar or unlock_pdf, with 3+ posts per arm. The current gap is confounded. The same question hook scored 2,286 once and 131–299 on other posts, so one post proves little.",
+      "Test whether the 'X nahi hota' structure carries over to other topics. For example, 'HDFC PDF password account number nahi' got 1,029 once. Try 'Bank statement password DOB nahi', 'PAN card PDF password PAN nahi' and 'Masked Aadhaar valid hai' with the same wording pattern and 3+ posts each.",
+      "Test whether a share- or save-driven closing line (for example 'save kar lo, kaam aayega') lifts saves and shares on identical hooks. Repost the top Aadhaar printout hook with and without it. Views_last_hour of 10–14 on two posts also suggests some still have reach, so check them again before drawing conclusions."
     ]
   },
   "english": {

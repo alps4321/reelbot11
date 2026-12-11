@@ -20801,18 +20801,19 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 2768,
-      "reach": 2185,
+      "views": 2769,
+      "reach": 2187,
       "likes": 25,
       "comments": 0,
       "shares": 1,
       "saved": 9,
       "avg_watch_s": 9.5,
-      "views_last_hour": 10
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -20873,6 +20874,17 @@
         "saved": 9,
         "total_interactions": 35,
         "avg_watch_s": 9.4
+      },
+      {
+        "at": "2026-12-11T17:04:40+00:00",
+        "hours": 168,
+        "views": 2769,
+        "reach": 2187,
+        "likes": 25,
+        "comments": 0,
+        "shares": 1,
+        "saved": 9,
+        "avg_watch_s": 9.5
       }
     ]
   },

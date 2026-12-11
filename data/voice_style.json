@@ -1,24 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.12,
-      "pause_s": 0.34,
-      "lang": "en",
-      "per_k": 0.4
-    },
-    {
-      "wps": 3.6,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 0.0
-    },
-    {
-      "wps": 3.22,
-      "pause_s": 0.28,
-      "lang": "hi",
-      "per_k": 7.4
-    },
-    {
       "wps": 3.05,
       "pause_s": 0.31,
       "lang": "en",
@@ -239,10 +221,28 @@
       "pause_s": 0.26,
       "lang": "hi",
       "per_k": 0.4
+    },
+    {
+      "wps": 2.43,
+      "pause_s": 0.0,
+      "lang": "hi",
+      "per_k": 8.7
+    },
+    {
+      "wps": 3.37,
+      "pause_s": 0.0,
+      "lang": "hi",
+      "per_k": 7.1
+    },
+    {
+      "wps": 2.94,
+      "pause_s": 0.3,
+      "lang": "en",
+      "per_k": 4.6
     }
   ],
-  "notes": "The best speakers keep a quick pace of about 3.5 words per second with very short pauses (0.3 s or less), and they start talking at 0.0 s with no intro. They stress one number or keyword per line, and the on-screen caption highlights that same word. We should copy this with short punchy lines, a pause before the reveal, and a calm, clear close that says to save this for your next form.",
-  "updated": "2026-12-10T18:53:18+00:00",
-  "words_per_second": 3.25,
+  "notes": "The best speakers here keep the pace quick, around 2.4 to 3.4 words per second, and start talking in the first second with no wind-up. The slower one (techwiser) pauses briefly before the big reveal and stresses numbers and superlatives, so we should do the same on the file sizes and the success moment.",
+  "updated": "2026-12-11T20:07:58+00:00",
+  "words_per_second": 3.13,
   "pause_s": 0.32
 }

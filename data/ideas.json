@@ -1,65 +1,5 @@
 [
   {
-    "tool": "unlock_aadhaar",
-    "format": "one_demo_watch_this",
-    "hook_en": "You have never opened your Aadhaar PDF this easily.",
-    "hook_hinglish": "Aapne Aadhaar PDF itni aasani se kabhi nahi khola hoga.",
-    "angle": "A character is stuck on the password box. The narrator shows the steps one by one and the PDF opens.",
-    "from": "https://www.instagram.com/reel/DgfGKm_BORy/",
-    "added": "2026-12-04T04:50:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "before_after_upgrade",
-    "hook_en": "Five scattered PDFs became one clean file. Here is the upgrade.",
-    "hook_hinglish": "Paanch alag PDF ek clean file ban gayi. Ye raha upgrade.",
-    "angle": "Old way: five attachments, and the portal accepts only one. New way: merge in order and upload once.",
-    "from": "https://www.instagram.com/reel/DgfOjPLIkHQ/",
-    "added": "2026-12-04T04:50:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "cross_and_tick_verdict",
-    "hook_en": "Signature 2 MB: cross. Signature 15 KB: tick.",
-    "hook_hinglish": "Signature 2 MB: cross. Signature 15 KB: tick.",
-    "angle": "Two signature uploads shown side by side. The big one is rejected and the resized 15 KB one is accepted.",
-    "from": "https://www.instagram.com/reel/DgeHc_XPPll/",
-    "added": "2026-12-04T04:50:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "relief_feeling_story",
-    "hook_en": "No studio trip needed. Your passport photo, ready in one minute.",
-    "hook_hinglish": "Studio jaane ki zaroorat nahi. Passport photo, ek minute mein ready.",
-    "angle": "A student is about to queue at a studio. They make the photo at home, and the relief shows on their face and in the captions.",
-    "from": "https://www.instagram.com/reel/DgfOjPLIkHQ/",
-    "added": "2026-12-04T04:50:22+00:00",
-    "used": 1
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "spec_stack_proof",
-    "hook_en": "This free tool turned a 4 MB PDF into 180 KB, and the form accepted it.",
-    "hook_hinglish": "Ye free tool ne 4 MB ki PDF ko 180 KB bana diya, aur form ne accept kar li.",
-    "angle": "A low-poly student faces a 'file too large' error, then sees three proof panels: size, time and price.",
-    "from": "https://www.instagram.com/reel/Dgh8SN0yDJr/",
-    "added": "2026-12-05T04:16:54+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "upcoming_list_tease",
-    "hook_en": "4 form-upload errors that stop you at the last step, and the fix for each one.",
-    "hook_hinglish": "4 form upload errors jo last step pe rok dete hain, aur har ek ka fix.",
-    "angle": "The narrator counts down four error panels and shows the signature size error last, as the sneakiest one.",
-    "from": "https://www.instagram.com/reel/Dgh9fnQh9-C/",
-    "added": "2026-12-05T04:16:54+00:00",
-    "used": 0
-  },
-  {
     "tool": "passport_photo",
     "format": "no_wait_instant_fix",
     "hook_en": "No need to wait for the studio to open. Make your passport photo right now.",
@@ -797,6 +737,66 @@
     "angle": "A tired character types rows by hand. The narrator admits the mistake, the file is converted in one click, and the clean Excel sheet appears.",
     "from": "https://www.instagram.com/reel/DgwueR0Tone/",
     "added": "2026-12-10T18:53:18+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "found_a_free_site_demo",
+    "hook_en": "Look what I found: a free site that shrinks your PDF to the exact KB the form wants.",
+    "hook_hinglish": "Bhai dekho kya mila: free site jo PDF ko exact KB mein compress kar deti hai, jitna form maange.",
+    "angle": "A student's PDF is 4 MB and the form says 200 KB max. He types the limit, taps once, and the panel shows 4 MB turn into 190 KB, then he does it again with a second file.",
+    "from": "https://www.instagram.com/reel/Dgzkm-HRHkP/",
+    "added": "2026-12-11T20:07:58+00:00",
+    "used": 0
+  },
+  {
+    "tool": "remove_background",
+    "format": "free_no_download_claim",
+    "hook_en": "Photo editors charge for this, but this one runs free in your browser with no app.",
+    "hook_hinglish": "Photo background hatane ke paise lagte hain? Ye free hai, browser mein, koi app nahi.",
+    "angle": "A job seeker is about to pay a studio for a plain-background photo. His friend shows the free tool, with no install, no login and no watermark, and the 3D panels show each worry crossed out.",
+    "from": "https://www.instagram.com/reel/DgzSInWRfc6/",
+    "added": "2026-12-11T20:07:58+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "superlative_feature_stack",
+    "hook_en": "The most annoying form rule in India: your signature must be 10 to 20 KB. Watch this.",
+    "hook_hinglish": "Form ka sabse irritating rule: signature 10 se 20 KB ka hona chahiye. Ye dekho.",
+    "angle": "A big 3D signature file is rejected three times with a red error, and each time the size panel gets closer to the limit until it shows a green success at 18 KB.",
+    "from": "https://www.instagram.com/reel/Dgzi0QNx-Bz/",
+    "added": "2026-12-11T20:07:58+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "easy_vs_hard_contrast",
+    "hook_en": "Your Aadhaar PDF is locked and you can't remember the password rule? Here's the 10-second way.",
+    "hook_hinglish": "Aadhaar PDF khul nahi rahi aur password ka rule yaad nahi? Ye raha 10 second ka tarika.",
+    "angle": "One character guesses passwords for ages while the other opens the site and has the PDF unlocked at once, with a timer panel beside each.",
+    "from": "https://www.instagram.com/reel/Dgzkm-HRHkP/",
+    "added": "2026-12-11T20:07:58+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "free_feature_checklist",
+    "hook_en": "Merge all your documents into one PDF: free, no watermark, no login.",
+    "hook_hinglish": "Saare documents ek PDF mein merge karo: free, no watermark, no login.",
+    "angle": "A student with ten scattered files at a form-fill deadline watches the narrator tick off three 'no catch' boxes as the files snap into a single PDF.",
+    "from": "https://www.instagram.com/reel/DgzuNSpRWfw/",
+    "added": "2026-12-11T20:07:58+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "deadline_story",
+    "hook_en": "Last date is tonight, and the form says photo must be 20 to 50 KB. Don't panic.",
+    "hook_hinglish": "Aaj last date hai aur form bol raha hai photo 20 se 50 KB ki chahiye. Ghabrao mat.",
+    "angle": "A 3D clock ticks down while a student's 2 MB photo keeps getting rejected. The tool shrinks it to 45 KB, the upload goes through, and she submits with minutes to spare.",
+    "from": "https://www.instagram.com/reel/Dgzi0QNx-Bz/",
+    "added": "2026-12-11T20:07:58+00:00",
     "used": 0
   }
 ]

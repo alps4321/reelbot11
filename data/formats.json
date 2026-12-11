@@ -1,41 +1,5 @@
 {
   "learned": {
-    "result_first_trick": {
-      "description": "Show the finished result first, such as an accepted upload with a green tick. Then narrate the one trick behind it. Do not offer to send anything. End with save this for your next form.",
-      "from": "https://www.instagram.com/reel/DgXkcVDs_M6/",
-      "hook_pattern": "Here's the exact prompt/trick I use for [result]",
-      "added": "2026-12-07T14:11:52+00:00"
-    },
-    "escalating_leak_reveal": {
-      "description": "Open by saying a tool change is bigger than anyone expected. Then reveal 3 upgrades one at a time, each with a hard number on screen and a spoken 'and it gets better' before the next. The narrator does the escalating.",
-      "from": "https://www.instagram.com/reel/DgsBul1SPd5/",
-      "hook_pattern": "[Big thing] has leaked completely and you've never seen a [thing] like this before",
-      "added": "2026-12-08T14:54:55+00:00"
-    },
-    "scam_alert_warning": {
-      "description": "A character gets a suspicious job or form request. The narrator calmly names the red flag, and a panel shows the safe action that avoids the loss.",
-      "from": "https://www.instagram.com/reel/DgsF01QieAn/",
-      "hook_pattern": "New alert on [app you use daily] warns you before the scam happens",
-      "added": "2026-12-08T14:54:55+00:00"
-    },
-    "guess_the_price_reveal": {
-      "description": "Tell the story of a cost people expect to be high (such as paying a cyber cafe per page). Have the narrator ask the viewer to guess, pause, then reveal that our tool does it for free.",
-      "from": "https://www.instagram.com/reel/DgsENRwRSwC/",
-      "hook_pattern": "This affordable [thing] is loaded with features and the price will blow your mind",
-      "added": "2026-12-08T14:54:55+00:00"
-    },
-    "honest_confession_then_fix": {
-      "description": "Open with a character admitting a real, embarrassing file failure in the narrator's voice. Then show the one-step tool fix and the clean result on a success panel.",
-      "from": "https://www.instagram.com/reel/DgtEAkATogi/",
-      "hook_pattern": "Admit the painful truth first ('It's been the hardest year...'), then reveal the fix by name.",
-      "added": "2026-12-09T04:27:46+00:00"
-    },
-    "named_audience_callout": {
-      "description": "The narrator opens by naming the exact viewer, such as an SSC or bank-form aspirant. A 3D character in that situation then gets the tool fix.",
-      "from": "https://www.instagram.com/reel/DgsCShIhG0b/",
-      "hook_pattern": "If you make content for [specific audience], this is your chance to [earn/gain].",
-      "added": "2026-12-09T04:27:46+00:00"
-    },
     "funny_transformation": {
       "description": "Show a messy file turning into a clean one in front of the viewer. The narrator describes the transformation playfully.",
       "from": "https://www.instagram.com/reel/DgNfGW1IFy-/",
@@ -59,6 +23,42 @@
       "from": "https://www.instagram.com/reel/DgxQxZoyp6i/",
       "hook_pattern": "This is the first/newest X of the year and you are going to love it",
       "added": "2026-12-10T18:53:18+00:00"
+    },
+    "found_a_free_site_demo": {
+      "description": "Narrate a character who stumbles on a free site, then act out one tap-and-result demo on a big panel, and repeat it once with a different input to prove it works.",
+      "from": "https://www.instagram.com/reel/Dgzkm-HRHkP/",
+      "hook_pattern": "Look what I found: a free site where you tap X and it tells you Y",
+      "added": "2026-12-11T20:07:58+00:00"
+    },
+    "free_no_download_claim": {
+      "description": "Open on a character stunned that something normally paid or heavy is free in the browser, then knock down each worry (no install, no signup, any phone) with one fast panel each.",
+      "from": "https://www.instagram.com/reel/DgzSInWRfc6/",
+      "hook_pattern": "[Thing people normally pay for] is free and needs no download, only a browser",
+      "added": "2026-12-11T20:07:58+00:00"
+    },
+    "superlative_feature_stack": {
+      "description": "Open with the biggest or worst version of a document problem, then stack three escalating details, each as a new 3D panel, and end by telling a specific kind of person to save it.",
+      "from": "https://www.instagram.com/reel/Dgzi0QNx-Bz/",
+      "hook_pattern": "This is the world's most [superlative] X, and the crazy part is Y",
+      "added": "2026-12-11T20:07:58+00:00"
+    },
+    "comment_word_bait": {
+      "description": "Avoid this: it depends on a DM promise we cannot keep, so do not build a format on it.",
+      "from": "https://www.instagram.com/reel/Dgzz2cQv12n/",
+      "hook_pattern": "Comment-word giveaway (do not use)",
+      "added": "2026-12-11T20:07:58+00:00"
+    },
+    "free_feature_checklist": {
+      "description": "Tell the story with a character ticking off a short checklist of what the free tool does with no catches (no watermark, no login, no payment), one tick per beat.",
+      "from": "https://www.instagram.com/reel/DgzuNSpRWfw/",
+      "hook_pattern": "Free [tool] with [feature], [feature] and no watermark",
+      "added": "2026-12-11T20:07:58+00:00"
+    },
+    "sale_announcement": {
+      "description": "Avoid this: it is an ad with no story, and we have nothing to sell.",
+      "from": "https://www.instagram.com/reel/Dgy3-dBt106/",
+      "hook_pattern": "Sale is coming: pass at just ₹X (weak, do not use)",
+      "added": "2026-12-11T20:07:58+00:00"
     }
   }
 }

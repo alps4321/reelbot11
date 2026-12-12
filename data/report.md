@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-12T13:30:20+00:00
+Updated 2026-12-12T19:49:19+00:00
 
-Reels made: 96. Posted: 86. Measured: 83.
+Reels made: 96. Posted: 86. Measured: 85.
 
 ## english: results by topic
 
@@ -115,9 +115,9 @@ Reels made: 96. Posted: 86. Measured: 83.
 | compress_pdf_kb | 1 | 1293.0 |
 | pdf_to_word | 1 | 1237.0 |
 | passport_photo | 1 | 971.0 |
-| unlock_pdf | 10 | 814.1 |
+| unlock_pdf | 10 | 813.5 |
 | id_card_print | 16 | 724.4 |
-| unlock_aadhaar | 9 | 715.1 |
+| unlock_aadhaar | 10 | 705.8 |
 | resize_image_kb | 1 | 348.0 |
 | resize_photo_kb | 1 | 325.0 |
 | bank_statement_excel | 9 | 274.0 |
@@ -132,7 +132,7 @@ Reels made: 96. Posted: 86. Measured: 83.
 |---|---|---|
 | contrarian | 16 | 929.8 |
 | manual | 2 | 648.0 |
-| question | 23 | 606.6 |
+| question | 24 | 607.0 |
 | problem | 7 | 333.1 |
 | story_open | 1 | 200.0 |
 | how_to | 1 | 170.0 |
@@ -145,8 +145,8 @@ Reels made: 96. Posted: 86. Measured: 83.
 | format | reels | avg score |
 |---|---|---|
 | what_if | 1 | 1293.0 |
-| secret_answer | 46 | 648.6 |
 | manual | 2 | 648.0 |
+| secret_answer | 47 | 647.9 |
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
@@ -156,7 +156,7 @@ Reels made: 96. Posted: 86. Measured: 83.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 35 | 736.5 |
+| natural | 36 | 733.1 |
 | brisk | 11 | 280.1 |
 | calm | 3 | 229.3 |
 
@@ -164,7 +164,7 @@ Reels made: 96. Posted: 86. Measured: 83.
 
 | distance | reels | avg score |
 |---|---|---|
-| near | 45 | 588.2 |
+| near | 46 | 588.8 |
 | far | 2 | 274.0 |
 
 ## hinglish: what the bot has learned
@@ -195,13 +195,13 @@ Reels made: 96. Posted: 86. Measured: 83.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-12 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dg2VKXLiYvS/) |
-| 2026-12-12 | english | crop_pdf | boss_junior | Cut PDF margins? Watch this. |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dg1ruOaM1n9/) |
+| 2026-12-12 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? | 209 | 7.2 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dg2VKXLiYvS/) |
+| 2026-12-12 | english | crop_pdf | boss_junior | Cut PDF margins? Watch this. | 184 | 5.9 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dg1ruOaM1n9/) |
 | 2026-12-12 | hinglish | id_card_print | secret_answer | Poora Aadhaar number mat bhejo! | 1946 | 8.1 | 13 | 0 | 3 | 2 |  | [open](https://www.instagram.com/reel/Dg1druYvm1E/) |
-| 2026-12-11 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 435 | 9.6 | 11 | 0 | 0 | 3 |  | [open](https://www.instagram.com/reel/DgzvmA3hW7T/) |
+| 2026-12-11 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 625 | 9.2 | 19 | 0 | 0 | 3 | 622 | [open](https://www.instagram.com/reel/DgzvmA3hW7T/) |
 | 2026-12-11 | english | id_card_print | result_first_trick | Front and back on ONE page? | 165 | 6.9 | 1 | 0 | 0 | 0 | 126 | [open](https://www.instagram.com/reel/DgzHWVkAZn9/) |
 | 2026-12-11 | hinglish | bank_statement_excel | secret_answer | HDFC password DOB nahi hota! | 302 | 5.9 | 1 | 0 | 0 | 0 | 242 | [open](https://www.instagram.com/reel/Dgy48c_TXA4/) |
-| 2026-12-10 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? | 1975 | 9.3 | 21 | 0 | 3 | 17 | 2062 | [open](https://www.instagram.com/reel/DgxLhXUiIHk/) |
+| 2026-12-10 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? | 1978 | 9.3 | 21 | 0 | 3 | 17 | 2056 | [open](https://www.instagram.com/reel/DgxLhXUiIHk/) |
 | 2026-12-10 | english | excel_to_pdf | doubt_to_instant_fix | Excel sheet won't fit one page? | 166 | 5.1 | 6 | 0 | 0 | 1 | 137 | [open](https://www.instagram.com/reel/DgwiLCzJzIc/) |
 | 2026-12-10 | hinglish | id_card_print | secret_answer | Aadhaar printout nakli nahi hota! | 1792 | 9.8 | 19 | 0 | 9 | 11 | 1718 | [open](https://www.instagram.com/reel/DgwUHoDy_-S/) |
 | 2026-12-09 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya? 🔐 | 231 | 7.0 | 1 | 0 | 1 | 2 | 228 | [open](https://www.instagram.com/reel/DgumBkWo5yK/) |

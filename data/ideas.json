@@ -1,75 +1,5 @@
 [
   {
-    "tool": "passport_photo",
-    "format": "no_wait_instant_fix",
-    "hook_en": "No need to wait for the studio to open. Make your passport photo right now.",
-    "hook_hinglish": "Studio khulne ka wait mat karo. Passport photo abhi bana lo.",
-    "angle": "A character is late for a form deadline at night. The studio is shut, so they make the photo on the site and the character relaxes.",
-    "from": "https://www.instagram.com/reel/DghfomZh9oO/",
-    "added": "2026-12-05T04:16:54+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "secret_answer",
-    "hook_en": "Your Aadhaar PDF is asking for a password, and most people never guess what it is.",
-    "hook_hinglish": "Aadhaar PDF password maang rahi hai, aur zyada log guess hi nahi kar paate.",
-    "angle": "A character is stuck at the password box, the narrator gives a clue, and the PDF opens.",
-    "from": "https://www.instagram.com/reel/Dgh9fnQh9-C/",
-    "added": "2026-12-05T04:16:54+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "before_after_upgrade",
-    "hook_en": "7 separate PDFs for one application? Turn them into one file in seconds.",
-    "hook_hinglish": "Ek application ke liye 7 alag PDF? Seconds mein ek file bana lo.",
-    "angle": "Seven loose file icons fly together into one tidy PDF and the upload goes through.",
-    "from": "https://www.instagram.com/reel/Dgh8SN0yDJr/",
-    "added": "2026-12-05T04:16:54+00:00",
-    "used": 0
-  },
-  {
-    "tool": "remove_background",
-    "format": "head_to_head_under_limit",
-    "hook_en": "Messy photo background against a clean one: which gets your form accepted?",
-    "hook_hinglish": "Gandi background wali photo vs clean wali: kaunsi form mein accept hogi?",
-    "angle": "Two characters upload the same photo, one with a cluttered background and one with a clean background. One gets a cross and the other a tick.",
-    "from": "https://www.instagram.com/reel/DgCVgTmNZXb/",
-    "added": "2026-12-05T04:16:54+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "spec_stack_proof",
-    "hook_en": "This is a dream tool for anyone whose PDF is always too big.",
-    "hook_hinglish": "Ye un logon ka dream tool hai jinki PDF hamesha size se badi nikalti hai.",
-    "angle": "A student's 4 MB PDF keeps getting rejected. Three quick proof panels show 4 MB to 180 KB, still readable, no signup. The portal says Accepted.",
-    "from": "https://www.instagram.com/reel/DgkJn0bStW8/",
-    "added": "2026-12-05T12:34:42+00:00",
-    "used": 1
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "blind_ab_verdict",
-    "hook_en": "Photo A or photo B: which one will the exam portal accept?",
-    "hook_hinglish": "Photo A ya photo B: exam portal kaunsi accept karega?",
-    "angle": "Two 3D characters hold up two photos, one at 400 KB and one at 40 KB. The portal rejects one and accepts the other. The narrator then shows the 20-50 KB fix.",
-    "from": "https://www.instagram.com/reel/DgjiUpkI2PH/",
-    "added": "2026-12-05T12:34:42+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "upcoming_list_tease",
-    "hook_en": "Your form closes tonight. Have these 3 PDFs ready as ONE file.",
-    "hook_hinglish": "Aaj raat form band ho raha hai. Ye 3 PDFs ek hi file mein ready rakho.",
-    "angle": "A character runs a deadline clock while three loose PDFs stack up. They merge into one file just in time.",
-    "from": "https://www.instagram.com/reel/DgMuDVezFgr/",
-    "added": "2026-12-05T12:34:42+00:00",
-    "used": 0
-  },
-  {
     "tool": "signature_bg_remover",
     "format": "cross_and_tick_verdict",
     "hook_en": "Is your signature photo actually worth uploading? Not with that background.",
@@ -797,6 +727,76 @@
     "angle": "A 3D clock ticks down while a student's 2 MB photo keeps getting rejected. The tool shrinks it to 45 KB, the upload goes through, and she submits with minutes to spare.",
     "from": "https://www.instagram.com/reel/Dgzi0QNx-Bz/",
     "added": "2026-12-11T20:07:58+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "impossible_promise_proof",
+    "hook_en": "A 4 MB selfie became a 40 KB form photo. And it still looks sharp.",
+    "hook_hinglish": "4 MB ki selfie 40 KB ban gayi, aur quality bhi waisi hi hai!",
+    "angle": "A character's photo is rejected at 20-50 KB, and the 3D size panel drops from 4 MB to 40 KB in the tool while the image stays sharp.",
+    "from": "https://www.instagram.com/reel/DgzIRpDRlwy/",
+    "added": "2026-12-12T18:56:14+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "deadline_story",
+    "hook_en": "Form closes in 10 minutes and your PDF is 5 MB. The limit is 200 KB. Watch this.",
+    "hook_hinglish": "Form 10 minute mein band hoga aur PDF 5 MB ki hai. Limit 200 KB. Ab dekho!",
+    "angle": "A student races a countdown, the upload fails with a size error, then the free tool shrinks the file in time and the success panel appears.",
+    "from": "https://www.instagram.com/reel/Dgz1pMxxI4v/",
+    "added": "2026-12-12T18:56:14+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "should_be_illegal_reveal",
+    "hook_en": "Merging 8 PDFs into one should not be this easy. It feels illegal.",
+    "hook_hinglish": "8 PDF ko ek banana itna easy hona hi nahi chahiye. Ye toh illegal lagta hai!",
+    "angle": "A character drowns in 8 loose files, drags them into the tool, and one tidy file pops out in three steps.",
+    "from": "https://www.instagram.com/reel/Dg2LKePhS-5/",
+    "added": "2026-12-12T18:56:14+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "superlative_feature_stack",
+    "hook_en": "One free tool that turns a bank statement PDF into clean Excel. No typing at all.",
+    "hook_hinglish": "Ek free tool jo bank statement PDF ko seedha Excel bana deta hai. Typing zero!",
+    "angle": "Stack the features one per beat: upload, columns auto-split, dates fixed, download. Each beat gets a new panel and a highlighted keyword.",
+    "from": "https://www.instagram.com/reel/Dg1pUp6IWYW/",
+    "added": "2026-12-12T18:56:14+00:00",
+    "used": 0
+  },
+  {
+    "tool": "remove_background",
+    "format": "let_him_cook",
+    "hook_en": "Let him cook. He's fixing a messy photo into a clean passport-style one.",
+    "hook_hinglish": "Isse cook karne do. Messy photo ko clean passport-style bana raha hai.",
+    "angle": "A character works in silence-then-reveal style: a cluttered background disappears, the white background appears, and a success panel shows.",
+    "from": "https://www.instagram.com/reel/DgxU8nWRZf0/",
+    "added": "2026-12-12T18:56:14+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_pdf",
+    "format": "impossible_promise_proof",
+    "hook_en": "A locked PDF you can't copy or print? This is how you open it.",
+    "hook_hinglish": "Locked PDF jo copy ya print nahi hota? Aise khulta hai.",
+    "angle": "A character is stuck with a locked file and a padlock error panel, then the tool opens it and the lock icon breaks on screen.",
+    "from": "https://www.instagram.com/reel/DgzIRpDRlwy/",
+    "added": "2026-12-12T18:56:14+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "easy_vs_hard_contrast",
+    "hook_en": "Signature rejected for size? It needs to be 10 to 20 KB, here is the fix.",
+    "hook_hinglish": "Signature size ki wajah se reject? 10 se 20 KB chahiye, ye raha fix.",
+    "angle": "Hard way: re-sign on paper again and again. Easy way: upload once and the size panel lands at 15 KB. End with the save-this-for-your-next-form line and the site name on screen.",
+    "from": "https://www.instagram.com/reel/Dg1pUp6IWYW/",
+    "added": "2026-12-12T18:56:14+00:00",
     "used": 0
   }
 ]

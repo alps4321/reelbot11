@@ -1,89 +1,5 @@
 [
   {
-    "at": "2026-12-05T12:34:42+00:00",
-    "permalink": "https://www.instagram.com/reel/DgjiUpkI2PH/",
-    "why": "It asks the viewer to judge A against B and invites them to vote. Hiding the names until later gives a reason to engage and come back. It had the best engagement of the set.",
-    "hook_pattern": "Which is better, A or B? You decide before the reveal",
-    "structure": [
-      "Show A and B side by side with no labels",
-      "Viewer judges on their own",
-      "Ask for a vote",
-      "Reveal later"
-    ],
-    "visual": "Same shot shown twice, labelled A and B, with minimal text.",
-    "speaking": "No speech. Judgement is left to the viewer."
-  },
-  {
-    "at": "2026-12-05T12:34:42+00:00",
-    "permalink": "https://www.instagram.com/reel/DgMuDVezFgr/",
-    "why": "A countdown or urgency hook ('sale coming soon') with a siren emoji makes viewers feel they could miss out. It got a lot of views, 179K, even though it came from a low-engagement account.",
-    "hook_pattern": "[Something good] is coming soon, be ready before it lands",
-    "structure": [
-      "Urgent alert hook",
-      "Tease what is coming",
-      "Say when and how to be ready",
-      "Share reminder"
-    ],
-    "visual": "Alert-style graphic with a siren, large text and a bright, flashy palette.",
-    "speaking": "Urgent, short lines, rising energy."
-  },
-  {
-    "at": "2026-12-05T12:34:42+00:00",
-    "permalink": "https://www.instagram.com/reel/DgPVIEYPUmp/",
-    "why": "It poses a value question ('is it actually worth your money?') and puts hard numbers in the title (7000mAh, 128GB). That sets up a verdict the viewer wants to hear.",
-    "hook_pattern": "[Big spec] at a budget price? Is it actually worth it?",
-    "structure": [
-      "Impressive spec at a low price",
-      "Doubt: is it really worth it?",
-      "Specs shown",
-      "Verdict"
-    ],
-    "visual": "Product shots with spec text overlays and emoji.",
-    "speaking": "Casual and curious, ending in a verdict."
-  },
-  {
-    "at": "2026-12-06T09:58:00+00:00",
-    "permalink": "https://www.instagram.com/reel/DgkhSToRbXP/",
-    "why": "The price promise ('from just Rs 500') comes first, then a quick run of gadgets. Each one has a 'looks like X, but actually does Y' twist, so the viewer keeps waiting for the next reveal. Hands-on demos and a short caption on every beat keep it easy to follow.",
-    "hook_pattern": "Useful [things] starting from just [low price] — [N] of them that look ordinary but do more than you'd expect",
-    "structure": [
-      "Price-anchored title card with the host holding a product",
-      "'This may look like X' setup",
-      "Hands-on reveal of the hidden features, one after another",
-      "Each product gets one short line on the benefit (durable, fast charge, works in the car)",
-      "Next product, same pattern, repeated 4 times",
-      "Closing line: share this with someone who needs it"
-    ],
-    "visual": "Close-up hands demoing real products on a wooden desk, with the host in a purple and blue lit studio between segments. Bold white captions highlight one key word at a time, and a price banner stays on",
-    "speaking": "Fast, about 3.3 words per second, with almost no pauses. Upbeat and enthusiastic, with stress on the action verbs ('pull', 'flip') and on the reveal."
-  },
-  {
-    "at": "2026-12-06T09:58:00+00:00",
-    "permalink": "https://www.instagram.com/reel/Dfsu4crFCdK/",
-    "why": "There is no transcript, so this is a guess from the caption. A playful line plus a named product feature ('Interactive Reports') ties a work pain to one tool. It got high views with almost no comments, so the reach likely comes from the visual or the brand.",
-    "hook_pattern": "Less [annoying chore], more [satisfying result] — with a playful image",
-    "structure": [
-      "Visual metaphor for the pain",
-      "One feature shown solving it",
-      "Result shown"
-    ],
-    "visual": "Not available. The caption suggests a flower and bouquet metaphor.",
-    "speaking": "No speech available."
-  },
-  {
-    "at": "2026-12-06T09:58:00+00:00",
-    "permalink": "https://www.instagram.com/reel/Df0ASIAEvVB/",
-    "why": "A named person and a 'journey' promise make the viewer curious about how someone got there. The reach is a brand-account effect, and the likes and comments are low for the views.",
-    "hook_pattern": "Meet [person], who went from [start] to [success] — here's how",
-    "structure": [
-      "Name the person",
-      "Frame the journey",
-      "Point to the full story"
-    ],
-    "visual": "Not available.",
-    "speaking": "No speech available."
-  },
-  {
     "at": "2026-12-06T12:34:03+00:00",
     "permalink": "https://www.instagram.com/reel/DgmsCcksAJE/",
     "why": "It puts a fantasy (a video game, GTA6) onto real life with one on-screen line and a game-style minimap overlay. Viewers get the joke at once and rewatch the walk-up to the car. It is also a creator with a huge following showing a car people want.",
@@ -843,5 +759,90 @@
     ],
     "visual": "Not available.",
     "speaking": "No speech."
+  },
+  {
+    "at": "2026-12-12T18:56:14+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg2LKePhS-5/",
+    "why": "The caption calls the gadget illegal, which makes viewers curious about a 'too good' device. It then shows the whole setup in three easy steps (turn on, slide pen, tighten screw), and the payoff is a painful chore (handwritten assignments) done for you.",
+    "hook_pattern": "This [tool] should be illegal! It does [painful chore] for you in [N simple steps]",
+    "structure": [
+      "Forbidden-feeling claim in the caption and first second",
+      "Show the setup in 3 trivially easy steps",
+      "Show the output: messy tasks done perfectly",
+      "Name the pain it removes (hours of manual work)"
+    ],
+    "visual": "Close-up demo footage of the device working, with the finished result shown on screen. No captions are visible in the data we have.",
+    "speaking": "No speech is available, so this is likely music-led with a caption doing the talking. For us: narrate a short, punchy 'too good to be true' tone."
+  },
+  {
+    "at": "2026-12-12T18:56:14+00:00",
+    "permalink": "https://www.instagram.com/reel/DgzIRpDRlwy/",
+    "why": "A face-to-camera hook with a bold text label ('Use iPhone in Android') promises something that sounds impossible. The creator then proves it with screen recordings and a GitHub page, and the raised eyebrows and hand gestures keep the pace lively.",
+    "hook_pattern": "Use [thing you can't normally have] in [place you'd never expect]",
+    "structure": [
+      "Impossible-sounding promise as an on-screen label",
+      "Creator shows the real thing in hand",
+      "Screen-record proof (app, source page)",
+      "Reaction and verdict, then ask for opinion"
+    ],
+    "visual": "Talking head in an orange striped polo against a plain wall, cutting to screen recordings and a GitHub page. A bold caption pill sits on the lower third.",
+    "speaking": "Fast, excited, conversational Hinglish with almost no pauses. Strong facial emphasis on the surprising word."
+  },
+  {
+    "at": "2026-12-12T18:56:14+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgz1pMxxI4v/",
+    "why": "A big-stakes opener ('tabahi machne wali hai', 'your job') creates fear and urgency. A quoted authority and a simple bar graphic make the abstract threat visible, and the 'Important' label tells viewers to stay.",
+    "hook_pattern": "This is about to [wreck something you care about] and nobody is ready",
+    "structure": [
+      "Alarming claim in the first second",
+      "'Important' warning label",
+      "Authority quote shown on a clean card",
+      "Simple bar comparison that makes the stakes visual",
+      "Closing line about what it means for you"
+    ],
+    "visual": "Talking head alternating with clean white infographic cards: a quote card, a large year number and two progress bars.",
+    "speaking": "Fast and continuous (about 2.8 words/s) with almost no pauses. Serious tone with hand gestures to stress key points."
+  },
+  {
+    "at": "2026-12-12T18:56:14+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg1pUp6IWYW/",
+    "why": "The opener names the value ('premium features without the premium price') and then stacks one feature per beat. Every beat has a new visual and a short caption with the keyword highlighted, so viewers stay for the next one. The price at the end seals the value.",
+    "hook_pattern": "[Item] with premium features without the premium price",
+    "structure": [
+      "Value promise plus most-loaded superlative",
+      "Feature 1 with close-up",
+      "Feature 2, 3, 4 each with a new shot and keyword caption",
+      "Surprise bonus feature (dock doubles as USB hub)",
+      "Price reveal as the verdict",
+      "Share-with-a-friend call to action"
+    ],
+    "visual": "Bright, colourful close-up product shots, one new angle every 2 to 3 seconds. White caption boxes with the key word highlighted in blue or red.",
+    "speaking": "Steady, fast, upbeat (3 words/s). Short sentences, with 'Plus' and 'Heck, there's even' as bridges between features."
+  },
+  {
+    "at": "2026-12-12T18:56:14+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg14RvJtkzO/",
+    "why": "It has very low engagement (1.8 per 1,000 followers). The caption is an app ad with a plain 'open the app' pitch and no hook or story. Learn from it as a negative example: a sales ask with no curiosity gets ignored.",
+    "hook_pattern": "Want to practice [thing]? Open [app] now (weak: avoid this pattern)",
+    "structure": [
+      "Question or practice material",
+      "Plain pitch to open the app",
+      "Hashtags"
+    ],
+    "visual": "No video data available. Likely a static question card, as is typical for exam-prep accounts.",
+    "speaking": "No speech available."
+  },
+  {
+    "at": "2026-12-12T18:56:14+00:00",
+    "permalink": "https://www.instagram.com/reel/DgxU8nWRZf0/",
+    "why": "The line 'Let him cook' is a meme phrase that signals something good is being made and invites viewers to watch the whole process. A satisfying build-up, rather than a pitch, is why it reached 4.2M views.",
+    "hook_pattern": "Let [character] cook. He's making [something] in [tool]",
+    "structure": [
+      "Meme-phrase caption",
+      "Process timelapse of the creation",
+      "Satisfying finished result"
+    ],
+    "visual": "Screen recording of the tool building a design step by step, with no speech.",
+    "speaking": "No speech available. For us: narrate in a playful, hushed 'watch this' tone, pausing before the reveal."
   }
 ]

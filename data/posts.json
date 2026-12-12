@@ -27491,5 +27491,295 @@
     "posted_at": "2026-12-12T05:30:08+00:00",
     "checked": [],
     "slot": "11:00"
+  },
+  {
+    "id": "20261212-062844-english",
+    "created_at": "2026-12-12T06:41:03+00:00",
+    "language": "english",
+    "topic": "crop_pdf",
+    "hook_style": "how_to",
+    "format": "boss_junior",
+    "pace": "natural",
+    "distance": null,
+    "answer": null,
+    "idea": "",
+    "plan_reason": "testing a less-tried tool; hook style: best so far; format: best so far; pace: best so far",
+    "title": "Sharma Uncle and the Fat Margins",
+    "hook": "Cut PDF margins? Watch this.",
+    "seconds": 21.1,
+    "script": {
+      "title": "Sharma Uncle and the Fat Margins",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Cut PDF margins? Watch this.",
+          "emphasis": [
+            "margins"
+          ],
+          "voice": "Sharma Uncle is shouting at Pappu... how do you trim a PDF's margins?",
+          "say": "Sharma Uncle is shouting at Pappu how do you trim a PDF's margins?",
+          "label": "10:05 AM",
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": -0.8,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Form says, no big white borders!",
+          "say": "Form says, no big white borders!",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": -0.8,
+              "look": "camera",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "form.pdf",
+              "size": "1.1 MB",
+              "message": "Remove extra margins"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Pappu tried scissors on the screen!",
+          "say": "Pappu tried scissors on the screen!",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": -0.9,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "point",
+              "x": 0.8,
+              "look": "camera",
+              "float": {
+                "text": "✂️ ???",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "But that is not the fix.",
+          "say": "But that is not the fix.",
+          "label": null,
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": -0.9,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.8,
+              "look": "left"
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.1,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Crop PDF",
+          "emphasis": [
+            "Crop PDF"
+          ],
+          "voice": "Chinki said... open Crop PDF.",
+          "say": "Chinki said open Crop PDF.",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.2,
+              "look": "right"
+            },
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": 1.05,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "CROP PDF"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Drag. Trim. Done.",
+          "emphasis": [
+            "Trim"
+          ],
+          "voice": "Docu, help! Drag the edges... done!",
+          "say": "Docu, help! Drag the edges done!",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.7,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": -0.7,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "form.pdf",
+              "size": "",
+              "message": "Cropped"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "Sharma Uncle went quiet. Then... \"Beta, how?\"",
+          "say": "Sharma Uncle went quiet. Then \"Beta, how?\"",
+          "label": null,
+          "set": "office",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": -0.8,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Save this. Try I love documents dot A I.",
+          "say": "Save this. Try ilovedocuments.ai",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "phone",
+              "x": 0.2,
+              "look": "camera",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Pappu cut the screen. Chinki cut the margins. 😄\nCrop PDF trims white borders in seconds, free, no sign-up.\nWho is your Sharma Uncle? Comment below!\nilovedocuments.ai",
+      "hashtags": [
+        "#PDFTips",
+        "#CropPDF",
+        "#FormFilling",
+        "#India",
+        "#Reels"
+      ]
+    },
+    "caption": "Pappu cut the screen. Chinki cut the margins. 😄\nCrop PDF trims white borders in seconds, free, no sign-up.\nWho is your Sharma Uncle? Comment below!\nilovedocuments.ai\n\n#PDFTips #CropPDF #FormFilling #India #Reels",
+    "video": "20261212-062844-english.mp4",
+    "media_id": "17997653090995216",
+    "permalink": "https://www.instagram.com/reel/Dg1ruOaM1n9/",
+    "posted_at": "2026-12-12T07:30:12+00:00",
+    "checked": [],
+    "slot": "13:00"
   }
 ]

@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-12T05:55:16+00:00
+Updated 2026-12-12T07:30:13+00:00
 
-Reels made: 94. Posted: 84. Measured: 82.
+Reels made: 95. Posted: 85. Measured: 82.
 
 ## english: results by topic
 
@@ -86,25 +86,25 @@ Reels made: 94. Posted: 84. Measured: 82.
 
 **Keep**
 
-- Lead with a concrete, relatable pain point or specific question in the hook (e.g. "Aadhaar PDF won't open?", "Can one selfie become an ID photo?"). These how_to hooks make up 3 of the top 5 non-manual reels, with 301, 359 and 191 scores. Evidence is thin, since each topic has only one or two posts.
-- Pick everyday document tasks that people urgently need: remove_background (ID photo), unlock_aadhaar and passport_photo. These topics beat the PDF-utility topics such as delete_pages, protect_pdf and compress_pdf_kb.
-- Keep the format short, about 20-22s. The top non-manual reels run 20-22s. The 30s+ formats (word_to_pdf 30s, jpg_to_pdf 31s, cheat_sheet 32s) score 99-114. Only 3 reels are over 30s, so this is a weak signal.
-- Show a visible before/after or a single clear outcome. same_task_before_after is the best non-manual format at 359, with 6.2s average watch and 2 saves.
-- Story or question hooks with a named character can hold attention. word_to_pdf (8.1s), compress_image (7.9s) and pdf_to_word (7.2s) have the best average watch among the story posts. That watch time did not turn into shares or saves, so treat it as retention only.
+- Lead with a concrete, relatable pain point or question that a viewer instantly recognizes (e.g. 'Can one selfie become an ID photo?', "Aadhaar PDF won't open?"). The top designed reels (scores 359 and 301) both do this, and they reached 450 and 364 views.
+- Show a visible before/after transformation or a single clear outcome. The remove_background same_task_before_after reel is the best designed reel, and the how_to hooks on Aadhaar and passport photo also scored above 190.
+- Use Indian government and ID document tasks (photo, Aadhaar, passport) as topics. These three took the top designed-reel slots, though there are only 3 to 5 posts, so this is a pattern and not proof.
+- Keep runtime around 20 to 22s. The top four designed reels run 21 to 22s, and the weakest runs of 16s or less also scored low, but length is mixed with topic here, so treat it as a soft guide.
+- Aim for avg watch of 6s or more. Every reel at 6s or more scored 94 or above, and the stronger reels cluster at 6 to 9s. Story and curiosity hooks with a named person (Meena, Rohan, Meera, Priya) hold watch time well at 6.6 to 8.1s, but they have not yet turned that into views.
 
 **Avoid**
 
-- Weak hooks that open on a generic offer or on abstract claims, such as "Extra pages in your PDF?", "1 forward is all it takes." and "Stop paying the cyber cafe for these 5 things". These have the lowest average watch, between 3.3s and 4.1s.
-- Long list or cheat-sheet formats (cheat_sheet 32s, best_under_budget_list). Both score low, with average watch of 4.1s and 3.6s.
-- Niche PDF-utility topics with a size-limit angle (compress_pdf_kb, protect_pdf, delete_pages, resize_image). All scored 55-92, with 0 shares and almost no saves.
-- Hooks that name a character but give no payoff or problem, such as "Pappu vs Chinki" and "Will Pappu's photo fit three forms?". They average 3.6-4.6s of watch.
-- Treating the top scores as proof. The two highest-scoring reels are manual posts ("#ilovedocuments" and a website plug). Their score comes from 18 shares on 254 views and 352 views from the same audience, which looks like a social or in-group effect. It does not show that a hook style works. There are 0 comments across nearly all reels, and views are 55-450, so the sample is small.
+- Abstract or benefit-led hooks with no visible problem: 'Your PDF is 5 MB. The form says 200 KB.', '1 forward is all it takes.', and 'Stop paying the cyber cafe for these 5 things'. All three have the lowest avg watch (3.3 to 4.1s) and score 99 or below.
+- Niche, low-demand PDF utility topics such as protect_pdf, delete_pages, compress_pdf_kb and resize_image. They sit at the bottom with 83 to 138 views and 3.3 to 4.6s watch.
+- Cheat-sheet or list formats (cheat_sheet_5_tools, best_under_budget_list), myth_buster and explainer. Their avg watch is 3.3 to 4.1s, so viewers leave early.
+- Hooks in the 'Pappu vs Chinki' or 'Pappu had 2 minutes' style. They score 90 to 119 and watch time is only 3.8 to 5.6s, so the repeated character has not earned attention.
+- Bottom-ranked reels all have 0 likes and 0 shares. Nothing in them gives viewers a reason to engage, and there is no clear CTA or relatable moment.
 
 **Next Tests**
 
-- Make 2-3 more ID-photo or selfie reels (remove_background, passport_photo) with the "Can one selfie become...?" hook. Hold length at about 20s. This checks whether the topic and hook repeat their lead or whether it was a one-off.
-- Re-run the same topic (unlock_aadhaar) with the same how_to hook in a different format, such as a before/after. Compare against the two existing deadline_story posts, which scored 301 and 129 on the same hook. This isolates format from hook.
-- Add an explicit share or save prompt ("send this to someone filling a form") to a how_to reel. The manual posts got shares (18, 7) while most reels got 0. This tests whether a call to action can bring in shares.
+- Re-run the same hook with a different topic. Take the winning 'Can one selfie become an ID photo?' before/after format and apply it to signature, resize_image and compress_pdf_kb. If those score well, the format is the driver and not the topic.
+- Test the relatable-pain 'X won't open?' hook against the story hook on the same topic. 'Aadhaar PDF won't open?' scored 301 and 129 on two posts, so post a third and compare it with a story version to separate the hook effect from random variation.
+- Test a shorter, tighter opening: show the finished result in the first 1 to 2s, then the steps. Compare avg watch against the 3.3 to 4.6s low performers, using the same topic where possible.
 
 ## hinglish: results by topic
 
@@ -193,6 +193,7 @@ Reels made: 94. Posted: 84. Measured: 82.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-12 | english | crop_pdf | boss_junior | Cut PDF margins? Watch this. |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dg1ruOaM1n9/) |
 | 2026-12-12 | hinglish | id_card_print | secret_answer | Poora Aadhaar number mat bhejo! |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dg1druYvm1E/) |
 | 2026-12-11 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 435 | 9.6 | 11 | 0 | 0 | 3 |  | [open](https://www.instagram.com/reel/DgzvmA3hW7T/) |
 | 2026-12-11 | english | id_card_print | result_first_trick | Front and back on ONE page? | 164 | 6.9 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DgzHWVkAZn9/) |

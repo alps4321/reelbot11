@@ -22839,7 +22839,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "11:00",
     "metrics": {
@@ -22899,6 +22900,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 2,
+        "avg_watch_s": 6.7
+      },
+      {
+        "at": "2026-12-12T04:26:13+00:00",
+        "hours": 120,
+        "views": 208,
+        "reach": 166,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 6.7
       }
     ]
@@ -24780,7 +24792,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "11:00",
     "metrics": {
@@ -24828,6 +24841,17 @@
         "shares": 1,
         "saved": 0,
         "total_interactions": 1,
+        "avg_watch_s": 6.4
+      },
+      {
+        "at": "2026-12-12T04:26:10+00:00",
+        "hours": 72,
+        "views": 438,
+        "reach": 382,
+        "likes": 0,
+        "comments": 0,
+        "shares": 1,
+        "saved": 0,
         "avg_watch_s": 6.4
       }
     ]
@@ -25700,7 +25724,8 @@
     "posted_at": "2026-12-10T05:30:10+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "11:00",
     "metrics": {
@@ -25736,6 +25761,17 @@
         "shares": 9,
         "saved": 11,
         "total_interactions": 39,
+        "avg_watch_s": 9.8
+      },
+      {
+        "at": "2026-12-12T04:26:08+00:00",
+        "hours": 48,
+        "views": 1792,
+        "reach": 1470,
+        "likes": 19,
+        "comments": 0,
+        "shares": 9,
+        "saved": 11,
         "avg_watch_s": 9.8
       }
     ]
@@ -26579,7 +26615,8 @@
     "permalink": "https://www.instagram.com/reel/Dgy48c_TXA4/",
     "posted_at": "2026-12-11T05:30:11+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "11:00",
     "metrics": {
@@ -26599,6 +26636,17 @@
         "views": 284,
         "reach": 244,
         "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 5.9
+      },
+      {
+        "at": "2026-12-12T04:26:06+00:00",
+        "hours": 24,
+        "views": 302,
+        "reach": 259,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saved": 0,

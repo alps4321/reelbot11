@@ -1,14 +1,15 @@
 # Live reel stats
 
-Updated 13 Dec 2026, 05:56 PM India time (refreshed about every 5 minutes)
+Updated 13 Dec 2026, 07:22 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-13 | HDFC NetBanking ya app statement ka password: Cust | 60 | +0 | 0 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg45kd-CXGu/) |
 | 2026-12-13 | Slides to PDF with no app and no sign-up. Pappu le | 128 | +0 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg4P81HvPc_/) |
-| 2026-12-13 | e-Aadhaar printout bhi utna hi valid hai. UIDAI ke | 666 | +0 | 5.1 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg4CgMhhVhH/) |
-| 2026-12-12 | e-PAN ka password: apni DOB, DDMMYYYY format mein, | 216 | +6 | 7.2 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg2VKXLiYvS/) |
-| 2026-12-12 | Pappu cut the screen. Chinki cut the margins. 😄 | 192 | +6 | 5.8 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg1ruOaM1n9/) |
-| 2026-12-12 | Aadhaar ki copy bhejne se pehle masked Aadhaar yaa | 1955 | +1 | 8.1 | 13 | 0 | 3 | 2 | [open](https://www.instagram.com/reel/Dg1druYvm1E/) |
+| 2026-12-13 | e-Aadhaar printout bhi utna hi valid hai. UIDAI ke | 674 | +8 | 5.1 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg4CgMhhVhH/) |
+| 2026-12-12 | e-PAN ka password: apni DOB, DDMMYYYY format mein, | 217 | +1 | 7.2 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg2VKXLiYvS/) |
+| 2026-12-12 | Pappu cut the screen. Chinki cut the margins. 😄 | 192 | +0 | 5.8 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg1ruOaM1n9/) |
+| 2026-12-12 | Aadhaar ki copy bhejne se pehle masked Aadhaar yaa | 1956 | +1 | 8.1 | 13 | 0 | 3 | 2 | [open](https://www.instagram.com/reel/Dg1druYvm1E/) |
 | 2026-12-11 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 625 | +0 | 9.2 | 19 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DgzvmA3hW7T/) |
 | 2026-12-11 | Front and back on one A4 page. Easy. Who needs thi | 165 | +0 | 6.9 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgzHWVkAZn9/) |
 | 2026-12-11 | HDFC NetBanking ya app se download ki statement ka | 304 | +0 | 5.9 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgy48c_TXA4/) |
@@ -21,7 +22,7 @@ Updated 13 Dec 2026, 05:56 PM India time (refreshed about every 5 minutes)
 | 2026-12-08 | HDFC NetBanking ya app se download ki statement ka | 302 | +0 | 7.3 | 3 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgsBfjgKPE9/) |
 | 2026-12-08 | Pappu ka Aadhaar PDF khula 1 minute pehle! Passwor | 179 | +0 | 5.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgrYG7CseSv/) |
 | 2026-12-08 | e-PAN PDF ka password PAN number nahi, apni date o | 260 | +0 | 7.2 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgrKPTRq8Z7/) |
-| 2026-12-07 | Aadhaar PDF ka password: pehle 4 letters CAPITAL + | 310 | +1 | 8.1 | 0 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/DgpdEgGtMTV/) |
+| 2026-12-07 | Aadhaar PDF ka password: pehle 4 letters CAPITAL + | 310 | +0 | 8.1 | 0 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/DgpdEgGtMTV/) |
 | 2026-12-07 | Pappu fixed his PDF with seconds left. Edit PDF ad | 131 | +0 | 5.5 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgozBuCpvfs/) |
 | 2026-12-07 | Aadhaar ka print out nakli nahi hota. UIDAI ke his | 208 | +0 | 6.7 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgomAi-TYy_/) |
 | 2026-12-06 | Pappu renamed the file. Chinki compressed it. Save | 119 | +0 | 4.6 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgnPjfsiyw9/) |
@@ -53,4 +54,3 @@ Updated 13 Dec 2026, 05:56 PM India time (refreshed about every 5 minutes)
 | 2026-11-28 | e-PAN ka password PAN number nahi hota. Birthday D | 936 | +0 | 8.0 | 12 | 1 | 0 | 5 | [open](https://www.instagram.com/reel/DgSCW0BvYwF/) |
 | 2026-11-28 | Your iPhone photo opens fine, but the form says wr | 169 | +0 | 7.1 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgRoCPAgezW/) |
 | 2026-11-28 | Aadhaar ka print out lene se pehle doubt tha? UIDA | 150 | +0 | 5.2 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgRaeCMhwbc/) |
-| 2026-11-27 | Aadhaar PDF ka password number nahi, naam ke 4 CAP | 1414 | +0 | 7.6 | 19 | 0 | 12 | 20 | [open](https://www.instagram.com/reel/DgPsFnATBVV/) |

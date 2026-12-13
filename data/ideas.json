@@ -1,65 +1,5 @@
 [
   {
-    "tool": "signature_bg_remover",
-    "format": "cross_and_tick_verdict",
-    "hook_en": "Is your signature photo actually worth uploading? Not with that background.",
-    "hook_hinglish": "Kya teri signature photo upload karne layak hai? Is background ke saath nahi.",
-    "angle": "A signature on a crumpled paper gets a cross. After background removal on a clean white page it gets a tick.",
-    "from": "https://www.instagram.com/reel/DgPVIEYPUmp/",
-    "added": "2026-12-05T12:34:42+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "spec_stack_proof",
-    "hook_en": "Aadhaar PDF locked again? Here are 3 steps and it's open.",
-    "hook_hinglish": "Aadhaar PDF phir se locked? 3 steps mein khul jayegi.",
-    "angle": "A character is stuck at a padlock on an e-Aadhaar PDF. Three fast panels show the file going in, the password step, and the unlocked PDF.",
-    "from": "https://www.instagram.com/reel/DgkJn0bStW8/",
-    "added": "2026-12-05T12:34:42+00:00",
-    "used": 0
-  },
-  {
-    "tool": "jpg_to_pdf",
-    "format": "blind_ab_verdict",
-    "hook_en": "Which upload will get rejected: the photo or the PDF?",
-    "hook_hinglish": "Kaun si upload reject hogi: photo ya PDF?",
-    "angle": "Two characters submit a document, one as a loose JPG and one as a clean PDF. Only the PDF gets a tick.",
-    "from": "https://www.instagram.com/reel/DgjiUpkI2PH/",
-    "added": "2026-12-05T12:34:42+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "looks_like_but_does_more",
-    "hook_en": "This looks like a plain PDF tool, but it fixes your upload error in 5 seconds.",
-    "hook_hinglish": "Ye ek simple PDF tool lagta hai, par ye 5 second mein tumhara upload error theek kar deta hai.",
-    "angle": "A character's 4 MB scan keeps failing on a 200 KB form limit. The tool shrinks it to 180 KB and the form accepts it.",
-    "from": "https://www.instagram.com/reel/DgkhSToRbXP/",
-    "added": "2026-12-06T09:58:00+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "looks_like_but_does_more",
-    "hook_en": "One selfie, and it turns into a passport photo that gets accepted.",
-    "hook_hinglish": "Ek selfie, aur wo ban jaati hai passport photo jo form mein accept ho jaati hai.",
-    "angle": "A student has only a phone selfie against a messy wall. The tool gives a clean white background and the right size, and the portal says accepted.",
-    "from": "https://www.instagram.com/reel/DgkhSToRbXP/",
-    "added": "2026-12-06T09:58:00+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "no_wait_instant_fix",
-    "hook_en": "Six separate documents, one file, and it takes less time than finding your pen.",
-    "hook_hinglish": "Chhe alag documents, ek file, aur pen dhundhne se kam time lagta hai.",
-    "angle": "A job seeker has the portal's single-upload rule and six scattered PDFs. The pages join in order and the upload goes through.",
-    "from": "https://www.instagram.com/reel/DgkhSToRbXP/",
-    "added": "2026-12-06T09:58:00+00:00",
-    "used": 0
-  },
-  {
     "tool": "resize_signature_kb",
     "format": "deadline_story",
     "hook_en": "Your form is due tonight and your signature file is too big.",
@@ -797,6 +737,66 @@
     "angle": "Hard way: re-sign on paper again and again. Easy way: upload once and the size panel lands at 15 KB. End with the save-this-for-your-next-form line and the site name on screen.",
     "from": "https://www.instagram.com/reel/Dg1pUp6IWYW/",
     "added": "2026-12-12T18:56:14+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "secret_answer",
+    "hook_en": "Your form says 'max 200 KB' and your PDF is 4 MB. Here's the trick nobody tells you.",
+    "hook_hinglish": "Form bol raha hai 'max 200 KB' aur tumhari PDF 4 MB ki hai. Ye trick koi nahi batata.",
+    "angle": "A student is stuck at an upload error the night before the deadline. The narrator reveals the one place that shrinks the file to under 200 KB, and the panel shows the size going from 4 MB to 190 KB.",
+    "from": "https://www.instagram.com/reel/Dg25YYKOR3Q/",
+    "added": "2026-12-13T18:27:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "superlative_feature_stack",
+    "hook_en": "This is not a normal photo resizer. It gets your photo to exactly 20-50 KB.",
+    "hook_hinglish": "Ye normal photo resizer nahi hai. Ye tumhari photo ko exactly 20-50 KB mein la deta hai.",
+    "angle": "A 3D character tries three bad resizers, then the narrator stacks three facts about our tool as big-number panels: 20-50 KB, free, no download.",
+    "from": "https://www.instagram.com/reel/Dg37Uzqou1K/",
+    "added": "2026-12-13T18:27:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "free_feature_checklist",
+    "hook_en": "Students, these 4 document jobs cost money at a cyber cafe. Here they are free.",
+    "hook_hinglish": "Students, ye 4 document ke kaam cyber cafe mein paise lete hain. Yahan free hain.",
+    "angle": "A character walks past a cyber cafe price board and ticks off four jobs on our site: unlock Aadhaar, compress, merge, sign. Each tick shows ₹0.",
+    "from": "https://www.instagram.com/reel/DgznXGLxjGo/",
+    "added": "2026-12-13T18:27:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "superlative_feature_stack",
+    "hook_en": "The fastest passport photo you'll ever make, with no studio and no queue.",
+    "hook_hinglish": "Sabse fast passport photo jo tum bana sakte ho, na studio, na line.",
+    "angle": "A character with a selfie gets a correct-size passport photo in three panels: background removed, size set, ready to print.",
+    "from": "https://www.instagram.com/reel/Dg40P0gP54K/",
+    "added": "2026-12-13T18:27:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "two_friends",
+    "hook_en": "Share this with the friend who sends 7 separate PDFs for one application.",
+    "hook_hinglish": "Ye us dost ko bhejo jo ek application ke liye 7 alag PDF bhejta hai.",
+    "angle": "Two friends: one uploads 7 files and the portal rejects them. The other merges them into one in seconds. The narrator ends on the save-for-your-next-form call to action.",
+    "from": "https://www.instagram.com/reel/Dg25YYKOR3Q/",
+    "added": "2026-12-13T18:27:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "secret_answer",
+    "hook_en": "The signature size error that makes everyone panic has a 10-second fix.",
+    "hook_hinglish": "Signature size error jo sabko panic karata hai, uska 10 second ka fix hai.",
+    "angle": "A job seeker's signature is rejected for being over 20 KB. The narrator reveals the fix, and the panel shows 80 KB becoming 15 KB.",
+    "from": "https://www.instagram.com/reel/Dg25YYKOR3Q/",
+    "added": "2026-12-13T18:27:35+00:00",
     "used": 0
   }
 ]

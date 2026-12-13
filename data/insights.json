@@ -1,92 +1,5 @@
 [
   {
-    "at": "2026-12-06T12:34:03+00:00",
-    "permalink": "https://www.instagram.com/reel/DgmsCcksAJE/",
-    "why": "It puts a fantasy (a video game, GTA6) onto real life with one on-screen line and a game-style minimap overlay. Viewers get the joke at once and rewatch the walk-up to the car. It is also a creator with a huge following showing a car people want.",
-    "hook_pattern": "My [day/plan]: [real thing] + [famous game/thing]! (real life shown as the game)",
-    "structure": [
-      "On-screen title states the joke in one line",
-      "Walk toward the hero object from behind, as in a game camera",
-      "Game HUD overlay (minimap, prompt ring) stays on screen",
-      "Interact with the object (open the door)",
-      "End on the payoff without a pitch"
-    ],
-    "visual": "Third-person shot from behind, a bright yellow car against a plain road, a serif title at the top and a GTA-style minimap in the corner.",
-    "speaking": "No speech. Music and the visuals carry it, and the pace is slow and confident."
-  },
-  {
-    "at": "2026-12-06T12:34:03+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgmum3Jycwr/",
-    "why": "A bold, slightly shocking claim ('this should be illegal') opens at 0.0 s, and every claim after it is proved on screen straight away (drone comparison, water splash, phone being pushed). The fast cuts and word-by-word captions keep people watching.",
-    "hook_pattern": "This [ordinary thing] should be illegal! (then prove each claim with a demo)",
-    "structure": [
-      "Outrageous claim in the first words, with a title card",
-      "Name the product and its one big spec (25,000 RPM)",
-      "Compare it with something powerful (a drone)",
-      "Run a quick stunt for each claim (pushing, drying, splashing)",
-      "Give a practical spec (battery)",
-      "Close with a share line"
-    ],
-    "visual": "Close-up handheld demos with a bold caption box, coloured backlighting that changes per scene, and highlighted keywords in the subtitles.",
-    "speaking": "Fast, about 4 words a second, with almost no pauses (0.9 per 10 s). Excited and loud on 'powerful', and the stress falls on the numbers."
-  },
-  {
-    "at": "2026-12-06T12:34:03+00:00",
-    "permalink": "https://www.instagram.com/reel/DfvRKT_GfOm/",
-    "why": "It is a relatable work scenario ('the client called, the contract needs updates') that ends in a quick fix, so the viewer sees the pain and the relief. Its engagement per 1,000 followers is good for a brand account.",
-    "hook_pattern": "The [boss/client] called, and [document] needs changes. Here's the quick fix.",
-    "structure": [
-      "Show the trigger (a client call)",
-      "Show the document that needs editing",
-      "Fix it in a few steps",
-      "Show the finished, updated document"
-    ],
-    "visual": "Short screen-recording style or a stylised office scene around a document.",
-    "speaking": "No speech, so it relies on a caption and on music."
-  },
-  {
-    "at": "2026-12-06T12:34:03+00:00",
-    "permalink": "https://www.instagram.com/reel/DfrPgZ4vTS0/",
-    "why": "A buying-guide hook that promises a short list ('3 things to check') and warns against a common mistake (price and brand only). It speaks to a seasonal worry (pollution season) and makes people save the reel.",
-    "hook_pattern": "Don't make the mistake of [common choice] before [action]: check these N things",
-    "structure": [
-      "Season or situation hook",
-      "Name the common mistake",
-      "Count out 3 checks",
-      "Close with a save-worthy summary"
-    ],
-    "visual": "Product shots with numbered text cards.",
-    "speaking": "Calm and explanatory, with a clear pause between each numbered point."
-  },
-  {
-    "at": "2026-12-07T04:27:49+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgkrp0wRfXg/",
-    "why": "A bold exaggeration ('so much travel that a luxury A380 feels like an Uber') flips a status symbol into something mundane, so it reads as a flex and a joke at once. The relatable comparison makes the claim instantly understood, and the creator's large, loyal audience drives likes.",
-    "hook_pattern": "I do X so often that [impressive thing] feels like [mundane thing]",
-    "structure": [
-      "Exaggerated familiarity claim as the hook",
-      "Show the impressive thing treated casually",
-      "Pay off with the mundane comparison",
-      "Short branded sign-off"
-    ],
-    "visual": "Glossy first-person travel footage of a premium cabin, with a short caption carrying the joke.",
-    "speaking": "Casual, deadpan, unhurried. The comparison lands on the last beat."
-  },
-  {
-    "at": "2026-12-07T04:27:49+00:00",
-    "permalink": "https://www.instagram.com/reel/Df2gLaciAnS/",
-    "why": "It opens on a familiar work panic, a client calling for last-minute contract changes, and promises the tool will take the effort away. The problem is recognisable within a second.",
-    "hook_pattern": "[Authority figure] called and [document] needs changes. Here is the quick fix.",
-    "structure": [
-      "Client or boss request lands",
-      "Stress moment",
-      "Tool does the heavy lifting on screen",
-      "Calm finished document"
-    ],
-    "visual": "Screen-recorded document editing with clean, minimal UI and short text overlays.",
-    "speaking": "Light, reassuring and brisk, with a small pause before the fix."
-  },
-  {
     "at": "2026-12-07T04:27:49+00:00",
     "permalink": "https://www.instagram.com/reel/Df5FqEQii4m/",
     "why": "A running character with an 'inner voice' makes the product feel like part of a mini sitcom, so viewers follow a persona and not a feature list. The product shows up as the thing that quietly saves the day.",
@@ -844,5 +757,97 @@
     ],
     "visual": "Screen recording of the tool building a design step by step, with no speech.",
     "speaking": "No speech available. For us: narrate in a playful, hushed 'watch this' tone, pausing before the reveal."
+  },
+  {
+    "at": "2026-12-13T18:27:35+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg25YYKOR3Q/",
+    "why": "It opens by hinting at a secret ('I'll tell you a cheat'). The creator then shows a real website being explored on screen, so the payoff arrives within seconds. It ends by asking the viewer to share it with a specific kind of person, which gives the viewer a reason to send it on.",
+    "hook_pattern": "I'll tell you the secret trick to [popular thing everyone is waiting for] before you [do the obvious thing]",
+    "structure": [
+      "Tease a hidden trick tied to something everyone is excited about",
+      "Name the one place to go",
+      "Quick screen tour of 3-4 features, each with one line of benefit",
+      "Say what the viewer gets out of it, so they don't get confused or miss out",
+      "Share this with the one friend who [specific trait]"
+    ],
+    "visual": "A split screen with the creator's face on the bottom left and a movie still on the top left. After that, close-ups of a laptop screen with a finger pointing at the big headings and a cursor clicking t",
+    "speaking": "Fast and excited at about 3.8 words per second, in a confiding tone, with very short pauses. Emphasis lands on the secret and on the payoff words."
+  },
+  {
+    "at": "2026-12-13T18:27:35+00:00",
+    "permalink": "https://www.instagram.com/reel/DgznXGLxjGo/",
+    "why": "The opening line speaks straight to students ('my student friends') and promises free stuff, so the right audience stops scrolling at once. Then the creator lists concrete freebies one after another, which makes the value feel big, and keeps looking straight into the camera.",
+    "hook_pattern": "Students, you get all of this free if you know where to look: [stack of 3-4 named freebies]",
+    "structure": [
+      "Address the audience directly, 'Students...'",
+      "Promise that a lot is free",
+      "Rapid list of named freebies",
+      "Show the website on screen",
+      "Close with a 'save money' line"
+    ],
+    "visual": "The creator holds a laptop and speaks to the camera in a selfie shot, then the shot cuts to the laptop screen with a hand pointing at the page. The page is a plain blue 'Verified Student Discounts' pa",
+    "speaking": "A continuous stream with no pauses at 3.9 words per second. Casual, like a friend talking."
+  },
+  {
+    "at": "2026-12-13T18:27:35+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg37Uzqou1K/",
+    "why": "It opens with a bold claim ('this is not a normal phone, it's a monster') and then lists specs back to back. Each spec gets its own beat, so there's always something new.",
+    "hook_pattern": "This is not a normal [thing]. Don't underestimate it because of how it looks",
+    "structure": [
+      "Bold 'not normal' claim",
+      "Warning not to judge by looks",
+      "Name the product",
+      "Spec 1 with the biggest number",
+      "Spec 2",
+      "Spec 3",
+      "Closing line"
+    ],
+    "visual": "Stock-style product shots with captions I couldn't check closely, since I only opened some of the frames.",
+    "speaking": "Quick, hyped, with no pauses at 4.5 words per second. Emphasis lands on the 'crazy' words and the numbers."
+  },
+  {
+    "at": "2026-12-13T18:27:35+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg40P0gP54K/",
+    "why": "The superlative 'world's thinnest' is the entire hook and is also on screen as a title. Each spec then gets one short caption with one big number, so the viewer can follow it with no sound.",
+    "hook_pattern": "The world's [thinnest/fastest/smallest] [thing], and here's why",
+    "structure": [
+      "Superlative claim as on-screen title",
+      "One spec per caption: weight",
+      "Material",
+      "Display size",
+      "Resolution",
+      "Brightness",
+      "Battery",
+      "Share-with-a-friend line"
+    ],
+    "visual": "Hand-held close-ups of the watch, with one big word and one yellow number per cut and a green pill label for the material.",
+    "speaking": "Steady and clear at about 3 words per second, with short pauses between specs. The numbers get the emphasis."
+  },
+  {
+    "at": "2026-12-13T18:27:35+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg4BjlKtSnE/",
+    "why": "It's a sale announcement with the price (₹497) and a coupon code in the caption. It has low engagement (2.8 per 1,000 followers), so it works as a warning of what not to copy: a bare discount offer with no story.",
+    "hook_pattern": "[Brand] sale ends today: [price] for [big number] things",
+    "structure": [
+      "Sale banner",
+      "Price",
+      "Coupon code",
+      "Deadline"
+    ],
+    "visual": "No speech and no video details I could use.",
+    "speaking": "No narration."
+  },
+  {
+    "at": "2026-12-13T18:27:35+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg2TvKPNLhx/",
+    "why": "The same sale-only approach as the other Testbook reel, and it also performed weakly (1.8 per 1,000 followers). It confirms that bare offers underperform.",
+    "hook_pattern": "[Brand] sale is LIVE: [price] for [number] exams",
+    "structure": [
+      "Sale banner",
+      "Price",
+      "Coupon code"
+    ],
+    "visual": "No speech and no video details I could use.",
+    "speaking": "No narration."
   }
 ]

@@ -14903,14 +14903,14 @@
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 1723,
-      "reach": 1438,
-      "likes": 22,
+      "views": 1725,
+      "reach": 1439,
+      "likes": 21,
       "comments": 0,
       "shares": 0,
       "saved": 4,
       "avg_watch_s": 10.2,
-      "views_last_hour": 0
+      "views_last_hour": 2
     },
     "history": [
       {
@@ -15942,14 +15942,14 @@
     ],
     "slot": "13:30",
     "metrics": {
-      "views": 390,
-      "reach": 319,
+      "views": 391,
+      "reach": 320,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 8.4,
-      "views_last_hour": 0
+      "avg_watch_s": 8.3,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -17353,14 +17353,14 @@
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 1632,
+      "views": 1634,
       "reach": 1366,
       "likes": 18,
       "comments": 0,
       "shares": 0,
       "saved": 4,
       "avg_watch_s": 8.7,
-      "views_last_hour": 1
+      "views_last_hour": 2
     },
     "history": [
       {
@@ -18753,7 +18753,7 @@
       "shares": 4,
       "saved": 8,
       "avg_watch_s": 9.9,
-      "views_last_hour": 2
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -20068,8 +20068,8 @@
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 292,
-      "reach": 240,
+      "views": 293,
+      "reach": 241,
       "likes": 6,
       "comments": 0,
       "shares": 0,
@@ -20452,14 +20452,14 @@
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 237,
-      "reach": 209,
+      "views": 238,
+      "reach": 210,
       "likes": 4,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 6.5,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -21161,14 +21161,14 @@
     ],
     "slot": "13:30",
     "metrics": {
-      "views": 318,
-      "reach": 261,
+      "views": 319,
+      "reach": 262,
       "likes": 4,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 8.2,
-      "views_last_hour": 0
+      "avg_watch_s": 8.1,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -21513,14 +21513,14 @@
     ],
     "slot": "19:30",
     "metrics": {
-      "views": 132,
-      "reach": 108,
+      "views": 133,
+      "reach": 109,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 3.7,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -22178,18 +22178,19 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 165,
-      "reach": 144,
+      "views": 166,
+      "reach": 145,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "avg_watch_s": 6.1,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -22245,6 +22246,17 @@
         "hours": 120,
         "views": 165,
         "reach": 144,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "avg_watch_s": 6.1
+      },
+      {
+        "at": "2026-12-13T00:36:57+00:00",
+        "hours": 168,
+        "views": 166,
+        "reach": 145,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -22544,8 +22556,8 @@
     ],
     "slot": "22:30",
     "metrics": {
-      "views": 118,
-      "reach": 104,
+      "views": 119,
+      "reach": 105,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -22887,7 +22899,7 @@
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 6.7,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -23212,8 +23224,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 3,
-      "avg_watch_s": 5.5
+      "avg_watch_s": 5.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -23530,14 +23542,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 309,
+      "views": 310,
       "reach": 251,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 4,
-      "total_interactions": 4,
-      "avg_watch_s": 8.2
+      "avg_watch_s": 8.1,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -23858,8 +23870,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 4,
-      "avg_watch_s": 7.2
+      "avg_watch_s": 7.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -24206,7 +24218,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "13:00",
     "metrics": {
@@ -24261,6 +24274,17 @@
         "hours": 72,
         "views": 177,
         "reach": 156,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 5.5
+      },
+      {
+        "at": "2026-12-13T12:26:03+00:00",
+        "hours": 120,
+        "views": 179,
+        "reach": 158,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -24541,13 +24565,13 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 301,
-      "reach": 244,
+      "views": 302,
+      "reach": 245,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "avg_watch_s": 7.4,
+      "avg_watch_s": 7.3,
       "views_last_hour": 0
     },
     "history": [
@@ -24879,7 +24903,7 @@
       "shares": 1,
       "saved": 0,
       "avg_watch_s": 6.4,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -25189,8 +25213,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 2,
-      "avg_watch_s": 3.8
+      "avg_watch_s": 3.8,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -25493,8 +25517,8 @@
       "comments": 0,
       "shares": 1,
       "saved": 2,
-      "total_interactions": 4,
-      "avg_watch_s": 7.0
+      "avg_watch_s": 7.0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -25837,8 +25861,8 @@
       "comments": 0,
       "shares": 9,
       "saved": 11,
-      "total_interactions": 39,
-      "avg_watch_s": 9.8
+      "avg_watch_s": 9.8,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -26120,7 +26144,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "13:00",
     "metrics": {
@@ -26130,8 +26155,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 7,
-      "avg_watch_s": 5.1
+      "avg_watch_s": 5.1,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -26167,6 +26192,17 @@
         "shares": 0,
         "saved": 1,
         "total_interactions": 7,
+        "avg_watch_s": 5.1
+      },
+      {
+        "at": "2026-12-13T12:25:59+00:00",
+        "hours": 72,
+        "views": 166,
+        "reach": 153,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
         "avg_watch_s": 5.1
       }
     ]
@@ -26434,8 +26470,8 @@
       "comments": 0,
       "shares": 3,
       "saved": 17,
-      "total_interactions": 43,
-      "avg_watch_s": 9.3
+      "avg_watch_s": 9.3,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -26767,8 +26803,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 5.9
+      "avg_watch_s": 5.9,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -27056,7 +27092,8 @@
     "posted_at": "2026-12-11T07:30:10+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "13:00",
     "metrics": {
@@ -27066,8 +27103,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 6.9
+      "avg_watch_s": 6.9,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -27092,6 +27129,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 1,
+        "avg_watch_s": 6.9
+      },
+      {
+        "at": "2026-12-13T12:25:58+00:00",
+        "hours": 48,
+        "views": 165,
+        "reach": 151,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 6.9
       }
     ]
@@ -27387,13 +27435,13 @@
     "slot": "19:00",
     "metrics": {
       "views": 625,
-      "reach": 540,
+      "reach": 542,
       "likes": 19,
       "comments": 0,
       "shares": 0,
       "saved": 3,
-      "total_interactions": 23,
-      "avg_watch_s": 9.2
+      "avg_watch_s": 9.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -27680,8 +27728,8 @@
       "comments": 0,
       "shares": 3,
       "saved": 2,
-      "total_interactions": 18,
-      "avg_watch_s": 8.1
+      "avg_watch_s": 8.1,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -27998,18 +28046,19 @@
     "permalink": "https://www.instagram.com/reel/Dg1ruOaM1n9/",
     "posted_at": "2026-12-12T07:30:12+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 184,
-      "reach": 164,
+      "views": 192,
+      "reach": 167,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 5.9
+      "avg_watch_s": 5.8,
+      "views_last_hour": 6
     },
     "history": [
       {
@@ -28023,6 +28072,17 @@
         "saved": 0,
         "total_interactions": 1,
         "avg_watch_s": 5.9
+      },
+      {
+        "at": "2026-12-13T12:25:56+00:00",
+        "hours": 24,
+        "views": 192,
+        "reach": 167,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 5.8
       }
     ]
   },
@@ -28273,14 +28333,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 209,
-      "reach": 180,
+      "views": 216,
+      "reach": 186,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 7.2
+      "avg_watch_s": 7.2,
+      "views_last_hour": 6
     },
     "history": [
       {
@@ -28537,8 +28597,33 @@
     "media_id": "17943827463405648",
     "permalink": "https://www.instagram.com/reel/Dg4CgMhhVhH/",
     "posted_at": "2026-12-13T05:30:11+00:00",
-    "checked": [],
-    "slot": "11:00"
+    "checked": [
+      6
+    ],
+    "slot": "11:00",
+    "metrics": {
+      "views": 666,
+      "reach": 598,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "avg_watch_s": 5.1,
+      "views_last_hour": 0
+    },
+    "history": [
+      {
+        "at": "2026-12-13T12:25:54+00:00",
+        "hours": 6,
+        "views": 666,
+        "reach": 598,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "avg_watch_s": 5.1
+      }
+    ]
   },
   {
     "id": "20261213-062853-english",
@@ -28799,6 +28884,255 @@
     "permalink": "https://www.instagram.com/reel/Dg4P81HvPc_/",
     "posted_at": "2026-12-13T07:30:10+00:00",
     "checked": [],
-    "slot": "13:00"
+    "slot": "13:00",
+    "metrics": {
+      "views": 128,
+      "reach": 108,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "avg_watch_s": 4.1,
+      "views_last_hour": 0
+    }
+  },
+  {
+    "id": "20261213-122823-hinglish",
+    "created_at": "2026-12-13T12:39:46+00:00",
+    "language": "hinglish",
+    "topic": "bank_statement_excel",
+    "hook_style": "question",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "hdfc_statement_password",
+    "idea": "",
+    "plan_reason": "testing a less-tried tool; proven formula slot; hook style: best so far; format: best so far; pace: best so far",
+    "title": "HDFC PDF ka password: Pappu locked",
+    "hook": "HDFC statement PDF ka password kya hai?",
+    "seconds": 19.4,
+    "script": {
+      "title": "HDFC PDF ka password: Pappu locked",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "HDFC statement PDF ka password kya hai?",
+          "emphasis": [
+            "HDFC",
+            "password"
+          ],
+          "voice": "HDFC स्टेटमेंट PDF का पासवर्ड क्या है?",
+          "say": "HDFC statement PDF ka password kya hai?",
+          "label": "11:58 PM",
+          "set": "night",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Locked!",
+          "emphasis": [
+            "Locked"
+          ],
+          "voice": "पप्पू ने सब try किया... Locked!",
+          "say": "Pappu ne sab try kiya Locked!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.6,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "HDFC_statement.pdf",
+              "size": "310 KB",
+              "message": "Wrong password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Answer end mein hai",
+          "emphasis": [
+            "end mein"
+          ],
+          "voice": "चिंकी बोली, आंसर एंड में है।",
+          "say": "Chinki boli, answer end mein hai.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.8,
+              "look": "right"
+            },
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Customer ID",
+          "emphasis": [
+            "Customer ID"
+          ],
+          "voice": "NetBanking या app वाले स्टेटमेंट का... Customer ID।",
+          "say": "NetBanking ya app wale statement ka Customer ID.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "PASSWORD = CUSTOMER ID"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "NetBanking numeric User ID",
+          "emphasis": [
+            "User ID"
+          ],
+          "voice": "मतलब आपकी numeric NetBanking User ID।",
+          "say": "Matlab aapki numeric NetBanking User ID.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": -0.7,
+              "look": "camera",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "NetBanking / app downloa"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Bank Statement Converter",
+          "emphasis": [
+            "Excel"
+          ],
+          "voice": "अंकल बोले, डॉक्यू, अब Excel बना दो!",
+          "say": "Uncle bole, Docu, ab Excel bana do!",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "point",
+              "x": -0.8,
+              "look": "right",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "statement.xlsx",
+              "size": "",
+              "message": "Excel ready"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "फ्री है, ब्राउज़र में चलता है। सेव कर लो, आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Free hai, browser mein chalta hai. Save kar lo, ilovedocuments.ai",
+          "label": null,
+          "set": "park",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "wave",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "HDFC NetBanking ya app statement ka password: Customer ID. Bank Statement Converter se Excel bhi ban jata hai, free aur no sign-up. Comment karo: Pappu ne kya try kiya hoga? 😄 Save kar lo agle form ke liye. ilovedocuments.ai",
+      "hashtags": [
+        "#HDFC",
+        "#PDFPassword",
+        "#BankStatement",
+        "#Excel",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "HDFC NetBanking ya app statement ka password: Customer ID. Bank Statement Converter se Excel bhi ban jata hai, free aur no sign-up. Comment karo: Pappu ne kya try kiya hoga? 😄 Save kar lo agle form ke liye. ilovedocuments.ai\n\n#HDFC #PDFPassword #BankStatement #Excel #ilovedocuments",
+    "video": "20261213-122823-hinglish.mp4",
+    "media_id": "18147950977718912",
+    "permalink": "https://www.instagram.com/reel/Dg45kd-CXGu/",
+    "posted_at": "2026-12-13T13:30:13+00:00",
+    "checked": [],
+    "slot": "19:00"
   }
 ]

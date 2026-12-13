@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-13T19:16:27+00:00
+Updated 2026-12-13T21:42:43+00:00
 
-Reels made: 99. Posted: 89. Measured: 87.
+Reels made: 99. Posted: 89. Measured: 88.
 
 ## english: results by topic
 
@@ -196,7 +196,7 @@ Reels made: 99. Posted: 89. Measured: 87.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | hinglish | bank_statement_excel | secret_answer | HDFC statement PDF ka password kya hai? |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dg45kd-CXGu/) |
+| 2026-12-13 | hinglish | bank_statement_excel | secret_answer | HDFC statement PDF ka password kya hai? | 196 | 6.5 | 3 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/Dg45kd-CXGu/) |
 | 2026-12-13 | english | ppt_to_pdf | free_no_download_claim | Slides to PDF. Free? | 128 | 4.1 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dg4P81HvPc_/) |
 | 2026-12-13 | hinglish | id_card_print | secret_answer | e-Aadhaar printout bekaar nahi hota! | 666 | 5.1 | 1 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/Dg4CgMhhVhH/) |
 | 2026-12-12 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? | 217 | 7.2 | 0 | 0 | 0 | 0 | 185 | [open](https://www.instagram.com/reel/Dg2VKXLiYvS/) |

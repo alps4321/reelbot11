@@ -28539,5 +28539,266 @@
     "posted_at": "2026-12-13T05:30:11+00:00",
     "checked": [],
     "slot": "11:00"
+  },
+  {
+    "id": "20261213-062853-english",
+    "created_at": "2026-12-13T06:36:06+00:00",
+    "language": "english",
+    "topic": "ppt_to_pdf",
+    "hook_style": "how_to",
+    "format": "free_no_download_claim",
+    "pace": "natural",
+    "distance": null,
+    "answer": null,
+    "idea": "",
+    "plan_reason": "testing a less-tried tool; hook style: best so far; format: new test; pace: explore",
+    "title": "PowerPoint to PDF, free in the browser",
+    "hook": "Slides to PDF. Free?",
+    "seconds": 19.8,
+    "script": {
+      "title": "PowerPoint to PDF, free in the browser",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Slides to PDF. Free?",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Slides to PDF is free... and needs no download?",
+          "say": "Slides to PDF is free and needs no download?",
+          "label": "11:40 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera",
+              "float": {
+                "text": "Pay ₹500?",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "11:40 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Only a browser.",
+          "emphasis": [
+            "browser"
+          ],
+          "voice": "Pappu thought he needed a big app.",
+          "say": "Pappu thought he needed a big app.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.6,
+              "look": "right"
+            },
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "BIG APP? NO"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "No install.",
+          "emphasis": [
+            "No install"
+          ],
+          "voice": "Chinki says, no install at all.",
+          "say": "Chinki says, no install at all.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 1.05,
+              "look": "left"
+            },
+            {
+              "color": "orange",
+              "pose": "stand",
+              "x": 0.2,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "NO INSTALL"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "No sign-up.",
+          "emphasis": [
+            "No sign-up"
+          ],
+          "voice": "No sign-up. No watermark.",
+          "say": "No sign-up. No watermark.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.5,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.6,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "NO SIGN-UP"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Works on any phone.",
+          "emphasis": [
+            "phone"
+          ],
+          "voice": "It even works on your phone.",
+          "say": "It even works on your phone.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "WORKS ON MOBILE"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Files stay on your device.",
+          "emphasis": [
+            "your device"
+          ],
+          "voice": "Your file stays on your device... Docu, help!",
+          "say": "Your file stays on your device Docu, help!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": -0.5,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 0.6,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "slides.pdf",
+              "size": "1.2 MB",
+              "message": "PDF ready"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "Try PowerPoint to PDF on I love documents dot A I. Save this for your next form.",
+          "say": "Try PowerPoint to PDF on ilovedocuments.ai. Save this for your next form.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "wave",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Slides to PDF with no app and no sign-up. Pappu learned it at 11:40 PM.\nComment \"PDF\" if you need this too.\nilovedocuments.ai",
+      "hashtags": [
+        "#PowerPointToPDF",
+        "#PDFTools",
+        "#FreeTools",
+        "#OnlineForms",
+        "#iLoveDocuments"
+      ]
+    },
+    "caption": "Slides to PDF with no app and no sign-up. Pappu learned it at 11:40 PM.\nComment \"PDF\" if you need this too.\nilovedocuments.ai\n\n#PowerPointToPDF #PDFTools #FreeTools #OnlineForms #iLoveDocuments",
+    "video": "20261213-062853-english.mp4",
+    "media_id": "17994809469110330",
+    "permalink": "https://www.instagram.com/reel/Dg4P81HvPc_/",
+    "posted_at": "2026-12-13T07:30:10+00:00",
+    "checked": [],
+    "slot": "13:00"
   }
 ]

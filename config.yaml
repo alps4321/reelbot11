@@ -153,9 +153,9 @@ research:
   competitors: [iamchrischung, smallpdf, adobeacrobat, canva, trakintech, manojsaru, beebomco, techburner,
                 technicalguruji, gadgetstouse, techwiser, sharmajitechnical, testbookdotcom, unacademy, physicswallah]
   # Accounts to try once with `python -m reelbot scout --probe`; the readable ones move to competitors.
-  candidates: [iamchrischung, ilovepdf, smallpdf, adobeacrobat, canva, trakintech, manojsaru, beebomco, techburner,
-               technicalguruji, geekyranjit, techno_ruhez, gadgetstouse, techwiser, sharmajitechnical, adda247,
-               testbookdotcom, unacademy, careerwill, physicswallah, studyiq_education, careers360_official]
+  candidates: [aadhaar_official, kowshik_maridi, sarkari.yojana.updates, sarkari_csc, sarkari.yojana, tax2win,
+               instatax.ca, mygovindia, incometaxindia, digilocker_ind, carachanaranade, smart_tech_site,
+               techdropdown, wizard_aitools, ai.fiedstudio, miss.excel, adobeexpress, ilovepdf, smallpdf, adobeacrobat]
   keep_top: 25
 
 voice:

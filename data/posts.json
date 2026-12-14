@@ -12352,7 +12352,7 @@
     "slot": "11:00",
     "metrics": {
       "views": 150,
-      "reach": 131,
+      "reach": 0,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -12651,14 +12651,14 @@
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 169,
-      "reach": 147,
+      "views": 0,
+      "reach": 0,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 7.1,
-      "views_last_hour": 0
+      "avg_watch_s": 0,
+      "views_last_hour": -169
     },
     "history": [
       {
@@ -13725,14 +13725,14 @@
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 936,
-      "reach": 754,
+      "views": 0,
+      "reach": 0,
       "likes": 12,
       "comments": 1,
       "shares": 0,
       "saved": 5,
       "avg_watch_s": 8.0,
-      "views_last_hour": 0
+      "views_last_hour": -936
     },
     "history": [
       {
@@ -13831,14 +13831,14 @@
     "caption": "Docu ka magic trick 🎩✨\nPhone dekhe bina battery % aur exact umar! Calculator kholo, 5 steps karo aur apna number comment mein likho 👇\nYahi trick dost pe try karo 😄 (ye trick sirf 2026 mein chalti hai 😉)\n\nPDF aur photo ke free tools: ilovedocuments.ai\n\n#magictrick #mathtrick #calculatortrick #mindblown #ilovedocuments",
     "queued": true,
     "metrics": {
-      "views": 173,
-      "reach": 143,
+      "views": 0,
+      "reach": 0,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 8.0,
-      "views_last_hour": 1
+      "avg_watch_s": 0,
+      "views_last_hour": -173
     },
     "history": [
       {
@@ -14192,14 +14192,14 @@
     ],
     "slot": "22:30",
     "metrics": {
-      "views": 223,
-      "reach": 184,
+      "views": 0,
+      "reach": 0,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 9.1,
-      "views_last_hour": 1
+      "avg_watch_s": 0,
+      "views_last_hour": -223
     },
     "history": [
       {
@@ -14573,14 +14573,14 @@
     ],
     "slot": "01:30",
     "metrics": {
-      "views": 146,
-      "reach": 122,
+      "views": 0,
+      "reach": 0,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 6.2,
-      "views_last_hour": 1
+      "avg_watch_s": 0,
+      "views_last_hour": -146
     },
     "history": [
       {
@@ -15256,10 +15256,10 @@
       "reach": 1207,
       "likes": 25,
       "comments": 0,
-      "shares": 3,
+      "shares": 0,
       "saved": 19,
-      "avg_watch_s": 9.5,
-      "views_last_hour": 1
+      "avg_watch_s": 0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -15596,14 +15596,14 @@
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 156,
-      "reach": 140,
+      "views": 0,
+      "reach": 0,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 5.5,
-      "views_last_hour": 1
+      "avg_watch_s": 0,
+      "views_last_hour": -156
     },
     "history": [
       {
@@ -16309,14 +16309,14 @@
     ],
     "slot": "22:30",
     "metrics": {
-      "views": 2076,
-      "reach": 1701,
+      "views": 0,
+      "reach": 0,
       "likes": 28,
       "comments": 0,
       "shares": 1,
       "saved": 17,
-      "avg_watch_s": 9.3,
-      "views_last_hour": 1
+      "avg_watch_s": 0,
+      "views_last_hour": -2076
     },
     "history": [
       {
@@ -16653,13 +16653,13 @@
     "slot": "01:30",
     "metrics": {
       "views": 214,
-      "reach": 187,
+      "reach": 0,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 4.7,
-      "views_last_hour": 1
+      "avg_watch_s": 0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -17014,13 +17014,13 @@
     "slot": "07:30",
     "metrics": {
       "views": 366,
-      "reach": 308,
+      "reach": 0,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 6.7,
-      "views_last_hour": 2
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -17698,14 +17698,14 @@
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 1289,
-      "reach": 1003,
+      "views": 0,
+      "reach": 0,
       "likes": 10,
       "comments": 0,
       "shares": 4,
       "saved": 3,
-      "avg_watch_s": 9.3,
-      "views_last_hour": 1
+      "avg_watch_s": 0,
+      "views_last_hour": -1289
     },
     "history": [
       {
@@ -18019,13 +18019,13 @@
     "slot": "10:30",
     "metrics": {
       "views": 179,
-      "reach": 153,
+      "reach": 0,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "avg_watch_s": 5.6,
-      "views_last_hour": 3
+      "avg_watch_s": 0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -18380,14 +18380,14 @@
     ],
     "slot": "19:30",
     "metrics": {
-      "views": 180,
-      "reach": 159,
+      "views": 0,
+      "reach": 0,
       "likes": 4,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 6.5,
-      "views_last_hour": 1
+      "avg_watch_s": 0,
+      "views_last_hour": -180
     },
     "history": [
       {
@@ -19068,13 +19068,13 @@
     "slot": "13:30",
     "metrics": {
       "views": 134,
-      "reach": 117,
+      "reach": 0,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 5.3,
-      "views_last_hour": 1
+      "avg_watch_s": 0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -19404,13 +19404,13 @@
     "slot": "22:30",
     "metrics": {
       "views": 231,
-      "reach": 197,
+      "reach": 0,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 6.4,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -19744,14 +19744,14 @@
     ],
     "slot": "01:30",
     "metrics": {
-      "views": 304,
-      "reach": 259,
+      "views": 0,
+      "reach": 0,
       "likes": 4,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "avg_watch_s": 7.2,
-      "views_last_hour": 2
+      "avg_watch_s": 0,
+      "views_last_hour": -304
     },
     "history": [
       {
@@ -20806,14 +20806,14 @@
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 2778,
-      "reach": 2196,
+      "views": 0,
+      "reach": 2199,
       "likes": 25,
       "comments": 0,
       "shares": 1,
       "saved": 9,
       "avg_watch_s": 9.4,
-      "views_last_hour": 9
+      "views_last_hour": -2778
     },
     "history": [
       {
@@ -21841,14 +21841,14 @@
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 1104,
-      "reach": 926,
+      "views": 0,
+      "reach": 0,
       "likes": 8,
       "comments": 0,
       "shares": 0,
       "saved": 2,
-      "avg_watch_s": 8.1,
-      "views_last_hour": 1
+      "avg_watch_s": 0,
+      "views_last_hour": -1104
     },
     "history": [
       {
@@ -22184,13 +22184,13 @@
     "slot": "16:30",
     "metrics": {
       "views": 166,
-      "reach": 145,
+      "reach": 0,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "avg_watch_s": 6.1,
-      "views_last_hour": 1
+      "avg_watch_s": 0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -22904,14 +22904,14 @@
     ],
     "slot": "11:00",
     "metrics": {
-      "views": 208,
-      "reach": 166,
+      "views": 0,
+      "reach": 0,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 6.7,
-      "views_last_hour": 0
+      "avg_watch_s": 0,
+      "views_last_hour": -208
     },
     "history": [
       {
@@ -23230,14 +23230,14 @@
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 131,
-      "reach": 115,
+      "views": 0,
+      "reach": 0,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 5.5,
-      "views_last_hour": 0
+      "avg_watch_s": 0,
+      "views_last_hour": -131
     },
     "history": [
       {
@@ -23554,14 +23554,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 310,
+      "views": 0,
       "reach": 251,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 4,
       "avg_watch_s": 8.1,
-      "views_last_hour": 1
+      "views_last_hour": -310
     },
     "history": [
       {
@@ -23877,12 +23877,12 @@
     "slot": "11:00",
     "metrics": {
       "views": 260,
-      "reach": 221,
+      "reach": 0,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 7.2,
+      "avg_watch_s": 0,
       "views_last_hour": 0
     },
     "history": [
@@ -24235,14 +24235,14 @@
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 179,
-      "reach": 158,
+      "views": 0,
+      "reach": 0,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 5.5,
-      "views_last_hour": 0
+      "avg_watch_s": 0,
+      "views_last_hour": -179
     },
     "history": [
       {
@@ -24584,8 +24584,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 4,
-      "avg_watch_s": 7.3
+      "avg_watch_s": 0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -24921,14 +24921,14 @@
     ],
     "slot": "11:00",
     "metrics": {
-      "views": 438,
-      "reach": 382,
+      "views": 0,
+      "reach": 0,
       "likes": 0,
       "comments": 0,
       "shares": 1,
       "saved": 0,
-      "avg_watch_s": 6.4,
-      "views_last_hour": 0
+      "avg_watch_s": 0,
+      "views_last_hour": -438
     },
     "history": [
       {
@@ -25232,14 +25232,14 @@
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 120,
-      "reach": 105,
+      "views": 0,
+      "reach": 0,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 3.8,
-      "views_last_hour": 0
+      "avg_watch_s": 0,
+      "views_last_hour": -120
     },
     "history": [
       {
@@ -25536,14 +25536,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 231,
-      "reach": 197,
+      "views": 0,
+      "reach": 0,
       "likes": 1,
       "comments": 0,
-      "shares": 1,
+      "shares": 0,
       "saved": 2,
-      "avg_watch_s": 7.0,
-      "views_last_hour": 0
+      "avg_watch_s": 0,
+      "views_last_hour": -231
     },
     "history": [
       {
@@ -25886,7 +25886,7 @@
       "comments": 0,
       "shares": 9,
       "saved": 11,
-      "avg_watch_s": 9.8,
+      "avg_watch_s": 0,
       "views_last_hour": 0
     },
     "history": [
@@ -26174,14 +26174,14 @@
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 166,
-      "reach": 153,
+      "views": 0,
+      "reach": 0,
       "likes": 6,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "avg_watch_s": 5.1,
-      "views_last_hour": 0
+      "views_last_hour": -166
     },
     "history": [
       {
@@ -26491,13 +26491,13 @@
     "slot": "19:00",
     "metrics": {
       "views": 1978,
-      "reach": 1615,
+      "reach": 0,
       "likes": 21,
       "comments": 0,
       "shares": 3,
       "saved": 17,
-      "total_interactions": 43,
-      "avg_watch_s": 9.3
+      "avg_watch_s": 0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -26836,7 +26836,7 @@
     "slot": "11:00",
     "metrics": {
       "views": 304,
-      "reach": 261,
+      "reach": 0,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -27136,7 +27136,7 @@
     "slot": "13:00",
     "metrics": {
       "views": 165,
-      "reach": 151,
+      "reach": 0,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -27473,14 +27473,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 625,
-      "reach": 542,
+      "views": 0,
+      "reach": 0,
       "likes": 19,
       "comments": 0,
       "shares": 0,
       "saved": 3,
-      "total_interactions": 23,
-      "avg_watch_s": 9.2
+      "avg_watch_s": 9.2,
+      "views_last_hour": -625
     },
     "history": [
       {
@@ -27773,14 +27773,14 @@
     ],
     "slot": "11:00",
     "metrics": {
-      "views": 1955,
-      "reach": 1580,
+      "views": 0,
+      "reach": 0,
       "likes": 13,
       "comments": 0,
-      "shares": 3,
+      "shares": 0,
       "saved": 2,
       "avg_watch_s": 8.1,
-      "views_last_hour": 1
+      "views_last_hour": -1956
     },
     "history": [
       {
@@ -28102,14 +28102,14 @@
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 192,
-      "reach": 167,
+      "views": 0,
+      "reach": 0,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 5.8,
-      "views_last_hour": 6
+      "avg_watch_s": 0,
+      "views_last_hour": -192
     },
     "history": [
       {
@@ -28385,14 +28385,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 217,
-      "reach": 187,
+      "views": 0,
+      "reach": 0,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 7.2
+      "avg_watch_s": 7.2,
+      "views_last_hour": -217
     },
     "history": [
       {
@@ -28666,14 +28666,14 @@
     ],
     "slot": "11:00",
     "metrics": {
-      "views": 666,
-      "reach": 598,
-      "likes": 1,
+      "views": 0,
+      "reach": 0,
+      "likes": 4,
       "comments": 0,
       "shares": 0,
-      "saved": 1,
-      "avg_watch_s": 5.1,
-      "views_last_hour": 0
+      "saved": 4,
+      "avg_watch_s": 0,
+      "views_last_hour": -674
     },
     "history": [
       {
@@ -28952,14 +28952,14 @@
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 128,
-      "reach": 108,
+      "views": 0,
+      "reach": 0,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 4.1
+      "avg_watch_s": 0,
+      "views_last_hour": -128
     },
     "history": [
       {
@@ -29217,14 +29217,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 196,
-      "reach": 171,
+      "views": 0,
+      "reach": 0,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 4,
-      "avg_watch_s": 6.5
+      "avg_watch_s": 6.5,
+      "views_last_hour": -60
     },
     "history": [
       {

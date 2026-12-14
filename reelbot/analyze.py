@@ -49,6 +49,7 @@ def _from_watch(p, due):
     if not tl or not tl["samples"]:
         return False
     s = tl["samples"]
+    s = watch.drop_glitches(s)            # views never go down; drop Instagram's outage zeros
     latest = s[-1]
     age_h = (store.now() - store.parse(p["posted_at"])).total_seconds() / 3600
     stale = (store.now() - store.parse(latest["t"])).total_seconds() > 90 * 60
@@ -86,6 +87,10 @@ def collect(cfg, ig):
             print(f"analyze: {p['id']} failed: {e}")
             continue
         if not m:
+            continue
+        old = (p.get("metrics") or {}).get("views") or 0
+        if old >= 20 and (m.get("views") or 0) < old * 0.5:
+            print(f"analyze: {p['id']} reported {m.get('views')} views after {old}: Instagram glitch, skipped")
             continue
         if "ig_reels_avg_watch_time" in m:  # API returns milliseconds
             m["avg_watch_s"] = round(m.pop("ig_reels_avg_watch_time") / 1000, 1)

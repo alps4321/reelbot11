@@ -77,6 +77,11 @@ def run(cfg, ig):
         read += 1
         if not s:
             continue
+        best = max((x.get("views") or 0 for x in tl["samples"]), default=0)
+        if best >= 20 and (s["views"] or 0) < best * 0.5:
+            # views never go down; Instagram answers 0 during its outages (14 Dec 2026), so skip the reading
+            print(f"watch: {m['id']} reported {s['views']} views after {best}: Instagram glitch, reading skipped")
+            continue
         same = last and all(last.get(k) == s[k] for k in KEYS)
         stale = last and (store.now() - store.parse(last["t"])).total_seconds() >= 3600
         if not same or stale:
@@ -88,9 +93,21 @@ def run(cfg, ig):
     return changed
 
 
+def drop_glitches(samples):
+    """Readings that fell below half of an earlier one are Instagram glitches (it answers 0 during outages)."""
+    out, best = [], 0
+    for x in samples:
+        v = x.get("views") or 0
+        if best >= 20 and v < best * 0.5:
+            continue
+        out.append(x)
+        best = max(best, v)
+    return out
+
+
 def growth(tl, hours=1.0):
     """Views gained in the last `hours`, from the timeline."""
-    s = tl["samples"]
+    s = drop_glitches(tl["samples"])
     if len(s) < 2:
         return 0
     end = store.parse(s[-1]["t"])

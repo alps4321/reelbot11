@@ -95,14 +95,6 @@
   ],
   "decisions": [
     {
-      "id": "niche_watchlist",
-      "order": 0,
-      "question": "Replace the scout's watch list with creators in our own niche?",
-      "why": "The scout watches giant brands (Physics Wallah, Technical Guruji). None of the 25 most-viewed reels it has seen is about documents, PDFs or forms, and Instagram won't let the app search hashtags without Meta's review.",
-      "recommend": "Yes",
-      "effect": "Send Claude 10-20 Instagram handles of document / form / PDF-tips creators you see going viral (Claude can suggest some too). The scout then studies their best reels daily."
-    },
-    {
       "id": "scout_in_main",
       "order": 0.5,
       "question": "Use the scout's best ideas in the Hinglish reels, not only the 1 pm English one?",
@@ -148,6 +140,13 @@
       "order": -2,
       "move": "4:30 pm reel: fresh document news linked to a tool",
       "why": "Owner asked on 14 Dec. Each day the bot reads Google News for India (Aadhaar, UIDAI, PAN, ITR, DigiLocker, exam forms, EPFO, passport, voter ID, bank statements), from trusted outlets only and from the last 2 days. Claude picks one item people must act on and a tool that helps; the reel states only what the headline says and names the source in the caption. No fitting news: the slot tests a new tool.",
+      "status": "Doing"
+    },
+    {
+      "id": "s_niche_scout",
+      "order": -1.8,
+      "move": "Scout now watches our own field: 5 India + 7 global accounts",
+      "why": "Owner asked on 14 Dec. Before, it watched big tech and education brands and only 1 of the 25 top reels it saw was about documents. Now: Kowshik Maridi (2.3M, Aadhaar and government-service how-tos), UIDAI, MyGov India, Tax2win, Smart Tech Site; global: Adobe Acrobat, Canva, Adobe Express, Miss Excel, Wizard AI Tools, Techdropdown, Chris Chung. All tested readable through Instagram's official API. Accounts they tag get tried automatically.",
       "status": "Doing"
     },
     {

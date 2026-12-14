@@ -149,13 +149,12 @@ content:
 research:
   refresh_days: 3
   hashtags: [pdf, onlineform, sscexam, govtjobs, studytips]   # max 30 different per week (Meta limit)
-  # Business/creator accounts the daily scout studies (all checked readable on 17 Nov 2026)
-  competitors: [iamchrischung, smallpdf, adobeacrobat, canva, trakintech, manojsaru, beebomco, techburner,
-                technicalguruji, gadgetstouse, techwiser, sharmajitechnical, testbookdotcom, unacademy, physicswallah]
+  # Business/creator accounts the daily scout studies. Owner, 14 Dec 2026: watch our own field, India + global
+  # (the big tech/edu brands before this: none of their top reels was about documents). All tested readable 14 Dec.
+  competitors: [kowshik_maridi, aadhaar_official, mygovindia, tax2win, smart_tech_site,          # India: Aadhaar, govt services, ITR, useful sites
+                adobeacrobat, canva, adobeexpress, miss.excel, wizard_aitools, techdropdown, iamchrischung]   # global: PDF/design/office tools and tool-tip creators
   # Accounts to try once with `python -m reelbot scout --probe`; the readable ones move to competitors.
-  candidates: [aadhaar_official, kowshik_maridi, sarkari.yojana.updates, sarkari_csc, sarkari.yojana, tax2win,
-               instatax.ca, mygovindia, incometaxindia, digilocker_ind, carachanaranade, smart_tech_site,
-               techdropdown, wizard_aitools, ai.fiedstudio, miss.excel, adobeexpress, ilovepdf, smallpdf, adobeacrobat]
+  candidates: [sarkari_csc, sarkari.yojana, instatax.ca, smallpdf, sharmajitechnical]   # readable but no reels in the last 30 days (14 Dec)
   keep_top: 25
 
 voice:

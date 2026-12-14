@@ -256,7 +256,7 @@ def competitors():
     return rows, formats, accts, ideas, voice
 
 
-NICHE = __import__("re").compile(r"pdf|document|form|aadhaa?r|pan card|resume|passport|photo|signature|exam|govt|sarkari")
+NICHE = __import__("re").compile(r"pdf|document|form|aadhaa?r|pan card|resume|passport|photo|signature|exam|govt|sarkari|uidai|itr|income tax|excel|digilocker|yojana|scheme|certificate")
 
 
 def scout_views():

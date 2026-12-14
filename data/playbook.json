@@ -23,26 +23,26 @@
     ]
   },
   "english": {
-    "measured": 28,
-    "updated": "2026-12-13T06:28:36+00:00",
+    "measured": 29,
+    "updated": "2026-12-14T06:30:04+00:00",
     "keep": [
-      "Hooks that name a concrete, relatable pain or a visual transformation (\"Can one selfie become an ID photo?\", \"Aadhaar PDF won't open?\") held the top non-manual spots at 359 and 301. Treat this as a lead, not a proven rule, because those scores come from only 450 and 366 views.",
-      "Remove_background and unlock_aadhaar are the only topics that appear twice in the top 15 with an above-median score. Remove_background scored 359 and 114. Unlock_aadhaar scored 301 and 129. Both topics are worth another test.",
-      "Story or named-character reels hold attention fairly well: word_to_pdf 8.1s, compress_image 7.9s, pdf_to_word 7.2s, signature_bg_remover 6.6s. Keep them as a format for retention, but they have not produced saves or shares.",
-      "Keep runtimes around 20-27s. Every reel with avg_watch of 6s or more runs 21-30s. The 16-19s reels sit at 3.8-5.1s, so shorter has not helped.",
-      "Keep the explicit 'share this with someone' or website call to action. The two manual posts that mention the site or tools got 18 shares and 1 save, which is far more than any scripted reel. Their reach is similar to the scripted reels' (199 and 299), so the effect is probably the call to action and not the audience. It is also only two posts, one of them hashtag-only, so the cause is unproven."
+      "Lead with a short, concrete, relatable problem hook in question form tied to a specific task, such as 'Can one selfie become an ID photo?' or 'Aadhaar PDF won't open?'. The two best non-manual reels (scores 359 and 301) used this style, and so did the 191 reel.",
+      "Show a visible transformation or a single clear task. The before/after selfie-to-ID-photo reel scored 359 and had the most views of any non-manual reel (450).",
+      "Keep the reel at about 20-22s. The top non-manual reels were 21-22s. The 30s+ reels scored lower, with 99-114.",
+      "Use India-specific document pain points such as Aadhaar, ID photos, passport photos and government forms. These got the most views (238-450), and the Aadhaar and selfie reels had the best watch times of the how-to group (6.2-6.7s).",
+      "Make the content shareable and keep a clear call to action. The manual 'I love documents' reel got 18 shares and the story 'Meena signed...' got 7. Reels about a relatable pain point seem to get passed on, though with only a few posts this is not proven."
     ],
     "avoid": [
-      "Abstract or low-stakes hooks such as \"1 forward is all it takes.\" (protect_pdf, 83 views, 3.3s), \"Stop paying the cyber cafe for these 5 things\" (4.1s), and \"Extra pages in your PDF?\" (3.7s). Viewers leave early.",
-      "Size-limit and compress topics. compress_pdf_kb scored 92 twice at 4.1s and 4.6s, resize_image scored 90 at 3.8s, and resize_signature_kb scored 91. These are all low scores. The three compress or resize reels with comparable numbers suggest the topic may be weak, though 2-3 posts is thin.",
-      "Cheat-sheet and explainer formats (cheat_sheet 4.1s, explainer 3.7s, myth_buster 3.3s). They had the lowest watch time of the batch.",
-      "Multi-character gimmick formats (two_friends, head_to_head 'Pappu vs Chinki') have not worked: both scored 92-100 with 4.6s or less on a watch-time basis.",
-      "Hooks that don't name a pain until later. \"Any PDF or photo job – one free website 👇\" got only 1.7s average watch, the worst in the set."
+      "Compress and resize-to-KB topics (compress_pdf_kb, resize_signature_kb, compress_image) scored 91-94, with watch times of 4.1-7.9s and almost no engagement. Both compress_pdf_kb reels sit at 92.",
+      "Long story or named-character openers with a delayed payoff, such as 'Priya's interview call came at 6 PM' (96), 'Meera did everything right' (94) and 'Ravi's signature was 2 MB' (91). They got about 120-130 views and no saves or comments. The exception is Meena (143), which got 7 shares.",
+      "Abstract or generic explainer and myth-buster hooks, such as 'Extra pages in your PDF?' (88, 3.7s watch), '1 forward is all it takes' (55, 3.3s, the lowest score) and the 'Stop paying the cyber cafe' cheat sheet (99, 4.1s). Viewers drop off within 4 seconds.",
+      "Reels that got no views or no tracked data (views 0 and negative views_last_hour): crop_pdf, excel_to_pdf, convert_image, resize_image_kb, edit_pdf and resize_image. Check whether these were delivered or failed to publish before judging the hooks. Their scores are likely inflated by likes alone.",
+      "Over 30s and generic 'any PDF or photo job' hooks. The merge_pdf reel had a 1.7s average watch time, so viewers left almost immediately."
     ],
     "next_tests": [
-      "Run remove_background and unlock_aadhaar again with the same hook wording and new footage. This tells you whether the 359 and 301 scores come from the topic and hook, or just from luck at ~400 views.",
-      "Add a spoken and on-screen 'send this to someone filling a form' call to action at the end of one of the better how_to reels. Compare shares against the 0-share baseline of the scripted reels.",
-      "Test a before/after result shown in the first second (like the selfie to ID photo reel) on a topic that scored low, such as passport_photo or compress_pdf_kb. This separates the effect of the hook from the effect of the topic."
+      "Re-test the winning 'Can one selfie become an ID photo?' before/after format on a neighbouring topic (for example signature or photo-to-passport-size) at about 20s. Keep everything else fixed and see if views stay at 350+ and watch time at 6s or more. This checks whether the format or the topic is driving the result.",
+      "Run one 'Aadhaar PDF won't open?' reel a second time with a different format. The same hook scored 301 with 366 views in one version and 129 with 0 views in the other, so check whether the gap came from delivery or from the format. Also test a how-to hook on another high-pain topic, such as a PDF password or photo size rejection.",
+      "Test the same compress-to-KB topic using the 'Can one X become Y?' hook style with an on-screen before/after file size, at 20s or under. This tests whether the weak topic (92) improves with the stronger hook, or whether the topic itself is the limit."
     ]
   }
 }

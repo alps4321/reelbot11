@@ -1,41 +1,5 @@
 {
   "learned": {
-    "free_feature_checklist": {
-      "description": "Tell the story with a character ticking off a short checklist of what the free tool does with no catches (no watermark, no login, no payment), one tick per beat.",
-      "from": "https://www.instagram.com/reel/DgzuNSpRWfw/",
-      "hook_pattern": "Free [tool] with [feature], [feature] and no watermark",
-      "added": "2026-12-11T20:07:58+00:00"
-    },
-    "sale_announcement": {
-      "description": "Avoid this: it is an ad with no story, and we have nothing to sell.",
-      "from": "https://www.instagram.com/reel/Dgy3-dBt106/",
-      "hook_pattern": "Sale is coming: pass at just ₹X (weak, do not use)",
-      "added": "2026-12-11T20:07:58+00:00"
-    },
-    "should_be_illegal_reveal": {
-      "description": "Open with a narrator saying this free trick feels illegal, then act out the painful old way in 3D and show the tool finishing it in 3 easy steps, ending on the success panel.",
-      "from": "https://www.instagram.com/reel/Dg2LKePhS-5/",
-      "hook_pattern": "This [tool] should be illegal! It does [painful chore] for you in [N simple steps]",
-      "added": "2026-12-12T18:56:14+00:00"
-    },
-    "impossible_promise_proof": {
-      "description": "Narrator opens by stating something that sounds impossible about a document task, then a 3D character proves it step by step with a file panel showing before and after.",
-      "from": "https://www.instagram.com/reel/DgzIRpDRlwy/",
-      "hook_pattern": "Use [thing you can't normally have] in [place you'd never expect]",
-      "added": "2026-12-12T18:56:14+00:00"
-    },
-    "stakes_then_bar_compare": {
-      "description": "Narrator opens with a worrying deadline-style claim, then show two animated bars in the 3D scene (file size vs the limit, or time lost vs saved) so the problem is visible before the fix.",
-      "from": "https://www.instagram.com/reel/Dgz1pMxxI4v/",
-      "hook_pattern": "This is about to [wreck something you care about] and nobody is ready",
-      "added": "2026-12-12T18:56:14+00:00"
-    },
-    "plain_app_pitch_avoid": {
-      "description": "Do not use. Instead of pitching the site, tell a tiny story where a character hits a form error first, and show the site only as the fix.",
-      "from": "https://www.instagram.com/reel/Dg14RvJtkzO/",
-      "hook_pattern": "Want to practice [thing]? Open [app] now (weak: avoid this pattern)",
-      "added": "2026-12-12T18:56:14+00:00"
-    },
     "let_him_cook": {
       "description": "Narrator says 'let him cook' while a 3D character builds the finished file in the tool step by step, and finish with the success panel and a pause before the reveal.",
       "from": "https://www.instagram.com/reel/DgxU8nWRZf0/",
@@ -59,6 +23,42 @@
       "from": "https://www.instagram.com/reel/Dg1jNqbxn8U/",
       "hook_pattern": "[Everyday thing] just got costlier again — here's what it means for you",
       "added": "2026-12-14T04:30:51+00:00"
+    },
+    "one_instruction_many_results": {
+      "description": "Tell a story where one character does one small action (one upload, one tap) and a 3D panel shows several results appearing. Contrast it with the old way, where the same character repeats every step by hand.",
+      "from": "https://www.instagram.com/reel/DgFXRfsoA5Q/",
+      "hook_pattern": "N results, one instruction, zero manual work. Watch how X does it.",
+      "added": "2026-12-14T09:06:21+00:00"
+    },
+    "original_vs_remake_split": {
+      "description": "Show a messy 'before' file and the clean 'after' file side by side in a 3D panel. The narrator then walks through the tool steps that turned one into the other.",
+      "from": "https://www.instagram.com/reel/Df7YUZ7IJ32/",
+      "hook_pattern": "This viral X just got a crazy new twist: top is the original, bottom is mine.",
+      "added": "2026-12-14T09:06:21+00:00"
+    },
+    "tiny_scale_rescue": {
+      "description": "Tell a story in a miniature 3D world where tiny low-poly characters rescue a giant file or document from a problem. Each rescue step is one tool step, narrated in order.",
+      "from": "https://www.instagram.com/reel/DgivyNEon5t/",
+      "hook_pattern": "These tiny X scenes are exploding right now. Here's how to make them in N steps.",
+      "added": "2026-12-14T09:06:21+00:00"
+    },
+    "free_in_minutes_claim": {
+      "description": "Open with the exact cost or time of the problem (Rs 0, 30 seconds, 20 KB). Then let the 3D narrator show the tool doing the job in three short beats.",
+      "from": "https://www.instagram.com/reel/Df-K-ntqZVs/",
+      "hook_pattern": "This pulled millions of views, and you can make one free in minutes.",
+      "added": "2026-12-14T09:06:21+00:00"
+    },
+    "have_you_checked_deadline": {
+      "description": "A 3D character asks a question about something easy to forget, then a panel shows what goes wrong (an error or a rejected file). The tool step fixes it before a stated deadline.",
+      "from": "https://www.instagram.com/reel/Dgt1NRPNMVJ/",
+      "hook_pattern": "You keep X updated everywhere, but have you updated Y?",
+      "added": "2026-12-14T09:06:21+00:00"
+    },
+    "not_applicable": {
+      "description": "Skip this one. It gives us no pattern we can use for a narrated story.",
+      "from": "https://www.instagram.com/reel/Dg3waNSBfO9/",
+      "hook_pattern": "Not applicable (political statement)",
+      "added": "2026-12-14T09:06:21+00:00"
     }
   }
 }

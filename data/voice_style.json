@@ -1,42 +1,6 @@
 {
   "samples": [
     {
-      "wps": 4.05,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 7.5
-    },
-    {
-      "wps": 3.95,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 1.1
-    },
-    {
-      "wps": 3.17,
-      "pause_s": 0.32,
-      "lang": "hi",
-      "per_k": 8.7
-    },
-    {
-      "wps": 4.53,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 5.5
-    },
-    {
-      "wps": 1.96,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 2.7
-    },
-    {
-      "wps": 4.05,
-      "pause_s": 0.3,
-      "lang": "en",
-      "per_k": 3.2
-    },
-    {
       "wps": 3.87,
       "pause_s": 0.0,
       "lang": "hi",
@@ -239,10 +203,46 @@
       "pause_s": 0.0,
       "lang": "hi",
       "per_k": 1.0
+    },
+    {
+      "wps": 2.87,
+      "pause_s": 0.3,
+      "lang": "en",
+      "per_k": 67.5
+    },
+    {
+      "wps": 3.02,
+      "pause_s": 0.45,
+      "lang": "en",
+      "per_k": 67.4
+    },
+    {
+      "wps": 3.15,
+      "pause_s": 0.32,
+      "lang": "en",
+      "per_k": 25.0
+    },
+    {
+      "wps": 3.58,
+      "pause_s": 0.38,
+      "lang": "en",
+      "per_k": 17.3
+    },
+    {
+      "wps": 2.61,
+      "pause_s": 0.48,
+      "lang": "en",
+      "per_k": 2.5
+    },
+    {
+      "wps": 2.14,
+      "pause_s": 0.38,
+      "lang": "hi",
+      "per_k": 4.2
     }
   ],
-  "notes": "The fastest speaker here barely pauses and keeps a high pace, while the list-style speaker slows down and lets each item land with a gesture. For our narration, keep the pace brisk, say the rupee figure with extra emphasis, and add a short beat before the free reveal.",
-  "updated": "2026-12-14T04:30:51+00:00",
-  "words_per_second": 3.33,
-  "pause_s": 0.32
+  "notes": "The best speakers here start talking on the first frame and keep a steady 2.9 to 3.2 words per second. They use short pauses before each numbered step and a lift in energy on the reveal. Slower, calmer delivery works when the topic is official (the Aadhaar reel), so match pace to the topic.",
+  "updated": "2026-12-14T09:06:21+00:00",
+  "words_per_second": 3.22,
+  "pause_s": 0.33
 }

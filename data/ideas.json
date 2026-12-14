@@ -1,75 +1,5 @@
 [
   {
-    "tool": "signature_bg_remover",
-    "format": "three_checks_before_you_upload",
-    "hook_en": "Before you upload your signature, check these 3 things or the form will reject it.",
-    "hook_hinglish": "Signature upload karne se pehle ye 3 cheezein check karo, warna form reject kar dega.",
-    "angle": "Three panels show a white background, a size of 10-20 KB and a clear scan. The character fails two of them and then fixes them to get the success tick.",
-    "from": "https://www.instagram.com/reel/DfrPgZ4vTS0/",
-    "added": "2026-12-06T12:34:03+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "too_good_to_be_legal",
-    "hook_en": "Your Aadhaar PDF has a password you can't remember? This should be illegal.",
-    "hook_hinglish": "Aadhaar PDF ka password yaad nahi? Ye toh illegal hona chahiye.",
-    "angle": "A character is locked out of a downloaded Aadhaar PDF at a deadline. The narrator is shocked at how simple the unlock is, and the PDF opens on screen.",
-    "from": "https://www.instagram.com/reel/Dgmum3Jycwr/",
-    "added": "2026-12-06T12:34:03+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "real_life_as_game",
-    "hook_en": "My Sunday plan: passport photo + zero studio visits.",
-    "hook_hinglish": "Mera Sunday plan: passport photo + studio ka zero chakkar.",
-    "angle": "A low-poly character walks past a studio in a game-camera view with a quest title on top. The Passport Photo Maker finishes the 'mission' at home and shows the 'mission complete' panel.",
-    "from": "https://www.instagram.com/reel/DgmsCcksAJE/",
-    "added": "2026-12-06T12:34:03+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "client_called_quick_fix",
-    "hook_en": "The portal said 'max 200 KB' and my PDF was 4 MB. Five minutes left.",
-    "hook_hinglish": "Portal bola max 200 KB, aur mera PDF 4 MB ka tha. Bas paanch minute bache the.",
-    "angle": "A job seeker panics over an upload limit just before the deadline, shrinks the PDF, and sees the green success panel.",
-    "from": "https://www.instagram.com/reel/Df2gLaciAnS/",
-    "added": "2026-12-07T04:27:49+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "three_checks_before_you_upload",
-    "hook_en": "Three things to check before you upload your signature, or the form rejects it.",
-    "hook_hinglish": "Signature upload karne se pehle ye teen cheezein check kar lo, warna form reject kar dega.",
-    "angle": "A student's form is rejected repeatedly. The narrator walks through size, background and format, and the 10-20 KB fix finally gets accepted.",
-    "from": "https://www.instagram.com/reel/DgKKAR3vIOr/",
-    "added": "2026-12-07T04:27:49+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "inner_voice_dialogue",
-    "hook_en": "My brain said 'just send the 6 files separately.' My inner voice said 'please don't.'",
-    "hook_hinglish": "Dimaag bola 6 files alag alag bhej do. Inner voice bola please mat karo.",
-    "angle": "A character argues with their own inner voice about emailing six separate PDFs, then merges them into one neat file and the voice approves.",
-    "from": "https://www.instagram.com/reel/Df5FqEQii4m/",
-    "added": "2026-12-07T04:27:49+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "slow_reveal_story",
-    "hook_en": "This photo got rejected three times. Can you spot why before the end?",
-    "hook_hinglish": "Ye photo teen baar reject hui. End tak bata sakte ho kyun?",
-    "angle": "The narrator reveals the clues one at a time: background, size, and shadows. The Passport Photo Maker then produces an accepted photo.",
-    "from": "https://www.instagram.com/reel/DgfcvYtRlr9/",
-    "added": "2026-12-07T04:27:49+00:00",
-    "used": 0
-  },
-  {
     "tool": "unlock_aadhaar",
     "format": "so_routine_it_feels_ordinary",
     "hook_en": "I've opened so many Aadhaar PDFs that the password prompt feels like a doorbell.",
@@ -797,6 +727,76 @@
     "angle": "An accountant junior is shown a paid converter quote. A free tool turns the PDF statement into a clean Excel sheet.",
     "from": "https://www.instagram.com/reel/DgzzVWIxNgC/",
     "added": "2026-12-14T04:30:51+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "one_instruction_many_results",
+    "hook_en": "One tap, and three bulky PDFs all fit under the upload limit.",
+    "hook_hinglish": "Ek tap, aur teeno bhari PDF upload limit ke andar.",
+    "angle": "A student's three documents are each rejected for size. One drop into Compress PDF turns every file into a small KB result, with green success panels.",
+    "from": "https://www.instagram.com/reel/DgFXRfsoA5Q/",
+    "added": "2026-12-14T09:06:21+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "have_you_checked_deadline",
+    "hook_en": "You can open every app with your phone, but can you open your own Aadhaar PDF?",
+    "hook_hinglish": "Har app phone se khul jaata hai, par kya apna Aadhaar PDF khul sakta hai?",
+    "angle": "A job seeker has a form deadline tonight and the Aadhaar PDF asks for a password. Unlock Aadhaar PDF opens it and the form goes through.",
+    "from": "https://www.instagram.com/reel/Dgt1NRPNMVJ/",
+    "added": "2026-12-14T09:06:21+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "original_vs_remake_split",
+    "hook_en": "Left: a signature photo that got rejected. Right: the same one at 15 KB, accepted.",
+    "hook_hinglish": "Left mein rejected signature photo. Right mein wahi photo 15 KB mein, accepted.",
+    "angle": "The split panel shows a huge signature file with a red error beside the resized one with a green tick. The narrator shows the three steps in between.",
+    "from": "https://www.instagram.com/reel/Df7YUZ7IJ32/",
+    "added": "2026-12-14T09:06:21+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "tiny_scale_rescue",
+    "hook_en": "Tiny rescuers carry 12 scattered pages into one file before the deadline.",
+    "hook_hinglish": "Chhote rescuers 12 bikhre pages ko deadline se pehle ek file mein laate hain.",
+    "angle": "Low-poly figures drag loose pages out of a flood of folders and stack them in one PDF. Merge PDF is the rope that pulls them together.",
+    "from": "https://www.instagram.com/reel/DgivyNEon5t/",
+    "added": "2026-12-14T09:06:21+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "free_in_minutes_claim",
+    "hook_en": "A passport photo for Rs 0, in under a minute, from your own phone.",
+    "hook_hinglish": "Passport photo Rs 0 mein, ek minute se kam mein, apne phone se.",
+    "angle": "A boy is told the studio charges Rs 100 and a day of waiting. The narrator makes a correct-size photo on the site and the price tag drops to zero.",
+    "from": "https://www.instagram.com/reel/Df-K-ntqZVs/",
+    "added": "2026-12-14T09:06:21+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "have_you_checked_deadline",
+    "hook_en": "You checked your marks, but did you check your photo size before submitting?",
+    "hook_hinglish": "Marks toh check kar liye, par submit karne se pehle photo ka size check kiya?",
+    "angle": "A character reaches the last step of an exam form, and the portal says the photo must be 20-50 KB. Resize Photo to 20-50 KB fixes it in seconds.",
+    "from": "https://www.instagram.com/reel/Dgt1NRPNMVJ/",
+    "added": "2026-12-14T09:06:21+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "one_instruction_many_results",
+    "hook_en": "Ten photos of your certificates, one tap, one clean PDF.",
+    "hook_hinglish": "Certificates ki das photos, ek tap, ek saaf PDF.",
+    "angle": "A job seeker has marksheet photos scattered across the phone. JPG to PDF puts them in order as one file the portal accepts.",
+    "from": "https://www.instagram.com/reel/DgFXRfsoA5Q/",
+    "added": "2026-12-14T09:06:21+00:00",
     "used": 0
   }
 ]

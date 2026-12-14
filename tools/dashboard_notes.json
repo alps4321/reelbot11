@@ -145,8 +145,8 @@
     {
       "id": "s_niche_scout",
       "order": -1.8,
-      "move": "Scout now watches our own field: 5 India + 7 global accounts",
-      "why": "Owner asked on 14 Dec. Before, it watched big tech and education brands and only 1 of the 25 top reels it saw was about documents. Now: Kowshik Maridi (2.3M, Aadhaar and government-service how-tos), UIDAI, MyGov India, Tax2win, Smart Tech Site; global: Adobe Acrobat, Canva, Adobe Express, Miss Excel, Wizard AI Tools, Techdropdown, Chris Chung. All tested readable through Instagram's official API. Accounts they tag get tried automatically.",
+      "move": "Scout now watches our own field: 5 India + 5 global accounts",
+      "why": "Owner asked on 14 Dec. Before, it watched big tech and education brands and only 1 of the 25 top reels it saw was about documents. Now: Kowshik Maridi (2.3M, Aadhaar and government-service how-tos), UIDAI, MyGov India, Tax2win, Smart Tech Site; global: Adobe Acrobat, Canva, Adobe Express, Miss Excel, Chris Chung. Reels are ranked by how close they are to our field, so caption-only reels (no video link) still get studied. All tested readable through Instagram's official API. Accounts they tag get tried automatically.",
       "status": "Doing"
     },
     {

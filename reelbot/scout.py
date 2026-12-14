@@ -174,6 +174,8 @@ def _save(cfg, studied, result):
     fm = store.read("formats", {"learned": {}})
     for r in result.get("reels", []):
         name = re.sub(r"[^a-z0-9_]", "", (r.get("format_name") or "").lower().replace(" ", "_"))[:30]
+        if name in ("not_applicable", "none", "na", "n_a", "unknown", "other", "no_format"):
+            continue
         if name and name not in ours and name not in fm["learned"] and r.get("format_description"):
             fm["learned"][name] = {"description": r["format_description"][:400], "from": r.get("permalink", ""),
                                    "hook_pattern": r.get("hook_pattern", "")[:160], "added": store.iso()}
@@ -227,8 +229,10 @@ def run(cfg, ig, probe=False):
     state = store.read("scout", {})
     seen = set(state.get("seen", []))
     fresh, per_account = [], {}
-    for r in sorted((r for r in reels if r["permalink"] not in seen), key=lambda r: (bool(r["media_url"]), rank(r)),
-                    reverse=True):
+    # relevance first; a reel without a video link (only its caption can be studied) counts a little less,
+    # so the best creators in our field are not skipped (14 Dec: Kowshik Maridi's reels have no video link)
+    for r in sorted((r for r in reels if r["permalink"] not in seen),
+                    key=lambda r: rank(r) * (1.0 if r["media_url"] else 0.75), reverse=True):
         if per_account.get(r["account"], 0) < 2 and len(fresh) < PER_DAY:     # spread over creators
             fresh.append(r)
             per_account[r["account"]] = per_account.get(r["account"], 0) + 1

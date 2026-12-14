@@ -152,9 +152,10 @@ research:
   # Business/creator accounts the daily scout studies. Owner, 14 Dec 2026: watch our own field, India + global
   # (the big tech/edu brands before this: none of their top reels was about documents). All tested readable 14 Dec.
   competitors: [kowshik_maridi, aadhaar_official, mygovindia, tax2win, smart_tech_site,          # India: Aadhaar, govt services, ITR, useful sites
-                adobeacrobat, canva, adobeexpress, miss.excel, wizard_aitools, techdropdown, iamchrischung]   # global: PDF/design/office tools and tool-tip creators
+                adobeacrobat, canva, adobeexpress, miss.excel, iamchrischung]   # global: PDF/design/office tools and tool-tip creators
   # Accounts to try once with `python -m reelbot scout --probe`; the readable ones move to competitors.
   candidates: [sarkari_csc, sarkari.yojana, instatax.ca, smallpdf, sharmajitechnical]   # readable but no reels in the last 30 days (14 Dec)
+  # dropped 14 Dec: wizard_aitools, techdropdown (their reels are AI-video trends, not tool tips)
   keep_top: 25
 
 voice:

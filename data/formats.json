@@ -24,24 +24,6 @@
       "hook_pattern": "[Everyday thing] just got costlier again — here's what it means for you",
       "added": "2026-12-14T04:30:51+00:00"
     },
-    "one_instruction_many_results": {
-      "description": "Tell a story where one character does one small action (one upload, one tap) and a 3D panel shows several results appearing. Contrast it with the old way, where the same character repeats every step by hand.",
-      "from": "https://www.instagram.com/reel/DgFXRfsoA5Q/",
-      "hook_pattern": "N results, one instruction, zero manual work. Watch how X does it.",
-      "added": "2026-12-14T09:06:21+00:00"
-    },
-    "original_vs_remake_split": {
-      "description": "Show a messy 'before' file and the clean 'after' file side by side in a 3D panel. The narrator then walks through the tool steps that turned one into the other.",
-      "from": "https://www.instagram.com/reel/Df7YUZ7IJ32/",
-      "hook_pattern": "This viral X just got a crazy new twist: top is the original, bottom is mine.",
-      "added": "2026-12-14T09:06:21+00:00"
-    },
-    "tiny_scale_rescue": {
-      "description": "Tell a story in a miniature 3D world where tiny low-poly characters rescue a giant file or document from a problem. Each rescue step is one tool step, narrated in order.",
-      "from": "https://www.instagram.com/reel/DgivyNEon5t/",
-      "hook_pattern": "These tiny X scenes are exploding right now. Here's how to make them in N steps.",
-      "added": "2026-12-14T09:06:21+00:00"
-    },
     "free_in_minutes_claim": {
       "description": "Open with the exact cost or time of the problem (Rs 0, 30 seconds, 20 KB). Then let the 3D narrator show the tool doing the job in three short beats.",
       "from": "https://www.instagram.com/reel/Df-K-ntqZVs/",
@@ -52,12 +34,6 @@
       "description": "A 3D character asks a question about something easy to forget, then a panel shows what goes wrong (an error or a rejected file). The tool step fixes it before a stated deadline.",
       "from": "https://www.instagram.com/reel/Dgt1NRPNMVJ/",
       "hook_pattern": "You keep X updated everywhere, but have you updated Y?",
-      "added": "2026-12-14T09:06:21+00:00"
-    },
-    "not_applicable": {
-      "description": "Skip this one. It gives us no pattern we can use for a narrated story.",
-      "from": "https://www.instagram.com/reel/Dg3waNSBfO9/",
-      "hook_pattern": "Not applicable (political statement)",
       "added": "2026-12-14T09:06:21+00:00"
     }
   }

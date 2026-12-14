@@ -1,23 +1,5 @@
 {
   "learned": {
-    "free_no_download_claim": {
-      "description": "Open on a character stunned that something normally paid or heavy is free in the browser, then knock down each worry (no install, no signup, any phone) with one fast panel each.",
-      "from": "https://www.instagram.com/reel/DgzSInWRfc6/",
-      "hook_pattern": "[Thing people normally pay for] is free and needs no download, only a browser",
-      "added": "2026-12-11T20:07:58+00:00"
-    },
-    "superlative_feature_stack": {
-      "description": "Open with the biggest or worst version of a document problem, then stack three escalating details, each as a new 3D panel, and end by telling a specific kind of person to save it.",
-      "from": "https://www.instagram.com/reel/Dgzi0QNx-Bz/",
-      "hook_pattern": "This is the world's most [superlative] X, and the crazy part is Y",
-      "added": "2026-12-11T20:07:58+00:00"
-    },
-    "comment_word_bait": {
-      "description": "Avoid this: it depends on a DM promise we cannot keep, so do not build a format on it.",
-      "from": "https://www.instagram.com/reel/Dgzz2cQv12n/",
-      "hook_pattern": "Comment-word giveaway (do not use)",
-      "added": "2026-12-11T20:07:58+00:00"
-    },
     "free_feature_checklist": {
       "description": "Tell the story with a character ticking off a short checklist of what the free tool does with no catches (no watermark, no login, no payment), one tick per beat.",
       "from": "https://www.instagram.com/reel/DgzuNSpRWfw/",
@@ -59,6 +41,24 @@
       "from": "https://www.instagram.com/reel/DgxU8nWRZf0/",
       "hook_pattern": "Let [character] cook. He's making [something] in [tool]",
       "added": "2026-12-12T18:56:14+00:00"
+    },
+    "free_worth_value_stack": {
+      "description": "Open with a big rupee value the viewer would normally pay. Then have the narrator run through the free tool's steps while the panels show the file, the size and a success tick, ending with 'cost: ₹0'.",
+      "from": "https://www.instagram.com/reel/Dg208iUNSUY/",
+      "hook_pattern": "Get ₹[big number] worth of paid [thing] for free, right in your [browser/phone]",
+      "added": "2026-12-14T04:30:51+00:00"
+    },
+    "paid_app_free_alternative_list": {
+      "description": "A character is about to pay for a paid app, and the narrator reveals a free alternative. Panels show the price crossed out and the free tool succeeding, one beat per alternative.",
+      "from": "https://www.instagram.com/reel/DgzzVWIxNgC/",
+      "hook_pattern": "Save ₹[lakh] — here are free replacements for [expensive apps you think you must pay for]",
+      "added": "2026-12-14T04:30:51+00:00"
+    },
+    "cost_rise_alert": {
+      "description": "A character finds out something has become costlier. The narrator shows the price on a panel, then reveals a free tool that avoids the cost.",
+      "from": "https://www.instagram.com/reel/Dg1jNqbxn8U/",
+      "hook_pattern": "[Everyday thing] just got costlier again — here's what it means for you",
+      "added": "2026-12-14T04:30:51+00:00"
     }
   }
 }

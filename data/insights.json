@@ -1,59 +1,5 @@
 [
   {
-    "at": "2026-12-07T04:27:49+00:00",
-    "permalink": "https://www.instagram.com/reel/Df5FqEQii4m/",
-    "why": "A running character with an 'inner voice' makes the product feel like part of a mini sitcom, so viewers follow a persona and not a feature list. The product shows up as the thing that quietly saves the day.",
-    "hook_pattern": "Meet [character] and the voice in their head who keeps [relatable struggle] going",
-    "structure": [
-      "Introduce the character and the inner voice",
-      "Small comic conflict",
-      "Tool resolves it",
-      "Teaser for the next episode"
-    ],
-    "visual": "Sketch-style acting with a character and a voiced thought, then a quick product cutaway.",
-    "speaking": "Playful two-voice banter with comic timing and short pauses before punchlines."
-  },
-  {
-    "at": "2026-12-07T04:27:49+00:00",
-    "permalink": "https://www.instagram.com/reel/DgKKAR3vIOr/",
-    "why": "It ties itself to a timely buying moment (November deals) and a clear question, 'planning to upgrade?', so people who are in decision mode save it for later.",
-    "hook_pattern": "Planning to [do the big thing]? [This month] has [useful finds]",
-    "structure": [
-      "Seasonal trigger question",
-      "Quick list of options",
-      "Why now",
-      "Save-worthy recap"
-    ],
-    "visual": "Product shots with price and spec text overlays.",
-    "speaking": "Brisk, list-like and informative, with even emphasis."
-  },
-  {
-    "at": "2026-12-07T04:27:49+00:00",
-    "permalink": "https://www.instagram.com/reel/DgfcvYtRlr9/",
-    "why": "With no caption, the video carries itself and viewers watch to the end to understand it. It is a personality-led, visual-first reel that holds attention through curiosity.",
-    "hook_pattern": "A visual curiosity gap with no explanation upfront",
-    "structure": [
-      "Striking opening visual",
-      "Slow reveal",
-      "Payoff on the last beat"
-    ],
-    "visual": "Creator-led talking-head footage with minimal text.",
-    "speaking": "Calm, personal, with deliberate pauses."
-  },
-  {
-    "at": "2026-12-07T04:27:49+00:00",
-    "permalink": "https://www.instagram.com/reel/DgSuG2WBjfy/",
-    "why": "The label 'Authority Maxxing pt 1' uses a trendy named concept and a series hook, so viewers expect value and come back for part 2. The numbering signals a worthwhile series.",
-    "hook_pattern": "[Trendy named concept] pt 1: how to look like an authority",
-    "structure": [
-      "Name the concept",
-      "Give the first rule",
-      "Hint at part 2"
-    ],
-    "visual": "Direct-to-camera talking head with bold text.",
-    "speaking": "Confident, direct and punchy, with emphasis on key terms."
-  },
-  {
     "at": "2026-12-07T14:11:52+00:00",
     "permalink": "https://www.instagram.com/reel/DgpmZjEyxxH/",
     "why": "The line-up of Macs on a table shows the whole range in one shot, so the \"something for everyone\" promise is visible straight away. The talk is quick and casual, like a friend walking you through a shelf. Engagement is very low for his follower count, so this is a weak example. The useful part is th",
@@ -849,5 +795,60 @@
     ],
     "visual": "No speech and no video details I could use.",
     "speaking": "No narration."
+  },
+  {
+    "at": "2026-12-14T04:30:51+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg208iUNSUY/",
+    "why": "A big rupee figure sits on screen next to the promise of 'paid for free'. The viewer sees the value at once, and the speaker then shows real sites with their URLs. Because the proof is on screen, the claim feels safe to save.",
+    "hook_pattern": "Get ₹[big number] worth of paid [thing] for free, right in your [browser/phone]",
+    "structure": [
+      "Rupee figure and 'Paid for Free' caption over a direct-to-camera hook",
+      "Quick claim: no cost, works on any device",
+      "Item 1 shown as a site screenshot with its URL underneath",
+      "Item 2 and item 3 shown the same way",
+      "Short verdict line"
+    ],
+    "visual": "A talking head in an orange shirt fills the bottom half. Screen recordings of each site sit on top, with the URL in a black bar. A bold green rupee amount appears in the first frame.",
+    "speaking": "Fast, about 3.5 words per second, with almost no pauses. Casual and excited, with hand gestures marking each item."
+  },
+  {
+    "at": "2026-12-14T04:30:51+00:00",
+    "permalink": "https://www.instagram.com/reel/DgzzVWIxNgC/",
+    "why": "The caption and an on-screen label say 'Free ₹1 Lakh software', which makes the saving big and easy to picture. The reel then goes through a list of paid-app alternatives, each with its URL on screen, so it reads as a checklist worth saving.",
+    "hook_pattern": "Save ₹[lakh] — here are free replacements for [expensive apps you think you must pay for]",
+    "structure": [
+      "Hook with the lakh figure and 'free'",
+      "Name the paid app everyone knows (Photoshop, Premiere)",
+      "Show the free alternative site with its URL",
+      "Repeat for 3 to 5 alternatives",
+      "Closing push to save the reel"
+    ],
+    "visual": "A talking head with a label at the top. Website screenshots with URL captions fill the upper half and change every few seconds.",
+    "speaking": "Steady and conversational, with an explanatory tone. Slower than the first reel, with gestures landing on each new item."
+  },
+  {
+    "at": "2026-12-14T04:30:51+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg1jNqbxn8U/",
+    "why": "The topic is a price hike, which hits the viewer's own wallet. Asking people to share it with family gives them a reason to send it on, and the headline is timely and emotional.",
+    "hook_pattern": "[Everyday thing] just got costlier again — here's what it means for you",
+    "structure": [
+      "Bad-news headline",
+      "The numbers",
+      "Who is affected",
+      "Share prompt"
+    ],
+    "visual": "A news-style reel with price graphics and phone images (inferred from the caption, as no frames or speech were available).",
+    "speaking": "Unknown (no speech available). Probably a clear, newsreader-like tone."
+  },
+  {
+    "at": "2026-12-14T04:30:51+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg4xt1lxMFV/",
+    "why": "It names a free app up front and uses an emoji reaction in the caption. The comment-for-link bait pushed comments very high, but we cannot copy it because we cannot send DMs or links.",
+    "hook_pattern": "Free [app] that [normally costs money]",
+    "structure": [
+      "Free app named in the headline"
+    ],
+    "visual": "Unknown (no frames or speech were available).",
+    "speaking": "Unknown."
   }
 ]

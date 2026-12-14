@@ -1,18 +1,6 @@
 {
   "samples": [
     {
-      "wps": 2.66,
-      "pause_s": 0.34,
-      "lang": "hi",
-      "per_k": 9.9
-    },
-    {
-      "wps": 2.87,
-      "pause_s": 0.36,
-      "lang": "en",
-      "per_k": 10.0
-    },
-    {
       "wps": 4.05,
       "pause_s": 0.0,
       "lang": "hi",
@@ -239,10 +227,22 @@
       "pause_s": 0.35,
       "lang": "hi",
       "per_k": 3.6
+    },
+    {
+      "wps": 3.46,
+      "pause_s": 0.0,
+      "lang": "hi",
+      "per_k": 0.4
+    },
+    {
+      "wps": 1.33,
+      "pause_s": 0.0,
+      "lang": "hi",
+      "per_k": 1.0
     }
   ],
-  "notes": "The best speakers here talk fast, at about 3.8-4.5 words per second, with almost no pauses, so there's never a gap to scroll away in. They put the stress on the secret, the superlative or the big number, and they speak to one kind of viewer, such as students or the friend who needs this.",
-  "updated": "2026-12-13T18:27:35+00:00",
-  "words_per_second": 3.23,
-  "pause_s": 0.33
+  "notes": "The fastest speaker here barely pauses and keeps a high pace, while the list-style speaker slows down and lets each item land with a gesture. For our narration, keep the pace brisk, say the rupee figure with extra emphasis, and add a short beat before the free reveal.",
+  "updated": "2026-12-14T04:30:51+00:00",
+  "words_per_second": 3.33,
+  "pause_s": 0.32
 }

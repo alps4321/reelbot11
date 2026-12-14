@@ -1,65 +1,5 @@
 [
   {
-    "tool": "resize_signature_kb",
-    "format": "deadline_story",
-    "hook_en": "Your form is due tonight and your signature file is too big.",
-    "hook_hinglish": "Form aaj raat tak bharna hai aur signature ki file badi hai.",
-    "angle": "The clock counts down while the portal rejects the signature for being over 20 KB. The tool brings it to 15 KB, the tick appears and the form is submitted.",
-    "from": "https://www.instagram.com/reel/Dfsu4crFCdK/",
-    "added": "2026-12-06T09:58:00+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "relief_feeling_story",
-    "hook_en": "Less guessing the password, more getting your Aadhaar open.",
-    "hook_hinglish": "Password sochna kam, Aadhaar kholna zyada.",
-    "angle": "A character is stuck on the password prompt of an Aadhaar PDF. The tool opens it, and the narrator ends on the relief.",
-    "from": "https://www.instagram.com/reel/Dfsu4crFCdK/",
-    "added": "2026-12-06T09:58:00+00:00",
-    "used": 0
-  },
-  {
-    "tool": "bank_statement_excel",
-    "format": "before_after_upgrade",
-    "hook_en": "This bank statement went from 40 pages of PDF to one clean sheet.",
-    "hook_hinglish": "Ye bank statement 40 page ke PDF se ek saaf sheet ban gayi.",
-    "angle": "A messy statement PDF becomes sorted rows in Excel. The narrator shows the before and after side by side.",
-    "from": "https://www.instagram.com/reel/DgkhSToRbXP/",
-    "added": "2026-12-06T09:58:00+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "too_good_to_be_legal",
-    "hook_en": "This free tool should be illegal. It fixes a photo rejected for size in 3 seconds.",
-    "hook_hinglish": "Ye free tool toh illegal hona chahiye. 3 second mein photo ka size theek kar deta hai.",
-    "angle": "A student's photo is rejected as 'above 50 KB'. The narrator calls the tool unfairly easy while the panel shows 2 MB shrinking to 45 KB with a green tick.",
-    "from": "https://www.instagram.com/reel/Dgmum3Jycwr/",
-    "added": "2026-12-06T12:34:03+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "real_life_as_game",
-    "hook_en": "Level 1: upload the PDF. Boss fight: 'File too large'.",
-    "hook_hinglish": "Level 1: PDF upload karo. Boss fight: 'File too large'.",
-    "angle": "A low-poly hero moves through a game map with a HUD and a minimap, meets the 'size error' boss and beats it by compressing the PDF to under 200 KB.",
-    "from": "https://www.instagram.com/reel/DgmsCcksAJE/",
-    "added": "2026-12-06T12:34:03+00:00",
-    "used": 1
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "client_called_quick_fix",
-    "hook_en": "The recruiter called: they want ONE PDF, not five.",
-    "hook_hinglish": "Recruiter ka call aaya: unhe 5 nahi, ek hi PDF chahiye.",
-    "angle": "A job seeker has marksheets, an ID and a resume as separate files. The phone rings, the deadline is in an hour, and the files merge into one tidy PDF.",
-    "from": "https://www.instagram.com/reel/DfvRKT_GfOm/",
-    "added": "2026-12-06T12:34:03+00:00",
-    "used": 0
-  },
-  {
     "tool": "signature_bg_remover",
     "format": "three_checks_before_you_upload",
     "hook_en": "Before you upload your signature, check these 3 things or the form will reject it.",
@@ -797,6 +737,66 @@
     "angle": "A job seeker's signature is rejected for being over 20 KB. The narrator reveals the fix, and the panel shows 80 KB becoming 15 KB.",
     "from": "https://www.instagram.com/reel/Dg25YYKOR3Q/",
     "added": "2026-12-13T18:27:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "free_worth_value_stack",
+    "hook_en": "Companies charge ₹500 a month to shrink a PDF. This does it for ₹0.",
+    "hook_hinglish": "PDF chhota karne ke liye log ₹500 mahina dete hain. Yahan ₹0 lagta hai.",
+    "angle": "A student is about to buy a paid PDF plan. His friend shows the free site, the file drops from 4 MB to 180 KB, and the form uploads.",
+    "from": "https://www.instagram.com/reel/Dg208iUNSUY/",
+    "added": "2026-12-14T04:30:51+00:00",
+    "used": 0
+  },
+  {
+    "tool": "remove_background",
+    "format": "paid_app_free_alternative_list",
+    "hook_en": "You don't need paid Photoshop to remove a photo background.",
+    "hook_hinglish": "Photo ka background hatane ke liye Photoshop kharidne ki zaroorat nahi.",
+    "angle": "A job seeker looks at a Photoshop price tag. The narrator reveals a free tool, and the background vanishes in one click.",
+    "from": "https://www.instagram.com/reel/DgzzVWIxNgC/",
+    "added": "2026-12-14T04:30:51+00:00",
+    "used": 0
+  },
+  {
+    "tool": "pdf_to_word",
+    "format": "free_worth_value_stack",
+    "hook_en": "A ₹2,000 software licence just to edit one PDF? Skip it.",
+    "hook_hinglish": "Ek PDF edit karne ke liye ₹2,000 ka software? Rehne do.",
+    "angle": "A character has a resume locked in PDF and a deadline. The free converter turns it into an editable Word file in seconds.",
+    "from": "https://www.instagram.com/reel/Dg208iUNSUY/",
+    "added": "2026-12-14T04:30:51+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "stakes_then_bar_compare",
+    "hook_en": "Your photo is 2 MB and the form says 50 KB max. Watch this.",
+    "hook_hinglish": "Photo 2 MB hai aur form bolta hai 50 KB max. Ab dekho.",
+    "angle": "The upload fails with a red error. A progress bar compares the sizes, and the file drops to 48 KB and is accepted.",
+    "from": "https://www.instagram.com/reel/Dg1jNqbxn8U/",
+    "added": "2026-12-14T04:30:51+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "cost_rise_alert",
+    "hook_en": "Everything is getting costlier, but merging PDFs is still free.",
+    "hook_hinglish": "Sab kuch mehnga ho raha hai, par PDF merge karna abhi bhi free hai.",
+    "angle": "A character reads about price hikes on every app. The narrator shows that merging all his documents into one PDF still costs nothing.",
+    "from": "https://www.instagram.com/reel/Dg1jNqbxn8U/",
+    "added": "2026-12-14T04:30:51+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "paid_app_free_alternative_list",
+    "hook_en": "Paid converters ask money for your bank statement. This one is free.",
+    "hook_hinglish": "Bank statement ko Excel mein badalne ke paise lete hain. Ye free hai.",
+    "angle": "An accountant junior is shown a paid converter quote. A free tool turns the PDF statement into a clean Excel sheet.",
+    "from": "https://www.instagram.com/reel/DgzzVWIxNgC/",
+    "added": "2026-12-14T04:30:51+00:00",
     "used": 0
   }
 ]

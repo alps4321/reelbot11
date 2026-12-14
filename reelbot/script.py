@@ -72,6 +72,9 @@ STORY_FORMATS = {
     "explainer": 'Answer one "Why does ...?" question about this task in plain steps, then show the fix.',
     "secret_answer": "Open on a question almost everyone has already asked themselves about this task. "
                      "Rule out two wrong guesses, then reveal the answer in the last third. Our best reel used this.",
+    "news": "A fresh-news reel. The hook says the news in plain words (never 'breaking'), then one or two lines on "
+            "what it means for the viewer and what they should do now, then show the tool helping with that step. "
+            "State only the fact you are given; never invent dates, amounts or rules.",
     "boss_junior": "A boss loses his temper at a junior over a file problem; the junior fixes it in seconds; "
                    "the boss goes quiet and asks how. End on a punchline. English or Indian first names.",
 }
@@ -528,6 +531,12 @@ def idea_text(idea, lang):
     """A fresh angle the scout found for this tool. A starting point, not a script."""
     if not idea:
         return ""
+    if idea.get("news"):
+        hook = idea.get("hook_hinglish") if lang.get("tts_script") and idea.get("hook_hinglish") else idea.get("hook_en")
+        return (f'Build this reel on today\'s news ({idea.get("source")}, {idea.get("hours_ago")} hours ago): "{idea.get("title")}". '
+                f'The only news fact you may state: {idea.get("fact")} Do not add any date, amount, deadline or rule that is not '
+                f'in that sentence. Hook idea: "{hook}"; story: {idea.get("angle", "")} '
+                f'In the caption, name {idea.get("source")} as the source of the news.\n')
     hook = idea.get("hook_hinglish") if lang.get("tts_script") and idea.get("hook_hinglish") else idea.get("hook_en")
     return (f"Idea to build on (from studying a top reel in the niche; make it fit the story format, improve it if you can): "
             f'hook "{hook}"; story: {idea.get("angle", "")}\n')

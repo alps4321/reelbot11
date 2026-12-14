@@ -3,7 +3,7 @@ import shutil
 import traceback
 from datetime import timedelta
 
-from . import analyze, broll, learn, notify, render, render2d, render3d, research, script, store, voice
+from . import analyze, broll, learn, news, notify, render, render2d, render3d, research, script, store, voice
 from .config import OUT, ROOT
 from .instagram import Instagram
 
@@ -172,9 +172,15 @@ def run(cfg):
     try:
         playbook = learn.update_playbook(cfg, lang)       # 3. turn results into rules
         plan = learn.next_plan(cfg, lang, slot)           # 4. pick tool, hook, format
+        if not plan.get("answer") and cfg["posting"].get("news_slot"):
+            plan = news.apply(cfg, plan)                  #    the non-proven reel follows fresh document news
         print("plan:", plan)
         post = make(cfg, plan, playbook)                  # 5-7. script, voice, video
         print(f"[{lang}] made {post['video']} ({post['seconds']}s): {post['hook']}")
+        src = (plan.get("idea") or {}).get("source") if (plan.get("idea") or {}).get("news") else None
+        if src and src.lower() not in post["caption"].lower():
+            head, sep, tags = post["caption"].rpartition("\n\n")
+            post["caption"] = f"{head}\nNews source: {src}{sep}{tags}" if sep else f"{post['caption']}\nNews source: {src}"
         if dry:
             post["dry_run"] = True
         else:                                             # 8. publish
@@ -185,6 +191,7 @@ def run(cfg):
             post.update(media_id=media_id, permalink=link, posted_at=store.iso(), checked=[], slot=at or None)
             print(f"[{lang}] posted: {link}")
             learn.mark_idea_used(plan.get("idea"))
+            news.mark_used(plan.get("idea"))
             notify.posted(cfg, post)
         posts = store.posts()
         posts.append(post)

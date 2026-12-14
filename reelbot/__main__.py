@@ -72,6 +72,13 @@ def main():
                         print("insights on newest post:", ig.insights(out["data"][0]["id"]) or "NOT AVAILABLE (permission missing?)")
                 except Exception as e:
                     print(f"{name}: FAILED {e}")
+        if cfg["posting"].get("news_slot"):         # preview what the 4:30 pm news reel would be about (posts nothing)
+            from . import news
+            items = news.fetch()
+            print(f"news: {len(items)} fresh headlines from trusted outlets")
+            for i in items[:8]:
+                print(f'  - {i["title"]} ({i["source"]}, {i["hours_ago"]} h)')
+            print("news pick:", news.pick(cfg, items))
     elif cmd == "research":
         research.refresh(cfg, ig)
         print(research.digest())

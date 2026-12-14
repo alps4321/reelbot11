@@ -122,7 +122,9 @@ def next_plan(cfg, lang, slot=0, today=None):
         if today.weekday() in cfg["posting"].get("winner_days", []):
             topic, mode = winner, f"winner day: {winner} has the best average score"
         else:
-            want = ("engaging", "test", "engaging" if today.toordinal() % 2 == 0 else "test")[min(slot, 2)]
+            # owner, 14 Dec 2026: two proven reels a day (the checked-answer slots) and one test of news or a new tool
+            want = "test" if times_of(cfg)[slot:slot + 1] and times_of(cfg)[slot] not in cfg["posting"].get("proven_slots", []) \
+                else ("engaging", "test", "engaging" if today.toordinal() % 2 == 0 else "test")[min(slot, 2)]
             proven = fresh([t for t in ranked[1:6]] or ranked[:1])
             if want == "engaging":
                 topic = min(proven, key=lambda t: last_used.get(t, ""))    # the one not shown for longest
@@ -152,6 +154,10 @@ def next_plan(cfg, lang, slot=0, today=None):
         mode += "; proven formula slot"
     return {"language": lang, "topic": topic, **picks, "idea": idea,
             "reason": f"{mode}; " + "; ".join(why) + ("; idea from the niche scout" if idea else "")}
+
+
+def times_of(cfg):
+    return cfg["posting"].get("times", [])
 
 
 def formats(cfg):

@@ -1,25 +1,25 @@
 {
   "hinglish": {
-    "measured": 56,
-    "updated": "2026-12-14T04:28:49+00:00",
+    "measured": 57,
+    "updated": "2026-12-14T12:28:20+00:00",
     "keep": [
-      "Contrarian or direct-question hooks on Aadhaar/e-PAN password and print-validity topics lead the ranking. The top 10 are all secret_answer, and all but one are contrarian or question hooks on id_card_print, unlock_aadhaar or unlock_pdf. Examples: 'Aadhaar printout nakli nahi hota' (2778 views), 'Aadhaar PDF ka password kya hota hai? 🔐' (1972) and 'e-PAN PDF ka password kya hai?' (1978 and 2076).",
-      "Use short hooks, about 5 to 8 words, that name one specific document and one claim or question. Examples: 'Poora Aadhaar number mat bhejo!' and 'e-PAN password PAN number nahi hota'. Longer, more generic hooks sit at the bottom: 'Kya Aadhaar ka print out original jitna valid hai?' got 463 views and 'Photos ko ek PDF kaise banayein?' got 116.",
-      "Pick topics where the viewer has a security or safety worry (Aadhaar sharing, password, fake-or-valid). These get saves and shares. 'Aadhaar PDF ka password kya hota hai? 🔐' got 24 saves and 18 shares. 'Aadhaar PDF ka password, Aadhaar number nahi hota.' got 20 saves and 12 shares. 'Aadhaar printout nakli nahi hota!' got 11 saves and 9 shares.",
-      "Keep the secret_answer format. It covers all of the top 10 and most of the top 20. The only other format in the top 12 is what_if, with one post at 1324 views. That is not enough to say what_if works.",
-      "An emoji at the end of a question hook (🔐, 🔒) may help, but this is weak evidence. Two of the four emoji question hooks are in the top 4, and the other two got 319 and 285 views. Treat it as a hypothesis."
+      "Contrarian hooks that debunk a specific myth with a concrete noun (e.g. 'Aadhaar printout nakli nahi hota', 'e-PAN password PAN number nahi hota'). They fill 4 of the top 7 slots, and these hooks have 8-10s average watch.",
+      "Aadhaar/e-PAN PDF password topics in 'secret_answer' format: the question 'password kya hai?' drives the highest saves (24, 19, 17, 17, 20) and shares (18 and 12 on the Aadhaar PDF reels).",
+      "Short, punchy hook lines of about 30-45 characters, with the answer or the twist stated up front. Examples: 'Masked Aadhaar full number nahi hota', 'Aadhaar PDF ka password kya?'.",
+      "Hooks that name a specific document (Aadhaar, e-PAN) and a specific claim. These retain viewers better, at about 8-10s average watch versus 3-5s for the generic ones.",
+      "Reel length of roughly 17-23s. 8 of the top 10 fall in this range, though the sample is too small to say length is the cause."
     ],
     "avoid": [
-      "Generic 'how to' or tool-style topics. pdf_to_excel, image_to_pdf, pdf_to_word, compress_pdf_kb and resize_photo_kb mostly scored under 350, though pdf_to_word reached 1237 and compress_pdf_kb reached 1293. These topics are mostly unproven because each has only one or two posts.",
-      "Off-topic or unrelated hooks. 'Charging 100% tak mat karo.' (436 views), the Egypt honey story (222), 'Phone dekhe bina battery %...' (173) and the PDF-to-photo myth hook (187) all sit far below the core topics.",
-      "Long, formal or 'kya ... hai?' phrasing, and how_to or definition hooks. 'Masked Aadhaar kya hota hai?' got 147 to 204 views and 'Masked Aadhaar download kaise karte hain?' got 245 views with only 3.8s average watch time. Hooks that sound like a dictionary question pull little interest.",
-      "HDFC / bank_statement_excel hooks. All 9 posts are below 1100 views, and 7 of them are below 310. This topic looks weak, though the sample is small. Several HDFC posts also have avg_watch_s under 5.",
-      "Reusing the identical hook text across many posts without changing anything. The same 'Aadhaar PDF ka password kya hota hai?' hook ranges from 99 to 1972 views, so the hook text alone doesn't explain the result. Posts with 0 likes and 0 shares and under 5s watch time (for example 'HDFC bank statement PDF ka password kya hai?' at 2.2s) show that low-effort repeats don't work."
+      "Generic 'X kya hota hai?' or 'kaise karein?' hooks with no twist (e.g. 'Masked Aadhaar kya hota hai?', 'Photos ko ek PDF kaise banayein?'). They drew 100-250 views and 2-5s average watch.",
+      "Off-niche or unrelated topics (Egypt honey, charging 100%, battery-age magic trick, generic 'one website for everything'). They got 120-440 views and almost no saves.",
+      "The HDFC bank statement topic: 11 reels, mostly under 300 views, and the best (1,104 views) was contrarian. The weak ones are mostly plain question hooks, and the longer ones, 25-31s, are the weakest.",
+      "Long, wordy question hooks and reels of 25s or more (e.g. 'HDFC bank statement PDF ka password kya hai?', 31s). The five weakest reels are all 25s or longer and have 2-5s average watch.",
+      "Re-posting the same hook with only a tiny change. 'Aadhaar PDF ka password kya hota hai?' ranges from 99 to 2,286 views across posts, so the hook is not the main driver. Posting time or the opening visual probably matters more, and we have not isolated either."
     ],
     "next_tests": [
-      "Take the top hook 'Aadhaar printout nakli nahi hota' and post 3 to 4 variants, changing only one thing each time (the 🔐 emoji, the '!' ending, or the word 'nakli' versus 'fake'). That separates hook wording from the topic effect. The same hook text varies from 99 to 1972 views, so also keep the posting time and the first 3 seconds the same.",
-      "Rerun a contrarian hook on the e-PAN and Aadhaar-password topics with a concrete answer in the first 3 seconds, for example 'e-PAN password = DOB, PAN nahi'. Compare it against the plain question hook ('e-PAN PDF ka password kya hai?'). The data is mixed: the question hook did better for e-PAN (1978 and 2076 views) while contrarian did better for id_card_print.",
-      "Give the weaker-looking topics one fair retest each with the strong secret_answer format and a security-worry hook: pdf_to_word, compress_pdf_kb and HDFC password. Use 2 to 3 posts per topic. The current data has only 1 to 9 posts each, so no topic can be written off yet."
+      "Take one hook that did well and post it as a pair: the same script with a different opening visual and posting time. Compare views and 3s retention to see whether the hook or the delivery drives the variance.",
+      "Test the contrarian myth-buster format on the HDFC and PDF-to-Word/Excel topics (e.g. 'HDFC password account number nahi hota'). Only one HDFC contrarian reel did well (1,104 views), so it is unproven that this format carries over to other topics.",
+      "Keep length at 17-20s and compare it with 25s+ on the same topic and hook style. Right now length is confounded with hook quality, so we can't tell which one matters."
     ]
   },
   "english": {

@@ -20806,14 +20806,14 @@
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 2778,
-      "reach": 2196,
+      "views": 2781,
+      "reach": 2199,
       "likes": 25,
       "comments": 0,
       "shares": 1,
       "saved": 9,
       "avg_watch_s": 9.4,
-      "views_last_hour": 0
+      "views_last_hour": 3
     },
     "history": [
       {
@@ -23227,7 +23227,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "13:00",
     "metrics": {
@@ -23298,6 +23299,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 3,
+        "avg_watch_s": 5.5
+      },
+      {
+        "at": "2026-12-13T13:52:05+00:00",
+        "hours": 168,
+        "views": 131,
+        "reach": 115,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 5.5
       }
     ]
@@ -25242,7 +25254,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "13:00",
     "metrics": {
@@ -25252,8 +25265,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 3.8,
-      "views_last_hour": 0
+      "total_interactions": 2,
+      "avg_watch_s": 3.8
     },
     "history": [
       {
@@ -25294,6 +25307,18 @@
       {
         "at": "2026-12-12T12:30:18+00:00",
         "hours": 72,
+        "views": 120,
+        "reach": 105,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "avg_watch_s": 3.8
+      },
+      {
+        "at": "2026-12-14T12:27:55+00:00",
+        "hours": 120,
         "views": 120,
         "reach": 105,
         "likes": 2,
@@ -27158,18 +27183,19 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "13:00",
     "metrics": {
       "views": 165,
-      "reach": 0,
+      "reach": 151,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 6.9,
-      "views_last_hour": 0
+      "total_interactions": 1,
+      "avg_watch_s": 6.9
     },
     "history": [
       {
@@ -27205,6 +27231,18 @@
         "comments": 0,
         "shares": 0,
         "saved": 0,
+        "avg_watch_s": 6.9
+      },
+      {
+        "at": "2026-12-14T12:27:55+00:00",
+        "hours": 72,
+        "views": 165,
+        "reach": 151,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
         "avg_watch_s": 6.9
       }
     ]
@@ -28138,7 +28176,8 @@
     "posted_at": "2026-12-12T07:30:12+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "13:00",
     "metrics": {
@@ -28148,8 +28187,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 5.8,
-      "views_last_hour": 0
+      "total_interactions": 1,
+      "avg_watch_s": 5.8
     },
     "history": [
       {
@@ -28173,6 +28212,18 @@
         "comments": 0,
         "shares": 0,
         "saved": 0,
+        "avg_watch_s": 5.8
+      },
+      {
+        "at": "2026-12-14T12:27:56+00:00",
+        "hours": 48,
+        "views": 192,
+        "reach": 167,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
         "avg_watch_s": 5.8
       }
     ]
@@ -29001,18 +29052,19 @@
     "permalink": "https://www.instagram.com/reel/Dg4P81HvPc_/",
     "posted_at": "2026-12-13T07:30:10+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 128,
-      "reach": 108,
+      "views": 129,
+      "reach": 109,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 4.1,
-      "views_last_hour": 0
+      "total_interactions": 0,
+      "avg_watch_s": 4.1
     },
     "history": [
       {
@@ -29020,6 +29072,18 @@
         "hours": 6,
         "views": 128,
         "reach": 108,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 4.1
+      },
+      {
+        "at": "2026-12-14T12:27:56+00:00",
+        "hours": 24,
+        "views": 129,
+        "reach": 109,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -29576,5 +29640,290 @@
     "posted_at": "2026-12-14T07:30:09+00:00",
     "checked": [],
     "slot": "13:00"
+  },
+  {
+    "id": "20261214-122843-hinglish",
+    "created_at": "2026-12-14T12:40:15+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "answer": "masked_aadhaar",
+    "idea": "A ₹2,000 software licence just to edit one PDF? Skip it.",
+    "plan_reason": "proven tool (top 5, rotating); proven formula slot; hook style: best so far; format: explore; pace: best so far; idea from the niche scout",
+    "title": "Masked Aadhaar: poora number nahi hota",
+    "hook": "Masked Aadhaar poora number nahi hota!",
+    "seconds": 21.3,
+    "script": {
+      "title": "Masked Aadhaar: poora number nahi hota",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Masked Aadhaar poora number nahi hota!",
+          "emphasis": [
+            "nahi hota"
+          ],
+          "voice": "मास्क्ड आधार में पूरा नंबर नहीं होता!",
+          "say": "Masked Aadhaar mein poora number nahi hota!",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": -0.6,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Poora number bhej raha tha?",
+          "emphasis": [
+            "Poora"
+          ],
+          "voice": "पप्पू पूरा नंबर भेजने वाला था!",
+          "say": "Pappu poora number bhejne wala tha!",
+          "label": "5:10 PM",
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.5,
+              "look": "camera",
+              "float": {
+                "text": "1234 5678 ",
+                "color": "#ff5a66"
+              }
+            },
+            {
+              "color": "grey",
+              "pose": "point",
+              "x": 0.9,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "5:10 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Answer end mein hai",
+          "emphasis": [
+            "end mein"
+          ],
+          "voice": "चिंकी बोली, रुको! जवाब end में है।",
+          "say": "Chinki boli, ruko! Jawab end mein hai.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.1,
+              "look": "left"
+            },
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.9,
+              "look": "right"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Pehle 8 digit = xxxx-xxxx",
+          "emphasis": [
+            "xxxx-xxxx"
+          ],
+          "voice": "पहले 8 डिजिट... xxxx-xxxx हो जाते हैं।",
+          "say": "Pehle 8 digit xxxx-xxxx ho jaate hain.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": -0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "xxxx-xxxx-1234"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Sirf last 4 digit dikhte hain",
+          "emphasis": [
+            "last 4"
+          ],
+          "voice": "सिर्फ़ लास्ट 4 डिजिट दिखते हैं।",
+          "say": "Sirf last 4 digit dikhte hain.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": -0.8,
+              "look": "right"
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.8,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "LAST 4 ONLY"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "e-Aadhaar download karte time chuno",
+          "emphasis": [
+            "download"
+          ],
+          "voice": "e-Aadhaar डाउनलोड करते time चुनो। शेयर करना safer है।",
+          "say": "e-Aadhaar download karte time chuno. Share karna safer hai.",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": -0.8,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "e-Aadhaar.pdf",
+              "size": "",
+              "message": "Masked Aadhaar"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Front-back, ek A4 page",
+          "emphasis": [
+            "ek A4"
+          ],
+          "voice": "अंकल बोले, फ्रंट-बैक एक A4 पर कैसे?",
+          "say": "Uncle bole, front-back ek A4 par kaise?",
+          "label": null,
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "talk",
+              "x": -0.5,
+              "look": "camera",
+              "tie": true
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "ID Card Print, आई लव डॉक्यूमेंट्स डॉट ए आई पर। सेव कर लो।",
+          "say": "ID Card Print, ilovedocuments.ai par. Save kar lo.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Masked Aadhaar mein sirf last 4 digit dikhte hain, baaki xxxx-xxxx. Download karte time chun lo. Aadhaar aur ID ka front-back ek A4 par print karna ho toh ID Card Print try karo.\nAapne kabhi poora Aadhaar number bhej diya hai? Comment mein batao.\nilovedocuments.ai",
+      "hashtags": [
+        "#aadhaar",
+        "#maskedaadhaar",
+        "#eaadhaar",
+        "#idcard",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "Masked Aadhaar mein sirf last 4 digit dikhte hain, baaki xxxx-xxxx. Download karte time chun lo. Aadhaar aur ID ka front-back ek A4 par print karna ho toh ID Card Print try karo.\nAapne kabhi poora Aadhaar number bhej diya hai? Comment mein batao.\nilovedocuments.ai\n\n#aadhaar #maskedaadhaar #eaadhaar #idcard #ilovedocuments",
+    "video": "20261214-122843-hinglish.mp4",
+    "media_id": "18113679560252918",
+    "permalink": "https://www.instagram.com/reel/Dg7ea4jK0dj/",
+    "posted_at": "2026-12-14T13:30:14+00:00",
+    "checked": [],
+    "slot": "19:00"
   }
 ]

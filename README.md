@@ -1,13 +1,13 @@
 # Live reel stats
 
-Updated 14 Dec 2026, 10:05 AM India time (refreshed about every 5 minutes)
+Updated 14 Dec 2026, 10:13 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-12-13 | HDFC NetBanking ya app statement ka password: Cust | 0 | +-60 | 6.5 | 3 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg45kd-CXGu/) |
 | 2026-12-13 | Slides to PDF with no app and no sign-up. Pappu le | 0 | +-128 | 0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg4P81HvPc_/) |
 | 2026-12-13 | e-Aadhaar printout bhi utna hi valid hai. UIDAI ke | 0 | +-674 | 0 | 4 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/Dg4CgMhhVhH/) |
-| 2026-12-12 | e-PAN ka password: apni DOB, DDMMYYYY format mein, | 0 | +-217 | 7.2 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg2VKXLiYvS/) |
+| 2026-12-12 | e-PAN ka password: apni DOB, DDMMYYYY format mein, | 0 | +-217 | 0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg2VKXLiYvS/) |
 | 2026-12-12 | Pappu cut the screen. Chinki cut the margins. 😄 | 0 | +-192 | 0 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg1ruOaM1n9/) |
 | 2026-12-12 | Aadhaar ki copy bhejne se pehle masked Aadhaar yaa | 0 | +-1956 | 8.1 | 13 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dg1druYvm1E/) |
 | 2026-12-11 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 0 | +-625 | 9.2 | 19 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DgzvmA3hW7T/) |

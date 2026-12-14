@@ -15,6 +15,12 @@ class IGError(RuntimeError):
     pass
 
 
+def _transient(e):
+    """Meta's 'try again later' answers: unknown error (1), temporary issue (2), service blips (-1)."""
+    msg = str(e).lower()
+    return msg.split("/", 1)[0] in ("1", "2", "-1") or "unknown error" in msg or "try again" in msg or "temporar" in msg
+
+
 class Instagram:
     def __init__(self, cfg):
         s = cfg["secrets"]
@@ -109,12 +115,20 @@ class Instagram:
         # a fresh container a little later usually goes through, so try up to 3 times
         for attempt in range(3):
             try:
-                box = self._call("POST", f"{self.uid}/media", **args,
-                                 **({"is_ai_generated": "true"} if ai_label else {}))
-            except IGError:
-                if not ai_label:
+                try:
+                    box = self._call("POST", f"{self.uid}/media", **args,
+                                     **({"is_ai_generated": "true"} if ai_label else {}))
+                except IGError:
+                    if not ai_label:
+                        raise
+                    box = self._call("POST", f"{self.uid}/media", **args)
+            except IGError as e:
+                # Meta sometimes answers "1: An unknown error" or "2: temporary" for a while
+                if attempt == 2 or not _transient(e):
                     raise
-                box = self._call("POST", f"{self.uid}/media", **args)
+                print(f"new upload slot refused ({e}); trying again in {60 * (attempt + 1)} s")
+                time.sleep(60 * (attempt + 1))
+                continue
             cid = box["id"]
             uri = box.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{self.version}/{cid}"
             with open(video_path, "rb") as f:

@@ -1,65 +1,5 @@
 [
   {
-    "tool": "bank_statement_excel",
-    "format": "doubt_to_instant_fix",
-    "hook_en": "Stuck on 40 pages of bank statement? Here's the instant fix.",
-    "hook_hinglish": "40 page ka bank statement samajh nahi aa raha? Ye lo instant fix.",
-    "angle": "A character is lost in a long statement PDF. It becomes a clean Excel sheet in seconds.",
-    "from": "https://www.instagram.com/reel/DgpPbONBwVE/",
-    "added": "2026-12-07T14:11:52+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "result_first_trick",
-    "hook_en": "My Aadhaar PDF just opened. Here's the one trick.",
-    "hook_hinglish": "Meri Aadhaar PDF khul gayi. Ye raha ek trick.",
-    "angle": "The reel opens on an unlocked Aadhaar PDF with a green tick. The narrator then explains the password pattern and the tool.",
-    "from": "https://www.instagram.com/reel/DgXkcVDs_M6/",
-    "added": "2026-12-07T14:11:52+00:00",
-    "used": 1
-  },
-  {
-    "tool": "jpg_to_pdf",
-    "format": "best_under_budget_list",
-    "hook_en": "Best free way to turn phone photos into one PDF. Save this.",
-    "hook_hinglish": "Phone photos ko ek PDF banane ka best free tarika. Save kar lo.",
-    "angle": "A character photographs five certificates on their phone. The tool puts them into one PDF in order, ready for upload.",
-    "from": "https://www.instagram.com/reel/DgpWp_bOqoD/",
-    "added": "2026-12-07T14:11:52+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "deadline_story",
-    "hook_en": "The form closes at midnight and your signature is 240 KB. The limit is 20.",
-    "hook_hinglish": "Form raat 12 baje band hai aur signature 240 KB ki hai. Limit sirf 20 KB hai.",
-    "angle": "A student races the clock with an oversized signature file. An error panel flashes, then the file shrinks to 18 KB and a success panel appears.",
-    "from": "https://www.instagram.com/reel/DgPrve8t2hc/",
-    "added": "2026-12-08T04:27:14+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "inner_voice_dialogue",
-    "hook_en": "My inner voice said, 'Just upload it.' The portal said, 'File too large.'",
-    "hook_hinglish": "Mere dimaag ne kaha, 'Bas upload kar de.' Portal ne kaha, 'File bahut badi hai.'",
-    "angle": "A job seeker argues with a cheeky inner voice over a 6 MB PDF. The inner voice eventually admits it needs to be compressed.",
-    "from": "https://www.instagram.com/reel/Df3WCZhDb00/",
-    "added": "2026-12-08T04:27:14+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "riddle_with_a_twist",
-    "hook_en": "Mirror, mirror on the wall, why was my photo rejected after all?",
-    "hook_hinglish": "Mirror mirror batao zara, meri photo reject kyun hui bhala?",
-    "angle": "A character asks a mirror why the form rejected their photo. The answer is wrong size and background, and the Passport Photo Maker fixes both.",
-    "from": "https://www.instagram.com/reel/Df7uo6IFXeH/",
-    "added": "2026-12-08T04:27:14+00:00",
-    "used": 0
-  },
-  {
     "tool": "merge_pdf",
     "format": "result_first_trick",
     "hook_en": "One PDF, ten documents, zero upload errors. Here's how.",
@@ -797,6 +737,66 @@
     "angle": "A boastful character merges a pile of scattered documents into one file while the others still struggle.",
     "from": "https://www.instagram.com/reel/DggvfBZMbRn/",
     "added": "2026-12-14T09:09:09+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "cost_rise_alert",
+    "hook_en": "Still losing form attempts to 'file too large'?",
+    "hook_hinglish": "Abhi bhi 'file too large' ki wajah se form reject ho raha hai?",
+    "angle": "A student's form is rejected three times because the PDF is 3 MB, then it shrinks under 200 KB in one step and the form goes through.",
+    "from": "https://www.instagram.com/reel/DgXusUHOBVx/",
+    "added": "2026-12-14T19:58:23+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "tiny_cost_huge_gain",
+    "hook_en": "One 20 KB photo can save your whole application.",
+    "hook_hinglish": "Ek 20 KB ki photo poori application bacha sakti hai.",
+    "angle": "A job seeker's photo is 2 MB and the portal says no. One resize to 20-50 KB and the upload turns green.",
+    "from": "https://www.instagram.com/reel/Dg1_Ensxqva/",
+    "added": "2026-12-14T19:58:23+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "hard_way_vs_easy_way",
+    "hook_en": "Stop uploading 5 documents one by one. Do this.",
+    "hook_hinglish": "5 documents ek ek karke upload karna band karo. Ye karo.",
+    "angle": "A character uploads Aadhaar, marksheet, photo and certificates separately and loses time. The narrator shows 5 files joined into one PDF in a few steps.",
+    "from": "https://www.instagram.com/reel/Dg1N2aiMUSV/",
+    "added": "2026-12-14T19:58:23+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "deadline_story",
+    "hook_en": "Form closes tonight and your signature file is too big?",
+    "hook_hinglish": "Form aaj raat band hai aur signature file badi hai?",
+    "angle": "A candidate reaches the last hour and the signature must be 10-20 KB. One quick resize and the submit button works.",
+    "from": "https://www.instagram.com/reel/DguDP5tpzfG/",
+    "added": "2026-12-14T19:58:23+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "have_you_checked_deadline",
+    "hook_en": "Have you checked if your Aadhaar PDF actually opens?",
+    "hook_hinglish": "Kya aapne check kiya ki aapka Aadhaar PDF khulta hai?",
+    "angle": "A character downloads the Aadhaar PDF just before an exam form and gets stuck on the password. The unlock step fixes it in seconds.",
+    "from": "https://www.instagram.com/reel/Dg4BnqBE1mX/",
+    "added": "2026-12-14T19:58:23+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "hard_way_vs_easy_way",
+    "hook_en": "Stop retyping your bank statement into Excel.",
+    "hook_hinglish": "Bank statement Excel mein retype karna band karo.",
+    "angle": "A character copies a month of transactions by hand and gets it wrong. The narrator shows the statement turned into a clean sheet in one step.",
+    "from": "https://www.instagram.com/reel/Dg1N2aiMUSV/",
+    "added": "2026-12-14T19:58:23+00:00",
     "used": 0
   }
 ]

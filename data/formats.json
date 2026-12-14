@@ -1,11 +1,5 @@
 {
   "learned": {
-    "paid_app_free_alternative_list": {
-      "description": "A character is about to pay for a paid app, and the narrator reveals a free alternative. Panels show the price crossed out and the free tool succeeding, one beat per alternative.",
-      "from": "https://www.instagram.com/reel/DgzzVWIxNgC/",
-      "hook_pattern": "Save ₹[lakh] — here are free replacements for [expensive apps you think you must pay for]",
-      "added": "2026-12-14T04:30:51+00:00"
-    },
     "cost_rise_alert": {
       "description": "A character finds out something has become costlier. The narrator shows the price on a panel, then reveals a free tool that avoids the cost.",
       "from": "https://www.instagram.com/reel/Dg1jNqbxn8U/",
@@ -59,6 +53,12 @@
       "from": "https://www.instagram.com/reel/DgpKkWzJHMJ/",
       "hook_pattern": "Verify yourself without sharing [sensitive thing]",
       "added": "2026-12-14T09:09:09+00:00"
+    },
+    "hard_way_vs_easy_way": {
+      "description": "Show a character struggling through a slow manual job, with the clock or file size piling up. Then the narrator walks through the easy way in numbered beats, and the last panel shows the finished result.",
+      "from": "https://www.instagram.com/reel/Dg1N2aiMUSV/",
+      "hook_pattern": "Stop doing X the hard way: N steps that make it easy",
+      "added": "2026-12-14T19:58:23+00:00"
     }
   }
 }

@@ -1,81 +1,5 @@
 [
   {
-    "at": "2026-12-08T14:54:55+00:00",
-    "permalink": "https://www.instagram.com/reel/DgsENRwRSwC/",
-    "why": "It stacks surprising features and then withholds the price. It makes the viewer guess ('20,000? 15,000?') and then reveals a much lower number. The price gap between 25,000 and 12,000 is the payoff.",
-    "hook_pattern": "This affordable [thing] is loaded with features and the price will blow your mind",
-    "structure": [
-      "Promise of a surprising price",
-      "Normal features",
-      "Unexpected extras that escalate ('what's crazy is...')",
-      "Reference price others charge",
-      "Guess the price",
-      "Real price reveal",
-      "Follow for more finds"
-    ],
-    "visual": "Close-up demos of each feature, with the price shown last as a large number.",
-    "speaking": "Conversational, about 3 words per second. A pause before the price and a rising 'even crazier'. The voice drops for the final number."
-  },
-  {
-    "at": "2026-12-08T14:54:55+00:00",
-    "permalink": "https://www.instagram.com/reel/DgsD5CHSdgN/",
-    "why": "This is a near-duplicate of the chair reel. It uses the same price-reveal structure and the same 'hidden finds' promise, so the pattern is consistent.",
-    "hook_pattern": "This affordable [thing] is loaded with features and the price will blow your mind",
-    "structure": [
-      "Price promise",
-      "Features",
-      "Escalating extras",
-      "Reference price",
-      "Guess",
-      "Reveal",
-      "Follow"
-    ],
-    "visual": "Product demo shots with price text at the end.",
-    "speaking": "Same as the other chair reel: conversational, with a pause before the reveal."
-  },
-  {
-    "at": "2026-12-08T14:54:55+00:00",
-    "permalink": "https://www.instagram.com/reel/DgrgeLxB200/",
-    "why": "There is no speech to analyse. The caption points to exam practice (PYQs, mock tests), so it works for aspirants who want something to practise on. Its low engagement suggests a bare ad does little.",
-    "hook_pattern": "Practice real exam questions in the app and start now",
-    "structure": [
-      "Question or exam content shown",
-      "Pointer to the app to practise"
-    ],
-    "visual": "Likely a question card or a still graphic, based on the caption. Frames were not examined.",
-    "speaking": "No narration, so no speaking style to learn. A weak model for us because we always narrate."
-  },
-  {
-    "at": "2026-12-08T14:54:55+00:00",
-    "permalink": "https://www.instagram.com/reel/DgrT8gSuhmB/",
-    "why": "It uses a budget list (under ₹30,000) with a time anchor (December) and a price-hike worry. That gives viewers a reason to act now, and the list makes the reel easy to save.",
-    "hook_pattern": "5 best [things] under [budget] before [price or deadline change]",
-    "structure": [
-      "Budget and date in the hook",
-      "List of 5 picks",
-      "Each with a short verdict",
-      "Reminder of the deadline"
-    ],
-    "visual": "Numbered product cards, probably. No speech was available and the frames were not examined.",
-    "speaking": "No narration available."
-  },
-  {
-    "at": "2026-12-09T04:27:46+00:00",
-    "permalink": "https://www.instagram.com/reel/DgtEAkATogi/",
-    "why": "It opens with an honest admission ('hardest year'), which creates curiosity and trust. It then gives a clear promise and a one-prompt demo with a fast payoff ('a couple of minutes, it's done'). The viewer sees the problem, the fix and the result in one run.",
-    "hook_pattern": "Admit the painful truth first ('It's been the hardest year...'), then reveal the fix by name.",
-    "structure": [
-      "Vulnerable confession as the hook",
-      "What went wrong, in plain words",
-      "Rebuild and breakthrough, with the tool named",
-      "Live demo: one big request becomes finished work in minutes",
-      "Quick list of other uses",
-      "Warm close and invitation to try it"
-    ],
-    "visual": "A presenter on a sofa with a bold on-screen caption. It cuts to press clippings and a stage, then to product UI and team b-roll. The look is clean and soft.",
-    "speaking": "Fast (about 3.6 words/s) with short, natural pauses. The tone is sincere and confident, with a slight lift on 'Meet Cora'."
-  },
-  {
     "at": "2026-12-09T04:27:46+00:00",
     "permalink": "https://www.instagram.com/reel/DgsHHZluQJU/",
     "why": "A scary, time-limited claim ('band?', 'before 31st December') plus a share prompt triggers fear of missing out and sharing. It speaks to family and friends, so people send it on. The reach is far higher than the engagement of the other reels.",
@@ -850,5 +774,73 @@
     ],
     "visual": "Step-by-step app screens with numbered captions.",
     "speaking": "Calm, clear, one step per sentence."
+  },
+  {
+    "at": "2026-12-14T19:58:23+00:00",
+    "permalink": "https://www.instagram.com/reel/DgXusUHOBVx/",
+    "why": "It opens on a money leak every Indian viewer feels (forgotten subscriptions), then promises one place to fix it. The payoff is a concrete control (view, pause, cancel), so people save it for later.",
+    "hook_pattern": "Still paying for X you no longer use?",
+    "structure": [
+      "Pain question about quiet money loss",
+      "Reveal one official place that fixes it",
+      "List the 3-4 things you can do there",
+      "Short stay-in-control closer"
+    ],
+    "visual": "Clean screen walkthrough of the app with big text and a money emoji accent.",
+    "speaking": "Friendly, brisk, one idea per sentence, with a short pause after the opening question."
+  },
+  {
+    "at": "2026-12-14T19:58:23+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg1_Ensxqva/",
+    "why": "A big, specific number (up to 3 lakh off) promises a large gain from a small trick. The Telugu caption speaks to viewers in their own language.",
+    "hook_pattern": "Get up to BIG NUMBER off on X by doing this",
+    "structure": [
+      "Headline with a big saving",
+      "Reveal the trick in a few steps",
+      "Show the final saving",
+      "Follow prompt"
+    ],
+    "visual": "Bold text overlays with the car and number emphasised, with a trending feel.",
+    "speaking": "Energetic, confident, with stress on the number and a pause before the reveal."
+  },
+  {
+    "at": "2026-12-14T19:58:23+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg1N2aiMUSV/",
+    "why": "The title promises less pain (the hard way versus an easy way), and it breaks the fix into five ready steps. A numbered list is easy to save and reuse.",
+    "hook_pattern": "Stop doing X the hard way: N steps that make it easy",
+    "structure": [
+      "Stop-doing-it-the-hard-way hook",
+      "Numbered steps, each with one clear action",
+      "Result at the end"
+    ],
+    "visual": "Numbered cards, each showing one step, over a clean screen.",
+    "speaking": "Quick and crisp, with a beat between steps so each lands."
+  },
+  {
+    "at": "2026-12-14T19:58:23+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg4BnqBE1mX/",
+    "why": "It tells people about a record they didn't know they could check, which makes them want to look at once. It is official and trustworthy, but low energy, so reach stays modest.",
+    "hook_pattern": "You can now check X anytime, here's where",
+    "structure": [
+      "Announce the new check",
+      "Say where to tap, step by step",
+      "Stay-informed closer"
+    ],
+    "visual": "App screen steps with simple captions.",
+    "speaking": "Calm, even and instructional."
+  },
+  {
+    "at": "2026-12-14T19:58:23+00:00",
+    "permalink": "https://www.instagram.com/reel/DguDP5tpzfG/",
+    "why": "A deadline with a second chance creates urgency and relief together. Reach is small, but the hook pattern is sound.",
+    "hook_pattern": "Missed X? There is still a chance, until DATE",
+    "structure": [
+      "Missed-it alarm",
+      "Relief: a later date exists",
+      "Cost of waiting",
+      "Get documents ready"
+    ],
+    "visual": "Warning-style text and emoji.",
+    "speaking": "Urgent but reassuring."
   }
 ]

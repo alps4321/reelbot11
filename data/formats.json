@@ -1,17 +1,5 @@
 {
   "learned": {
-    "let_him_cook": {
-      "description": "Narrator says 'let him cook' while a 3D character builds the finished file in the tool step by step, and finish with the success panel and a pause before the reveal.",
-      "from": "https://www.instagram.com/reel/DgxU8nWRZf0/",
-      "hook_pattern": "Let [character] cook. He's making [something] in [tool]",
-      "added": "2026-12-12T18:56:14+00:00"
-    },
-    "free_worth_value_stack": {
-      "description": "Open with a big rupee value the viewer would normally pay. Then have the narrator run through the free tool's steps while the panels show the file, the size and a success tick, ending with 'cost: ₹0'.",
-      "from": "https://www.instagram.com/reel/Dg208iUNSUY/",
-      "hook_pattern": "Get ₹[big number] worth of paid [thing] for free, right in your [browser/phone]",
-      "added": "2026-12-14T04:30:51+00:00"
-    },
     "paid_app_free_alternative_list": {
       "description": "A character is about to pay for a paid app, and the narrator reveals a free alternative. Panels show the price crossed out and the free tool succeeding, one beat per alternative.",
       "from": "https://www.instagram.com/reel/DgzzVWIxNgC/",
@@ -35,6 +23,42 @@
       "from": "https://www.instagram.com/reel/Dgt1NRPNMVJ/",
       "hook_pattern": "You keep X updated everywhere, but have you updated Y?",
       "added": "2026-12-14T09:06:21+00:00"
+    },
+    "tiny_cost_huge_gain": {
+      "description": "Narrate a character who discovers a very small, specific number (KB, minutes, ₹0) that unlocks a big result, and show the two numbers side by side on a panel.",
+      "from": "https://www.instagram.com/reel/DgUYI9CxgHB/",
+      "hook_pattern": "You absolutely must know this: [tiny monthly cost] gets you [huge benefit]",
+      "added": "2026-12-14T09:09:09+00:00"
+    },
+    "bad_news_for_group": {
+      "description": "Open with the narrator warning a named group (students, job seekers) of bad news, then have a character hit the problem on screen and solve it with the tool.",
+      "from": "https://www.instagram.com/reel/Dgc1cOpRr5r/",
+      "hook_pattern": "Bad news for everyone who owns [thing]",
+      "added": "2026-12-14T09:09:09+00:00"
+    },
+    "proud_pro_joke": {
+      "description": "A narrator brags humorously about how easy the task is for people who know the trick, while the character does it in seconds.",
+      "from": "https://www.instagram.com/reel/DggvfBZMbRn/",
+      "hook_pattern": "The only [bad thing] about us is how good we are at [skill]",
+      "added": "2026-12-14T09:09:09+00:00"
+    },
+    "automatic_in_one_step": {
+      "description": "Have the narrator promise an automatic result in one line, show a character doing it the slow way, then show the tool doing it in one click.",
+      "from": "https://www.instagram.com/reel/Dgc-FRUM3er/",
+      "hook_pattern": "Automatically [do tedious thing] in one step",
+      "added": "2026-12-14T09:09:09+00:00"
+    },
+    "many_people_one_fix": {
+      "description": "Show three 3D characters with different habits all hitting the same document problem, and let the narrator point to one tool that fixes it for each.",
+      "from": "https://www.instagram.com/reel/Dgje3lEFY6s/",
+      "hook_pattern": "Different styles, one solution: [tool]",
+      "added": "2026-12-14T09:09:09+00:00"
+    },
+    "share_less_stay_safe": {
+      "description": "Narrate a character about to share a sensitive document, stop them, and show a safer way using the tool, with a panel for each step.",
+      "from": "https://www.instagram.com/reel/DgpKkWzJHMJ/",
+      "hook_pattern": "Verify yourself without sharing [sensitive thing]",
+      "added": "2026-12-14T09:09:09+00:00"
     }
   }
 }

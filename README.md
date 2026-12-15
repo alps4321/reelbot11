@@ -1,19 +1,20 @@
 # Live reel stats
 
-Updated 15 Dec 2026, 03:26 PM India time (refreshed about every 5 minutes)
+Updated 15 Dec 2026, 09:15 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-15 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 313 | +0 | 5.4 | 3 | 0 | 1 | 2 | [open](https://www.instagram.com/reel/Dg9Ip8hBIu9/) |
-| 2026-12-15 | Printout wala Aadhaar bhi utna hi valid hai. UIDAI | 231 | +0 | 7.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg8zonFKwX-/) |
-| 2026-12-14 | Masked Aadhaar mein sirf last 4 digit dikhte hain, | 166 | +21 | 8.1 | 5 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dg7ea4jK0dj/) |
-| 2026-12-14 | Pappu retyped 30 slides. Chinki did it in one go 😄 | 103 | +5 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg61Lr5gQRT/) |
-| 2026-12-13 | HDFC NetBanking ya app statement ka password: Cust | 343 | +2 | 7.0 | 6 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dg45kd-CXGu/) |
-| 2026-12-13 | Slides to PDF with no app and no sign-up. Pappu le | 135 | +1 | 4.2 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg4P81HvPc_/) |
-| 2026-12-13 | e-Aadhaar printout bhi utna hi valid hai. UIDAI ke | 915 | +2 | 6.2 | 5 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/Dg4CgMhhVhH/) |
+| 2026-12-15 | NTA ne CUET PG 2027 candidates ke liye advisory ni | 158 | +0 | 5.3 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg9yCeFJ7Hu/) |
+| 2026-12-15 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 317 | +4 | 5.4 | 3 | 0 | 1 | 2 | [open](https://www.instagram.com/reel/Dg9Ip8hBIu9/) |
+| 2026-12-15 | Printout wala Aadhaar bhi utna hi valid hai. UIDAI | 256 | +25 | 7.3 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg8zonFKwX-/) |
+| 2026-12-14 | Masked Aadhaar mein sirf last 4 digit dikhte hain, | 173 | +7 | 8.2 | 5 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dg7ea4jK0dj/) |
+| 2026-12-14 | Pappu retyped 30 slides. Chinki did it in one go 😄 | 103 | +0 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg61Lr5gQRT/) |
+| 2026-12-13 | HDFC NetBanking ya app statement ka password: Cust | 343 | +0 | 7.0 | 6 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dg45kd-CXGu/) |
+| 2026-12-13 | Slides to PDF with no app and no sign-up. Pappu le | 135 | +0 | 4.2 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg4P81HvPc_/) |
+| 2026-12-13 | e-Aadhaar printout bhi utna hi valid hai. UIDAI ke | 915 | +0 | 6.2 | 5 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/Dg4CgMhhVhH/) |
 | 2026-12-12 | e-PAN ka password: apni DOB, DDMMYYYY format mein, | 217 | +0 | 7.2 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg2VKXLiYvS/) |
 | 2026-12-12 | Pappu cut the screen. Chinki cut the margins. 😄 | 193 | +0 | 5.8 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg1ruOaM1n9/) |
-| 2026-12-12 | Aadhaar ki copy bhejne se pehle masked Aadhaar yaa | 1964 | +1 | 8.1 | 13 | 0 | 3 | 2 | [open](https://www.instagram.com/reel/Dg1druYvm1E/) |
+| 2026-12-12 | Aadhaar ki copy bhejne se pehle masked Aadhaar yaa | 1964 | +0 | 8.1 | 13 | 0 | 3 | 2 | [open](https://www.instagram.com/reel/Dg1druYvm1E/) |
 | 2026-12-11 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 625 | +0 | 9.2 | 19 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DgzvmA3hW7T/) |
 | 2026-12-11 | Front and back on one A4 page. Easy. Who needs thi | 165 | +0 | 6.9 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgzHWVkAZn9/) |
 | 2026-12-11 | HDFC NetBanking ya app se download ki statement ka | 304 | +0 | 5.9 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgy48c_TXA4/) |
@@ -53,4 +54,3 @@ Updated 15 Dec 2026, 03:26 PM India time (refreshed about every 5 minutes)
 | 2026-11-29 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 1574 | +0 | 9.5 | 25 | 0 | 3 | 19 | [open](https://www.instagram.com/reel/DgU5SJoAq3H/) |
 | 2026-11-29 | Masked Aadhaar = pehle 8 digits xxxx, sirf aakhri  | 1725 | +0 | 10.2 | 21 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/DgT_htcTRWq/) |
 | 2026-11-29 | Pappu tried a bedsheet. Chinki tried Remove Backgr | 146 | +0 | 6.2 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgS-yO3BUgl/) |
-| 2026-11-28 | HDFC NetBanking/app wale statement ka password = a | 223 | +0 | 9.1 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgSpaAShQjX/) |

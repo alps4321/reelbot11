@@ -1,89 +1,5 @@
 [
   {
-    "at": "2026-12-09T04:27:46+00:00",
-    "permalink": "https://www.instagram.com/reel/DgsHHZluQJU/",
-    "why": "A scary, time-limited claim ('band?', 'before 31st December') plus a share prompt triggers fear of missing out and sharing. It speaks to family and friends, so people send it on. The reach is far higher than the engagement of the other reels.",
-    "hook_pattern": "[Popular app] getting banned? Share this before [date].",
-    "structure": [
-      "Alarming question in the headline",
-      "Deadline pressure",
-      "Keyword-rich rule explanation",
-      "Share nudge"
-    ],
-    "visual": "Bold headline text over news-style imagery, with app logos and a shocked-face emoji tone.",
-    "speaking": "No speech is available. The text is urgent and punchy."
-  },
-  {
-    "at": "2026-12-09T04:27:46+00:00",
-    "permalink": "https://www.instagram.com/reel/DgsCShIhG0b/",
-    "why": "The audience is narrow and clearly named (government exam aspirants) and the offer is concrete: earn by sharing knowledge. It got few likes, so the pitch is weak for a general viewer. It is a useful pattern for targeting but a poor pattern for hooks.",
-    "hook_pattern": "If you make content for [specific audience], this is your chance to [earn/gain].",
-    "structure": [
-      "Name the audience",
-      "Offer",
-      "Call to action"
-    ],
-    "visual": "Branded promotional graphic with Hindi and English text.",
-    "speaking": "No speech is available. The tone is promotional."
-  },
-  {
-    "at": "2026-12-09T04:27:46+00:00",
-    "permalink": "https://www.instagram.com/reel/DgsNOYjB5h0/",
-    "why": "There is no speech or caption, so it probably works through a visual hook alone. It does about 6.6 per 1,000 followers, better than the other no-speech creator reels. We can't verify the details.",
-    "hook_pattern": "Silent visual surprise that makes the viewer watch to the end.",
-    "structure": [
-      "Eye-catching first frame",
-      "Visual change",
-      "Payoff"
-    ],
-    "visual": "Unknown, because the video is not available.",
-    "speaking": "None."
-  },
-  {
-    "at": "2026-12-09T04:27:46+00:00",
-    "permalink": "https://www.instagram.com/reel/DgNfGW1IFy-/",
-    "why": "It turns people into turkeys, which is playful, seasonal and surprising. The metaphor is simple and the reel reads as warm and shareable.",
-    "hook_pattern": "We turned [people/things] into [funny seasonal object].",
-    "structure": [
-      "Playful transformation",
-      "Cute payoff",
-      "Short thankful caption"
-    ],
-    "visual": "A fun, festive transformation of faces or characters into cartoon turkeys.",
-    "speaking": "None."
-  },
-  {
-    "at": "2026-12-09T17:20:30+00:00",
-    "permalink": "https://www.instagram.com/reel/DguH35VSKok/",
-    "why": "It opens on a price tease and pays it off at the end. It stacks features in rising order (armrest, then massager, then speakers, then 'even crazier'), and each feature shows on screen with a bold keyword caption. Viewers stay to learn the price.",
-    "hook_pattern": "This [cheap thing] has [surprising features], and the price? [tease, reveal last]",
-    "structure": [
-      "Product plus a price tease in the first second",
-      "Quick feature 1, shown on screen",
-      "Features that get more surprising each time ('but what's crazy is...')",
-      "Anchor: what it normally costs",
-      "Ask the viewer to guess the price",
-      "Reveal the real, much lower price",
-      "Short follow line"
-    ],
-    "visual": "Vertical, fast cuts every 2 to 3 seconds. A person demos each feature on the real product. Bold bottom captions with the keyword highlighted in a coloured box. A comedic explosion cutout in the openin",
-    "speaking": "Fast, energetic, with rising emphasis on 'crazy' and 'even crazier'. A short pause before the price reveal."
-  },
-  {
-    "at": "2026-12-09T17:20:30+00:00",
-    "permalink": "https://www.instagram.com/reel/DgueVmZR6or/",
-    "why": "The caption promises a free app with a clear list of benefits (auto captions, background remover, no watermark). Both 'free' and the feature list pull in saves. The comment-for-link CTA drove 21k comments, but we cannot copy it.",
-    "hook_pattern": "Free [tool] that does [3 things paid tools charge for]",
-    "structure": [
-      "Name the free tool and its category",
-      "List the paid-grade features",
-      "Show a quick result",
-      "Ask for an action"
-    ],
-    "visual": "A screen-style demo of the app with a feature list in the caption.",
-    "speaking": "Not available (no speech data)."
-  },
-  {
     "at": "2026-12-09T17:20:30+00:00",
     "permalink": "https://www.instagram.com/reel/DguFdhrvwzP/",
     "why": "A big, news-style launch of a hyped product, with a 'batao aapko kaisa laga' question that invites opinions in the comments. Hinglish tone matches the audience. Topical timing helped it reach 2.1M views.",
@@ -842,5 +758,91 @@
     ],
     "visual": "Warning-style text and emoji.",
     "speaking": "Urgent but reassuring."
+  },
+  {
+    "at": "2026-12-15T23:45:54+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg9XNADxhiM/",
+    "why": "A hard deadline (Dec 31) tied to something almost every Indian holds (Aadhaar) creates instant fear of missing out. The caption gives no detail, so people watch to the end to find out what the task is.",
+    "hook_pattern": "Before [date], do this one thing with your [document everyone has]!",
+    "structure": [
+      "Name the deadline and the document in the first line",
+      "Withhold exactly what the task is",
+      "Reveal the single action in a few plain steps",
+      "Say what happens if you miss the date",
+      "Tell the viewer to follow or save it"
+    ],
+    "visual": "Telugu caption text over a simple explainer visual. Caption and hashtags centre on the Aadhaar update and the Dec 31 date. Speech and frames were not available, so the visuals are inferred from the ca",
+    "speaking": "Urgent and direct, with a short pause before the reveal. Inferred from the caption, since no speech was available."
+  },
+  {
+    "at": "2026-12-15T23:45:54+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg-MDJ0OumZ/",
+    "why": "It poses a question every viewer has quietly wondered about (do I have to pay for air at a petrol pump?) and answers it with a surprising right they didn't know. The closing helpline numbers make it feel useful and worth saving.",
+    "hook_pattern": "Are they allowed to charge you for [everyday thing]? Most people pay anyway.",
+    "structure": [
+      "Ask the everyday question as a hook",
+      "Reveal that it is actually your right or free",
+      "Say what to do if someone asks for money",
+      "Give concrete proof such as numbers or rules",
+      "Tell the viewer to save it"
+    ],
+    "visual": "An everyday street scene with a bold question caption, followed by a list of helpline numbers. Inferred from the caption.",
+    "speaking": "Curious and conversational, with a dramatic pause before 'it's free'. Inferred from the caption."
+  },
+  {
+    "at": "2026-12-15T23:45:54+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg6WxFgMd9E/",
+    "why": "It leads with a concrete payoff (5+ hours saved every week) aimed at a clear audience of office workers. It is labelled beginner friendly, which lowers the barrier to watching.",
+    "hook_pattern": "I can save you [number] hours a week at work.",
+    "structure": [
+      "State the time saved as a number",
+      "Name who it is for and say it is beginner friendly",
+      "Show the before and after of the workflow",
+      "Close with the payoff"
+    ],
+    "visual": "A talking creator with spreadsheet and dashboard screens. Inferred from the caption.",
+    "speaking": "Confident and brisk, with the number emphasised. Inferred from the caption."
+  },
+  {
+    "at": "2026-12-15T23:45:54+00:00",
+    "permalink": "https://www.instagram.com/reel/DgyNLMesNOK/",
+    "why": "It uses a workplace scene where the boss makes a sudden request and the viewer is rescued by a hidden feature. The 'WILD' reaction word teases a feature the viewer doesn't know yet.",
+    "hook_pattern": "Next time your boss asks for [thing] mid-meeting, do this.",
+    "structure": [
+      "Set up the pressure moment with the boss",
+      "Tease a hidden feature",
+      "Show the few clicks that solve it",
+      "Show the boss impressed"
+    ],
+    "visual": "Screen recording of PowerPoint with an emoji-heavy caption. Inferred from the caption.",
+    "speaking": "Excited, with emphasis on the big reveal. Inferred from the caption."
+  },
+  {
+    "at": "2026-12-15T23:45:54+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg8s6q9R_VD/",
+    "why": "It reports a big national moment with a clear headline and an authoritative source, so it draws heavy reach. The frames show a signing ceremony with a document held up, and the repeated title card stays on screen throughout.",
+    "hook_pattern": "[Big news headline]: a historic [event] was just signed.",
+    "structure": [
+      "Headline card stays on screen the whole time",
+      "Show the signing and the handshake",
+      "Show the group photo at the end"
+    ],
+    "visual": "Wide ceremony footage on a black background. A yellow headline is fixed above the video and a small logo sits at the top.",
+    "speaking": "Formal, steady news-style delivery."
+  },
+  {
+    "at": "2026-12-15T23:45:54+00:00",
+    "permalink": "https://www.instagram.com/reel/Dfz6n1WD3GC/",
+    "why": "It gives a short numbered list of tips for a concrete job (a seasonal campaign), and the 'cakewalk' promise makes it feel easy. Each tip is a single action, so it is easy to save.",
+    "hook_pattern": "Make [big task] a cakewalk with these [number] tips.",
+    "structure": [
+      "Promise the task will be easy",
+      "Give tip 1: start from a template",
+      "Give tip 2: customise it",
+      "Give tip 3: resize for every format",
+      "Close with the result"
+    ],
+    "visual": "Branded template screens with step-by-step tips. Inferred from the caption.",
+    "speaking": "Friendly and upbeat, with one beat per tip. Inferred from the caption."
   }
 ]

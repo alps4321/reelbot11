@@ -30299,5 +30299,245 @@
     "posted_at": "2026-12-15T02:00:11+00:00",
     "checked": [],
     "slot": "07:30"
+  },
+  {
+    "id": "20261215-035833-hinglish",
+    "created_at": "2026-12-15T04:08:34+00:00",
+    "language": "hinglish",
+    "topic": "unlock_aadhaar",
+    "hook_style": "question",
+    "format": "secret_answer",
+    "pace": "calm",
+    "distance": "near",
+    "answer": "aadhaar_password",
+    "idea": "",
+    "plan_reason": "winner day: unlock_pdf has the best average score; proven formula slot; hook style: best so far; format: new test; pace: explore",
+    "title": "Aadhaar PDF password: Pappu ka panic",
+    "hook": "Aadhaar PDF ka password kya hota hai?",
+    "seconds": 23.8,
+    "script": {
+      "title": "Aadhaar PDF password: Pappu ka panic",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Aadhaar PDF ka password kya hota hai?",
+          "emphasis": [
+            "password"
+          ],
+          "voice": "आधार पीडीएफ का पासवर्ड क्या होता है?",
+          "say": "Aadhaar PDF ka password kya hota hai?",
+          "label": "11:58 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Form band hone mein 2 minute!",
+          "emphasis": [
+            "2 minute"
+          ],
+          "voice": "फॉर्म बंद होने में दो मिनट हैं... जवाब एंड में है।",
+          "say": "Form band hone mein 2 minute hain jawab end mein hai.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": -0.6,
+              "look": "right",
+              "float": {
+                "text": "2 MIN",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "11:58 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Pappu: mera phone number daala!",
+          "emphasis": [
+            "phone number"
+          ],
+          "voice": "पप्पू ने फोन नंबर डाला। गलत!",
+          "say": "Pappu ne phone number dala. Galat!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.7,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "aadhaar.pdf",
+              "size": "310 KB",
+              "message": "Wrong password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Chinki: Bhai, naam se banta hai.",
+          "emphasis": [
+            "naam"
+          ],
+          "voice": "चिंकी बोली, भैया, ये तो नाम से बनता है।",
+          "say": "Chinki boli, bhaiya, ye to naam se banta hai.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.8,
+              "look": "right"
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Pehle 4 letters CAPITAL + saal",
+          "emphasis": [
+            "CAPITAL",
+            "saal"
+          ],
+          "voice": "नाम के पहले चार अक्षर कैपिटल... और फिर जन्म का साल।",
+          "say": "Naam ke pehle 4 letters CAPITAL aur phir janm ka saal.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.35,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "SURESH KUMAR, 1990 -> SU"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Docu ne khol diya!",
+          "emphasis": [
+            "Docu"
+          ],
+          "voice": "पप्पू चिल्लाया, डोकू, हेल्प! और पीडीएफ खुल गई।",
+          "say": "Pappu chillaya, Docu, help! Aur PDF khul gayi.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.7,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "wave",
+              "x": 0.8,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "aadhaar.pdf",
+              "size": "310 KB",
+              "message": "Unlocked"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो। अनलॉक आधार पीडीएफ, आई लव डॉक्यूमेंट्स डॉट ए आई पर।",
+          "say": "Save kar lo. Unlock Aadhaar PDF, ilovedocuments.ai par.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Aadhaar PDF ka password: naam ke pehle 4 letters CAPITAL + janm ka saal. Free, no sign-up, no watermark. Aapka password kya bana? Comment mein batao! ilovedocuments.ai",
+      "hashtags": [
+        "#aadhaar",
+        "#eaadhaar",
+        "#pdfpassword",
+        "#ilovedocuments",
+        "#hinglish"
+      ]
+    },
+    "caption": "Aadhaar PDF ka password: naam ke pehle 4 letters CAPITAL + janm ka saal. Free, no sign-up, no watermark. Aapka password kya bana? Comment mein batao! ilovedocuments.ai\n\n#aadhaar #eaadhaar #pdfpassword #ilovedocuments #hinglish",
+    "video": "20261215-035833-hinglish.mp4",
+    "media_id": "18101347103677325",
+    "permalink": "https://www.instagram.com/reel/Dg9Ip8hBIu9/",
+    "posted_at": "2026-12-15T05:00:12+00:00",
+    "checked": [],
+    "slot": "10:30"
   }
 ]

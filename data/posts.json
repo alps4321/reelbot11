@@ -15256,9 +15256,9 @@
       "reach": 1207,
       "likes": 25,
       "comments": 0,
-      "shares": 0,
+      "shares": 3,
       "saved": 19,
-      "avg_watch_s": 0,
+      "avg_watch_s": 9.5,
       "views_last_hour": 0
     },
     "history": [
@@ -16653,12 +16653,12 @@
     "slot": "01:30",
     "metrics": {
       "views": 214,
-      "reach": 0,
+      "reach": 187,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 0,
+      "avg_watch_s": 4.7,
       "views_last_hour": 0
     },
     "history": [
@@ -17014,7 +17014,7 @@
     "slot": "07:30",
     "metrics": {
       "views": 366,
-      "reach": 0,
+      "reach": 308,
       "likes": 3,
       "comments": 0,
       "shares": 0,
@@ -18019,12 +18019,12 @@
     "slot": "10:30",
     "metrics": {
       "views": 179,
-      "reach": 0,
+      "reach": 153,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "avg_watch_s": 0,
+      "avg_watch_s": 5.6,
       "views_last_hour": 0
     },
     "history": [
@@ -19068,12 +19068,12 @@
     "slot": "13:30",
     "metrics": {
       "views": 134,
-      "reach": 0,
+      "reach": 117,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 0,
+      "avg_watch_s": 5.3,
       "views_last_hour": 0
     },
     "history": [
@@ -19404,7 +19404,7 @@
     "slot": "22:30",
     "metrics": {
       "views": 231,
-      "reach": 0,
+      "reach": 197,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -20806,14 +20806,14 @@
     ],
     "slot": "04:30",
     "metrics": {
-      "views": 2781,
-      "reach": 2199,
+      "views": 2785,
+      "reach": 2201,
       "likes": 25,
       "comments": 0,
       "shares": 1,
       "saved": 9,
       "avg_watch_s": 9.4,
-      "views_last_hour": 3
+      "views_last_hour": 4
     },
     "history": [
       {
@@ -22184,12 +22184,12 @@
     "slot": "16:30",
     "metrics": {
       "views": 166,
-      "reach": 0,
+      "reach": 145,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "avg_watch_s": 0,
+      "avg_watch_s": 6.1,
       "views_last_hour": 0
     },
     "history": [
@@ -24268,7 +24268,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "13:00",
     "metrics": {
@@ -24332,6 +24333,17 @@
       {
         "at": "2026-12-13T12:26:03+00:00",
         "hours": 120,
+        "views": 179,
+        "reach": 158,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 5.5
+      },
+      {
+        "at": "2026-12-14T21:43:34+00:00",
+        "hours": 168,
         "views": 179,
         "reach": 158,
         "likes": 0,
@@ -24621,7 +24633,7 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "avg_watch_s": 0,
+      "avg_watch_s": 7.3,
       "views_last_hour": 0
     },
     "history": [
@@ -24965,8 +24977,8 @@
       "comments": 0,
       "shares": 1,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 6.4
+      "avg_watch_s": 6.4,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -25289,8 +25301,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 2,
-      "avg_watch_s": 3.8
+      "avg_watch_s": 3.8,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -25606,8 +25618,8 @@
       "comments": 0,
       "shares": 1,
       "saved": 2,
-      "total_interactions": 4,
-      "avg_watch_s": 7.0
+      "avg_watch_s": 7.0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -25963,8 +25975,8 @@
       "comments": 0,
       "shares": 9,
       "saved": 11,
-      "total_interactions": 39,
-      "avg_watch_s": 9.8
+      "avg_watch_s": 9.8,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -26259,7 +26271,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "13:00",
     "metrics": {
@@ -26311,6 +26324,17 @@
       {
         "at": "2026-12-13T12:25:59+00:00",
         "hours": 72,
+        "views": 166,
+        "reach": 153,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "avg_watch_s": 5.1
+      },
+      {
+        "at": "2026-12-15T09:56:08+00:00",
+        "hours": 120,
         "views": 166,
         "reach": 153,
         "likes": 6,
@@ -26580,12 +26604,12 @@
     "slot": "19:00",
     "metrics": {
       "views": 1978,
-      "reach": 0,
+      "reach": 1615,
       "likes": 21,
       "comments": 0,
       "shares": 3,
       "saved": 17,
-      "avg_watch_s": 0,
+      "avg_watch_s": 9.3,
       "views_last_hour": 0
     },
     "history": [
@@ -26931,8 +26955,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 5.9
+      "avg_watch_s": 5.9,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -27244,8 +27268,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 6.9
+      "avg_watch_s": 6.9,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -27595,8 +27619,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 3,
-      "total_interactions": 23,
-      "avg_watch_s": 9.2
+      "avg_watch_s": 9.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -27909,8 +27933,8 @@
       "comments": 0,
       "shares": 3,
       "saved": 2,
-      "total_interactions": 18,
-      "avg_watch_s": 8.1
+      "avg_watch_s": 8.1,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -28253,18 +28277,19 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 192,
-      "reach": 167,
+      "views": 193,
+      "reach": 168,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 5.8
+      "avg_watch_s": 5.8,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -28300,6 +28325,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 1,
+        "avg_watch_s": 5.8
+      },
+      {
+        "at": "2026-12-15T09:56:04+00:00",
+        "hours": 72,
+        "views": 193,
+        "reach": 168,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 5.8
       }
     ]
@@ -28559,8 +28595,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 7.2
+      "avg_watch_s": 7.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -28854,8 +28890,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 4,
-      "total_interactions": 9,
-      "avg_watch_s": 6.2
+      "avg_watch_s": 6.2,
+      "views_last_hour": 2
     },
     "history": [
       {
@@ -29155,18 +29191,19 @@
     "posted_at": "2026-12-13T07:30:10+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 129,
-      "reach": 109,
+      "views": 135,
+      "reach": 113,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 4.1
+      "avg_watch_s": 4.2,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -29192,6 +29229,17 @@
         "saved": 0,
         "total_interactions": 0,
         "avg_watch_s": 4.1
+      },
+      {
+        "at": "2026-12-15T09:56:02+00:00",
+        "hours": 48,
+        "views": 135,
+        "reach": 113,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 4.2
       }
     ]
   },
@@ -29437,14 +29485,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 342,
-      "reach": 290,
+      "views": 343,
+      "reach": 291,
       "likes": 6,
       "comments": 0,
       "shares": 0,
       "saved": 2,
-      "total_interactions": 8,
-      "avg_watch_s": 7.0
+      "avg_watch_s": 7.0,
+      "views_last_hour": 2
     },
     "history": [
       {
@@ -29754,18 +29802,19 @@
     "permalink": "https://www.instagram.com/reel/Dg61Lr5gQRT/",
     "posted_at": "2026-12-14T07:30:09+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "13:00",
     "metrics": {
-      "views": 100,
-      "reach": 90,
+      "views": 103,
+      "reach": 93,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 4.1
+      "avg_watch_s": 4.1,
+      "views_last_hour": 5
     },
     "history": [
       {
@@ -29778,6 +29827,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 0,
+        "avg_watch_s": 4.1
+      },
+      {
+        "at": "2026-12-15T09:56:00+00:00",
+        "hours": 24,
+        "views": 103,
+        "reach": 93,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 4.1
       }
     ]
@@ -30069,14 +30129,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 148,
-      "reach": 120,
-      "likes": 4,
+      "views": 166,
+      "reach": 133,
+      "likes": 5,
       "comments": 0,
       "shares": 0,
-      "saved": 1,
-      "total_interactions": 5,
-      "avg_watch_s": 7.7
+      "saved": 2,
+      "avg_watch_s": 8.1,
+      "views_last_hour": 21
     },
     "history": [
       {
@@ -30348,8 +30408,33 @@
     "media_id": "18173643565484302",
     "permalink": "https://www.instagram.com/reel/Dg8zonFKwX-/",
     "posted_at": "2026-12-15T02:00:11+00:00",
-    "checked": [],
-    "slot": "07:30"
+    "checked": [
+      6
+    ],
+    "slot": "07:30",
+    "metrics": {
+      "views": 231,
+      "reach": 189,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "avg_watch_s": 7.1,
+      "views_last_hour": 0
+    },
+    "history": [
+      {
+        "at": "2026-12-15T09:55:58+00:00",
+        "hours": 6,
+        "views": 231,
+        "reach": 189,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 7.1
+      }
+    ]
   },
   {
     "id": "20261215-035833-hinglish",
@@ -30589,6 +30674,275 @@
     "permalink": "https://www.instagram.com/reel/Dg9Ip8hBIu9/",
     "posted_at": "2026-12-15T05:00:12+00:00",
     "checked": [],
-    "slot": "10:30"
+    "slot": "10:30",
+    "metrics": {
+      "views": 313,
+      "reach": 277,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1,
+      "saved": 2,
+      "avg_watch_s": 5.4,
+      "views_last_hour": 0
+    }
+  },
+  {
+    "id": "20261215-095835-hinglish",
+    "created_at": "2026-12-15T10:10:11+00:00",
+    "language": "hinglish",
+    "topic": "resize_photo_kb",
+    "hook_style": "problem",
+    "format": "news",
+    "pace": "calm",
+    "distance": null,
+    "answer": null,
+    "idea": "Update your documents before the CUET PG form",
+    "plan_reason": "winner day: id_card_print has the best average score; hook style: best so far; format: new test; pace: explore; news from The Daily Jagran: CUET PG 2027 Registration: NTA Issues Advisory To Update Aadhaar, UDID And Category Certificates; Notice PDF Link Here",
+    "title": "CUET PG form: Pappu ka photo panic",
+    "hook": "CUET PG form se pehle ye kar lo",
+    "seconds": 24.6,
+    "script": {
+      "title": "CUET PG form: Pappu ka photo panic",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "CUET PG form se pehle ye kar lo",
+          "emphasis": [
+            "CUET PG"
+          ],
+          "voice": "सी यू ई टी पी जी फॉर्म से पहले... Pappu ने क्या किया?",
+          "say": "CUET PG form se pehle Pappu ne kya kiya?",
+          "label": "CUET PG 2027",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "NTA ka advisory aaya hai",
+          "emphasis": [
+            "NTA"
+          ],
+          "voice": "एन टी ए ने advisory निकाली है।",
+          "say": "NTA ne advisory nikali hai.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": -0.6,
+              "look": "right"
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Update Aadhaar, UDID, Ca"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Documents update karo",
+          "emphasis": [
+            "update"
+          ],
+          "voice": "आधार, यू डी आई डी, कैटेगरी सर्टिफिकेट अपडेट करो।",
+          "say": "Aadhaar, UDID, category certificate update karo.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.5,
+              "look": "camera",
+              "float": {
+                "text": "Kaunsa peh",
+                "color": "#ff5a66"
+              }
+            },
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Photo bhi ready rakho",
+          "emphasis": [
+            "Photo"
+          ],
+          "voice": "और फोटो भी तैयार रखो। Pappu की फोटो 2.4 MB!",
+          "say": "Aur photo bhi ready rakho. Pappu ki photo 2.4 MB!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "photo.jpg",
+              "size": "2.4 MB",
+              "message": "Max size 50 KB"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Pappu: Zoom out kar dunga!",
+          "emphasis": [
+            "Zoom out"
+          ],
+          "voice": "Pappu बोला, फोटो छोटी कर दूँगा... स्क्रीन से!",
+          "say": "Pappu bola, photo chhoti kar dunga screen se!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "yell",
+              "x": -0.6,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Resize Photo to 20-50 KB",
+          "emphasis": [
+            "20-50 KB"
+          ],
+          "voice": "चिंकी बोली, Docu, help! ... बस 20-50 KB टूल।",
+          "say": "Chinki boli, Docu, help! Bas 20-50 KB tool.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "wave",
+              "x": 1.05,
+              "look": "camera"
+            },
+            {
+              "color": "orange",
+              "pose": "stand",
+              "x": 0.2,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "size_drop",
+              "file": "photo.jpg",
+              "from": "2.4 MB",
+              "to": "48 KB",
+              "message": ""
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "आई लव डॉक्यूमेंट्स डॉट ए आई पर फ्री है। अगले फॉर्म के लिए सेव कर लो।",
+          "say": "ilovedocuments.ai par free hai. Agle form ke liye save kar lo.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "photo.jpg",
+              "size": "48 KB",
+              "message": "Uploaded"
+            }
+          ],
+          "visual": null
+        }
+      ],
+      "caption": "NTA ne CUET PG 2027 candidates ke liye advisory nikali hai: Aadhaar, UDID aur category certificate details update karo. Photo ko 20-50 KB mein resize karna ho to ilovedocuments.ai try karo. Source: The Daily Jagran. Aapki photo kitne KB ki thi? Comment karo! Next form ke liye save kar lo. ilovedocuments.ai",
+      "hashtags": [
+        "#CUETPG",
+        "#NTA",
+        "#PhotoResize",
+        "#ExamForm",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "NTA ne CUET PG 2027 candidates ke liye advisory nikali hai: Aadhaar, UDID aur category certificate details update karo. Photo ko 20-50 KB mein resize karna ho to ilovedocuments.ai try karo. Source: The Daily Jagran. Aapki photo kitne KB ki thi? Comment karo! Next form ke liye save kar lo. ilovedocuments.ai\n\n#CUETPG #NTA #PhotoResize #ExamForm #ilovedocuments",
+    "video": "20261215-095835-hinglish.mp4",
+    "media_id": "18134799229843178",
+    "permalink": "https://www.instagram.com/reel/Dg9yCeFJ7Hu/",
+    "posted_at": "2026-12-15T11:00:14+00:00",
+    "checked": [],
+    "slot": "16:30"
   }
 ]

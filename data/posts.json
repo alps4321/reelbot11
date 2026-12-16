@@ -31138,18 +31138,19 @@
     "permalink": "https://www.instagram.com/reel/Dg9yCeFJ7Hu/",
     "posted_at": "2026-12-15T11:00:14+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 162,
-      "reach": 145,
+      "views": 165,
+      "reach": 147,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 5.2,
-      "views_last_hour": 4
+      "total_interactions": 1,
+      "avg_watch_s": 5.1
     },
     "history": [
       {
@@ -31163,6 +31164,18 @@
         "saved": 0,
         "total_interactions": 1,
         "avg_watch_s": 5.2
+      },
+      {
+        "at": "2026-12-16T11:21:54+00:00",
+        "hours": 24,
+        "views": 165,
+        "reach": 147,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 5.1
       }
     ]
   },
@@ -31692,8 +31705,34 @@
     "media_id": "18191078809569237",
     "permalink": "https://www.instagram.com/reel/Dg_tuUuAVDZ/",
     "posted_at": "2026-12-16T05:00:13+00:00",
-    "checked": [],
-    "slot": "10:30"
+    "checked": [
+      6
+    ],
+    "slot": "10:30",
+    "metrics": {
+      "views": 183,
+      "reach": 156,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 3,
+      "avg_watch_s": 7.4
+    },
+    "history": [
+      {
+        "at": "2026-12-16T11:21:55+00:00",
+        "hours": 6,
+        "views": 183,
+        "reach": 156,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 3,
+        "avg_watch_s": 7.4
+      }
+    ]
   },
   {
     "id": "20261216-095841-hinglish",
@@ -31965,5 +32004,148 @@
     "posted_at": "2026-12-16T11:00:10+00:00",
     "checked": [],
     "slot": "16:30"
+  },
+  {
+    "id": "20261216-112234-hinglish",
+    "created_at": "2026-12-16T11:27:55+00:00",
+    "language": "hinglish",
+    "topic": "resize_photo_kb",
+    "hook_style": "problem",
+    "format": "news",
+    "pace": "natural",
+    "distance": null,
+    "style": "phone",
+    "answer": null,
+    "idea": "Before filling the CUET PG 2027 form, check this Aadhaar thing",
+    "plan_reason": "testing a less-tried tool; hook style: explore; format: new test; pace: best so far; news from The Times of India: CUET PG 2027: NTA issues five important instructions, check Aadhaar and DigiLocker requirements",
+    "title": "CUET PG 2027: photo size ready rakho",
+    "hook": "CUET PG 2027: NTA ke 5 instructions",
+    "seconds": 16.0,
+    "script": {
+      "title": "CUET PG 2027: photo size ready rakho",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "CUET PG 2027: NTA ke 5 instructions",
+          "emphasis": [
+            "NTA",
+            "5"
+          ],
+          "voice": "एनटीए ने सीयूईटी पीजी दो हज़ार सत्ताईस के लिए पाँच ज़रूरी निर्देश दिए हैं।",
+          "say": "NTA ne CUET PG 2027 ke liye 5 zaroori instructions diye hain.",
+          "phone": {
+            "app": "news",
+            "source": "The Times of India",
+            "headline": "CUET PG 2027: NTA issues five important instructions, check Aadhaar and DigiLocker requirements",
+            "when": "5 h ago"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "इनमें आधार और डिजीलॉकर भी है।",
+          "say": "Inmein Aadhaar aur DigiLocker bhi hai.",
+          "phone": {
+            "app": "notes",
+            "title": "Form se pehle ready rakho",
+            "lines": [
+              "Aadhaar",
+              "DigiLocker",
+              "Photo (size check)"
+            ],
+            "example": "Documents + photo ready"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "फॉर्म में फोटो बहुत बार रिजेक्ट होती है।",
+          "say": "Form mein photo bahut baar reject hoti hai.",
+          "phone": {
+            "app": "form",
+            "title": "Application Form",
+            "field": "Upload photo",
+            "file": "photo.jpg",
+            "size": "2.4 MB",
+            "message": "File too large",
+            "result": "error"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "आई लव डॉक्यूमेंट्स पर फोटो खोलो।",
+          "say": "ilovedocuments.ai par photo kholo.",
+          "phone": {
+            "app": "files",
+            "files": [
+              {
+                "name": "photo.jpg",
+                "size": "2.4 MB"
+              },
+              {
+                "name": "id-card.pdf",
+                "size": "310 KB"
+              }
+            ],
+            "pick": 0
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "रीसाइज़ फोटो टू बीस से पचास केबी चुनो।",
+          "say": "Resize Photo to 20-50 KB chuno.",
+          "phone": {
+            "app": "site",
+            "tool": "Resize Photo to 20-50 KB",
+            "action": "Resize",
+            "file": "photo.jpg",
+            "from": "2.4 MB",
+            "to": "48 KB",
+            "out_file": "photo-small.jpg"
+          },
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "फ्री है, ब्राउज़र में चलता है। सेव कर लो।",
+          "say": "Free hai, browser mein chalta hai. Save kar lo.",
+          "phone": {
+            "app": "form",
+            "title": "Application Form",
+            "field": "Upload photo",
+            "file": "photo-small.jpg",
+            "size": "48 KB",
+            "message": "Uploaded",
+            "result": "ok"
+          },
+          "visual": null
+        }
+      ],
+      "caption": "CUET PG 2027 ke liye NTA ne 5 zaroori instructions diye hain, jinmein Aadhaar aur DigiLocker bhi hai. Documents aur photo pehle se ready rakho. Source: The Times of India.\nPhoto ka size form ke hisaab se chahiye? Comment mein batao.\nilovedocuments.ai",
+      "hashtags": [
+        "#CUETPG2027",
+        "#NTA",
+        "#PhotoResize",
+        "#OnlineForm",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "CUET PG 2027 ke liye NTA ne 5 zaroori instructions diye hain, jinmein Aadhaar aur DigiLocker bhi hai. Documents aur photo pehle se ready rakho. Source: The Times of India.\nPhoto ka size form ke hisaab se chahiye? Comment mein batao.\nilovedocuments.ai\n\n#CUETPG2027 #NTA #PhotoResize #OnlineForm #ilovedocuments",
+    "video": "20261216-112234-hinglish.mp4",
+    "dry_run": true
   }
 ]

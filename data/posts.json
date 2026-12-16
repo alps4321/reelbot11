@@ -30500,7 +30500,7 @@
         "avg_watch_s": 7.1
       },
       {
-        "at": "2026-12-16T03:57:51+00:00",
+        "at": "2026-12-16T05:02:49+00:00",
         "hours": 24,
         "views": 286,
         "reach": 228,
@@ -30751,18 +30751,19 @@
     "permalink": "https://www.instagram.com/reel/Dg9Ip8hBIu9/",
     "posted_at": "2026-12-15T05:00:12+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 325,
-      "reach": 287,
+      "views": 326,
+      "reach": 288,
       "likes": 3,
       "comments": 0,
       "shares": 1,
       "saved": 2,
-      "avg_watch_s": 5.5,
-      "views_last_hour": 8
+      "total_interactions": 6,
+      "avg_watch_s": 5.5
     },
     "history": [
       {
@@ -30776,6 +30777,18 @@
         "saved": 2,
         "total_interactions": 6,
         "avg_watch_s": 5.4
+      },
+      {
+        "at": "2026-12-16T05:02:50+00:00",
+        "hours": 24,
+        "views": 326,
+        "reach": 288,
+        "likes": 3,
+        "comments": 0,
+        "shares": 1,
+        "saved": 2,
+        "total_interactions": 6,
+        "avg_watch_s": 5.5
       }
     ]
   },

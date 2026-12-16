@@ -1,75 +1,5 @@
 [
   {
-    "tool": "resize_signature_kb",
-    "format": "result_first_trick",
-    "hook_en": "Your signature upload keeps failing. Here is the final accepted version first.",
-    "hook_hinglish": "Tera signature upload fail hota hai. Pehle final accepted version dekh.",
-    "angle": "Open on a green 'Accepted, 18 KB' panel. Then rewind to the red error and show the resize step.",
-    "from": "https://www.instagram.com/reel/DgsBul1SPd5/",
-    "added": "2026-12-08T14:54:55+00:00",
-    "used": 0
-  },
-  {
-    "tool": "remove_background",
-    "format": "wait_or_buy_now",
-    "hook_en": "Do you pay a studio for a white-background photo, or fix it free in a minute?",
-    "hook_hinglish": "Studio ko paise dene hain ya white background wali photo ek minute mein free banani hai?",
-    "angle": "A character is about to book a studio, and the narrator weighs cost and time against a free background removal.",
-    "from": "https://www.instagram.com/reel/DgrT8gSuhmB/",
-    "added": "2026-12-08T14:54:55+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "honest_confession_then_fix",
-    "hook_en": "I got my form rejected three times for one silly reason: file too big.",
-    "hook_hinglish": "Mera form teen baar reject hua, sirf ek wajah se: file size zyada thi.",
-    "angle": "A 3D student admits three rejections, and a compressed 100 KB PDF finally gets a green tick.",
-    "from": "https://www.instagram.com/reel/DgtEAkATogi/",
-    "added": "2026-12-09T04:27:46+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "scam_alert_warning",
-    "hook_en": "Your exam form closes tonight, and this photo size will get it rejected.",
-    "hook_hinglish": "Aaj raat form band hoga, aur ye photo size tumhara form reject kara dega.",
-    "angle": "A character uploads a 2 MB photo with minutes left, sees the error, and fixes it to 20-50 KB in time.",
-    "from": "https://www.instagram.com/reel/DgsHHZluQJU/",
-    "added": "2026-12-09T04:27:46+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "named_audience_callout",
-    "hook_en": "If you are filling a government exam form, your signature must be 10-20 KB.",
-    "hook_hinglish": "Agar tum sarkari exam ka form bhar rahe ho, toh signature 10-20 KB ka hona chahiye.",
-    "angle": "An aspirant's signature photo keeps failing until the narrator shows the right size.",
-    "from": "https://www.instagram.com/reel/DgsCShIhG0b/",
-    "added": "2026-12-09T04:27:46+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "doubt_to_instant_fix",
-    "hook_en": "Your Aadhaar PDF won't open and you don't know the password? Here it is.",
-    "hook_hinglish": "Aadhaar PDF khul nahi rahi aur password nahi pata? Ye dekho.",
-    "angle": "A character is stuck on a locked Aadhaar file, learns the password rule, and opens it.",
-    "from": "https://www.instagram.com/reel/DgtEAkATogi/",
-    "added": "2026-12-09T04:27:46+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "result_first_trick",
-    "hook_en": "One PDF, ten documents, no stress. Here is how I got there.",
-    "hook_hinglish": "Ek PDF, das documents, zero tension. Dekho kaise kiya.",
-    "angle": "The reel opens on a single neat PDF, then the narrator rewinds to the pile of loose scans.",
-    "from": "https://www.instagram.com/reel/DgsNOYjB5h0/",
-    "added": "2026-12-09T04:27:46+00:00",
-    "used": 0
-  },
-  {
     "tool": "remove_background",
     "format": "funny_transformation",
     "hook_en": "We turned a messy photo into a clean passport photo.",
@@ -797,6 +727,76 @@
     "angle": "A news-style alert tells students that photo uploads are rejected. A character converts their JPG scans to one PDF in seconds.",
     "from": "https://www.instagram.com/reel/Dg8s6q9R_VD/",
     "added": "2026-12-15T23:45:54+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "good_news_bad_news",
+    "hook_en": "Good news: your form is filled. Bad news: the PDF is 4 MB and the limit is 200 KB.",
+    "hook_hinglish": "Good news: form bhar gaya. Bad news: PDF 4 MB ki hai aur limit sirf 200 KB hai.",
+    "angle": "A student finishes a long exam form, and the upload fails on size. The tool shrinks the PDF to 180 KB and the form goes through.",
+    "from": "https://www.instagram.com/reel/DgfOGsAxqo2/",
+    "added": "2026-12-16T14:49:59+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "not_your_fault_fix",
+    "hook_en": "You took a perfect photo, and the portal still says 'invalid size'. It's not your fault.",
+    "hook_hinglish": "Photo ekdum sahi li, phir bhi portal bolta hai 'invalid size'. Galti aapki nahi hai.",
+    "angle": "A job seeker keeps getting a rejection from the portal, which wants 20-50 KB. The narrator explains the fix and the size drops to 40 KB.",
+    "from": "https://www.instagram.com/reel/DgXZRkmOPIR/",
+    "added": "2026-12-16T14:49:59+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "hard_way_vs_easy_way",
+    "hook_en": "Your Aadhaar PDF won't open and you don't know the password? There's an easy way.",
+    "hook_hinglish": "Aadhaar PDF khul nahi rahi aur password yaad nahi? Ek aasaan tareeka hai.",
+    "angle": "One friend wastes an hour guessing passwords, while the other opens the file in seconds with the tool.",
+    "from": "https://www.instagram.com/reel/DhASdlWJ6qC/",
+    "added": "2026-12-16T14:49:59+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "automatic_in_one_step",
+    "hook_en": "Five documents, five uploads? Make it one file in one step.",
+    "hook_hinglish": "Paanch documents, paanch uploads? Ek step mein ek file bana lo.",
+    "angle": "A student needs one PDF for an application. Five loose scans merge into a single tidy file, and the panel shows the page count.",
+    "from": "https://www.instagram.com/reel/Dg3hVxyp6YW/",
+    "added": "2026-12-16T14:49:59+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "explainer",
+    "hook_en": "Turn your bank statement into Excel, even if you're a beginner. Three steps.",
+    "hook_hinglish": "Bank statement ko Excel mein badlo, beginner ho tab bhi. Sirf teen steps.",
+    "angle": "A job seeker has a long PDF statement. The narrator walks through three steps and a clean table appears.",
+    "from": "https://www.instagram.com/reel/DgvoqnMsk-f/",
+    "added": "2026-12-16T14:49:59+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "cost_rise_alert",
+    "hook_en": "Heads up: your signature photo is probably too big for the exam portal.",
+    "hook_hinglish": "Dhyan do: aapki signature wali photo exam portal ke liye shayad badi hai.",
+    "angle": "The narrator warns that portals reject signatures above 20 KB. The character's file shows as 300 KB, and the tool fixes it before the deadline.",
+    "from": "https://www.instagram.com/reel/DgfOGsAxqo2/",
+    "added": "2026-12-16T14:49:59+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "headline_stays_on_screen",
+    "hook_en": "One PDF, not ten photos. That's what the portal wants.",
+    "hook_hinglish": "Das photos nahi, ek PDF. Portal yahi maangta hai.",
+    "angle": "The line 'Upload ONE PDF' stays on screen while a character fumbles with ten photos and then combines them into one.",
+    "from": "https://www.instagram.com/reel/Dg-yOKny9U9/",
+    "added": "2026-12-16T14:49:59+00:00",
     "used": 0
   }
 ]

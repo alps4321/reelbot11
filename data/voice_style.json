@@ -1,12 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.87,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 0.7
-    },
-    {
       "wps": 3.08,
       "pause_s": 0.3,
       "lang": "en",
@@ -239,10 +233,16 @@
       "pause_s": 0.38,
       "lang": "hi",
       "per_k": 4.2
+    },
+    {
+      "wps": 2.16,
+      "pause_s": 0.67,
+      "lang": "hi",
+      "per_k": 2.7
     }
   ],
-  "notes": "The strongest speakers state the deadline, number or question up front and pause briefly before the reveal. They keep a steady pace and give the key number or word a slight emphasis, then close with a short, clear instruction. Speech wasn't available for these reels, so this is inferred from the captions and the one set of frames.",
-  "updated": "2026-12-15T23:45:54+00:00",
+  "notes": "The strongest speakers open with a short, direct promise or question and put a beat of silence before the turn, such as the bad news or the fix. They keep a steady, conversational pace and stress the one number or word that matters, such as the size or the cost.",
+  "updated": "2026-12-16T14:49:59+00:00",
   "words_per_second": 3.22,
   "pause_s": 0.33
 }

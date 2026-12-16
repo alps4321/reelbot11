@@ -1,23 +1,5 @@
 {
   "learned": {
-    "cost_rise_alert": {
-      "description": "A character finds out something has become costlier. The narrator shows the price on a panel, then reveals a free tool that avoids the cost.",
-      "from": "https://www.instagram.com/reel/Dg1jNqbxn8U/",
-      "hook_pattern": "[Everyday thing] just got costlier again — here's what it means for you",
-      "added": "2026-12-14T04:30:51+00:00"
-    },
-    "free_in_minutes_claim": {
-      "description": "Open with the exact cost or time of the problem (Rs 0, 30 seconds, 20 KB). Then let the 3D narrator show the tool doing the job in three short beats.",
-      "from": "https://www.instagram.com/reel/Df-K-ntqZVs/",
-      "hook_pattern": "This pulled millions of views, and you can make one free in minutes.",
-      "added": "2026-12-14T09:06:21+00:00"
-    },
-    "have_you_checked_deadline": {
-      "description": "A 3D character asks a question about something easy to forget, then a panel shows what goes wrong (an error or a rejected file). The tool step fixes it before a stated deadline.",
-      "from": "https://www.instagram.com/reel/Dgt1NRPNMVJ/",
-      "hook_pattern": "You keep X updated everywhere, but have you updated Y?",
-      "added": "2026-12-14T09:06:21+00:00"
-    },
     "tiny_cost_huge_gain": {
       "description": "Narrate a character who discovers a very small, specific number (KB, minutes, ₹0) that unlocks a big result, and show the two numbers side by side on a panel.",
       "from": "https://www.instagram.com/reel/DgUYI9CxgHB/",
@@ -59,6 +41,24 @@
       "from": "https://www.instagram.com/reel/Dg1N2aiMUSV/",
       "hook_pattern": "Stop doing X the hard way: N steps that make it easy",
       "added": "2026-12-14T19:58:23+00:00"
+    },
+    "good_news_bad_news": {
+      "description": "Tell a story in which a 3D character first celebrates a small win with a file or tool, then hits one bad-news twist, such as a rejected size or a missed rule. The narrator announces both news items up front and resolves the bad one with our tool.",
+      "from": "https://www.instagram.com/reel/DgfOGsAxqo2/",
+      "hook_pattern": "Good News & Bad News for everyone who uses [thing they all have]",
+      "added": "2026-12-16T14:49:59+00:00"
+    },
+    "not_your_fault_fix": {
+      "description": "Open with a 3D character who did everything right but still got an error, such as a rejection or a failed upload. The narrator names the injustice, then gives the fix in two or three on-screen steps ending with our tool.",
+      "from": "https://www.instagram.com/reel/DgXZRkmOPIR/",
+      "hook_pattern": "What if [bad outcome] happens and it isn't your fault? Here's what to do.",
+      "added": "2026-12-16T14:49:59+00:00"
+    },
+    "headline_stays_on_screen": {
+      "description": "Keep one bold line on screen through the whole story, such as 'Your photo must be under 50 KB'. The narrator explains it while the characters act, so the idea is clear even with the sound off.",
+      "from": "https://www.instagram.com/reel/Dg-yOKny9U9/",
+      "hook_pattern": "A fixed headline states the big idea, while a speaker backs it up",
+      "added": "2026-12-16T14:49:59+00:00"
     }
   }
 }

@@ -1,103 +1,5 @@
 [
   {
-    "at": "2026-12-09T17:20:30+00:00",
-    "permalink": "https://www.instagram.com/reel/DguFdhrvwzP/",
-    "why": "A big, news-style launch of a hyped product, with a 'batao aapko kaisa laga' question that invites opinions in the comments. Hinglish tone matches the audience. Topical timing helped it reach 2.1M views.",
-    "hook_pattern": "[Big new thing] just launched in India, tell me what you think",
-    "structure": [
-      "Topical launch hook",
-      "First-look visuals",
-      "Question to the viewer"
-    ],
-    "visual": "Product-first look with hashtags. No speech data.",
-    "speaking": "Casual Hinglish."
-  },
-  {
-    "at": "2026-12-09T17:20:30+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgu1cd3ycoO/",
-    "why": "It opens with a superlative ('best phone of the year') and then runs a dense stream of specs and surprising comparisons ('runs like Candy Crush'). The relatable comparisons make the numbers stick, but the 100-second length limits who finishes it.",
-    "hook_pattern": "This is the best [thing] of the year, and it's [absurd claim]",
-    "structure": [
-      "Superlative claim",
-      "Reveal the name",
-      "Spec stack with relatable comparisons",
-      "Camera and extras",
-      "Verdict"
-    ],
-    "visual": "Product close-ups with big spec captions.",
-    "speaking": "Fast (3.7 words/s) with almost no pauses, steady and confident."
-  },
-  {
-    "at": "2026-12-09T17:20:30+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgtw3avBrkS/",
-    "why": "Weak: the news hook ('major AI upgrade') is generic and keyword-stuffed, and it got only 1.5k views. It is a counter-example: a hook with no person, no stakes and no payoff gets ignored.",
-    "hook_pattern": "[Brand] just got a MAJOR upgrade",
-    "structure": [
-      "Generic news hook",
-      "Feature list"
-    ],
-    "visual": "No speech data.",
-    "speaking": "Not available."
-  },
-  {
-    "at": "2026-12-09T17:20:30+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgt_2LJNcQo/",
-    "why": "Weak: it opens on a pain ('people with worse English got ahead of you'), but it is a course sales pitch and it ends on a price question. Only 0.3 engagement per 1,000 followers. It shows that a pain-point hook alone is not enough without a quick payoff.",
-    "hook_pattern": "Someone less skilled than you got ahead because of [one gap]",
-    "structure": [
-      "Pain: others overtook you",
-      "Name the gap",
-      "Pitch a paid course",
-      "Price question"
-    ],
-    "visual": "Talking head, no speech data beyond the transcript.",
-    "speaking": "Fast and earnest, no pauses."
-  },
-  {
-    "at": "2026-12-10T04:27:24+00:00",
-    "permalink": "https://www.instagram.com/reel/DgvNMS1N-Ta/",
-    "why": "The frames show a teacher on a rooftop holding handwritten whiteboard cards that tell her own origin story, from a small village to teaching. The personal, first-person story is the draw. Engagement was still low (1.2 per 1,000 followers), so it works as a pattern more than as a proven hit.",
-    "hook_pattern": "Hi, I'm [name], from a tiny [place]. I knew from childhood that [struggle].",
-    "structure": [
-      "Introduce yourself on a card",
-      "Name the small, humble origin",
-      "State the early struggle or need",
-      "Show the turning point",
-      "Show the result earned through effort"
-    ],
-    "visual": "One person on a rooftop against open sky, holding a whiteboard with handwritten Hinglish lines. The framing never changes and the card text changes every few seconds.",
-    "speaking": "Calm, warm, unhurried. It appears to run one short line per card, with a smile and pauses between lines."
-  },
-  {
-    "at": "2026-12-10T04:27:24+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgul3SdBH8Z/",
-    "why": "It speaks to a student's fear that a doubt will stall their prep, and it offers an instant free AI helper. The caption states the benefits directly: ask, understand, get a plan, free. This is inferred from the caption only, because no frames or speech were available. Engagement was low (1.1 per 1,00",
-    "hook_pattern": "Big doubt or small doubt, don't let your prep stop.",
-    "structure": [
-      "Name the doubt that stalls prep",
-      "Show the instant helper",
-      "List what it does (answers, concepts, plan)",
-      "Stress free and anytime",
-      "Tell viewers to try it"
-    ],
-    "visual": "Not visible. The caption suggests an AI-generated or app-demo style.",
-    "speaking": "Reassuring and direct, in Hindi with English tool words. Inferred from the caption."
-  },
-  {
-    "at": "2026-12-10T04:27:24+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgu6C3Jy3Ux/",
-    "why": "It has by far the best engagement here (3.7 per 1,000 followers, 203k views). The caption sells a mood ('some evenings just hit different') rather than information, and the creator's large audience carries it. The content itself was not visible, so I can't say more.",
-    "hook_pattern": "Some [moments] just hit different...",
-    "structure": [
-      "Set a mood in one line",
-      "Show a relatable moment",
-      "Let it breathe",
-      "Close on a feeling"
-    ],
-    "visual": "Unknown. No frames or speech were available.",
-    "speaking": "Unknown. The caption is short and atmospheric."
-  },
-  {
     "at": "2026-12-10T04:27:24+00:00",
     "permalink": "https://www.instagram.com/reel/Dguw-DIMMdA/",
     "why": "It has modest numbers (2.4 per 1,000 followers) and no caption or speech, so I can't explain why it works. I won't guess at its content.",
@@ -844,5 +746,103 @@
     ],
     "visual": "Branded template screens with step-by-step tips. Inferred from the caption.",
     "speaking": "Friendly and upbeat, with one beat per tip. Inferred from the caption."
+  },
+  {
+    "at": "2026-12-16T14:49:59+00:00",
+    "permalink": "https://www.instagram.com/reel/DgfOGsAxqo2/",
+    "why": "The caption promises a Good News and a Bad News about something millions of people use every day (a Jio SIM). Viewers have to watch to the end to learn both halves, and the topic touches their money. The hook is an emoji-split promise, so the reel is easy to share with friends on the same network.",
+    "hook_pattern": "Good News & Bad News for everyone who uses [thing they all have]",
+    "structure": [
+      "Name the audience, as in 'if you use X'",
+      "Deliver the good news first, which is a benefit or a saving",
+      "Turn to the bad news, which is a cost, a change or a risk",
+      "Say what it means for the viewer's wallet",
+      "Close with a clear next step, or a hint that more is coming"
+    ],
+    "visual": "Bold on-screen captions with 😃🙁 emoji, a plan or price shown big, and a simple split between good and bad. (Inferred from the caption, since the frames were not available.)",
+    "speaking": "Brisk, conversational Telugu with a clear mood shift from upbeat to cautious. A short pause comes before the bad news. (Inferred.)"
+  },
+  {
+    "at": "2026-12-16T14:49:59+00:00",
+    "permalink": "https://www.instagram.com/reel/DgXZRkmOPIR/",
+    "why": "The hook is an unfair-situation question: 'what if it drops through no fault of mine?' It leads with the viewer's fear and a feeling of injustice, then promises a fix, which gets saves and shares. It also touches money and credit, which people care about.",
+    "hook_pattern": "What if [bad outcome] happens and it isn't your fault? Here's what to do.",
+    "structure": [
+      "Pose the unfair scenario as a question",
+      "Show how it hurts the viewer",
+      "Give the fix in simple numbered steps",
+      "Reassure the viewer that it can be solved"
+    ],
+    "visual": "Short clear captions with an emoji, a money-related topic, and an informative-page feel. (Inferred from the caption.)",
+    "speaking": "Calm, explanatory, and reassuring, with a question at the start and clear steps after it. (Inferred.)"
+  },
+  {
+    "at": "2026-12-16T14:49:59+00:00",
+    "permalink": "https://www.instagram.com/reel/DgvoqnMsk-f/",
+    "why": "The title speaks to beginners and promises a step-by-step walkthrough. That lowers the fear of a complex task and appeals to career-minded viewers.",
+    "hook_pattern": "[Hard-sounding thing] for beginners, step by step",
+    "structure": [
+      "Label the topic as beginner-friendly",
+      "Show the end result first",
+      "Walk through the steps in order",
+      "Mention the time saved or the automation"
+    ],
+    "visual": "A screen recording or talking-head over a spreadsheet, with a tidy dashboard as the payoff. (Inferred.)",
+    "speaking": "Friendly teacher tone at a steady pace. (Inferred.)"
+  },
+  {
+    "at": "2026-12-16T14:49:59+00:00",
+    "permalink": "https://www.instagram.com/reel/DhASdlWJ6qC/",
+    "why": "The official page frames a government task as 'now even easier, from home'. That removes the queue and the trip to a centre, a pain point every Indian knows. The Hindi caption is plain and states one clear benefit.",
+    "hook_pattern": "[Annoying official task] is now easier. Do it from home.",
+    "structure": [
+      "Announce the change",
+      "Name the old pain, such as going to a centre",
+      "Show the new simple route",
+      "Say where to get it or what to use"
+    ],
+    "visual": "Clean official graphics with a phone screen and app UI. (Inferred.)",
+    "speaking": "Neutral, clear Hindi at a measured pace. (Inferred.)"
+  },
+  {
+    "at": "2026-12-16T14:49:59+00:00",
+    "permalink": "https://www.instagram.com/reel/DgfOGsAxqo2/",
+    "why": "This is a second angle on the top reel, 'something changed and you should know'. People act on a heads-up that affects them, and the ⚠️-style alert creates urgency without needing a link.",
+    "hook_pattern": "Heads up: [thing you use] is changing, here's what to do before it hits you",
+    "structure": [
+      "Flag the change",
+      "Say who it affects",
+      "Say what it costs or risks",
+      "Give the one-step safeguard"
+    ],
+    "visual": "An alert-style panel with bold text and an emoji. (Inferred.)",
+    "speaking": "Urgent but clear, with a beat of silence before the key fact. (Inferred.)"
+  },
+  {
+    "at": "2026-12-16T14:49:59+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg-yOKny9U9/",
+    "why": "This is a clip of a speaker making a big, authoritative point over a clear two-line headline. The headline stays on screen the whole time, so a viewer can follow even on mute. It scores lower on engagement because it relies on the speaker's authority rather than a personal stake.",
+    "hook_pattern": "A fixed headline states the big idea, while a speaker backs it up",
+    "structure": [
+      "Headline stays fixed on screen",
+      "Speaker makes the point",
+      "Subtitles show key words one at a time"
+    ],
+    "visual": "Close-up of the speaker, a two-line yellow and white headline at the top, and single-word captions at the bottom. Black bars frame the clip.",
+    "speaking": "Slow, formal delivery at about 2.2 words per second with steady pauses. The tone is serious and measured."
+  },
+  {
+    "at": "2026-12-16T14:49:59+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg3hVxyp6YW/",
+    "why": "The promise is 'use AI to do the hard thing for you'. It speaks to workplace beginners who want a shortcut. The comment-for-more call to action is something we cannot copy, but the shortcut promise on its own is strong.",
+    "hook_pattern": "Let [tool] do the hard part for you, even if you're a beginner",
+    "structure": [
+      "Name the hard task",
+      "Introduce the shortcut tool",
+      "Show the result",
+      "Say who this is for"
+    ],
+    "visual": "Screen recording of a spreadsheet and AI panel. (Inferred.)",
+    "speaking": "Upbeat and quick. (Inferred.)"
   }
 ]

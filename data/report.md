@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-16T11:36:49+00:00
+Updated 2026-12-16T11:59:47+00:00
 
-Reels made: 108. Posted: 97. Measured: 95.
+Reels made: 109. Posted: 97. Measured: 95.
 
 ## english: results by topic
 
@@ -202,6 +202,7 @@ Reels made: 108. Posted: 97. Measured: 95.
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-16 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = xxxx-xxxx + 4 DIGITS |  |  |  |  |  |  |  | dry run |
+| 2026-12-16 | hinglish | resize_photo_kb | news | CUET PG 2027: NTA ke 5 instructions |  |  |  |  |  |  |  | dry run |
 | 2026-12-16 | hinglish | resize_photo_kb | news | GUJCET 2027 ka form shuru! |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhAWgKNp9G1/) |
 | 2026-12-16 | hinglish | bank_statement_excel | secret_answer | HDFC statement ka password kya hai? | 183 | 7.4 | 2 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/Dg_tuUuAVDZ/) |
 | 2026-12-16 | hinglish | unlock_pdf | secret_answer | e-PAN password naam nahi hota! | 1368 | 9.6 | 5 | 0 | 0 | 6 |  | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |

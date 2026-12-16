@@ -119,7 +119,8 @@ Story rules:
 - ANSWER FIRST. Our viewers watched only 7 of 20 seconds and most left before the answer (16 Dec 2026), so the
   payoff comes in the first 2 seconds: shot 1 SAYS the answer, the fix or the news itself, and its "screen" text
   SHOWS it in big words (like "e-PAN PASSWORD = PAN + DOB"). Never open on a bare question, a slow build-up or
-  "wait for it". A contrarian hook knocks down the wrong guess and gives the answer in the same line.
+  "wait for it". A contrarian hook knocks down the wrong guess and gives the answer in the same line. For news,
+  the hook is the one thing to do or know, never a teaser such as "5 instructions" or "big update".
 - Shots 2-4 make it usable and give a reason to save it: a real example of exactly what to type or do (a text or
   size_drop panel), the one mistake almost everyone makes (Pappu makes it, which is the joke), when it applies.
   Then the tool as the shortcut, then the cta.
@@ -182,7 +183,8 @@ Hooks we used recently (do not repeat them): {recent}
 Rules:
 - ANSWER FIRST. Our viewers watched only 7 of 20 seconds and most left before the answer, so shot 1 SAYS the
   answer, the fix or the news itself within 2 seconds, and its "screen" (the pinned headline, at most 8 words)
-  SHOWS it. Never open on a bare question or a build-up.
+  SHOWS it. Never open on a bare question or a build-up. For news, the headline is the one thing to do or know
+  (like "CUET PG: AADHAAR + DIGILOCKER READY RAKHO"), never a teaser such as "5 instructions" or "big update".
 - 5 to 7 shots, each ONE short spoken sentence (3 to 8 words) from a friendly narrator talking to "aap"/"you".
   First shot kind "hook", last shot kind "cta", the rest "point".
 - Shots 2-4 show it on the phone: exactly what to type or tap with a clearly made-up sample value (like

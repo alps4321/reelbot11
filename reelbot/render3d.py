@@ -115,7 +115,8 @@ def render(cfg, script, audio, speech, starts, total, out_path):
                    stroke_width=4, stroke_fill=(0, 0, 0))
             if sc["kind"] in ("hook", "cta"):
                 has_panel = any(p.get("type") == "panel" for p in sc.get("props") or [])
-                bottom = _title(d, sc["screen"], sc.get("emphasis", []), accent, size=54 if has_panel else 74)
+                bottom = _title(d, sc["screen"], sc.get("emphasis", []), accent, top=212 if has_panel else 250,
+                                size=54 if has_panel else 74)    # above the panel, which now opens the reel
                 if sc["kind"] == "cta":
                     pulse = 1 + 0.035 * math.sin(t * 7)
                     uw, uh, cy = (url_font.getlength(b["url"]) + 110) * pulse, 120 * pulse, bottom + 90

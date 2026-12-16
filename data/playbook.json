@@ -1,25 +1,25 @@
 {
   "hinglish": {
     "measured": 62,
-    "updated": "2026-12-16T11:22:07+00:00",
+    "updated": "2026-12-16T11:31:06+00:00",
     "keep": [
-      "Contrarian or direct-question hooks on Aadhaar/e-PAN password and Aadhaar printout topics fill the top 10. These topics are the only ones with real saves and shares: unlock_aadhaar 24 saves and 18 shares on one reel, id_card_print 9 saves on the top reel.",
-      "Put a concrete, specific claim or question in the first line, such as 'Aadhaar printout nakli nahi hota', 'e-PAN PDF ka password kya hai?' or 'Poora Aadhaar number mat bhejo!'. They name the document and the myth or problem, so the viewer can see straight away that it applies to them.",
-      "Use the secret_answer format on a document the viewer already holds (Aadhaar, e-PAN). The best reels hold 9-10 s average watch, and they draw saves, which suggests people keep them as reference.",
-      "Keep hooks short, about 5-8 words, in Hinglish. The short versions beat the longer rewordings of the same hook: 'Aadhaar PDF ka password kya?' scored 1661 against 'kya hota hai?' at 620 to 99. This is only suggestive, since the repeats are inconsistent.",
-      "Reels that hold about 9 s or more tend to get more distribution. Top scores sit at 8-10 s average watch, and the bottom ones at 2-5 s. The reels shown run 15-31 s, and I can't tell from this data whether shorter runtimes cause the higher watch time."
+      "Lead with a specific, concrete claim or question about a document people already hold (Aadhaar, e-PAN). The top reels are all this kind: 'Aadhaar printout nakli nahi hota', 'Aadhaar PDF ka password kya hota hai? 🔐', 'e-PAN PDF ka password kya hai?'.",
+      "Use the secret_answer format on Aadhaar/e-PAN topics (id_card_print, unlock_aadhaar, unlock_pdf). 9 of the top 10 reels use it. Nothing else has reached 1,300 views.",
+      "Contrarian myth-busting hooks on id_card_print and unlock_pdf work well. Examples: 'e-PAN password PAN number nahi hota' (1,872 views, 9.9s watched) and 'Masked Aadhaar full number nahi hota' (10.2s watched, the best of any reel).",
+      "Keep the hook short, about 4-7 words, and put the answer in the first seconds. The best reels hold 9-10s average watch. The weak ones sit at 2-5s.",
+      "Pick topics where viewers will save or share the reel. unlock_aadhaar has the best save and share counts (24 saves and 18 shares on one reel). Saves also show on e-PAN and Aadhaar-printout reels (17-19 on several)."
     ],
     "avoid": [
-      "Generic definition or how-to hooks: 'Masked Aadhaar kya hota hai?' (3-6 s watch, 93-144 score), 'Masked Aadhaar download kaise karte hain?' (3.8 s) and 'Photos ko ek PDF kaise banayein?' (3.5 s). They name no myth or stake.",
-      "Long, wordy hooks and a long runtime. 'HDFC bank statement PDF ka password kya hai?' at 29-31 s got 2.2-5.1 s watch. 'Kya Aadhaar ka print out original jitna valid hai?' is also long and scored 105-384.",
-      "Off-niche or generic topics: PDF to Excel, image to PDF, the Egypt honey story, the battery-percentage magic trick, and the 'one website for all' manual post. They scored 78-200 or low views with little engagement, and the manual posts got few saves.",
-      "HDFC bank-statement password reels, which stay at 97-311 with one outlier at 1029. Repeating near-identical Aadhaar or e-PAN hooks gives wildly different results: the same 'Aadhaar PDF ka password kya hota hai?' hook scored from 99 to 2286. The hook text alone doesn't explain performance.",
-      "Treat the top scores with caution. Most comments are 0, and views_last_hour is about 0 for almost every reel, so there's no sign of ongoing distribution, and a few outliers drive the totals."
+      "Generic 'how to' or 'what is' question hooks, such as 'Masked Aadhaar kya hota hai?', 'Photos ko ek PDF kaise banayein?' and 'PDF ka table Excel mein kaise layein?'. These reels average 3-5s watched and get about 120-250 views.",
+      "Long or wordy hooks that spell out the full question, such as 'HDFC bank statement PDF ka password kya hai?' (2.2s and 5.1s watched). Reels over 25s are mostly weak.",
+      "HDFC / bank_statement_excel hooks. Most are under 350 views, and the best of them (1,104 views) is the only one over 350. This topic has not worked yet.",
+      "Off-topic or unrelated formats: Egypt honey, battery % magic trick, charging 100%, and CUET news. All got 120-440 views and no saves or shares.",
+      "Posting near-identical hook variants again and again. Repeats such as 'Aadhaar PDF ka password kya hota hai?' range from 131 to 2,286 views. That spread points to timing, thumbnail or luck, not the wording."
     ],
     "next_tests": [
-      "Repeat the 2286 'Aadhaar PDF ka password kya hota hai? 🔐' reel's exact hook with a shorter runtime (10-14 s) and the answer in the first 2 s. This checks whether pacing, not the hook wording, explains the 99-2286 spread.",
-      "Test the contrarian hook against the question hook on one topic at the same length and posting time. Try 'e-PAN password PAN number nahi hota' against 'e-PAN PDF ka password kya hai?'. Each style has strong and weak entries, so the data can't separate them yet.",
-      "Test a safety/privacy angle on Aadhaar, such as 'Poora Aadhaar number mat bhejo!', with a clear saveable takeaway such as a step list or a checklist. Saves are the clearest signal of value here, so measure saves per view and comments, not views alone."
+      "Run the same Aadhaar and e-PAN contrarian hooks with a different opening visual or posting time. This tests whether the 10x gap between identical-hook reels comes from distribution, not wording.",
+      "Make a 10-14s contrarian secret_answer reel on a new document topic, such as a PAN card or Aadhaar address update. This checks whether the format works beyond the three topics that already do.",
+      "Test the same bank-statement password content with the 'Masked Aadhaar'-style myth hook, for example 'Statement password account number nahi hota', against the plain question hook. The data cannot yet say whether the topic or the hook is the problem."
     ]
   },
   "english": {

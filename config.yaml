@@ -50,7 +50,7 @@ content:
   cta: "Free. No sign-up. No watermark."
   hashtags: ["#pdf", "#onlineform", "#studenthacks", "#govtexam", "#techtips"]
   max_hashtags: 5
-  target_seconds: [17, 24]
+  target_seconds: [10, 14]   # owner, 16 Dec 2026: answer in the first 2 seconds, short reels (was 17-24)
   # Each topic is one "arm" the bot tests and learns from.
   # All 45 tools on ilovedocuments.ai, in the order they get their first test.
   # searches = monthly Google searches in India (OpenSEO, Nov 2026); used only to choose the test order.
@@ -173,6 +173,7 @@ posting:
   times: ["07:30", "10:30", "16:30"]      # owner, 14 Dec 2026: the hours that won the 28 Nov-6 Dec timing test (India time)
   proven_slots: ["07:30", "10:30"]        # checked-answer formula in the two best morning hours; 4:30 pm tries news or a new tool
   news_slot: true                         # owner, 14 Dec 2026: the non-proven reel is about fresh document news when there is some
+  style_test: {slot: "16:30", style: phone}   # owner, 16 Dec 2026: the 4:30 pm reel is a real-phone-screen walkthrough; compare with the cartoon after a week
   rotation:                  # one-day override: on 14 Dec the old 7 pm reel still goes out, as promised to the owner.
     start: 2026-12-14        # (the 28 Nov-6 Dec round-the-clock timing test plan is in git history)
     days:

@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- Phone-screen reel style (owner, 16 Dec 2026: test a real-phone-screen look like the niche's top creators).
+     The page is the phone screen as a screen recording would show it; renderphone.py adds the headline band,
+     captions and sound. window.load(storyboard) then window.frame(shot, seconds_into_shot, progress_0_to_1). -->
+<style>
+  @font-face { font-family: Poppins; font-weight: 700; src: url('/assets/fonts/Poppins-Bold.ttf'); }
+  @font-face { font-family: Poppins; font-weight: 500; src: url('/assets/fonts/Poppins-Medium.ttf'); }
+  @font-face { font-family: Poppins; font-weight: 400; src: url('/assets/fonts/Poppins-Regular.ttf'); }
+  @font-face { font-family: Mono; src: url('/assets/fonts/SpaceMono-Regular.ttf'); }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0b0b0f; font-family: Poppins, sans-serif; }
+  #band { position: absolute; left: 0; top: 0; width: 1080px; height: 560px; background: #0b0b0f; }
+  #screen { position: absolute; left: 0; top: 560px; width: 1080px; height: 1360px; background: #f4f5f7; overflow: hidden; }
+  .status { height: 64px; display: flex; align-items: center; justify-content: space-between; padding: 0 40px;
+            font-size: 30px; font-weight: 500; color: #1d1d1f; background: rgba(255,255,255,.92); }
+  .status .icons { letter-spacing: 6px; font-size: 26px; }
+  .app { position: absolute; left: 0; top: 64px; right: 0; bottom: 0; }
+  .bar { height: 120px; display: flex; align-items: center; padding: 0 36px; gap: 26px; background: #fff;
+         border-bottom: 2px solid #e6e7ea; font-size: 38px; font-weight: 700; color: #1d1d1f; }
+  .back { font-size: 44px; color: #555; }
+  .url { flex: 1; height: 78px; border-radius: 40px; background: #eef0f3; display: flex; align-items: center;
+         padding: 0 30px; font-size: 32px; font-weight: 500; color: #333; gap: 16px; }
+  .lock { color: #1a9f5b; }
+  .card { background: #fff; border-radius: 28px; box-shadow: 0 6px 22px rgba(0,0,0,.08); }
+  .btn { height: 112px; border-radius: 56px; display: flex; align-items: center; justify-content: center;
+         font-size: 40px; font-weight: 700; color: #fff; }
+  .chip { display: flex; align-items: center; gap: 24px; padding: 26px 30px; border-radius: 22px; background: #f4f5f7;
+          font-size: 34px; font-weight: 500; color: #222; }
+  .ficon { width: 74px; height: 90px; border-radius: 12px; display: flex; align-items: flex-end; justify-content: center;
+           padding-bottom: 10px; color: #fff; font-size: 22px; font-weight: 700; flex: none; }
+  .size { margin-left: auto; font-weight: 700; }
+  .muted { color: #7a7f8a; }
+  .dialog { position: absolute; left: 70px; right: 70px; top: 220px; background: #fff; border-radius: 36px; padding: 52px 50px 40px;
+            box-shadow: 0 20px 70px rgba(0,0,0,.35); }
+  .dim { position: absolute; inset: 0; background: rgba(0,0,0,.45); }
+  .field { height: 108px; border: 4px solid #2f6fed; border-radius: 18px; display: flex; align-items: center; padding: 0 28px;
+           font-family: Mono, monospace; font-size: 40px; color: #111; margin: 34px 0 18px; }
+  .caret { display: inline-block; width: 4px; height: 50px; background: #2f6fed; margin-left: 4px; }
+  .err { color: #d93b45; font-size: 32px; font-weight: 500; min-height: 46px; }
+  .ok { color: #17955a; }
+  .tap { position: absolute; width: 120px; height: 120px; margin: -60px 0 0 -60px; border-radius: 50%;
+         background: rgba(40,40,40,.28); border: 5px solid rgba(255,255,255,.9); pointer-events: none; }
+  .keyboard { position: absolute; left: 0; right: 0; bottom: 0; height: 520px; background: #d7d9de; padding: 22px 10px;
+              display: grid; grid-template-rows: repeat(4, 1fr); gap: 16px; }
+  .krow { display: flex; justify-content: center; gap: 10px; }
+  .key { width: 92px; border-radius: 12px; background: #fff; box-shadow: 0 3px 0 #a9acb3; display: flex; align-items: center;
+         justify-content: center; font-size: 38px; color: #222; }
+  .key.hot { background: #2f6fed; color: #fff; }
+  .note { font-size: 46px; line-height: 1.5; color: #1d1d1f; padding: 40px 56px; }
+  .note h1 { font-size: 60px; margin: 10px 0 26px; }
+  .hl { background: #ffe066; border-radius: 10px; padding: 0 10px; }
+  .mono { font-family: Mono, monospace; }
+  .shake { animation: none; }
+</style>
+</head>
+<body>
+<div id="band"></div>
+<div id="screen"><div class="status"><span id="clock">10:30</span><span class="icons">▂▄▆ ᯤ ▮</span></div>
+  <div class="app" id="app"></div>
+</div>
+<script src="/studio/phone.js"></script>
+</body>
+</html>

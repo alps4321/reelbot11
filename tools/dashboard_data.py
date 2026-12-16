@@ -44,6 +44,8 @@ def style_of(p, posted):
     if p.get("manual"):
         return "Posted by hand"
     first = (((p.get("script") or {}).get("scenes")) or [{}])[0]
+    if p.get("style") == "phone" or "phone" in first:
+        return "Phone screen"
     if "actors" in first or (p.get("queued") and posted >= STYLE_3D_BACK):
         return "3D story"
     if posted >= STYLE_SWITCH:

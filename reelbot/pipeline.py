@@ -3,7 +3,7 @@ import shutil
 import traceback
 from datetime import timedelta
 
-from . import analyze, broll, learn, news, notify, render, render2d, render3d, research, script, store, voice
+from . import analyze, broll, learn, news, notify, render, render2d, render3d, renderphone, research, script, store, voice
 from .config import OUT, ROOT
 from .instagram import Instagram
 
@@ -15,7 +15,9 @@ def posted_today():
 def make(cfg, plan, playbook=None):
     """Build one reel on disk. Returns the post record (not yet published)."""
     lang = next(l for l in cfg["content"]["languages"] if l["id"] == plan["language"])
-    style = cfg["content"].get("style")
+    style = plan.get("style") or cfg["content"].get("style")
+    if style != cfg["content"].get("style"):          # a per-reel style test (phone screen) writes with its own prompt
+        cfg = {**cfg, "content": {**cfg["content"], "style": style}}
     s = script.write(cfg, plan, playbook or {})
     rid = f"{store.now().strftime('%Y%m%d-%H%M%S')}-{lang['id']}"
     work = OUT / f"{rid}-work"
@@ -25,7 +27,7 @@ def make(cfg, plan, playbook=None):
     if clip:
         s["scenes"][0]["broll_path"] = str(clip)
     audio, speech, starts, total = voice.synthesize(cfg, lang, s["scenes"], work, pace=plan.get("pace", "calm"))
-    engine = render2d if style == "explainer" else render3d if style == "story3d" else render
+    engine = renderphone if style == "phone" else render2d if style == "explainer" else render3d if style == "story3d" else render
     video = engine.render(cfg, s, audio, speech, starts, total, OUT / f"{rid}.mp4")
     shutil.rmtree(work, ignore_errors=True)
     s["scenes"][0].pop("broll_path", None)
@@ -34,7 +36,7 @@ def make(cfg, plan, playbook=None):
     return {
         "id": rid, "created_at": store.iso(), "language": lang["id"], "topic": plan["topic"],
         "hook_style": plan["hook_style"], "format": plan["format"], "pace": plan.get("pace", "calm"), "distance": plan.get("distance"),
-        "answer": (plan.get("answer") or {}).get("id"),
+        "style": style, "answer": (plan.get("answer") or {}).get("id"),
         "idea": (plan.get("idea") or {}).get("hook_en", ""), "plan_reason": plan["reason"],
         "title": s.get("title", ""), "hook": s["scenes"][0]["screen"], "seconds": round(total, 1),
         "script": s, "caption": s["caption"].strip() + "\n\n" + " ".join(s["hashtags"]),
@@ -174,6 +176,9 @@ def run(cfg):
         plan = learn.next_plan(cfg, lang, slot)           # 4. pick tool, hook, format
         if not plan.get("answer") and cfg["posting"].get("news_slot"):
             plan = news.apply(cfg, plan)                  #    the non-proven reel follows fresh document news
+        test = cfg["posting"].get("style_test") or {}
+        if test.get("style") and at and at == test.get("slot"):
+            plan = {**plan, "style": test["style"]}       #    owner, 16 Dec 2026: one reel a day in the phone-screen style
         print("plan:", plan)
         post = make(cfg, plan, playbook)                  # 5-7. script, voice, video
         print(f"[{lang}] made {post['video']} ({post['seconds']}s): {post['hook']}")

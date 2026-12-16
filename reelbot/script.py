@@ -70,8 +70,10 @@ STORY_FORMATS = {
                       "the fix, success with seconds left.",
     "two_friends": "Two friends with the same task: one does it the hard way, one the easy way. Light humour.",
     "explainer": 'Answer one "Why does ...?" question about this task in plain steps, then show the fix.',
-    "secret_answer": "Open on a question almost everyone has already asked themselves about this task. "
-                     "Rule out two wrong guesses, then reveal the answer in the last third. Our best reel used this.",
+    "secret_answer": "Say the verified answer in the very first line, within 2 seconds; it is also the big hook text "
+                     "(a contrarian hook knocks down the usual wrong guess and gives the answer in the same line). "
+                     "Then make it usable: a real example of exactly what to type, the one wrong guess almost everyone "
+                     "tries, and when it applies. Our best reels used this answer.",
     "news": "A fresh-news reel. The hook says the news in plain words (never 'breaking'), then one or two lines on "
             "what it means for the viewer and what they should do now, then show the tool helping with that step. "
             "State only the fact you are given; never invent dates, amounts or rules.",
@@ -112,15 +114,16 @@ test next: {tests}
 Hooks we used recently (do not repeat them): {recent}
 
 Story rules:
-- 6 to 8 shots, each ONE short spoken sentence (3 to 7 words). Keep the whole reel under 24 seconds. First shot kind "hook", last shot kind "cta",
-  the rest "point". No scene-setting shots: every shot must change something.
-- What our own reels have shown: a curiosity question over a character scene keeps people (skip rate under 40%);
-  opening on an error card or anything that looks like an advert loses them (skip rate 57%). So shot 1 is a
-  character in a situation with NO panel, and the hook line is a question or claim that cannot be answered
-  without watching on. Most viewers leave between second 3 and 9, so by shot 3 raise the stakes or add a
-  second hook ("but that is not the problem", "wait for the last step").
-- Hold the real answer back until the last third, then show it clearly (size_drop, success or text panel).
-- The hook is a question or a claim the viewer must see answered. It is spoken AND shown as "screen" text.
+- 5 or 6 shots, each ONE short spoken sentence (3 to 7 words). The whole reel is {lo} to {hi} seconds.
+  First shot kind "hook", last shot kind "cta", the rest "point". No scene-setting shots: every shot must change something.
+- ANSWER FIRST. Our viewers watched only 7 of 20 seconds and most left before the answer (16 Dec 2026), so the
+  payoff comes in the first 2 seconds: shot 1 SAYS the answer, the fix or the news itself, and its "screen" text
+  SHOWS it in big words (like "e-PAN PASSWORD = PAN + DOB"). Never open on a bare question, a slow build-up or
+  "wait for it". A contrarian hook knocks down the wrong guess and gives the answer in the same line.
+- Shots 2-4 make it usable and give a reason to save it: a real example of exactly what to type or do (a text or
+  size_drop panel), the one mistake almost everyone makes (Pappu makes it, which is the joke), when it applies.
+  Then the tool as the shortcut, then the cta.
+- The hook line is spoken AND shown as "screen" text, and it already contains the answer.
 - Give the main character an Indian first name. Concrete details beat general statements
   (a time on the clock, a real file size, a specific form).
 - The product appears as the turning point of the story, not as an advert. One mention of the site is enough.
@@ -131,8 +134,7 @@ Each shot has:
 - "kind", "screen" (hook and cta only need it; at most 8 words; cta screen is "{cta}"), "emphasis" (1-2 words of screen)
 - "voice": the narration as it is pronounced. {voice_rule}
   Write it the way a good storyteller SPEAKS, not the way text is read: short sentences, one idea each.
-  Put "..." where the speaker would pause for effect: after the hook question, and right before the answer.
-  At most one "..." per shot. Use contractions and everyday words. Never a list of features in one breath.
+  Put "..." only where a short pause helps, at most twice in the whole reel and never inside the first line. Use contractions and everyday words. Never a list of features in one breath.
 - "say": the same line as it should be written in the captions (Roman letters, numbers as digits, ilovedocuments.ai).
 - "label": optional short time/place tag shown at the top, like "11:58 PM", "DAY 3", "NEXT MORNING".
 - "set": one of park, sunset, night, bedroom, office, exam.
@@ -148,7 +150,7 @@ Each shot has:
    {{"type": "panel", "show": "text", "text": "MAX 50 KB"}}
    {{"type": "clock", "text": "11:58 PM"}}
    {{"type": "paper"}}
-  Use a panel in at least 3 shots: it is how the viewer sees the problem and the fix.
+  Use a panel in at least 2 shots: it is how the viewer sees the answer and the fix.
 
 Caption: 2-3 short lines in the same language, a comment prompt, then the site. At most {max_tags} hashtags.
 
@@ -156,6 +158,89 @@ Return:
 {{"title": "...", "scenes": [{{"kind": "hook", "screen": "...", "emphasis": ["..."], "voice": "...", "say": "...",
   "label": null, "set": "night", "camera": "push_in", "actors": [{{"color": "orange", "pose": "type"}}], "props": []}}],
  "caption": "...", "hashtags": ["#..."]}}"""
+
+PHONE_PROMPT = """Write one reel in our PHONE-SCREEN style (owner's test from 16 Dec 2026): it looks like a screen
+recording of an Indian phone while a narrator explains over it, the way the top creators in our niche do it
+(Kowshik Maridi, UIDAI). No cartoon characters. The first line's answer is pinned as a big headline on top of the
+screen for the whole reel, so viewers can screenshot it.
+
+Topic: {topic}
+Format: {format} - {format_help}
+Hook style: {hook_style}
+{answer_text}{idea}Spoken length: {lo}-{hi} seconds, about {wlo}-{whi} spoken words in total.
+
+What is working for other creators in this niche right now (studied by our scout; learn the pattern,
+never copy their words):
+{research}
+
+What our own results have taught us so far:
+keep: {keep}
+avoid: {avoid}
+
+Hooks we used recently (do not repeat them): {recent}
+
+Rules:
+- ANSWER FIRST. Our viewers watched only 7 of 20 seconds and most left before the answer, so shot 1 SAYS the
+  answer, the fix or the news itself within 2 seconds, and its "screen" (the pinned headline, at most 8 words)
+  SHOWS it. Never open on a bare question or a build-up.
+- 5 to 7 shots, each ONE short spoken sentence (3 to 8 words) from a friendly narrator talking to "aap"/"you".
+  First shot kind "hook", last shot kind "cta", the rest "point".
+- Shots 2-4 show it on the phone: exactly what to type or tap with a clearly made-up sample value (like
+  ABCDE1234F or 01011990, never a real person's details), the one mistake most people make, when it applies.
+  Then our site doing the job (app "site", with our real tool name) as the shortcut, then the cta.
+- Facts must be exactly right: use only the verified answer or the news fact you are given; never invent a
+  date, amount, deadline, size limit or rule. Screens are generic: never draw a real bank or government website,
+  app or logo; a form is just "Application Form".
+- End by telling people to save it for later (saves are our strongest signal); put a comment prompt in the caption.
+
+Each shot has:
+- "kind", "screen" (hook and cta only; at most 8 words; cta screen is "{cta}"), "emphasis" (1-2 words of screen)
+- "voice": the narration as it is pronounced. {voice_rule}
+  Short spoken sentences, one idea each; at most two "..." pauses in the whole reel, never in the first line.
+- "say": the same line as it should be written in the captions (Roman letters, numbers as digits, ilovedocuments.ai).
+- "phone": what the phone shows during this shot, exactly one of
+   {{"app": "notes", "title": "e-PAN password", "lines": ["PAN number (small letters)", "+ date of birth (DDMMYYYY)"], "example": "abcde1234f01011990"}}
+   {{"app": "pdf", "file": "e-PAN.pdf", "typed": "what gets typed", "result": "wrong" or "ok"}}
+   {{"app": "site", "tool": "our tool name", "action": "button text", "file": "photo.jpg", "from": "2.4 MB" or "Locked", "to": "48 KB" or "Unlocked", "out_file": "photo-small.jpg"}}
+   {{"app": "form", "title": "Application Form", "field": "Upload photo", "file": "photo.jpg", "size": "2.4 MB", "message": "File too large", "result": "error" or "ok"}}
+   {{"app": "news", "source": "the outlet", "headline": "the headline exactly as given", "when": "5 h ago"}}   (news reels only)
+   {{"app": "files", "files": [{{"name": "e-PAN.pdf", "size": "120 KB"}}], "pick": 0}}
+  Use at least 3 different apps. Shot 1 is usually "notes" (the answer written out) or "news".
+
+Caption: 2-3 short lines in the same language, a comment prompt, then the site. At most {max_tags} hashtags.
+
+Return:
+{{"title": "...", "scenes": [{{"kind": "hook", "screen": "...", "emphasis": ["..."], "voice": "...", {say_field}"phone": {{"app": "notes", "title": "...", "lines": ["..."], "example": "..."}}}}],
+ "caption": "...", "hashtags": ["#..."]}}"""
+
+PHONE_APPS = {"notes", "pdf", "site", "form", "news", "files"}
+
+
+def _clean_phone(sc):
+    """Keep only what studio/phone.js draws, with short safe strings."""
+    p = sc.get("phone") if isinstance(sc.get("phone"), dict) else {}
+    app = p.get("app") if p.get("app") in PHONE_APPS else "notes"
+    t = lambda k, n=40: str(p.get(k) or "")[:n]
+    if app == "notes":
+        out = {"title": t("title"), "lines": [str(x)[:40] for x in (p.get("lines") or [])[:4]], "example": t("example", 26)}
+    elif app == "pdf":
+        out = {"file": t("file", 24) or "document.pdf", "typed": t("typed", 24),
+               "result": "wrong" if p.get("result") == "wrong" else "ok"}
+    elif app == "site":
+        out = {k: t(k, 30) for k in ("tool", "action", "file", "from", "to", "out_file")}
+    elif app == "form":
+        out = {k: t(k, 34) for k in ("title", "field", "file", "size", "message")}
+        out["result"] = "ok" if p.get("result") == "ok" else "error"
+    elif app == "news":
+        out = {"source": t("source", 30), "headline": t("headline", 120), "when": t("when", 16)}
+    else:
+        files = [{"name": str(f.get("name", ""))[:24], "size": str(f.get("size", ""))[:10]}
+                 for f in (p.get("files") or [])[:5] if isinstance(f, dict) and f.get("name")]
+        out = {"files": files or [{"name": "document.pdf", "size": ""}], "pick": int(p.get("pick") or 0)}
+    sc["phone"] = {"app": app, **out}
+    sc["screen"] = str(sc.get("screen") or "")
+    return sc
+
 
 EXPLAINER_PROMPT = """Write one reel in our flat, hand-drawn animated explainer style: every sentence builds on screen word
 by word as a big headline while a drawing animates under it.
@@ -349,6 +434,7 @@ def _clean_visual(v):
 def validate(cfg, s, lang):
     story = cfg["content"].get("style") == "story3d"
     explainer = cfg["content"].get("style") == "explainer"
+    phone = cfg["content"].get("style") == "phone"
     scenes = s.get("scenes") or []
     if not 4 <= len(scenes) <= 12:
         raise ScriptError(f"needs 4-12 scenes, got {len(scenes)}")
@@ -363,12 +449,16 @@ def validate(cfg, s, lang):
             _clean_explainer(sc, i == len(scenes) - 1)
             if len(sc["screen"]) > 60:
                 sc["screen"] = sc["screen"][:60]
+        elif phone:
+            _clean_phone(sc)
+            if sc["kind"] in ("hook", "cta") and not sc["screen"]:
+                raise ScriptError("hook and cta need screen text")
         elif story:
             _clean_shot(sc)
             sc["screen"] = sc.get("screen") or sc.get("label") or ""
             if sc["kind"] in ("hook", "cta") and not sc["screen"]:
                 raise ScriptError("hook and cta need screen text")
-        if not sc.get("voice") or (not story and not explainer and not sc.get("screen")):
+        if not sc.get("voice") or (not story and not explainer and not phone and not sc.get("screen")):
             raise ScriptError("every scene needs screen text and voice")
         if len(sc["screen"]) > 60 and not explainer:
             raise ScriptError(f"screen text too long: {sc['screen']}")
@@ -376,7 +466,7 @@ def validate(cfg, s, lang):
             raise ScriptError('every scene needs "say" (the spoken line in Roman letters)')
         sc["say"] = " ".join((sc.get("say") or sc["voice"]).replace("...", " ").replace("…", " ").split())
         sc.setdefault("emphasis", [])
-        sc["visual"] = None if (story or explainer) else _clean_visual(sc.get("visual"))
+        sc["visual"] = None if (story or explainer or phone) else _clean_visual(sc.get("visual"))
     if explainer:
         kinds = {sc["scene"]["type"] for sc in scenes}
         if len(kinds) < 5:
@@ -398,8 +488,11 @@ def validate(cfg, s, lang):
         if not any("ilovedocuments" in sc["say"].lower().replace(" ", "") for sc in scenes[-2:]):
             raise ScriptError("the last two sentences must name ilovedocuments.ai")
     words = sum(len(sc["say"].split()) for sc in scenes)
-    if not 30 <= words <= 150:
-        raise ScriptError(f"voiceover is {words} words, outside 30-150")
+    lo_w, hi_w = (16, 52) if (story or phone) else (30, 150)   # 10-14 s reels since 16 Dec 2026 (answer first)
+    if phone and len({sc["phone"]["app"] for sc in scenes}) < 3:
+        raise ScriptError("use at least 3 different phone apps")
+    if not lo_w <= words <= hi_w:
+        raise ScriptError(f"voiceover is {words} words, outside {lo_w}-{hi_w}")
     if not s.get("caption"):
         raise ScriptError("caption missing")
     if not lang.get("tts_script"):    # English reels: the Hindi cast must not pull the lines into Hinglish
@@ -549,6 +642,7 @@ def write(cfg, plan, playbook):
     topic_title = f"{topic['title']} (the site's tool for this is called \"{topic.get('tool', topic['title'])}\")"
     story = c.get("style") == "story3d"
     explainer = c.get("style") == "explainer"
+    phone = c.get("style") == "phone"
     if not claude.available(cfg):
         if not cfg["posting"]["dry_run"]:
             raise ScriptError("No Claude credentials: refusing to post a template script")
@@ -566,7 +660,7 @@ def write(cfg, plan, playbook):
     system = SYSTEM.format(name=b["name"], url=b["url"], tagline=b["tagline"],
                            audience=c["audience"].strip(), tone=c["voice_and_tone"],
                            facts="; ".join(c["facts"]), write_in=lang["write_in"].strip())
-    prompt = (EXPLAINER_PROMPT if explainer else STORY_PROMPT if story else PROMPT).format(
+    prompt = (PHONE_PROMPT if phone else EXPLAINER_PROMPT if explainer else STORY_PROMPT if story else PROMPT).format(
         topic=topic_title, format=plan["format"],
         format_help=format_help(plan["format"], cfg), idea=idea_text(plan.get("idea"), lang),
         recent_reels=recent_reels(), write_in=lang["write_in"].strip(),

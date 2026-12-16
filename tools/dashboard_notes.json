@@ -129,6 +129,20 @@
   ],
   "strategy": [
     {
+      "id": "s_answer_first",
+      "order": -4,
+      "move": "Answer in the first 2 seconds; reels 10-14 s",
+      "why": "Owner chose this on 16 Dec. Viewers watched 7 of 20 seconds on a typical reel (34%) and the answer came after 10 seconds; reels that kept 45% crossed 1,000 views, flops kept 30%. Now the first line says the answer and the big top text shows it.",
+      "status": "Doing"
+    },
+    {
+      "id": "s_phone_test",
+      "order": -3.5,
+      "move": "Test: the 4:30 pm reel as a real-phone-screen walkthrough",
+      "why": "Owner chose this on 16 Dec. Top creators in our field (Kowshik Maridi, UIDAI) show the phone screen, not cartoons. The 4:30 pm reel now looks like a screen recording (notes, locked PDF, our site, form upload, news card) with the answer pinned on top. Compare views with the cartoon reels after a week.",
+      "status": "Doing"
+    },
+    {
       "id": "s_new_plan",
       "order": -3,
       "move": "From 15 Dec: 3 Hinglish reels at 7:30 am, 10:30 am and 4:30 pm",

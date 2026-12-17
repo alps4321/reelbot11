@@ -114,7 +114,8 @@ test next: {tests}
 Hooks we used recently (do not repeat them): {recent}
 
 Story rules:
-- 5 or 6 shots, each ONE short spoken sentence (3 to 7 words). The whole reel is {lo} to {hi} seconds.
+- 5 or 6 shots, each ONE short spoken sentence (3 to 7 words). The whole reel is {lo} to {hi} seconds,
+  so at most {whi} spoken words in total.
   First shot kind "hook", last shot kind "cta", the rest "point". No scene-setting shots: every shot must change something.
 - ANSWER FIRST. Our viewers watched only 7 of 20 seconds and most left before the answer (16 Dec 2026), so the
   payoff comes in the first 2 seconds: shot 1 SAYS the answer, the fix or the news itself, and its "screen" text
@@ -185,7 +186,8 @@ Rules:
   answer, the fix or the news itself within 2 seconds, and its "screen" (the pinned headline, at most 8 words)
   SHOWS it. Never open on a bare question or a build-up. For news, the headline is the one thing to do or know
   (like "CUET PG: AADHAAR + DIGILOCKER READY RAKHO"), never a teaser such as "5 instructions" or "big update".
-- 5 to 7 shots, each ONE short spoken sentence (3 to 8 words) from a friendly narrator talking to "aap"/"you".
+- 5 or 6 shots, each ONE short spoken sentence (3 to 7 words) from a friendly narrator talking to "aap"/"you".
+  At most {whi} spoken words in total: the reel must stay under {hi} seconds.
   First shot kind "hook", last shot kind "cta", the rest "point".
 - Shots 2-4 show it on the phone: exactly what to type or tap with a clearly made-up sample value (like
   ABCDE1234F or 01011990, never a real person's details), the one mistake most people make, when it applies.
@@ -490,7 +492,8 @@ def validate(cfg, s, lang):
         if not any("ilovedocuments" in sc["say"].lower().replace(" ", "") for sc in scenes[-2:]):
             raise ScriptError("the last two sentences must name ilovedocuments.ai")
     words = sum(len(sc["say"].split()) for sc in scenes)
-    lo_w, hi_w = (16, 52) if (story or phone) else (30, 150)   # 10-14 s reels since 16 Dec 2026 (answer first)
+    lo_w, hi_w = (16, 36) if (story or phone) else (30, 150)   # 10-14 s reels since 16 Dec 2026 (answer first);
+    # 45-word scripts came out at 18-19 s on 17 Dec, so the cap is 36 words
     if phone and len({sc["phone"]["app"] for sc in scenes}) < 3:
         raise ScriptError("use at least 3 different phone apps")
     if not lo_w <= words <= hi_w:

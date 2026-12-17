@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-17T05:00:13+00:00
+Updated 2026-12-17T06:44:24+00:00
 
-Reels made: 111. Posted: 99. Measured: 96.
+Reels made: 111. Posted: 99. Measured: 98.
 
 ## english: results by topic
 
@@ -122,9 +122,9 @@ Reels made: 111. Posted: 99. Measured: 96.
 | passport_photo | 1 | 971.0 |
 | unlock_pdf | 12 | 824.5 |
 | id_card_print | 20 | 737.2 |
-| unlock_aadhaar | 11 | 664.7 |
+| unlock_aadhaar | 11 | 664.6 |
 | resize_image_kb | 1 | 348.0 |
-| bank_statement_excel | 10 | 277.8 |
+| bank_statement_excel | 11 | 267.2 |
 | resize_photo_kb | 2 | 221.5 |
 | pdf_to_jpg | 1 | 157.0 |
 | general | 1 | 119.0 |
@@ -137,7 +137,7 @@ Reels made: 111. Posted: 99. Measured: 96.
 |---|---|---|
 | contrarian | 21 | 933.6 |
 | manual | 2 | 648.0 |
-| question | 27 | 567.3 |
+| question | 28 | 552.8 |
 | problem | 8 | 306.2 |
 | story_open | 1 | 200.0 |
 | how_to | 1 | 170.0 |
@@ -150,8 +150,8 @@ Reels made: 111. Posted: 99. Measured: 96.
 | format | reels | avg score |
 |---|---|---|
 | what_if | 1 | 1293.0 |
-| secret_answer | 55 | 653.2 |
 | manual | 2 | 648.0 |
+| secret_answer | 56 | 644.4 |
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
@@ -162,15 +162,15 @@ Reels made: 111. Posted: 99. Measured: 96.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 42 | 707.4 |
+| natural | 43 | 694.7 |
 | brisk | 12 | 415.3 |
-| calm | 5 | 212.4 |
+| calm | 5 | 212.2 |
 
 ## hinglish: results by distance
 
 | distance | reels | avg score |
 |---|---|---|
-| near | 54 | 603.0 |
+| near | 55 | 594.9 |
 | far | 2 | 274.0 |
 
 ## hinglish: what the bot has learned
@@ -201,19 +201,19 @@ Reels made: 111. Posted: 99. Measured: 96.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-17 | hinglish | unlock_aadhaar | secret_answer | PASSWORD = NAAM ke 4 LETTERS + YEAR |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhCSjmDRkzT/) |
-| 2026-12-17 | hinglish | id_card_print | secret_answer | POORA AADHAAR NAHI, MASKED! |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhB9JoOMZ4f/) |
+| 2026-12-17 | hinglish | unlock_aadhaar | secret_answer | PASSWORD = NAAM ke 4 LETTERS + YEAR | 390 | 5.1 | 5 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhCSjmDRkzT/) |
+| 2026-12-17 | hinglish | id_card_print | secret_answer | POORA AADHAAR NAHI, MASKED! | 266 | 5.4 | 1 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DhB9JoOMZ4f/) |
 | 2026-12-16 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = xxxx-xxxx + 4 DIGITS |  |  |  |  |  |  |  | dry run |
 | 2026-12-16 | hinglish | resize_photo_kb | news | CUET PG 2027: NTA ke 5 instructions |  |  |  |  |  |  |  | dry run |
-| 2026-12-16 | hinglish | resize_photo_kb | news | GUJCET 2027 ka form shuru! | 175 | 5.3 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhAWgKNp9G1/) |
-| 2026-12-16 | hinglish | bank_statement_excel | secret_answer | HDFC statement ka password kya hai? | 186 | 7.3 | 2 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/Dg_tuUuAVDZ/) |
-| 2026-12-16 | hinglish | unlock_pdf | secret_answer | e-PAN password naam nahi hota! | 1582 | 9.4 | 7 | 0 | 0 | 8 | 1575 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
+| 2026-12-16 | hinglish | resize_photo_kb | news | GUJCET 2027 ka form shuru! | 178 | 5.4 | 3 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhAWgKNp9G1/) |
+| 2026-12-16 | hinglish | bank_statement_excel | secret_answer | HDFC statement ka password kya hai? | 186 | 7.3 | 2 | 0 | 0 | 1 | 161 | [open](https://www.instagram.com/reel/Dg_tuUuAVDZ/) |
+| 2026-12-16 | hinglish | unlock_pdf | secret_answer | e-PAN password naam nahi hota! | 1584 | 9.4 | 7 | 0 | 0 | 8 | 1575 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
 | 2026-12-15 | hinglish | resize_photo_kb | news | CUET PG form se pehle ye kar lo | 165 | 5.1 | 1 | 0 | 0 | 0 | 118 | [open](https://www.instagram.com/reel/Dg9yCeFJ7Hu/) |
-| 2026-12-15 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 326 | 5.5 | 3 | 0 | 1 | 2 | 256 | [open](https://www.instagram.com/reel/Dg9Ip8hBIu9/) |
+| 2026-12-15 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 326 | 5.5 | 3 | 0 | 1 | 2 | 255 | [open](https://www.instagram.com/reel/Dg9Ip8hBIu9/) |
 | 2026-12-15 | hinglish | id_card_print | secret_answer | Aadhaar printout kam valid nahi hota! | 286 | 7.5 | 0 | 0 | 0 | 0 | 272 | [open](https://www.instagram.com/reel/Dg8zonFKwX-/) |
-| 2026-12-14 | hinglish | id_card_print | secret_answer | Masked Aadhaar poora number nahi hota! | 183 | 8.0 | 5 | 0 | 0 | 2 | 175 | [open](https://www.instagram.com/reel/Dg7ea4jK0dj/) |
+| 2026-12-14 | hinglish | id_card_print | secret_answer | Masked Aadhaar poora number nahi hota! | 184 | 8.1 | 5 | 0 | 0 | 1 | 175 | [open](https://www.instagram.com/reel/Dg7ea4jK0dj/) |
 | 2026-12-14 | english | pdf_to_ppt | free_feature_checklist | PDF to editable slides. Free? | 104 | 4.1 | 0 | 0 | 0 | 0 | 72 | [open](https://www.instagram.com/reel/Dg61Lr5gQRT/) |
-| 2026-12-13 | hinglish | bank_statement_excel | secret_answer | HDFC statement PDF ka password kya hai? | 344 | 7.0 | 6 | 0 | 0 | 2 | 311 | [open](https://www.instagram.com/reel/Dg45kd-CXGu/) |
+| 2026-12-13 | hinglish | bank_statement_excel | secret_answer | HDFC statement PDF ka password kya hai? | 345 | 7.1 | 6 | 0 | 0 | 2 | 311 | [open](https://www.instagram.com/reel/Dg45kd-CXGu/) |
 | 2026-12-13 | english | ppt_to_pdf | free_no_download_claim | Slides to PDF. Free? | 137 | 4.1 | 0 | 0 | 0 | 0 | 96 | [open](https://www.instagram.com/reel/Dg4P81HvPc_/) |
 | 2026-12-13 | hinglish | id_card_print | secret_answer | e-Aadhaar printout bekaar nahi hota! | 917 | 6.2 | 5 | 0 | 0 | 4 | 803 | [open](https://www.instagram.com/reel/Dg4CgMhhVhH/) |
 | 2026-12-12 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? | 218 | 7.1 | 0 | 0 | 0 | 0 | 184 | [open](https://www.instagram.com/reel/Dg2VKXLiYvS/) |

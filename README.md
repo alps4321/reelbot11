@@ -1,18 +1,20 @@
 # Live reel stats
 
-Updated 17 Dec 2026, 05:52 AM India time (refreshed about every 5 minutes)
+Updated 17 Dec 2026, 11:48 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-16 | GUJCET 2027 registration shuru, 30 December tak gu | 175 | +0 | 5.3 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhAWgKNp9G1/) |
-| 2026-12-16 | HDFC NetBanking/app statement ka password = numeri | 186 | +1 | 7.3 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg_tuUuAVDZ/) |
-| 2026-12-16 | e-PAN ka password = DOB in DDMMYYYY. 15 Aug 1990 - | 1547 | +18 | 9.4 | 6 | 0 | 0 | 8 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
+| 2026-12-17 | Aadhaar PDF ka password: naam ke pehle 4 CAPITAL l | 390 | +0 | 5.1 | 5 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhCSjmDRkzT/) |
+| 2026-12-17 | Poora Aadhaar bhejna zaroori nahi. Masked Aadhaar  | 266 | +0 | 5.4 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhB9JoOMZ4f/) |
+| 2026-12-16 | GUJCET 2027 registration shuru, 30 December tak gu | 178 | +3 | 5.4 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhAWgKNp9G1/) |
+| 2026-12-16 | HDFC NetBanking/app statement ka password = numeri | 186 | +0 | 7.3 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg_tuUuAVDZ/) |
+| 2026-12-16 | e-PAN ka password = DOB in DDMMYYYY. 15 Aug 1990 - | 1584 | +37 | 9.4 | 7 | 0 | 0 | 8 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
 | 2026-12-15 | NTA ne CUET PG 2027 candidates ke liye advisory ni | 165 | +0 | 5.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg9yCeFJ7Hu/) |
 | 2026-12-15 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 326 | +0 | 5.5 | 3 | 0 | 1 | 2 | [open](https://www.instagram.com/reel/Dg9Ip8hBIu9/) |
 | 2026-12-15 | Printout wala Aadhaar bhi utna hi valid hai. UIDAI | 286 | +0 | 7.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg8zonFKwX-/) |
-| 2026-12-14 | Masked Aadhaar mein sirf last 4 digit dikhte hain, | 183 | +0 | 8.0 | 5 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dg7ea4jK0dj/) |
+| 2026-12-14 | Masked Aadhaar mein sirf last 4 digit dikhte hain, | 184 | +1 | 8.1 | 5 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg7ea4jK0dj/) |
 | 2026-12-14 | Pappu retyped 30 slides. Chinki did it in one go 😄 | 104 | +0 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg61Lr5gQRT/) |
-| 2026-12-13 | HDFC NetBanking ya app statement ka password: Cust | 344 | +0 | 7.0 | 6 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dg45kd-CXGu/) |
+| 2026-12-13 | HDFC NetBanking ya app statement ka password: Cust | 345 | +1 | 7.1 | 6 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dg45kd-CXGu/) |
 | 2026-12-13 | Slides to PDF with no app and no sign-up. Pappu le | 137 | +0 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg4P81HvPc_/) |
 | 2026-12-13 | e-Aadhaar printout bhi utna hi valid hai. UIDAI ke | 917 | +0 | 6.2 | 5 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/Dg4CgMhhVhH/) |
 | 2026-12-12 | e-PAN ka password: apni DOB, DDMMYYYY format mein, | 218 | +0 | 7.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg2VKXLiYvS/) |
@@ -52,5 +54,3 @@ Updated 17 Dec 2026, 05:52 AM India time (refreshed about every 5 minutes)
 | 2026-12-01 | Pappu tried his phone number. Then his name in sma | 366 | +0 | 6.7 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgYxUxkgZ9c/) |
 | 2026-12-01 | HDFC NetBanking/app statement ka password = aapki  | 214 | +0 | 4.7 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgYHzShogJm/) |
 | 2026-11-30 | e-PAN PDF ka password: DOB as DDMMYYYY, bina space | 2076 | +0 | 9.3 | 28 | 0 | 1 | 17 | [open](https://www.instagram.com/reel/DgX0QqsB56y/) |
-| 2026-11-30 | Aadhaar ka print out bekar nahi hota. UIDAI ke his | 391 | +0 | 8.3 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgW1ipJxixI/) |
-| 2026-11-30 | Pappu nearly missed the form deadline. Chinki save | 156 | +0 | 5.5 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgV39YMx-Vj/) |

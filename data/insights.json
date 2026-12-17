@@ -1,87 +1,5 @@
 [
   {
-    "at": "2026-12-10T04:27:24+00:00",
-    "permalink": "https://www.instagram.com/reel/Dguw-DIMMdA/",
-    "why": "It has modest numbers (2.4 per 1,000 followers) and no caption or speech, so I can't explain why it works. I won't guess at its content.",
-    "hook_pattern": "Unknown. No caption or speech was available.",
-    "structure": [
-      "Unknown"
-    ],
-    "visual": "Unknown. No frames were verified.",
-    "speaking": "Unknown."
-  },
-  {
-    "at": "2026-12-10T04:27:24+00:00",
-    "permalink": "https://www.instagram.com/reel/DgtkbZsB22N/",
-    "why": "Same situation as the other @iamchrischung reel: no caption or speech was available, so there is not enough evidence to explain it.",
-    "hook_pattern": "Unknown.",
-    "structure": [
-      "Unknown"
-    ],
-    "visual": "Unknown.",
-    "speaking": "Unknown."
-  },
-  {
-    "at": "2026-12-10T04:27:24+00:00",
-    "permalink": "https://www.instagram.com/reel/DgP2HI9OYqm/",
-    "why": "The caption is a short two-part line that sets up a contrast: buying is easy, so making people buy should be too. It pairs a familiar truth with a promise of ease. Engagement was low (1.1 per 1,000 followers).",
-    "hook_pattern": "[Doing the hard thing] is easy. Making [the other thing] should be too.",
-    "structure": [
-      "State the easy thing",
-      "Contrast it with the hard thing",
-      "Promise that the tool makes it easy",
-      "Show the demo"
-    ],
-    "visual": "Unknown. Not verified.",
-    "speaking": "Punchy and witty, with a pause before the second half of the line."
-  },
-  {
-    "at": "2026-12-10T18:53:18+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgxd9oPPhzV/",
-    "why": "It opens on one huge number, then every 3 seconds shows a new proof (laptop, watch, 7 ports, 23W). Each fact gets its own visual and a highlighted caption, so it stays watchable with no sound. It still has weak engagement, because the CTA is a comment-for-link.",
-    "hook_pattern": "One giant number on screen, then 'it will do X, Y and Z for you'",
-    "structure": [
-      "Giant number or claim fills the screen",
-      "Rapid list of what it can do, one object per line",
-      "Spec callouts (7 outputs, built-in cables, 23W)",
-      "Quirky extra (torch) then the price",
-      "CTA"
-    ],
-    "visual": "Dark moody product shots. A big yellow number or word fills the top. Karaoke-style captions highlight the key word at the bottom. The scene changes every 2-3 seconds.",
-    "speaking": "Fast, about 3.5 words per second, with short pauses. Each sentence is a quick list item and the tone is excited."
-  },
-  {
-    "at": "2026-12-10T18:53:18+00:00",
-    "permalink": "https://www.instagram.com/reel/DgxQxZoyp6i/",
-    "why": "It leads with the newest thing ('first phone of the year') and keeps promising bigger upgrades. The final reveal, a bigger model, feels like a payoff for staying to the end.",
-    "hook_pattern": "This is the first/newest X of the year and you are going to love it",
-    "structure": [
-      "Novelty claim",
-      "Look and feel",
-      "Core specs",
-      "Standout feature demo ('how cool is that?')",
-      "Bigger sibling reveal",
-      "Date and giveaway"
-    ],
-    "visual": "Product footage with a spec overlay, in a polished tech-review style.",
-    "speaking": "Fast and enthusiastic with few pauses. It uses rhetorical questions and the phrase 'Yes,' for emphasis."
-  },
-  {
-    "at": "2026-12-10T18:53:18+00:00",
-    "permalink": "https://www.instagram.com/reel/DgxJeaRRKGd/",
-    "why": "It names the audience ('if you are a student') and promises saved money, then scrolls through a real list. The share CTA fits a student audience.",
-    "hook_pattern": "If you are a student, this website will save you a lot of money",
-    "structure": [
-      "Audience callout",
-      "Money-saving promise",
-      "Scroll through examples with brand names",
-      "Click-through proof",
-      "Share with friends"
-    ],
-    "visual": "Presenter in a small picture-in-picture box, with a fast screen recording of the website filling the frame.",
-    "speaking": "Conversational Hinglish at a steady pace, with a simple direct close."
-  },
-  {
     "at": "2026-12-10T18:53:18+00:00",
     "permalink": "https://www.instagram.com/reel/DgxDQ8xxUF-/",
     "why": "The urgent 'before January 1st' deadline and the 'share with family' ask create fear of missing out on a money-related change. It earned 899k views and 37 engagement per 1,000 followers, the highest here.",
@@ -844,5 +762,87 @@
     ],
     "visual": "Screen recording of a spreadsheet and AI panel. (Inferred.)",
     "speaking": "Upbeat and quick. (Inferred.)"
+  },
+  {
+    "at": "2026-12-17T00:57:22+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg_eDYxszEz/",
+    "why": "It promises a ready-made, numbered set of prompts for a task people already struggle with (a dashboard). The list format reads as a save-worthy cheat sheet. Its comment-for-more call to action drove comments, but we can't copy that.",
+    "hook_pattern": "N ready-made prompts/steps to get [big result] without [hard skill]",
+    "structure": [
+      "Numbered promise in the hook",
+      "The first step shown as an exact, copyable line",
+      "Remaining steps listed quickly",
+      "Ask for engagement"
+    ],
+    "visual": "Screen-recording style with the exact prompt text on screen, numbered steps and a spreadsheet UI.",
+    "speaking": "Brisk, instructional, friendly teacher tone with a steady pace."
+  },
+  {
+    "at": "2026-12-17T00:57:22+00:00",
+    "permalink": "https://www.instagram.com/reel/DhA9oR7xT_a/",
+    "why": "It leads with a big, emotional headline phrase ('Mother of all deals'). The same two-line caption stays fixed on screen while ceremony footage changes, so the topic is clear even with sound off. The news is national and carries pride.",
+    "hook_pattern": "A huge, quotable headline claim, then proof shown visually",
+    "structure": [
+      "Bold headline claim",
+      "Signing moment",
+      "Applause and handshake payoff",
+      "Closing signature shot"
+    ],
+    "visual": "Fixed yellow headline at the top, white caption at the bottom, and real ceremony footage in the middle on a black frame.",
+    "speaking": "Formal, measured news-announcer cadence with a pause on the landmark moment."
+  },
+  {
+    "at": "2026-12-17T00:57:22+00:00",
+    "permalink": "https://www.instagram.com/reel/DgzGm39xlM5/",
+    "why": "It shows that one simple action (a single message) fixes a daily annoyance everyone has seen. It gives concrete, usable steps (number, photo, location) and is framed as a question that makes people curious.",
+    "hook_pattern": "Can one [tiny action] fix [problem everyone hates]?",
+    "structure": [
+      "Question hook with the tiny action",
+      "Show the problem",
+      "Reveal the exact steps",
+      "Result and who benefits"
+    ],
+    "visual": "Large local-language captions, real street problem footage, phone and chat screens.",
+    "speaking": "Curious, fast, explanatory, with emphasis on the surprising 'just one message' part."
+  },
+  {
+    "at": "2026-12-17T00:57:22+00:00",
+    "permalink": "https://www.instagram.com/reel/DgR5WhYxpFO/",
+    "why": "It opens with 'Bad News' aimed at a specific group (gold-loan holders), which triggers loss aversion and makes that group stop scrolling. The explanation then makes the problem understandable and gives something to do.",
+    "hook_pattern": "Bad news for everyone who has [specific thing]",
+    "structure": [
+      "Bad news for a named group",
+      "Why it happens",
+      "What it costs them",
+      "What to do"
+    ],
+    "visual": "Alert emoji, bold local-language headline, and gold and money visuals.",
+    "speaking": "Serious, urgent, slower on the key consequence."
+  },
+  {
+    "at": "2026-12-17T00:57:22+00:00",
+    "permalink": "https://www.instagram.com/reel/DgxVhXLoEQ5/",
+    "why": "It is a celebratory, visual, social-proof post: a tool, a result, and people who look proud of it. It is easy to share and needs no explanation.",
+    "hook_pattern": "Made with [tool] and approved by [admired people]",
+    "structure": [
+      "Finished result on screen",
+      "People reacting happily",
+      "Tool credit"
+    ],
+    "visual": "Polished, colourful finished design and a celebratory feel.",
+    "speaking": "Light, upbeat, minimal words."
+  },
+  {
+    "at": "2026-12-17T00:57:22+00:00",
+    "permalink": "https://www.instagram.com/reel/DgtoH7OMoe5/",
+    "why": "A seasonal pun hook ('sleigh your spreadsheets') ties a work skill to the festive moment and promises that you'll impress your boss. It reached a smaller audience because it had a vague payoff.",
+    "hook_pattern": "Seasonal pun plus 'impress your boss' benefit",
+    "structure": [
+      "Pun hook",
+      "Benefit promise",
+      "Follow call to action"
+    ],
+    "visual": "Festive emoji and a presenter on screen.",
+    "speaking": "Playful and upbeat."
   }
 ]

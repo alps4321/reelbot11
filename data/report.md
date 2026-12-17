@@ -1,6 +1,6 @@
 # ReelBot report
 
-Updated 2026-12-17T11:02:53+00:00
+Updated 2026-12-17T16:09:16+00:00
 
 Reels made: 112. Posted: 100. Measured: 98.
 
@@ -201,6 +201,7 @@ Reels made: 112. Posted: 100. Measured: 98.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-17 | hinglish | resize_photo_kb | news | RAILWAY FORM: PHOTO PEHLE READY RAKHO |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhC6tkFBG66/) |
 | 2026-12-17 | hinglish | unlock_aadhaar | secret_answer | PASSWORD = NAAM ke 4 LETTERS + YEAR | 425 | 5.3 | 5 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhCSjmDRkzT/) |
 | 2026-12-17 | hinglish | id_card_print | secret_answer | POORA AADHAAR NAHI, MASKED! | 294 | 5.5 | 1 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DhB9JoOMZ4f/) |
 | 2026-12-16 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = xxxx-xxxx + 4 DIGITS |  |  |  |  |  |  |  | dry run |

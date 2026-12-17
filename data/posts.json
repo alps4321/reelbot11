@@ -26672,7 +26672,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "19:00",
     "metrics": {
@@ -26744,6 +26745,17 @@
         "shares": 3,
         "saved": 17,
         "total_interactions": 43,
+        "avg_watch_s": 9.3
+      },
+      {
+        "at": "2026-12-17T06:18:56+00:00",
+        "hours": 168,
+        "views": 1978,
+        "reach": 1615,
+        "likes": 21,
+        "comments": 0,
+        "shares": 3,
+        "saved": 17,
         "avg_watch_s": 9.3
       }
     ]
@@ -28735,7 +28747,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "19:00",
     "metrics": {
@@ -28745,8 +28758,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 7.1,
-      "views_last_hour": 0
+      "total_interactions": 0,
+      "avg_watch_s": 7.1
     },
     "history": [
       {
@@ -28796,6 +28809,18 @@
         "saved": 0,
         "total_interactions": 0,
         "avg_watch_s": 7.2
+      },
+      {
+        "at": "2026-12-17T16:08:56+00:00",
+        "hours": 120,
+        "views": 218,
+        "reach": 188,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 7.1
       }
     ]
   },
@@ -30367,7 +30392,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "19:00",
     "metrics": {
@@ -30377,8 +30403,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "avg_watch_s": 8.1,
-      "views_last_hour": 1
+      "total_interactions": 6,
+      "avg_watch_s": 8.1
     },
     "history": [
       {
@@ -30416,6 +30442,18 @@
         "saved": 2,
         "total_interactions": 7,
         "avg_watch_s": 8.0
+      },
+      {
+        "at": "2026-12-17T16:08:57+00:00",
+        "hours": 72,
+        "views": 184,
+        "reach": 148,
+        "likes": 5,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 6,
+        "avg_watch_s": 8.1
       }
     ]
   },

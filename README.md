@@ -1,15 +1,15 @@
 # Live reel stats
 
-Updated 18 Dec 2026, 12:07 AM India time (refreshed about every 5 minutes)
+Updated 18 Dec 2026, 03:58 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-17 | Eastern Railway Apprentice 2026 ke 3,304 posts ka  | 323 | +39 | 3.3 | 2 | 0 | 1 | 1 | [open](https://www.instagram.com/reel/DhC6tkFBG66/) |
-| 2026-12-17 | Aadhaar PDF ka password: naam ke pehle 4 CAPITAL l | 451 | +21 | 5.5 | 6 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhCSjmDRkzT/) |
-| 2026-12-17 | Poora Aadhaar bhejna zaroori nahi. Masked Aadhaar  | 317 | +18 | 5.5 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhB9JoOMZ4f/) |
+| 2026-12-17 | Eastern Railway Apprentice 2026 ke 3,304 posts ka  | 339 | +16 | 3.3 | 2 | 0 | 1 | 1 | [open](https://www.instagram.com/reel/DhC6tkFBG66/) |
+| 2026-12-17 | Aadhaar PDF ka password: naam ke pehle 4 CAPITAL l | 451 | +0 | 5.5 | 6 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhCSjmDRkzT/) |
+| 2026-12-17 | Poora Aadhaar bhejna zaroori nahi. Masked Aadhaar  | 318 | +1 | 5.5 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhB9JoOMZ4f/) |
 | 2026-12-16 | GUJCET 2027 registration shuru, 30 December tak gu | 179 | +0 | 5.4 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhAWgKNp9G1/) |
-| 2026-12-16 | HDFC NetBanking/app statement ka password = numeri | 186 | +0 | 7.3 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg_tuUuAVDZ/) |
-| 2026-12-16 | e-PAN ka password = DOB in DDMMYYYY. 15 Aug 1990 - | 1610 | +0 | 9.4 | 7 | 0 | 0 | 8 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
+| 2026-12-16 | HDFC NetBanking/app statement ka password = numeri | 187 | +1 | 7.3 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg_tuUuAVDZ/) |
+| 2026-12-16 | e-PAN ka password = DOB in DDMMYYYY. 15 Aug 1990 - | 1611 | +1 | 9.4 | 7 | 0 | 0 | 8 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
 | 2026-12-15 | NTA ne CUET PG 2027 candidates ke liye advisory ni | 165 | +0 | 5.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg9yCeFJ7Hu/) |
 | 2026-12-15 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 326 | +0 | 5.5 | 3 | 0 | 1 | 2 | [open](https://www.instagram.com/reel/Dg9Ip8hBIu9/) |
 | 2026-12-15 | Printout wala Aadhaar bhi utna hi valid hai. UIDAI | 286 | +0 | 7.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg8zonFKwX-/) |

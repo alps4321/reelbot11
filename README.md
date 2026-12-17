@@ -1,16 +1,16 @@
 # Live reel stats
 
-Updated 16 Dec 2026, 11:49 PM India time (refreshed about every 5 minutes)
+Updated 17 Dec 2026, 05:52 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-12-16 | GUJCET 2027 registration shuru, 30 December tak gu | 175 | +0 | 5.3 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhAWgKNp9G1/) |
-| 2026-12-16 | HDFC NetBanking/app statement ka password = numeri | 185 | +4 | 7.3 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg_tuUuAVDZ/) |
-| 2026-12-16 | e-PAN ka password = DOB in DDMMYYYY. 15 Aug 1990 - | 1529 | +246 | 9.4 | 6 | 0 | 0 | 8 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
-| 2026-12-15 | NTA ne CUET PG 2027 candidates ke liye advisory ni | 165 | +3 | 5.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg9yCeFJ7Hu/) |
+| 2026-12-16 | HDFC NetBanking/app statement ka password = numeri | 186 | +1 | 7.3 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg_tuUuAVDZ/) |
+| 2026-12-16 | e-PAN ka password = DOB in DDMMYYYY. 15 Aug 1990 - | 1547 | +18 | 9.4 | 6 | 0 | 0 | 8 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
+| 2026-12-15 | NTA ne CUET PG 2027 candidates ke liye advisory ni | 165 | +0 | 5.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg9yCeFJ7Hu/) |
 | 2026-12-15 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 326 | +0 | 5.5 | 3 | 0 | 1 | 2 | [open](https://www.instagram.com/reel/Dg9Ip8hBIu9/) |
 | 2026-12-15 | Printout wala Aadhaar bhi utna hi valid hai. UIDAI | 286 | +0 | 7.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg8zonFKwX-/) |
-| 2026-12-14 | Masked Aadhaar mein sirf last 4 digit dikhte hain, | 183 | +1 | 8.0 | 5 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dg7ea4jK0dj/) |
+| 2026-12-14 | Masked Aadhaar mein sirf last 4 digit dikhte hain, | 183 | +0 | 8.0 | 5 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dg7ea4jK0dj/) |
 | 2026-12-14 | Pappu retyped 30 slides. Chinki did it in one go 😄 | 104 | +0 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg61Lr5gQRT/) |
 | 2026-12-13 | HDFC NetBanking ya app statement ka password: Cust | 344 | +0 | 7.0 | 6 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dg45kd-CXGu/) |
 | 2026-12-13 | Slides to PDF with no app and no sign-up. Pappu le | 137 | +0 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg4P81HvPc_/) |
@@ -44,7 +44,7 @@ Updated 16 Dec 2026, 11:49 PM India time (refreshed about every 5 minutes)
 | 2026-12-04 | Masked Aadhaar: pehle 8 digit xxxx-xxxx, sirf last | 304 | +0 | 7.2 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
 | 2026-12-03 | HDFC NetBanking ya app se download kiye statement  | 231 | +0 | 6.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgfisC6BVki/) |
 | 2026-12-03 | Pappu signed on paper. The form wanted a PDF. 😅 | 134 | +0 | 5.3 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |
-| 2026-12-03 | e-PAN ka password PAN number nahi, aapki DOB hai:  | 1872 | +0 | 9.9 | 21 | 0 | 4 | 8 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
+| 2026-12-03 | e-PAN ka password PAN number nahi, aapki DOB hai:  | 1873 | +1 | 9.9 | 21 | 0 | 4 | 8 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
 | 2026-12-02 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 180 | +0 | 6.5 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgcoKyit7UU/) |
 | 2026-12-02 | 60 pages ka PDF, portal ko chahiye sirf 5. Split P | 179 | +0 | 5.6 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |
 | 2026-12-02 | Print wala Aadhaar bhi valid hai, UIDAI ke hisaab  | 1289 | +0 | 9.3 | 10 | 0 | 4 | 3 | [open](https://www.instagram.com/reel/DgbCQFTIjqw/) |

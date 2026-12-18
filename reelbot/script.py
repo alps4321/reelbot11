@@ -203,7 +203,7 @@ Each shot has:
   Short spoken sentences, one idea each; at most two "..." pauses in the whole reel, never in the first line.
 - "say": the same line as it should be written in the captions (Roman letters, numbers as digits, ilovedocuments.ai).
 - "phone": what the phone shows during this shot, exactly one of
-   {{"app": "notes", "title": "e-PAN password", "lines": ["PAN number (small letters)", "+ date of birth (DDMMYYYY)"], "example": "abcde1234f01011990"}}
+   {{"app": "notes", "title": "the answer in 2-4 words", "lines": ["the answer, part 1", "the answer, part 2"], "example": "a made-up sample value"}}
    {{"app": "pdf", "file": "e-PAN.pdf", "typed": "what gets typed", "result": "wrong" or "ok"}}
    {{"app": "site", "tool": "our tool name", "action": "button text", "file": "photo.jpg", "from": "2.4 MB" or "Locked", "to": "48 KB" or "Unlocked", "out_file": "photo-small.jpg"}}
    {{"app": "form", "title": "Application Form", "field": "Upload photo", "file": "photo.jpg", "size": "2.4 MB", "message": "File too large", "result": "error" or "ok"}}

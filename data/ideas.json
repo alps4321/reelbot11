@@ -1,65 +1,5 @@
 [
   {
-    "tool": "unlock_aadhaar",
-    "format": "doubt_to_instant_fix",
-    "hook_en": "Your Aadhaar PDF won't open, and the password isn't what you think.",
-    "hook_hinglish": "Aapka Aadhaar PDF nahi khul raha, aur password woh nahi jo aap sochte ho.",
-    "angle": "A job seeker is stuck on a locked Aadhaar PDF just before a verification step. The narrator shows the tool unlocking it so they can continue.",
-    "from": "https://www.instagram.com/reel/Dgul3SdBH8Z/",
-    "added": "2026-12-10T04:27:24+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "number_stack_reveal",
-    "hook_en": "20 KB. That's the photo limit that rejected 3 of my forms.",
-    "hook_hinglish": "20 KB. Bas itni limit aur mere 3 form reject ho gaye.",
-    "angle": "A big '20-50 KB' appears on screen. A character's photo is rejected three times, each with its size on a panel. The tool resizes it and the form is accepted.",
-    "from": "https://www.instagram.com/reel/Dgxd9oPPhzV/",
-    "added": "2026-12-10T18:53:18+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "scam_alert_warning",
-    "hook_en": "Your form will be rejected before the last date if your PDF is over 200 KB.",
-    "hook_hinglish": "Last date se pehle ye ek galti ki, to form reject ho jayega.",
-    "angle": "A deadline clock ticks. A 2 MB PDF triggers a red error, the character compresses it to under 200 KB and submits in time.",
-    "from": "https://www.instagram.com/reel/DgxDQ8xxUF-/",
-    "added": "2026-12-10T18:53:18+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "named_audience_callout",
-    "hook_en": "If you are a student with an Aadhaar PDF that won't open, watch this.",
-    "hook_hinglish": "Agar tum student ho aur Aadhaar PDF khul nahi raha, to ye dekho.",
-    "angle": "A student is stuck on a locked Aadhaar PDF before a scholarship deadline. The password rule appears on a panel, the file opens, and it is uploaded.",
-    "from": "https://www.instagram.com/reel/DgxJeaRRKGd/",
-    "added": "2026-12-10T18:53:18+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "good_then_even_better",
-    "hook_en": "Your signature is fine. But there's one more step that gets it accepted.",
-    "hook_hinglish": "Signature to sahi hai, par ek step aur karo to form accept ho jayega.",
-    "angle": "A signature scan is accepted at 10-20 KB, but the white background still fails. A second step removes the background and the form goes through.",
-    "from": "https://www.instagram.com/reel/DgxQxZoyp6i/",
-    "added": "2026-12-10T18:53:18+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "number_stack_reveal",
-    "hook_en": "5 documents. 1 PDF. 10 seconds.",
-    "hook_hinglish": "5 documents, 1 PDF, bas 10 second.",
-    "angle": "Five scattered files fly into a stack, each with a labelled panel (marksheet, ID, photo, resume, certificate). They merge into one file ready to upload.",
-    "from": "https://www.instagram.com/reel/Dgxd9oPPhzV/",
-    "added": "2026-12-10T18:53:18+00:00",
-    "used": 0
-  },
-  {
     "tool": "bank_statement_excel",
     "format": "honest_confession_then_fix",
     "hook_en": "I spent 2 hours retyping my bank statement into Excel. Here's what I should have done.",
@@ -797,6 +737,66 @@
     "angle": "The size requirement stays on screen. A character's form is rejected, the photo is resized, and the success panel shows the KB.",
     "from": "https://www.instagram.com/reel/DhDFegCRFD2/",
     "added": "2026-12-18T00:58:34+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "good_news_bad_news",
+    "hook_en": "Bad news: your form just rejected your PDF. Good news: it takes 10 seconds to fix.",
+    "hook_hinglish": "Bad news: form ne aapka PDF reject kar diya. Good news: 10 second mein fix ho jayega.",
+    "angle": "A 3D student sees a red 'file too large, 4 MB' error on a deadline night, then shrinks the PDF under the limit and gets a green tick.",
+    "from": "https://www.instagram.com/reel/DgmvGbVxLkF/",
+    "added": "2026-12-18T10:02:06+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "not_your_fault_fix",
+    "hook_en": "Your photo isn't wrong. The form just wants 20 to 50 KB.",
+    "hook_hinglish": "Aapki photo galat nahi hai. Form ko bas 20 se 50 KB chahiye.",
+    "angle": "A character keeps getting 'photo size invalid'. The narrator explains that the rule is the problem, and a quick resize gives the green tick.",
+    "from": "https://www.instagram.com/reel/DghZnEWRFWa/",
+    "added": "2026-12-18T10:02:06+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "numbered_checklist_save",
+    "hook_en": "5 things your bank statement can become in Excel, with no typing.",
+    "hook_hinglish": "Bank statement se Excel mein 5 cheezein, bina type kiye.",
+    "angle": "A 3D character ticks off budget, expenses, tax proof, loan papers and monthly tracking as the statement turns into a sheet. The call to action is to save it for your next form.",
+    "from": "https://www.instagram.com/reel/Dgq1_josCN8/",
+    "added": "2026-12-18T10:02:06+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "headline_stays_on_screen",
+    "hook_en": "Aadhaar PDF won't open? Here's the password pattern.",
+    "hook_hinglish": "Aadhaar PDF khul nahi raha? Ye hai password ka pattern.",
+    "angle": "The headline 'Aadhaar PDF locked' stays pinned on screen while a character tries the wrong passwords, then the tool unlocks it. The narrator keeps to pattern and process, not anyone's personal data.",
+    "from": "https://www.instagram.com/reel/DhC_N_1xncU/",
+    "added": "2026-12-18T10:02:06+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "explainer",
+    "hook_en": "One job application, 4 PDFs, one file: step by step.",
+    "hook_hinglish": "Ek job application, 4 PDF, ek file: step by step.",
+    "angle": "A job seeker has an Aadhaar PDF, a marksheet, a resume and a photo as four files. She merges them step by step into one upload-ready file.",
+    "from": "https://www.instagram.com/reel/Dg_n3hssZ9_/",
+    "added": "2026-12-18T10:02:06+00:00",
+    "used": 0
+  },
+  {
+    "tool": "signature_bg_remover",
+    "format": "hard_way_vs_easy_way",
+    "hook_en": "Signing with a white box around it? Fix it in one step.",
+    "hook_hinglish": "Signature ke around white box aa raha hai? Ek step mein fix karo.",
+    "angle": "One character retakes the signature photo many times, and the other uses the tool once. Both end up with a clean signature on the form.",
+    "from": "https://www.instagram.com/reel/DhCw704xHwp/",
+    "added": "2026-12-18T10:02:06+00:00",
     "used": 0
   }
 ]

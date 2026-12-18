@@ -1,86 +1,5 @@
 [
   {
-    "at": "2026-12-11T20:07:58+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgzi0QNx-Bz/",
-    "why": "A superlative hook ('world's most insane') is followed by physical details that build up. Each claim gets a new shot, and word-by-word captions keep the eyes moving. It ends with an audience callout for a specific person.",
-    "hook_pattern": "This is the world's most [superlative] X, and the crazy part is Y",
-    "structure": [
-      "Superlative hook over a hero shot",
-      "Size or scale detail, 'I mean just look at it'",
-      "Feature stack, each with a new shot",
-      "Hidden button or trick that unlocks more",
-      "Name-the-person callout to share with"
-    ],
-    "visual": "Low-angle hero shots with coloured lighting, one clear object in the middle, and bold word-by-word captions with highlighted blocks.",
-    "speaking": "Moderate pace of about 2.9 words per second, with short pauses before the key reveal. The voice is clear, with the numbers stressed."
-  },
-  {
-    "at": "2026-12-11T20:07:58+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgzz2cQv12n/",
-    "why": "It does not work: 2 likes and 215 views. The only hook is a promise to save money, and it relies on 'comment Alexa', which we cannot copy. Skip it as a model.",
-    "hook_pattern": "Comment-word giveaway (do not use)",
-    "structure": [
-      "Caption asks for a comment word",
-      "No visible story"
-    ],
-    "visual": "Not available.",
-    "speaking": "No speech."
-  },
-  {
-    "at": "2026-12-11T20:07:58+00:00",
-    "permalink": "https://www.instagram.com/reel/DgzuNSpRWfw/",
-    "why": "A free-app promise with a list of concrete features (auto captions, no watermark, 4K) is combined with a comment-for-link ask that drives comments. We can learn the feature-list part, but not the DM ask.",
-    "hook_pattern": "Free [tool] with [feature], [feature] and no watermark",
-    "structure": [
-      "'Free X app' title",
-      "List of concrete features in brackets",
-      "Comment-to-DM ask (do not copy)"
-    ],
-    "visual": "Not available.",
-    "speaking": "No speech."
-  },
-  {
-    "at": "2026-12-11T20:07:58+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgy3-dBt106/",
-    "why": "It is a sale announcement with a price and dates, and it got weak engagement (1.2 per 1,000). A promotion with no story gives viewers no reason to watch or share.",
-    "hook_pattern": "Sale is coming: pass at just ₹X (weak, do not use)",
-    "structure": [
-      "Sale announcement",
-      "Price and coupon",
-      "Dates"
-    ],
-    "visual": "Not available.",
-    "speaking": "No speech."
-  },
-  {
-    "at": "2026-12-12T18:56:14+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg2LKePhS-5/",
-    "why": "The caption calls the gadget illegal, which makes viewers curious about a 'too good' device. It then shows the whole setup in three easy steps (turn on, slide pen, tighten screw), and the payoff is a painful chore (handwritten assignments) done for you.",
-    "hook_pattern": "This [tool] should be illegal! It does [painful chore] for you in [N simple steps]",
-    "structure": [
-      "Forbidden-feeling claim in the caption and first second",
-      "Show the setup in 3 trivially easy steps",
-      "Show the output: messy tasks done perfectly",
-      "Name the pain it removes (hours of manual work)"
-    ],
-    "visual": "Close-up demo footage of the device working, with the finished result shown on screen. No captions are visible in the data we have.",
-    "speaking": "No speech is available, so this is likely music-led with a caption doing the talking. For us: narrate a short, punchy 'too good to be true' tone."
-  },
-  {
-    "at": "2026-12-12T18:56:14+00:00",
-    "permalink": "https://www.instagram.com/reel/DgzIRpDRlwy/",
-    "why": "A face-to-camera hook with a bold text label ('Use iPhone in Android') promises something that sounds impossible. The creator then proves it with screen recordings and a GitHub page, and the raised eyebrows and hand gestures keep the pace lively.",
-    "hook_pattern": "Use [thing you can't normally have] in [place you'd never expect]",
-    "structure": [
-      "Impossible-sounding promise as an on-screen label",
-      "Creator shows the real thing in hand",
-      "Screen-record proof (app, source page)",
-      "Reaction and verdict, then ask for opinion"
-    ],
-    "visual": "Talking head in an orange striped polo against a plain wall, cutting to screen recordings and a GitHub page. A bold caption pill sits on the lower third.",
-    "speaking": "Fast, excited, conversational Hinglish with almost no pauses. Strong facial emphasis on the surprising word."
-  },
-  {
     "at": "2026-12-12T18:56:14+00:00",
     "permalink": "https://www.instagram.com/reel/Dgz1pMxxI4v/",
     "why": "A big-stakes opener ('tabahi machne wali hai', 'your job') creates fear and urgency. A quoted authority and a simple bar graphic make the abstract threat visible, and the 'Important' label tells viewers to stay.",
@@ -846,5 +765,89 @@
     ],
     "visual": "Screen recordings of office software, as far as the caption shows. There is no speech and the video was not available.",
     "speaking": "No speech available. The caption is playful and uses emojis."
+  },
+  {
+    "at": "2026-12-18T10:02:06+00:00",
+    "permalink": "https://www.instagram.com/reel/DhCw704xHwp/",
+    "why": "A proud national-win headline with a big number ($54 trillion, 10 FTAs) gives a quick, shareable 'we are winning' feeling. Its views were modest (about 41K) and its engagement was low, so the number-led pride hook is the useful part, not the execution.",
+    "hook_pattern": "[Big proud number] + [what it unlocks for you]",
+    "structure": [
+      "Bold claim with a huge number",
+      "List of named partners or places",
+      "Proof stat (10 deals in under 5 years)",
+      "Pride close"
+    ],
+    "visual": "Government-style graphic card with a headline and a flag emoji. No spoken content, so it relies on text.",
+    "speaking": "No narration; text-led and formal."
+  },
+  {
+    "at": "2026-12-18T10:02:06+00:00",
+    "permalink": "https://www.instagram.com/reel/DhC_N_1xncU/",
+    "why": "A fixed yellow headline stays on screen the whole time, so a viewer who joins late knows the topic at once. The speakers are named on screen, and big word-by-word captions keep the eye moving over talking-head footage. The 'historic day' framing and the big numbers (2 billion people, 25% of world GD",
+    "hook_pattern": "[Group] is all in for [thing]! + one-line subtitle naming the source",
+    "structure": [
+      "Fixed headline with a subtitle",
+      "Named speaker, with a name and title card",
+      "Cutaway to the signing or handshake",
+      "Return to speaker with a big-number claim",
+      "Close on a 'historic' line"
+    ],
+    "visual": "Black frame. Yellow headline stays on top. Speaker video sits in the middle with a name tag. One-word captions run below. Small logo in the corner.",
+    "speaking": "Fast, about 3 words a second, with few pauses. Warm and upbeat. Emphasis lands on big numbers and the word 'historic'."
+  },
+  {
+    "at": "2026-12-18T10:02:06+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgq1_josCN8/",
+    "why": "A benefit checklist with a reassuring line ('you don't need to be an expert') lowers the barrier. The checklist also makes people want to save it.",
+    "hook_pattern": "[Skill] 101: what you can use it for, in 5 ticks",
+    "structure": [
+      "Title with '101'",
+      "Five tick-mark benefits",
+      "Reassurance that no expertise is needed",
+      "Call to action (not usable for us)"
+    ],
+    "visual": "Screen recording with a caption and a tick-mark list.",
+    "speaking": "No speech available; friendly and instructional."
+  },
+  {
+    "at": "2026-12-18T10:02:06+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg_n3hssZ9_/",
+    "why": "'For Beginners' and 'step-by-step' promise an easy path. The creator narrows the audience to beginners so that they feel the video is for them.",
+    "hook_pattern": "[Thing] for beginners: step by step",
+    "structure": [
+      "Beginner promise",
+      "Steps shown in order",
+      "Offer to go further (not usable for us)"
+    ],
+    "visual": "Screen demo with a short caption.",
+    "speaking": "No speech available; calm and teacher-like."
+  },
+  {
+    "at": "2026-12-18T10:02:06+00:00",
+    "permalink": "https://www.instagram.com/reel/DgmvGbVxLkF/",
+    "why": "Bad-news alert about money, with a date and a charge (1% fee from 1 December), makes the viewer afraid of losing money. It reached 1.6M views, far above the account's norm. The Telugu title, the English keywords and the siren emojis signal something urgent.",
+    "hook_pattern": "[Money thing you use] is changing: 2 big changes from [date]",
+    "structure": [
+      "Alarm headline with a date",
+      "Count of the changes (two)",
+      "Each change explained with its rupee impact",
+      "Advice to pay attention"
+    ],
+    "visual": "Bold news-style thumbnail with alarm emojis. Text-heavy.",
+    "speaking": "No speech available; urgent news-anchor tone is likely."
+  },
+  {
+    "at": "2026-12-18T10:02:06+00:00",
+    "permalink": "https://www.instagram.com/reel/DghZnEWRFWa/",
+    "why": "'Your EMIs will go up' speaks straight to a personal worry, and 'RBI said so' gives it authority. It got 190 comments, which is high, so it opens a conversation.",
+    "hook_pattern": "Your [monthly cost] will go up: [authority] just said so",
+    "structure": [
+      "Warning aimed at 'your' money",
+      "Authority named",
+      "What changes and by how much",
+      "Short tag line"
+    ],
+    "visual": "News-style graphic with a bold Telugu and English headline.",
+    "speaking": "No speech available; serious and direct."
   }
 ]

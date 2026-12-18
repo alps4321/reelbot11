@@ -1,12 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.38,
-      "pause_s": 1.24,
-      "lang": "hi",
-      "per_k": 3.9
-    },
-    {
       "wps": 3.86,
       "pause_s": 0.31,
       "lang": "en",
@@ -239,10 +233,16 @@
       "pause_s": 0.87,
       "lang": "en",
       "per_k": 2.9
+    },
+    {
+      "wps": 3.14,
+      "pause_s": 0.47,
+      "lang": "en",
+      "per_k": 3.7
     }
   ],
-  "notes": "The best speakers either go fast and confident (3.4 words/s with no pauses, a short punchy claim) or slow and rhythmic with long pauses on the key line. We should use the first style: start speaking at 0 s and pause briefly before the fix is named.",
-  "updated": "2026-12-18T00:58:34+00:00",
+  "notes": "The best speakers here keep a quick, upbeat pace (about 3 words a second) with very few pauses, and they put stress on the big numbers and on 'historic'. For our reels: hold a short beat before the key number or fix, and keep the pace brisk everywhere else.",
+  "updated": "2026-12-18T10:02:06+00:00",
   "words_per_second": 3.22,
   "pause_s": 0.32
 }

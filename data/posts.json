@@ -18753,7 +18753,7 @@
       "shares": 4,
       "saved": 8,
       "avg_watch_s": 9.9,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -30715,7 +30715,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "07:30",
     "metrics": {
@@ -30725,8 +30726,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 7.5,
-      "views_last_hour": 0
+      "total_interactions": 0,
+      "avg_watch_s": 7.5
     },
     "history": [
       {
@@ -30755,6 +30756,18 @@
       {
         "at": "2026-12-17T03:58:28+00:00",
         "hours": 48,
+        "views": 286,
+        "reach": 228,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 7.5
+      },
+      {
+        "at": "2026-12-18T03:58:27+00:00",
+        "hours": 72,
         "views": 286,
         "reach": 228,
         "likes": 0,
@@ -31610,18 +31623,19 @@
     "posted_at": "2026-12-16T02:00:14+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 1584,
-      "reach": 1254,
+      "views": 1611,
+      "reach": 1269,
       "likes": 7,
       "comments": 0,
       "shares": 0,
       "saved": 8,
-      "avg_watch_s": 9.4,
-      "views_last_hour": 37
+      "total_interactions": 15,
+      "avg_watch_s": 9.4
     },
     "history": [
       {
@@ -31641,6 +31655,18 @@
         "hours": 24,
         "views": 1582,
         "reach": 1253,
+        "likes": 7,
+        "comments": 0,
+        "shares": 0,
+        "saved": 8,
+        "total_interactions": 15,
+        "avg_watch_s": 9.4
+      },
+      {
+        "at": "2026-12-18T03:58:27+00:00",
+        "hours": 48,
+        "views": 1611,
+        "reach": 1269,
         "likes": 7,
         "comments": 0,
         "shares": 0,
@@ -32785,12 +32811,13 @@
     "permalink": "https://www.instagram.com/reel/DhB9JoOMZ4f/",
     "posted_at": "2026-12-17T02:00:12+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 294,
-      "reach": 259,
+      "views": 320,
+      "reach": 282,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -32804,6 +32831,18 @@
         "hours": 6,
         "views": 294,
         "reach": 259,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 2,
+        "avg_watch_s": 5.5
+      },
+      {
+        "at": "2026-12-18T03:58:27+00:00",
+        "hours": 24,
+        "views": 320,
+        "reach": 282,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -33438,5 +33477,237 @@
     "posted_at": "2026-12-18T02:00:12+00:00",
     "checked": [],
     "slot": "07:30"
+  },
+  {
+    "id": "20261218-035852-hinglish",
+    "created_at": "2026-12-18T04:08:16+00:00",
+    "language": "hinglish",
+    "topic": "unlock_pdf",
+    "hook_style": "question",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "style": "story3d",
+    "answer": "epan_password",
+    "idea": "",
+    "plan_reason": "winner day: unlock_pdf has the best average score; proven formula slot; hook style: best so far; format: explore; pace: best so far",
+    "title": "e-PAN password: DOB se khulta hai",
+    "hook": "e-PAN PASSWORD = DOB (DDMMYYYY)",
+    "seconds": 16.2,
+    "script": {
+      "title": "e-PAN password: DOB se khulta hai",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "e-PAN PASSWORD = DOB (DDMMYYYY)",
+          "emphasis": [
+            "DOB",
+            "DDMMYYYY"
+          ],
+          "voice": "ई-पैन पासवर्ड है आपकी जन्मतारीख, DDMMYYYY में।",
+          "say": "e-PAN password hai aapki janmatarikh, DDMMYYYY mein.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.5,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "DOB = DDMMYYYY"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "15 AUG 1990 = 15081990",
+          "emphasis": [
+            "15081990"
+          ],
+          "voice": "15 अगस्त 1990 मतलब 15081990।",
+          "say": "15 August 1990 matlab 15081990.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.6,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "15 Aug 1990 -> 15081990"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Pappu: PAN NUMBER? ❌",
+          "emphasis": [
+            "❌"
+          ],
+          "voice": "पप्पू ने PAN नंबर डाला। खुला नहीं!",
+          "say": "Pappu ne PAN number daala. Khula nahi!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.5,
+              "look": "camera",
+              "float": {
+                "text": "ABCDE1234F",
+                "color": "#ff5a66"
+              }
+            },
+            {
+              "color": "purple",
+              "pose": "stand",
+              "x": 0.9,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "e-PAN.pdf",
+              "size": "120 KB",
+              "message": "Wrong password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Chinki: DOB daal, bhai!",
+          "emphasis": [
+            "DOB"
+          ],
+          "voice": "चिंकी बोली, भैया, बस DOB डालो।",
+          "say": "Chinki boli, bhaiya, bas DOB daalo.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": -0.5,
+              "look": "right"
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.9,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "e-PAN.pdf",
+              "size": "120 KB",
+              "message": "Opened"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Password hatana hai? Unlock PDF",
+          "emphasis": [
+            "Unlock PDF"
+          ],
+          "voice": "पासवर्ड हटाना है? डॉक्यू, हेल्प! Unlock PDF।",
+          "say": "Password hatana hai? Docu, help! Unlock PDF.",
+          "label": null,
+          "set": "office",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "wave",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "UNLOCK PDF"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो। आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo. ilovedocuments.ai",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "e-PAN PDF ka password = DOB (DDMMYYYY). Example: 15081990.\nPAN number mat daalo, Pappu ki tarah!\nComment karo: aapka PDF khula? 👇\nilovedocuments.ai",
+      "hashtags": [
+        "#ePAN",
+        "#PANCard",
+        "#PDFPassword",
+        "#Hinglish",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "e-PAN PDF ka password = DOB (DDMMYYYY). Example: 15081990.\nPAN number mat daalo, Pappu ki tarah!\nComment karo: aapka PDF khula? 👇\nilovedocuments.ai\n\n#ePAN #PANCard #PDFPassword #Hinglish #ilovedocuments",
+    "video": "20261218-035852-hinglish.mp4",
+    "media_id": "18384668539211731",
+    "permalink": "https://www.instagram.com/reel/DhE3Ab3IKH-/",
+    "posted_at": "2026-12-18T05:00:11+00:00",
+    "checked": [],
+    "slot": "10:30"
   }
 ]

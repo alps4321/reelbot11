@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-18T11:02:41+00:00
+Updated 2026-12-18T15:59:49+00:00
 
-Reels made: 114. Posted: 102. Measured: 101.
+Reels made: 115. Posted: 103. Measured: 101.
 
 ## english: results by topic
 
@@ -201,6 +201,7 @@ Reels made: 114. Posted: 102. Measured: 101.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-18 | hinglish | jpg_to_pdf | news | CM KAMAL YOJANA: MOBILE SE APPLY, CSC NAHI |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhFfi63TVgG/) |
 | 2026-12-18 | hinglish | unlock_pdf | secret_answer | e-PAN PASSWORD = DOB (DDMMYYYY) | 213 | 7.0 | 3 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhE3Ab3IKH-/) |
 | 2026-12-18 | hinglish | id_card_print | secret_answer | AADHAAR PRINTOUT = ORIGINAL JITNA VALID | 108 | 7.2 | 1 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DhEh3bgOfLA/) |
 | 2026-12-17 | hinglish | resize_photo_kb | news | RAILWAY FORM: PHOTO PEHLE READY RAKHO | 361 | 3.4 | 2 | 0 | 2 | 1 | 264 | [open](https://www.instagram.com/reel/DhC6tkFBG66/) |

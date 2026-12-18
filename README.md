@@ -1,12 +1,14 @@
 # Live reel stats
 
-Updated 18 Dec 2026, 07:11 AM India time (refreshed about every 5 minutes)
+Updated 18 Dec 2026, 12:45 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-17 | Eastern Railway Apprentice 2026 ke 3,304 posts ka  | 344 | +5 | 3.3 | 2 | 0 | 1 | 1 | [open](https://www.instagram.com/reel/DhC6tkFBG66/) |
-| 2026-12-17 | Aadhaar PDF ka password: naam ke pehle 4 CAPITAL l | 452 | +1 | 5.5 | 6 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhCSjmDRkzT/) |
-| 2026-12-17 | Poora Aadhaar bhejna zaroori nahi. Masked Aadhaar  | 318 | +0 | 5.5 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhB9JoOMZ4f/) |
+| 2026-12-18 | e-PAN PDF ka password = DOB (DDMMYYYY). Example: 1 | 199 | +0 | 7.1 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhE3Ab3IKH-/) |
+| 2026-12-18 | Aadhaar printout nakli nahi hota. e-Aadhaar print  | 99 | +0 | 7.0 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhEh3bgOfLA/) |
+| 2026-12-17 | Eastern Railway Apprentice 2026 ke 3,304 posts ka  | 353 | +9 | 3.4 | 2 | 0 | 2 | 1 | [open](https://www.instagram.com/reel/DhC6tkFBG66/) |
+| 2026-12-17 | Aadhaar PDF ka password: naam ke pehle 4 CAPITAL l | 453 | +1 | 5.5 | 6 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhCSjmDRkzT/) |
+| 2026-12-17 | Poora Aadhaar bhejna zaroori nahi. Masked Aadhaar  | 321 | +3 | 5.4 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhB9JoOMZ4f/) |
 | 2026-12-16 | GUJCET 2027 registration shuru, 30 December tak gu | 179 | +0 | 5.4 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhAWgKNp9G1/) |
 | 2026-12-16 | HDFC NetBanking/app statement ka password = numeri | 187 | +0 | 7.3 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg_tuUuAVDZ/) |
 | 2026-12-16 | e-PAN ka password = DOB in DDMMYYYY. 15 Aug 1990 - | 1611 | +0 | 9.4 | 7 | 0 | 0 | 8 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
@@ -52,5 +54,3 @@ Updated 18 Dec 2026, 07:11 AM India time (refreshed about every 5 minutes)
 | 2026-12-02 | 60 pages ka PDF, portal ko chahiye sirf 5. Split P | 179 | +0 | 5.6 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |
 | 2026-12-02 | Print wala Aadhaar bhi valid hai, UIDAI ke hisaab  | 1289 | +0 | 9.3 | 10 | 0 | 4 | 3 | [open](https://www.instagram.com/reel/DgbCQFTIjqw/) |
 | 2026-12-01 | Aadhaar ki copy dene se pehle masked Aadhaar yaad  | 1634 | +0 | 8.7 | 18 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/DgZvEqRpQNw/) |
-| 2026-12-01 | Pappu tried his phone number. Then his name in sma | 366 | +0 | 6.7 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgYxUxkgZ9c/) |
-| 2026-12-01 | HDFC NetBanking/app statement ka password = aapki  | 214 | +0 | 4.7 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgYHzShogJm/) |

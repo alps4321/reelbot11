@@ -57,7 +57,15 @@ def _cli(system, prompt, read_files=False):
 
 
 def ask_json(cfg, system, prompt, max_tokens=2500, read_files=False):
-    """read_files lets Claude open files named in the prompt (images, for the scout); CLI only."""
-    if cfg["secrets"]["anthropic"]:
-        return _parse(_api(cfg, system, prompt, max_tokens))
-    return _parse(_cli(system, prompt, read_files))
+    """read_files lets Claude open files named in the prompt (images, for the scout); CLI only.
+    A reply that is not valid JSON is asked for again once (17 Dec 2026: one broken reply stopped a whole scout run)."""
+    for attempt in range(2):
+        ask = prompt if attempt == 0 else prompt + "\n\nYour last reply was not valid JSON. Reply with valid JSON only."
+        try:
+            if cfg["secrets"]["anthropic"]:
+                return _parse(_api(cfg, system, ask, max_tokens))
+            return _parse(_cli(system, ask, read_files))
+        except ValueError as e:              # json.JSONDecodeError is a ValueError
+            if attempt:
+                raise
+            print(f"claude: reply was not valid JSON ({e}); asking again")

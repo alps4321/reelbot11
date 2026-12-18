@@ -1,11 +1,5 @@
 {
   "learned": {
-    "bad_news_for_group": {
-      "description": "Open with the narrator warning a named group (students, job seekers) of bad news, then have a character hit the problem on screen and solve it with the tool.",
-      "from": "https://www.instagram.com/reel/Dgc1cOpRr5r/",
-      "hook_pattern": "Bad news for everyone who owns [thing]",
-      "added": "2026-12-14T09:09:09+00:00"
-    },
     "proud_pro_joke": {
       "description": "A narrator brags humorously about how easy the task is for people who know the trick, while the character does it in seconds.",
       "from": "https://www.instagram.com/reel/DggvfBZMbRn/",
@@ -59,6 +53,12 @@
       "from": "https://www.instagram.com/reel/Dg_eDYxszEz/",
       "hook_pattern": "N ready-made prompts/steps to get [big result] without [hard skill]",
       "added": "2026-12-17T00:57:22+00:00"
+    },
+    "rhyme_contrast_story": {
+      "description": "Have the narrator tell the story in short rhymed lines that contrast the easy way with the careful way. The 3D character shows both results side by side.",
+      "from": "https://www.instagram.com/reel/Dg899zozcyE/",
+      "hook_pattern": "It has never been easier to [do X]. But when everyone does it the same way, everything ends the same.",
+      "added": "2026-12-18T00:58:34+00:00"
     }
   }
 }

@@ -1,62 +1,5 @@
 [
   {
-    "at": "2026-12-10T18:53:18+00:00",
-    "permalink": "https://www.instagram.com/reel/DgxDQ8xxUF-/",
-    "why": "The urgent 'before January 1st' deadline and the 'share with family' ask create fear of missing out on a money-related change. It earned 899k views and 37 engagement per 1,000 followers, the highest here.",
-    "hook_pattern": "IMPORTANT update: know this before [date]",
-    "structure": [
-      "Urgent warning headline",
-      "Deadline",
-      "What changes for you",
-      "Share ask"
-    ],
-    "visual": "Not available (no frames provided).",
-    "speaking": "Not available, since there was no speech."
-  },
-  {
-    "at": "2026-12-10T18:53:18+00:00",
-    "permalink": "https://www.instagram.com/reel/DgwueR0Tone/",
-    "why": "The emotional, human gesture (a gift to someone in need) from a trusted figure draws shares and comments. The topic matters to people more than the product does.",
-    "hook_pattern": "[Trusted person] did [unexpected kind thing]",
-    "structure": [
-      "Human act of kindness in the title",
-      "Emotional visual",
-      "Reaction"
-    ],
-    "visual": "Not available (no frames provided).",
-    "speaking": "Not available, since there was no speech."
-  },
-  {
-    "at": "2026-12-11T20:07:58+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgzkm-HRHkP/",
-    "why": "The caption and opening line promise a discovery ('look what I found') and the screen proves it straight away: tapping a muscle on the body map shows the exercises. The tool is free and does one clear job, so the viewer can picture using it right away.",
-    "hook_pattern": "Look what I found: a free site where you tap X and it tells you Y",
-    "structure": [
-      "Excited reveal: 'look what I found'",
-      "Show the one-tap interaction on screen",
-      "Show the result it gives for that tap",
-      "Show a second example to prove it was not a fluke",
-      "Hint that it does even more, so save it"
-    ],
-    "visual": "The creator's face is large at the top and the laptop screen with the tool is below him. Screen-recorded cutaways follow, with a dark UI and bright highlights where he taps.",
-    "speaking": "Fast, around 2.4 words per second, with no pauses. The tone is a friend sharing a secret, with strong energy and a pointing finger."
-  },
-  {
-    "at": "2026-12-11T20:07:58+00:00",
-    "permalink": "https://www.instagram.com/reel/DgzSInWRfc6/",
-    "why": "A strong claim, 'a boys' favourite game, free, runs in the browser', opens the reel. It then answers the doubts one by one (graphics, laptop, modes) with fast gameplay clips that change every few seconds.",
-    "hook_pattern": "[Thing people normally pay for] is free and needs no download, only a browser",
-    "structure": [
-      "Free and in-browser claim with an on-screen title",
-      "Objection killer: works on any laptop",
-      "Quick list of features: modes, cars, camera",
-      "Live gameplay proof",
-      "Invite the viewer to try it"
-    ],
-    "visual": "The face fills half the frame with wide eyes. Large screen demos follow with an on-screen title badge, then cuts between gameplay and menus.",
-    "speaking": "Quick (3.4 words per second), continuous and excited, with each feature listed in one breath."
-  },
-  {
     "at": "2026-12-11T20:07:58+00:00",
     "permalink": "https://www.instagram.com/reel/Dgzi0QNx-Bz/",
     "why": "A superlative hook ('world's most insane') is followed by physical details that build up. Each claim gets a new shot, and word-by-word captions keep the eyes moving. It ends with an audience callout for a specific person.",
@@ -844,5 +787,64 @@
     ],
     "visual": "Festive emoji and a presenter on screen.",
     "speaking": "Playful and upbeat."
+  },
+  {
+    "at": "2026-12-18T00:58:34+00:00",
+    "permalink": "https://www.instagram.com/reel/DhDFegCRFD2/",
+    "why": "It opens on a big, emotional statement from a foreign voice about a historic day, so it carries pride and shareability from the first second. The reel is short and the caption on screen frames it, so people watch to the end and share it.",
+    "hook_pattern": "A bold claim headline stays on screen above a face that confirms it: 'Generations will talk about this ...'",
+    "structure": [
+      "Big headline claim on top from frame one",
+      "Speaker line confirms the claim within 1 second",
+      "Quick cuts of crowd, handshakes and smiles as proof",
+      "Second caption punches the emotion at the bottom",
+      "Ends on a warm human moment"
+    ],
+    "visual": "A black bar on top holds a yellow headline and a second yellow caption sits mid-screen. Below them are cropped news footage with some frames turned black and white. The headline never changes.",
+    "speaking": "Fast, 3.4 words per second, almost no pauses, confident and proud. First word at 0.0 s."
+  },
+  {
+    "at": "2026-12-18T00:58:34+00:00",
+    "permalink": "https://www.instagram.com/reel/DhCRTtgJDIa/",
+    "why": "It answers one exact question people search for, and each step has one short caption and one screen to look at. The viewer can follow along and save it for later.",
+    "hook_pattern": "How to [fix a specific problem] in [official thing], in N steps from home",
+    "structure": [
+      "Question as title card",
+      "Who this is for",
+      "Step by step taps, one caption per step",
+      "Fee and payment step",
+      "Save the reference number",
+      "Where to go if it does not work"
+    ],
+    "visual": "A friendly mascot on a yellow and red background, then a hand holding a phone with a big caption box over it. A download QR sits at the bottom in every frame.",
+    "speaking": "Slow, even and instructional at 2.8 words per second. Short pauses between steps. It is a flat official tone with no jokes, and it runs 90 seconds, which is too long for us."
+  },
+  {
+    "at": "2026-12-18T00:58:34+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg899zozcyE/",
+    "why": "It speaks in rhymes and states a contrast, easy start against the same result for everyone, which is a feeling many people share. The rhythm makes the lines easy to remember.",
+    "hook_pattern": "It has never been easier to [do X]. But when everyone does it the same way, everything ends the same.",
+    "structure": [
+      "Easy-now statement",
+      "Problem: everything looks the same",
+      "Your own touch is the fix",
+      "Rhyming call to action to make it yours",
+      "Closing line"
+    ],
+    "visual": "A dark background with a person on a couch typing, a prompt box, then pixel shapes forming a grid of different posters.",
+    "speaking": "Slow poetic rhyme at 2.4 words per second, with long pauses on the key lines. Warm and calm."
+  },
+  {
+    "at": "2026-12-18T00:58:34+00:00",
+    "permalink": "https://www.instagram.com/reel/DhDm4NxsQ39/",
+    "why": "The hook promises a small win over the boss in a playful voice, and it fits office life. The comment-word offer drove the reaction, but we cannot use that part.",
+    "hook_pattern": "Give your boss's [thing] the VIP treatment",
+    "structure": [
+      "Playful promise about the boss",
+      "Quick workplace trick shown on screen",
+      "Result: time saved"
+    ],
+    "visual": "Screen recordings of office software, as far as the caption shows. There is no speech and the video was not available.",
+    "speaking": "No speech available. The caption is playful and uses emojis."
   }
 ]

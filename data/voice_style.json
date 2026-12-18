@@ -1,24 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.08,
-      "pause_s": 0.3,
-      "lang": "en",
-      "per_k": 0.3
-    },
-    {
-      "wps": 2.78,
-      "pause_s": 0.34,
-      "lang": "hi",
-      "per_k": 9.5
-    },
-    {
-      "wps": 4.13,
-      "pause_s": 0.46,
-      "lang": "en",
-      "per_k": 4.8
-    },
-    {
       "wps": 3.38,
       "pause_s": 1.24,
       "lang": "hi",
@@ -239,10 +221,28 @@
       "pause_s": 0.67,
       "lang": "hi",
       "per_k": 2.7
+    },
+    {
+      "wps": 2.81,
+      "pause_s": 0.62,
+      "lang": "en",
+      "per_k": 1.8
+    },
+    {
+      "wps": 3.38,
+      "pause_s": 0.44,
+      "lang": "en",
+      "per_k": 31.5
+    },
+    {
+      "wps": 2.39,
+      "pause_s": 0.87,
+      "lang": "en",
+      "per_k": 2.9
     }
   ],
-  "notes": "The strongest speakers here lead with a hard, specific claim and slow down on the single surprising or costly part, then speed up through the steps. They keep sentences short and pause before the payoff so that the key word lands.",
-  "updated": "2026-12-17T00:57:22+00:00",
+  "notes": "The best speakers either go fast and confident (3.4 words/s with no pauses, a short punchy claim) or slow and rhythmic with long pauses on the key line. We should use the first style: start speaking at 0 s and pause briefly before the fix is named.",
+  "updated": "2026-12-18T00:58:34+00:00",
   "words_per_second": 3.22,
-  "pause_s": 0.33
+  "pause_s": 0.32
 }

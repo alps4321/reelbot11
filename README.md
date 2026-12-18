@@ -1,18 +1,18 @@
 # Live reel stats
 
-Updated 18 Dec 2026, 07:30 PM India time (refreshed about every 5 minutes)
+Updated 19 Dec 2026, 12:15 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-12-18 | CM Kamal Yojana ke liye mobile se apply karne ki k | 2 | +0 | 0.3 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhFfi63TVgG/) |
-| 2026-12-18 | e-PAN PDF ka password = DOB (DDMMYYYY). Example: 1 | 214 | +15 | 7.0 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhE3Ab3IKH-/) |
-| 2026-12-18 | Aadhaar printout nakli nahi hota. e-Aadhaar print  | 108 | +9 | 7.2 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhEh3bgOfLA/) |
-| 2026-12-17 | Eastern Railway Apprentice 2026 ke 3,304 posts ka  | 364 | +11 | 3.4 | 2 | 0 | 2 | 1 | [open](https://www.instagram.com/reel/DhC6tkFBG66/) |
+| 2026-12-18 | e-PAN PDF ka password = DOB (DDMMYYYY). Example: 1 | 214 | +0 | 7.0 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhE3Ab3IKH-/) |
+| 2026-12-18 | Aadhaar printout nakli nahi hota. e-Aadhaar print  | 111 | +3 | 7.1 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhEh3bgOfLA/) |
+| 2026-12-17 | Eastern Railway Apprentice 2026 ke 3,304 posts ka  | 369 | +5 | 3.5 | 2 | 0 | 2 | 1 | [open](https://www.instagram.com/reel/DhC6tkFBG66/) |
 | 2026-12-17 | Aadhaar PDF ka password: naam ke pehle 4 CAPITAL l | 453 | +0 | 5.5 | 6 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhCSjmDRkzT/) |
-| 2026-12-17 | Poora Aadhaar bhejna zaroori nahi. Masked Aadhaar  | 322 | +1 | 5.4 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhB9JoOMZ4f/) |
+| 2026-12-17 | Poora Aadhaar bhejna zaroori nahi. Masked Aadhaar  | 322 | +0 | 5.4 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhB9JoOMZ4f/) |
 | 2026-12-16 | GUJCET 2027 registration shuru, 30 December tak gu | 179 | +0 | 5.4 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhAWgKNp9G1/) |
 | 2026-12-16 | HDFC NetBanking/app statement ka password = numeri | 187 | +0 | 7.3 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg_tuUuAVDZ/) |
-| 2026-12-16 | e-PAN ka password = DOB in DDMMYYYY. 15 Aug 1990 - | 1611 | +0 | 9.4 | 7 | 0 | 0 | 8 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
+| 2026-12-16 | e-PAN ka password = DOB in DDMMYYYY. 15 Aug 1990 - | 1612 | +1 | 9.4 | 7 | 0 | 0 | 8 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
 | 2026-12-15 | NTA ne CUET PG 2027 candidates ke liye advisory ni | 165 | +0 | 5.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg9yCeFJ7Hu/) |
 | 2026-12-15 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 326 | +0 | 5.5 | 3 | 0 | 1 | 2 | [open](https://www.instagram.com/reel/Dg9Ip8hBIu9/) |
 | 2026-12-15 | Printout wala Aadhaar bhi utna hi valid hai. UIDAI | 286 | +0 | 7.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg8zonFKwX-/) |
@@ -44,7 +44,7 @@ Updated 18 Dec 2026, 07:30 PM India time (refreshed about every 5 minutes)
 | 2026-12-06 | HDFC NetBanking/app statement ka password = Custom | 1105 | +0 | 8.1 | 8 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/DglpIBxhVSk/) |
 | 2026-12-05 | 20 pages ko 3 banana hai? Printer nahi, scissors n | 134 | +0 | 3.6 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgkWhUkpfmW/) |
 | 2026-12-05 | e-PAN PDF ka password = DOB, DDMMYYYY. Bina space! | 320 | +0 | 8.1 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgjtCdmpMbM/) |
-| 2026-12-05 | Printout nakli nahi hota. UIDAI ke hisaab se lette | 2786 | +1 | 9.4 | 25 | 0 | 1 | 9 | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
+| 2026-12-05 | Printout nakli nahi hota. UIDAI ke hisaab se lette | 2786 | +0 | 9.4 | 25 | 0 | 1 | 9 | [open](https://www.instagram.com/reel/DgivXtahL8L/) |
 | 2026-12-04 | Sharma Uncle shouted. Pappu panicked. Passport Pho | 238 | +0 | 6.5 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DghdsahTame/) |
 | 2026-12-04 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 293 | +0 | 7.6 | 6 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
 | 2026-12-04 | Masked Aadhaar: pehle 8 digit xxxx-xxxx, sirf last | 304 | +0 | 7.2 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
@@ -53,4 +53,4 @@ Updated 18 Dec 2026, 07:30 PM India time (refreshed about every 5 minutes)
 | 2026-12-03 | e-PAN ka password PAN number nahi, aapki DOB hai:  | 1873 | +0 | 9.9 | 21 | 0 | 4 | 8 | [open](https://www.instagram.com/reel/Dgd7MuUBJgL/) |
 | 2026-12-02 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 180 | +0 | 6.5 | 4 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgcoKyit7UU/) |
 | 2026-12-02 | 60 pages ka PDF, portal ko chahiye sirf 5. Split P | 179 | +0 | 5.6 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgbqkH1ArNH/) |
-| 2026-12-02 | Print wala Aadhaar bhi valid hai, UIDAI ke hisaab  | 1289 | +0 | 9.3 | 10 | 0 | 4 | 3 | [open](https://www.instagram.com/reel/DgbCQFTIjqw/) |
+| 2026-12-02 | Print wala Aadhaar bhi valid hai, UIDAI ke hisaab  | 1289 | +0 | 9.3 | 9 | 0 | 4 | 3 | [open](https://www.instagram.com/reel/DgbCQFTIjqw/) |

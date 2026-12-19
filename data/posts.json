@@ -28096,7 +28096,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "11:00",
     "metrics": {
@@ -28161,6 +28162,17 @@
       {
         "at": "2026-12-17T06:18:49+00:00",
         "hours": 120,
+        "views": 1964,
+        "reach": 1593,
+        "likes": 13,
+        "comments": 0,
+        "shares": 3,
+        "saved": 2,
+        "avg_watch_s": 8.1
+      },
+      {
+        "at": "2026-12-19T01:36:02+00:00",
+        "hours": 168,
         "views": 1964,
         "reach": 1593,
         "likes": 13,
@@ -32050,7 +32062,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "10:30",
     "metrics": {
@@ -32090,6 +32103,18 @@
       {
         "at": "2026-12-18T06:00:33+00:00",
         "hours": 48,
+        "views": 187,
+        "reach": 159,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 3,
+        "avg_watch_s": 7.3
+      },
+      {
+        "at": "2026-12-19T05:48:56+00:00",
+        "hours": 72,
         "views": 187,
         "reach": 159,
         "likes": 2,
@@ -33247,7 +33272,8 @@
     "posted_at": "2026-12-17T05:00:12+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "10:30",
     "metrics": {
@@ -33276,6 +33302,18 @@
       {
         "at": "2026-12-18T06:00:33+00:00",
         "hours": 24,
+        "views": 453,
+        "reach": 397,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 6,
+        "avg_watch_s": 5.5
+      },
+      {
+        "at": "2026-12-19T05:48:57+00:00",
+        "hours": 48,
         "views": 453,
         "reach": 397,
         "likes": 6,
@@ -33926,12 +33964,13 @@
     "permalink": "https://www.instagram.com/reel/DhE3Ab3IKH-/",
     "posted_at": "2026-12-18T05:00:11+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 213,
-      "reach": 183,
+      "views": 215,
+      "reach": 185,
       "likes": 3,
       "comments": 0,
       "shares": 0,
@@ -33945,6 +33984,18 @@
         "hours": 6,
         "views": 213,
         "reach": 183,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 3,
+        "avg_watch_s": 7.0
+      },
+      {
+        "at": "2026-12-19T05:48:58+00:00",
+        "hours": 24,
+        "views": 215,
+        "reach": 185,
         "likes": 3,
         "comments": 0,
         "shares": 0,

@@ -1,6 +1,6 @@
 # ReelBot report
 
-Updated 2026-12-19T05:00:13+00:00
+Updated 2026-12-19T05:48:58+00:00
 
 Reels made: 117. Posted: 105. Measured: 102.
 
@@ -120,9 +120,9 @@ Reels made: 117. Posted: 105. Measured: 102.
 | compress_pdf_kb | 1 | 1293.0 |
 | pdf_to_word | 1 | 1237.0 |
 | passport_photo | 1 | 971.0 |
-| unlock_pdf | 12 | 826.3 |
+| unlock_pdf | 13 | 778.5 |
 | id_card_print | 22 | 689.4 |
-| unlock_aadhaar | 12 | 639.6 |
+| unlock_aadhaar | 12 | 639.4 |
 | resize_image_kb | 1 | 348.0 |
 | bank_statement_excel | 11 | 267.2 |
 | resize_photo_kb | 4 | 209.5 |
@@ -137,7 +137,7 @@ Reels made: 117. Posted: 105. Measured: 102.
 |---|---|---|
 | contrarian | 23 | 871.7 |
 | manual | 2 | 648.0 |
-| question | 29 | 546.2 |
+| question | 30 | 534.8 |
 | problem | 9 | 301.4 |
 | story_open | 1 | 200.0 |
 | bold_claim | 1 | 157.0 |
@@ -151,7 +151,7 @@ Reels made: 117. Posted: 105. Measured: 102.
 |---|---|---|
 | what_if | 1 | 1293.0 |
 | manual | 2 | 648.0 |
-| secret_answer | 59 | 625.4 |
+| secret_answer | 60 | 618.3 |
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | news | 3 | 171.0 |
@@ -162,7 +162,7 @@ Reels made: 117. Posted: 105. Measured: 102.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 48 | 647.4 |
+| natural | 49 | 638.3 |
 | brisk | 12 | 415.3 |
 | calm | 5 | 212.0 |
 
@@ -170,7 +170,7 @@ Reels made: 117. Posted: 105. Measured: 102.
 
 | distance | reels | avg score |
 |---|---|---|
-| near | 58 | 578.1 |
+| near | 59 | 571.7 |
 | far | 2 | 274.0 |
 
 ## hinglish: what the bot has learned
@@ -204,10 +204,10 @@ Reels made: 117. Posted: 105. Measured: 102.
 | 2026-12-19 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = xxxx-xxxx + LAST 4 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhHbbnszmem/) |
 | 2026-12-19 | hinglish | bank_statement_excel | secret_answer | PASSWORD = CUSTOMER ID |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhHGzIqS4Vx/) |
 | 2026-12-18 | hinglish | jpg_to_pdf | news | CM KAMAL YOJANA: MOBILE SE APPLY, CSC NAHI | 2 | 0.3 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhFfi63TVgG/) |
-| 2026-12-18 | hinglish | unlock_pdf | secret_answer | e-PAN PASSWORD = DOB (DDMMYYYY) | 213 | 7.0 | 3 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhE3Ab3IKH-/) |
+| 2026-12-18 | hinglish | unlock_pdf | secret_answer | e-PAN PASSWORD = DOB (DDMMYYYY) | 215 | 7.0 | 3 | 0 | 0 | 0 | 204 | [open](https://www.instagram.com/reel/DhE3Ab3IKH-/) |
 | 2026-12-18 | hinglish | id_card_print | secret_answer | AADHAAR PRINTOUT = ORIGINAL JITNA VALID | 112 | 7.1 | 1 | 0 | 0 | 1 | 129 | [open](https://www.instagram.com/reel/DhEh3bgOfLA/) |
 | 2026-12-17 | hinglish | resize_photo_kb | news | RAILWAY FORM: PHOTO PEHLE READY RAKHO | 361 | 3.4 | 2 | 0 | 2 | 1 | 264 | [open](https://www.instagram.com/reel/DhC6tkFBG66/) |
-| 2026-12-17 | hinglish | unlock_aadhaar | secret_answer | PASSWORD = NAAM ke 4 LETTERS + YEAR | 453 | 5.5 | 6 | 0 | 0 | 0 | 364 | [open](https://www.instagram.com/reel/DhCSjmDRkzT/) |
+| 2026-12-17 | hinglish | unlock_aadhaar | secret_answer | PASSWORD = NAAM ke 4 LETTERS + YEAR | 453 | 5.5 | 6 | 0 | 0 | 0 | 362 | [open](https://www.instagram.com/reel/DhCSjmDRkzT/) |
 | 2026-12-17 | hinglish | id_card_print | secret_answer | POORA AADHAAR NAHI, MASKED! | 322 | 5.4 | 1 | 0 | 0 | 1 | 293 | [open](https://www.instagram.com/reel/DhB9JoOMZ4f/) |
 | 2026-12-16 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = xxxx-xxxx + 4 DIGITS |  |  |  |  |  |  |  | dry run |
 | 2026-12-16 | hinglish | resize_photo_kb | news | CUET PG 2027: NTA ke 5 instructions |  |  |  |  |  |  |  | dry run |

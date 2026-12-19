@@ -1,25 +1,25 @@
 {
   "hinglish": {
-    "measured": 67,
-    "updated": "2026-12-18T09:58:33+00:00",
+    "measured": 68,
+    "updated": "2026-12-19T00:58:46+00:00",
     "keep": [
-      "Contrarian or question hooks on Aadhaar/e-PAN password and printout topics make up nearly all of the top 11. The top reel is \"Aadhaar printout nakli nahi hota\" at 2786 views. Several other top reels use the same myth-correction phrasing (\"X nahi hota\").",
-      "Use the secret_answer format with a specific, named document (Aadhaar, e-PAN) in the first words. All top 12 are secret_answer, but so are most weak reels, so the format alone doesn't explain the gap.",
-      "Aim for 15-23s. Most reels over 2000 views are 17-23s. Weak reels are spread across 15-31s, so length is at most a weak factor.",
-      "Reuse hooks that have already worked, with a small change such as an emoji. The e-PAN password hook scored 2056 and 2006 in two near-identical versions, and the Aadhaar password question scored 2286. However, the same wording also scored 299 and 220-ish in other uploads, so wording alone doesn't guarantee reach.",
-      "Hooks that get saves and shares point to the content people want to keep. The Aadhaar password question has 24 saves and 18 shares, and the 'Aadhaar number nahi hota' hook has 20 saves and 12 shares. Use hooks with that kind of practical, send-to-a-friend value."
+      "Contrarian or question hooks on a concrete, named document problem (Aadhaar printout, e-PAN password, Aadhaar PDF password) dominate the top 10. In the data, 'Aadhaar printout nakli nahi hota' (2786 views) and 'e-PAN PDF ka password kya hai?' (about 2000 views, two posts) are the leaders.",
+      "Keep the secret_answer format on Aadhaar and PAN topics. Nearly all top 12 reels use it, and the best of them reach 1,900-2,800 views with 8-10s average watch.",
+      "Short, plain hooks that name the exact document and give one clear claim or question do best. Examples: 'Masked Aadhaar full number nahi hota', 'Aadhaar PDF ka password kya?'. Long or multi-clause hooks sit lower.",
+      "Hooks that make people want to save or share do well. 'Aadhaar PDF ka password kya hota hai? 🔐' got 24 saves and 18 shares, and the Aadhaar-number-password contrarian reel got 12 shares and 20 saves. Sharing and saving are the strongest engagement signals here.",
+      "Aim for average watch of about 9s or more. All top 8 reels are at or above roughly 8s, and most are at 9-10s."
     ],
     "avoid": [
-      "Generic or off-topic formats. The myth_buster, did_you_know, magic_trick, news and manual reels all got under 1000 views, and most got under 250.",
-      "Topics outside the Aadhaar/PAN/password niche, such as image_to_pdf, pdf_to_excel, pdf_to_jpg and resize_photo_kb news posts. The weakest reels all have 3.5s or less average watch time and 100-190 views.",
-      "Bland how-to or definition hooks like \"Masked Aadhaar kya hota hai?\" and \"Masked Aadhaar download kaise karte hain?\". They got 3.1-4.6s average watch and 144-170 score.",
-      "HDFC statement password hooks. Only one of 11 passed 1000 views, and most sit around 100-300. The same question hook works for Aadhaar and e-PAN but not for HDFC, so this looks like a topic or audience problem, not a hook problem.",
-      "Hooks over about 40 characters, or the 26-31s videos asking a long question. Examples are \"HDFC bank statement PDF ka password kya hai?\" at 2.2s watch and \"Photos ko ek PDF kaise banayein?\" at 3.5s. Note this is a loose pattern, since the top reels are not all short."
+      "Bank statement (HDFC) password reels. Most sit in the bottom half at 100-300 views, and the best one has only 1,105 views.",
+      "Generic how-to or explainer hooks on a topic without a surprising claim: 'Masked Aadhaar kya hota hai?', 'Masked Aadhaar download kaise karte hain?', 'Photos ko ek PDF kaise banayein?', 'PDF ka table Excel mein kaise layein?'. These land at 116-245 views with 3-5s average watch.",
+      "Time-bound news or form-alert reels (GUJCET, CUET PG, Railway form). They get 117-361 views and the lowest watch time, such as 3.4s on the Railway one.",
+      "Off-topic or novelty content such as Egypt honey, battery-percentage magic trick or 'Charging 100% tak mat karo'. They are weak at 173-436 views.",
+      "Longer videos (about 25s or more) with question hooks and no payoff. The bottom reels run 25-31s and watch 2-4s. Also avoid repeating the same hook nearly word for word: the near-identical 'Aadhaar PDF ka password kya hota hai?' reels range from 131 to 2,286 views, so the wording is not what drives results."
     ],
     "next_tests": [
-      "Test the same contrarian hook on one fixed topic with 3 or more uploads each at 17-20s versus 24-26s. For example, \"e-PAN password PAN number nahi hota\" appeared at 22s with 1873 views and at 19s with 936 and 260 views, so repeat uploads vary widely. This tests whether length matters or the variation is just noise.",
-      "Test whether the myth-correction hook (\"X nahi hota\") works on a new document topic, for example the Voter ID, driving licence or PAN card print. This checks that the pattern isn't specific to Aadhaar. Count it as proven only if it beats 1500 views on at least 2 of 3 reels.",
-      "Test the strongest hooks (Aadhaar printout and Aadhaar PDF password) with a visible on-screen answer in the first 2s. The bar to beat is the roughly 9s average watch of the top reels. This tests whether showing the answer early holds viewers or lets them leave."
+      "Run contrarian hooks on the unlock_pdf topic beyond e-PAN, and on other IDs people print (voter ID, driving licence). Same secret_answer format, 17-22s long. Success means beating about 1,500 views and 9s watch.",
+      "Test the same Aadhaar-printout and PDF-password hooks with an on-screen text overlay or a visible proof shot in the first 2 seconds, against the plain version. This tests whether the 9-10s watch can go higher. One variable only, at least 3 posts per arm.",
+      "Retest HDFC and bank-statement passwords with the contrarian hook that works for e-PAN, but at 17-20s. Success means it clears 1,000 views. If it still falls under about 400, drop the topic. This will separate topic weakness from hook weakness, which the current data does not settle."
     ]
   },
   "english": {

@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-19T05:48:58+00:00
+Updated 2026-12-19T09:41:39+00:00
 
-Reels made: 117. Posted: 105. Measured: 102.
+Reels made: 117. Posted: 105. Measured: 103.
 
 ## english: results by topic
 
@@ -202,7 +202,7 @@ Reels made: 117. Posted: 105. Measured: 102.
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-19 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = xxxx-xxxx + LAST 4 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhHbbnszmem/) |
-| 2026-12-19 | hinglish | bank_statement_excel | secret_answer | PASSWORD = CUSTOMER ID |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhHGzIqS4Vx/) |
+| 2026-12-19 | hinglish | bank_statement_excel | secret_answer | PASSWORD = CUSTOMER ID | 269 | 5.1 | 2 | 0 | 0 | 2 |  | [open](https://www.instagram.com/reel/DhHGzIqS4Vx/) |
 | 2026-12-18 | hinglish | jpg_to_pdf | news | CM KAMAL YOJANA: MOBILE SE APPLY, CSC NAHI | 2 | 0.3 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhFfi63TVgG/) |
 | 2026-12-18 | hinglish | unlock_pdf | secret_answer | e-PAN PASSWORD = DOB (DDMMYYYY) | 215 | 7.0 | 3 | 0 | 0 | 0 | 204 | [open](https://www.instagram.com/reel/DhE3Ab3IKH-/) |
 | 2026-12-18 | hinglish | id_card_print | secret_answer | AADHAAR PRINTOUT = ORIGINAL JITNA VALID | 112 | 7.1 | 1 | 0 | 0 | 1 | 129 | [open](https://www.instagram.com/reel/DhEh3bgOfLA/) |
@@ -228,7 +228,7 @@ Reels made: 117. Posted: 105. Measured: 102.
 | 2026-12-11 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 625 | 9.2 | 19 | 0 | 0 | 3 | 620 | [open](https://www.instagram.com/reel/DgzvmA3hW7T/) |
 | 2026-12-11 | english | id_card_print | result_first_trick | Front and back on ONE page? | 165 | 6.9 | 1 | 0 | 0 | 0 | 125 | [open](https://www.instagram.com/reel/DgzHWVkAZn9/) |
 | 2026-12-11 | hinglish | bank_statement_excel | secret_answer | HDFC password DOB nahi hota! | 304 | 5.9 | 1 | 0 | 0 | 0 | 243 | [open](https://www.instagram.com/reel/Dgy48c_TXA4/) |
-| 2026-12-10 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? | 1978 | 9.3 | 21 | 0 | 3 | 17 | 2056 | [open](https://www.instagram.com/reel/DgxLhXUiIHk/) |
+| 2026-12-10 | hinglish | unlock_pdf | secret_answer | e-PAN PDF ka password kya hai? | 1978 | 9.3 | 20 | 0 | 3 | 17 | 2056 | [open](https://www.instagram.com/reel/DgxLhXUiIHk/) |
 | 2026-12-10 | english | excel_to_pdf | doubt_to_instant_fix | Excel sheet won't fit one page? | 166 | 5.1 | 6 | 0 | 0 | 1 | 137 | [open](https://www.instagram.com/reel/DgwiLCzJzIc/) |
 | 2026-12-10 | hinglish | id_card_print | secret_answer | Aadhaar printout nakli nahi hota! | 1792 | 9.8 | 19 | 0 | 9 | 11 | 1718 | [open](https://www.instagram.com/reel/DgwUHoDy_-S/) |
 | 2026-12-09 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya? 🔐 | 231 | 7.0 | 1 | 0 | 1 | 2 | 228 | [open](https://www.instagram.com/reel/DgumBkWo5yK/) |

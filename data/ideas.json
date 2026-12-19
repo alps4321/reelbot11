@@ -1,65 +1,5 @@
 [
   {
-    "tool": "resize_photo_kb",
-    "format": "deadline_story",
-    "hook_en": "Last date is tonight, and the form says photo must be 20 to 50 KB. Don't panic.",
-    "hook_hinglish": "Aaj last date hai aur form bol raha hai photo 20 se 50 KB ki chahiye. Ghabrao mat.",
-    "angle": "A 3D clock ticks down while a student's 2 MB photo keeps getting rejected. The tool shrinks it to 45 KB, the upload goes through, and she submits with minutes to spare.",
-    "from": "https://www.instagram.com/reel/Dgzi0QNx-Bz/",
-    "added": "2026-12-11T20:07:58+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "impossible_promise_proof",
-    "hook_en": "A 4 MB selfie became a 40 KB form photo. And it still looks sharp.",
-    "hook_hinglish": "4 MB ki selfie 40 KB ban gayi, aur quality bhi waisi hi hai!",
-    "angle": "A character's photo is rejected at 20-50 KB, and the 3D size panel drops from 4 MB to 40 KB in the tool while the image stays sharp.",
-    "from": "https://www.instagram.com/reel/DgzIRpDRlwy/",
-    "added": "2026-12-12T18:56:14+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "deadline_story",
-    "hook_en": "Form closes in 10 minutes and your PDF is 5 MB. The limit is 200 KB. Watch this.",
-    "hook_hinglish": "Form 10 minute mein band hoga aur PDF 5 MB ki hai. Limit 200 KB. Ab dekho!",
-    "angle": "A student races a countdown, the upload fails with a size error, then the free tool shrinks the file in time and the success panel appears.",
-    "from": "https://www.instagram.com/reel/Dgz1pMxxI4v/",
-    "added": "2026-12-12T18:56:14+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "should_be_illegal_reveal",
-    "hook_en": "Merging 8 PDFs into one should not be this easy. It feels illegal.",
-    "hook_hinglish": "8 PDF ko ek banana itna easy hona hi nahi chahiye. Ye toh illegal lagta hai!",
-    "angle": "A character drowns in 8 loose files, drags them into the tool, and one tidy file pops out in three steps.",
-    "from": "https://www.instagram.com/reel/Dg2LKePhS-5/",
-    "added": "2026-12-12T18:56:14+00:00",
-    "used": 0
-  },
-  {
-    "tool": "bank_statement_excel",
-    "format": "superlative_feature_stack",
-    "hook_en": "One free tool that turns a bank statement PDF into clean Excel. No typing at all.",
-    "hook_hinglish": "Ek free tool jo bank statement PDF ko seedha Excel bana deta hai. Typing zero!",
-    "angle": "Stack the features one per beat: upload, columns auto-split, dates fixed, download. Each beat gets a new panel and a highlighted keyword.",
-    "from": "https://www.instagram.com/reel/Dg1pUp6IWYW/",
-    "added": "2026-12-12T18:56:14+00:00",
-    "used": 0
-  },
-  {
-    "tool": "remove_background",
-    "format": "let_him_cook",
-    "hook_en": "Let him cook. He's fixing a messy photo into a clean passport-style one.",
-    "hook_hinglish": "Isse cook karne do. Messy photo ko clean passport-style bana raha hai.",
-    "angle": "A character works in silence-then-reveal style: a cluttered background disappears, the white background appears, and a success panel shows.",
-    "from": "https://www.instagram.com/reel/DgxU8nWRZf0/",
-    "added": "2026-12-12T18:56:14+00:00",
-    "used": 0
-  },
-  {
     "tool": "unlock_pdf",
     "format": "impossible_promise_proof",
     "hook_en": "A locked PDF you can't copy or print? This is how you open it.",
@@ -797,6 +737,66 @@
     "angle": "A student's signature keeps being rejected on a form portal until it is resized to 10-20 KB.",
     "from": "https://www.instagram.com/reel/Dgj6xNERs70/",
     "added": "2026-12-19T00:57:32+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "pov_clutter_fix",
+    "hook_en": "POV: Your PDF is 8 MB, the portal says 200 KB max, and the deadline is tonight.",
+    "hook_hinglish": "POV: Aapka PDF 8 MB ka hai, portal bol raha hai 200 KB max, aur deadline aaj raat hai.",
+    "angle": "A student's giant PDF bounces off an upload page again and again until one compress step shrinks it to size and the green tick appears.",
+    "from": "https://www.instagram.com/reel/DhHCgtjsGKa/",
+    "added": "2026-12-19T09:37:17+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "numbered_checklist_save",
+    "hook_en": "5 documents every job application form asks for, in one single PDF.",
+    "hook_hinglish": "Job form ke 5 documents jo ek hi PDF mein chahiye, bas itna karo.",
+    "angle": "A job seeker has resume, marksheet, Aadhaar, photo and certificate as five files. Narrator counts them off, then merges them into one, and tells viewers to save it for their next form.",
+    "from": "https://www.instagram.com/reel/Dg8eF7hM5YW/",
+    "added": "2026-12-19T09:37:17+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "dream_made_real",
+    "hook_en": "Always wished you could skip the photo studio queue? Make your passport photo at home.",
+    "hook_hinglish": "Photo studio ki line se bachna tha? Ghar baithe apni passport photo banao.",
+    "angle": "A character is about to leave for a studio in the heat, then makes a clean, correctly sized passport photo from a selfie in seconds.",
+    "from": "https://www.instagram.com/reel/Dg9w5ALBYGz/",
+    "added": "2026-12-19T09:37:17+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "warning_then_protection",
+    "hook_en": "Careful! Your Aadhaar PDF will not open on the form site until you do this.",
+    "hook_hinglish": "Dhyan se! Aapka Aadhaar PDF form site par tab tak nahi khulega jab tak ye na karo.",
+    "angle": "A character uploads a locked Aadhaar PDF and gets an error panel, then the narrator shows the unlock step that makes it upload cleanly.",
+    "from": "https://www.instagram.com/reel/Dg7xX5KO0Du/",
+    "added": "2026-12-19T09:37:17+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "safe_space_reassurance",
+    "hook_en": "Signature rejected for size again? Breathe. This is the calm fix.",
+    "hook_hinglish": "Signature size ki wajah se phir reject? Relax. Ye hai simple solution.",
+    "angle": "A job seeker panics at a 'signature must be 10-20 KB' error, the narrator calms them, and the resize tool lands it at exactly the right size.",
+    "from": "https://www.instagram.com/reel/DgwaQlopMTc/",
+    "added": "2026-12-19T09:37:17+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "pov_clutter_fix",
+    "hook_en": "POV: 40 pages of bank statement and you need it in Excel before the loan meeting.",
+    "hook_hinglish": "POV: Bank statement ke 40 page hain aur loan meeting se pehle Excel mein chahiye.",
+    "angle": "A character is buried under paper-like PDF pages, then one conversion turns them into a tidy Excel sheet with totals.",
+    "from": "https://www.instagram.com/reel/DhHCgtjsGKa/",
+    "added": "2026-12-19T09:37:17+00:00",
     "used": 0
   }
 ]

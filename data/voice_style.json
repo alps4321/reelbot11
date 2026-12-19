@@ -241,8 +241,8 @@
       "per_k": 3.7
     }
   ],
-  "notes": "No speech data was available, so this is inferred from the captions. The strongest ones lead with the payoff or the problem in the first line, and then explain in short steps. Keep the narration brisk, pause just before the reveal, and stress the number (hours, KB, rupees).",
-  "updated": "2026-12-19T00:57:32+00:00",
+  "notes": "The strongest speakers open fast and punchy on the problem, then slow slightly and drop the energy for the fix so it feels like relief. They stress the number or the key word and leave a short pause before the reveal.",
+  "updated": "2026-12-19T09:37:17+00:00",
   "words_per_second": 3.22,
   "pause_s": 0.32
 }

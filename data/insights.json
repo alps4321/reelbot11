@@ -1,97 +1,5 @@
 [
   {
-    "at": "2026-12-13T18:27:35+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg37Uzqou1K/",
-    "why": "It opens with a bold claim ('this is not a normal phone, it's a monster') and then lists specs back to back. Each spec gets its own beat, so there's always something new.",
-    "hook_pattern": "This is not a normal [thing]. Don't underestimate it because of how it looks",
-    "structure": [
-      "Bold 'not normal' claim",
-      "Warning not to judge by looks",
-      "Name the product",
-      "Spec 1 with the biggest number",
-      "Spec 2",
-      "Spec 3",
-      "Closing line"
-    ],
-    "visual": "Stock-style product shots with captions I couldn't check closely, since I only opened some of the frames.",
-    "speaking": "Quick, hyped, with no pauses at 4.5 words per second. Emphasis lands on the 'crazy' words and the numbers."
-  },
-  {
-    "at": "2026-12-13T18:27:35+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg40P0gP54K/",
-    "why": "The superlative 'world's thinnest' is the entire hook and is also on screen as a title. Each spec then gets one short caption with one big number, so the viewer can follow it with no sound.",
-    "hook_pattern": "The world's [thinnest/fastest/smallest] [thing], and here's why",
-    "structure": [
-      "Superlative claim as on-screen title",
-      "One spec per caption: weight",
-      "Material",
-      "Display size",
-      "Resolution",
-      "Brightness",
-      "Battery",
-      "Share-with-a-friend line"
-    ],
-    "visual": "Hand-held close-ups of the watch, with one big word and one yellow number per cut and a green pill label for the material.",
-    "speaking": "Steady and clear at about 3 words per second, with short pauses between specs. The numbers get the emphasis."
-  },
-  {
-    "at": "2026-12-13T18:27:35+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg4BjlKtSnE/",
-    "why": "It's a sale announcement with the price (₹497) and a coupon code in the caption. It has low engagement (2.8 per 1,000 followers), so it works as a warning of what not to copy: a bare discount offer with no story.",
-    "hook_pattern": "[Brand] sale ends today: [price] for [big number] things",
-    "structure": [
-      "Sale banner",
-      "Price",
-      "Coupon code",
-      "Deadline"
-    ],
-    "visual": "No speech and no video details I could use.",
-    "speaking": "No narration."
-  },
-  {
-    "at": "2026-12-13T18:27:35+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg2TvKPNLhx/",
-    "why": "The same sale-only approach as the other Testbook reel, and it also performed weakly (1.8 per 1,000 followers). It confirms that bare offers underperform.",
-    "hook_pattern": "[Brand] sale is LIVE: [price] for [number] exams",
-    "structure": [
-      "Sale banner",
-      "Price",
-      "Coupon code"
-    ],
-    "visual": "No speech and no video details I could use.",
-    "speaking": "No narration."
-  },
-  {
-    "at": "2026-12-14T04:30:51+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg208iUNSUY/",
-    "why": "A big rupee figure sits on screen next to the promise of 'paid for free'. The viewer sees the value at once, and the speaker then shows real sites with their URLs. Because the proof is on screen, the claim feels safe to save.",
-    "hook_pattern": "Get ₹[big number] worth of paid [thing] for free, right in your [browser/phone]",
-    "structure": [
-      "Rupee figure and 'Paid for Free' caption over a direct-to-camera hook",
-      "Quick claim: no cost, works on any device",
-      "Item 1 shown as a site screenshot with its URL underneath",
-      "Item 2 and item 3 shown the same way",
-      "Short verdict line"
-    ],
-    "visual": "A talking head in an orange shirt fills the bottom half. Screen recordings of each site sit on top, with the URL in a black bar. A bold green rupee amount appears in the first frame.",
-    "speaking": "Fast, about 3.5 words per second, with almost no pauses. Casual and excited, with hand gestures marking each item."
-  },
-  {
-    "at": "2026-12-14T04:30:51+00:00",
-    "permalink": "https://www.instagram.com/reel/DgzzVWIxNgC/",
-    "why": "The caption and an on-screen label say 'Free ₹1 Lakh software', which makes the saving big and easy to picture. The reel then goes through a list of paid-app alternatives, each with its URL on screen, so it reads as a checklist worth saving.",
-    "hook_pattern": "Save ₹[lakh] — here are free replacements for [expensive apps you think you must pay for]",
-    "structure": [
-      "Hook with the lakh figure and 'free'",
-      "Name the paid app everyone knows (Photoshop, Premiere)",
-      "Show the free alternative site with its URL",
-      "Repeat for 3 to 5 alternatives",
-      "Closing push to save the reel"
-    ],
-    "visual": "A talking head with a label at the top. Website screenshots with URL captions fill the upper half and change every few seconds.",
-    "speaking": "Steady and conversational, with an explanatory tone. Slower than the first reel, with gestures landing on each new item."
-  },
-  {
     "at": "2026-12-14T04:30:51+00:00",
     "permalink": "https://www.instagram.com/reel/Dg1jNqbxn8U/",
     "why": "The topic is a price hike, which hits the viewer's own wallet. Asking people to share it with family gives them a reason to send it on, and the headline is timely and emotional.",
@@ -841,5 +749,86 @@
     ],
     "visual": "Not visible. The frames weren't available.",
     "speaking": "Unknown. Likely explanatory."
+  },
+  {
+    "at": "2026-12-19T09:37:17+00:00",
+    "permalink": "https://www.instagram.com/reel/DhHCgtjsGKa/",
+    "why": "It opens on a relatable pain (37 tabs open, still lost) that every desk worker feels, then promises a single small 'hack' that fixes it. The relatable POV makes viewers self-identify before any tip is given.",
+    "hook_pattern": "POV: You have [painful relatable number] of [things] and still can't [simple goal]. Here's the one hack that fixes it.",
+    "structure": [
+      "POV line naming a relatable mess with an exact number",
+      "Show the cluttered problem",
+      "Reveal one simple hack as the fix",
+      "Show the calmer result",
+      "Invite viewer to follow for more shortcuts"
+    ],
+    "visual": "Screen recording of a cluttered workspace turning into a tidy one, with a big text overlay of the POV line.",
+    "speaking": "Quick, conversational, a beat of exasperation on the problem and a lighter, relieved tone on the fix."
+  },
+  {
+    "at": "2026-12-19T09:37:17+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg8eF7hM5YW/",
+    "why": "A fixed-size list ('16 functions') with a fear-of-falling-behind promise ('stay competitive') gives a clear payoff and a reason to save. The numbered list is easy to skim and bookmark.",
+    "hook_pattern": "These [N] basic [things] you NEED to know to stay [ahead/competitive] at [work/exam/application].",
+    "structure": [
+      "Hook with a number and a stakes line",
+      "Rapid-fire items, one per beat",
+      "Each item shown with a tiny example",
+      "Closing nudge to save or follow"
+    ],
+    "visual": "Numbered list on screen, each item appearing with a short demo.",
+    "speaking": "Fast, brisk, one line per item with a small emphasis on each item's name."
+  },
+  {
+    "at": "2026-12-19T09:37:17+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg9w5ALBYGz/",
+    "why": "It ties a tool to a beloved cultural reference (Cher's wardrobe from Clueless), so a nostalgic daydream becomes 'you can do this yourself'. Reach likely comes from the pop-culture pull, not the tool.",
+    "hook_pattern": "Been dreaming of [beloved thing from childhood]? Make your own [version] with [tool].",
+    "structure": [
+      "Nostalgic dream line",
+      "Show the finished fun result",
+      "Show the tool making it possible"
+    ],
+    "visual": "Glossy, colourful fashion visuals with the tool interface.",
+    "speaking": "Warm, playful, light and aspirational."
+  },
+  {
+    "at": "2026-12-19T09:37:17+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg7xX5KO0Du/",
+    "why": "A scary, urgent health topic with a direct question ('what should you do to avoid it?') creates worry plus a promised protective answer. Fear and usefulness together drive views and likes.",
+    "hook_pattern": "Be careful with [threat]! What should you do so it doesn't happen to you?",
+    "structure": [
+      "Warning headline",
+      "Explain what the threat is",
+      "Give simple protective steps",
+      "Follow prompt"
+    ],
+    "visual": "Informational explainer visuals with bold headline text.",
+    "speaking": "Serious, clear, measured with emphasis on the warning words."
+  },
+  {
+    "at": "2026-12-19T09:37:17+00:00",
+    "permalink": "https://www.instagram.com/reel/DgwaQlopMTc/",
+    "why": "It frames the product as a comforting place ('safe space') for an emotion viewers recognise, curiosity, which is a soft and shareable hook rather than a feature pitch.",
+    "hook_pattern": "Consider [tool] your safe space for [relatable feeling or struggle].",
+    "structure": [
+      "Emotional framing line",
+      "Quick glimpse of the tool in use",
+      "Soft close"
+    ],
+    "visual": "Calm, creative visuals with the tool interface.",
+    "speaking": "Soft, unhurried, reassuring."
+  },
+  {
+    "at": "2026-12-19T09:37:17+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgz8QqFOXEg/",
+    "why": "There is no caption or transcript, so the cause cannot be known. The numbers show a small account getting solid engagement, probably from the visual itself.",
+    "hook_pattern": "Unknown: lead with a strong visual and let it carry the first seconds.",
+    "structure": [
+      "Strong visual first",
+      "Short payoff"
+    ],
+    "visual": "Not available.",
+    "speaking": "Not available."
   }
 ]

@@ -31725,18 +31725,19 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 1611,
+      "views": 1613,
       "reach": 1269,
       "likes": 7,
       "comments": 0,
       "shares": 0,
       "saved": 8,
       "total_interactions": 15,
-      "avg_watch_s": 9.4
+      "avg_watch_s": 9.3
     },
     "history": [
       {
@@ -31774,6 +31775,18 @@
         "saved": 8,
         "total_interactions": 15,
         "avg_watch_s": 9.4
+      },
+      {
+        "at": "2026-12-19T03:58:51+00:00",
+        "hours": 72,
+        "views": 1613,
+        "reach": 1269,
+        "likes": 7,
+        "comments": 0,
+        "shares": 0,
+        "saved": 8,
+        "total_interactions": 15,
+        "avg_watch_s": 9.3
       }
     ]
   },
@@ -32939,18 +32952,19 @@
     "posted_at": "2026-12-17T02:00:12+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 320,
-      "reach": 282,
+      "views": 322,
+      "reach": 285,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "total_interactions": 2,
-      "avg_watch_s": 5.5
+      "avg_watch_s": 5.4
     },
     "history": [
       {
@@ -32976,6 +32990,18 @@
         "saved": 1,
         "total_interactions": 2,
         "avg_watch_s": 5.5
+      },
+      {
+        "at": "2026-12-19T03:58:52+00:00",
+        "hours": 48,
+        "views": 322,
+        "reach": 285,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 2,
+        "avg_watch_s": 5.4
       }
     ]
   },
@@ -33629,18 +33655,19 @@
     "permalink": "https://www.instagram.com/reel/DhEh3bgOfLA/",
     "posted_at": "2026-12-18T02:00:12+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 108,
-      "reach": 190,
+      "views": 112,
+      "reach": 194,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "total_interactions": 2,
-      "avg_watch_s": 7.2
+      "avg_watch_s": 7.1
     },
     "history": [
       {
@@ -33654,6 +33681,18 @@
         "saved": 1,
         "total_interactions": 2,
         "avg_watch_s": 7.2
+      },
+      {
+        "at": "2026-12-19T03:58:52+00:00",
+        "hours": 24,
+        "views": 112,
+        "reach": 194,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 2,
+        "avg_watch_s": 7.1
       }
     ]
   },
@@ -34264,5 +34303,196 @@
     "posted_at": "2026-12-19T02:00:11+00:00",
     "checked": [],
     "slot": "07:30"
+  },
+  {
+    "id": "20261219-035925-hinglish",
+    "created_at": "2026-12-19T04:05:02+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "question",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "style": "story3d",
+    "answer": "masked_aadhaar",
+    "idea": "",
+    "plan_reason": "testing a less-tried tool; proven formula slot; hook style: best so far; format: best so far; pace: best so far",
+    "title": "Masked Aadhaar: Pappu ka Darr",
+    "hook": "MASKED AADHAAR = xxxx-xxxx + LAST 4",
+    "seconds": 12.9,
+    "script": {
+      "title": "Masked Aadhaar: Pappu ka Darr",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "MASKED AADHAAR = xxxx-xxxx + LAST 4",
+          "emphasis": [
+            "MASKED AADHAAR"
+          ],
+          "voice": "मास्क्ड आधार में सिर्फ आख़िरी 4 digits दिखते हैं।",
+          "say": "Masked Aadhaar mein sirf aakhri 4 digits dikhte hain.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.6,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "xxxx-xxxx-1234"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "पप्पू पूरा नंबर भेज रहा था।",
+          "say": "Pappu poora number bhej raha tha.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": -0.5,
+              "look": "camera",
+              "float": {
+                "text": "12 DIGITS",
+                "color": "#ff5a66"
+              }
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "चिंकी बोली, e-Aadhaar डाउनलोड करते time masked चुनो।",
+          "say": "Chinki boli, e-Aadhaar download karte time masked chuno.",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": -0.6,
+              "look": "camera"
+            },
+            {
+              "color": "orange",
+              "pose": "stand",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "e-Aadhaar.pdf",
+              "size": "",
+              "message": "Safer to share"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "पहले 8 digits xxxx-xxxx बन जाते हैं।",
+          "say": "Pehle 8 digits xxxx-xxxx ban jaate hain.",
+          "label": null,
+          "set": "office",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "sit",
+              "x": 1.05,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "xxxx-xxxx-1234"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो। आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo. ilovedocuments.ai.",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Masked Aadhaar mein sirf aakhri 4 digits dikhte hain, baaki xxxx-xxxx. Share karne ke liye safer hai.\nKya aap masked Aadhaar use karte ho? Comment karo.\nilovedocuments.ai",
+      "hashtags": [
+        "#Aadhaar",
+        "#MaskedAadhaar",
+        "#eAadhaar",
+        "#DocumentTips",
+        "#Hinglish"
+      ]
+    },
+    "caption": "Masked Aadhaar mein sirf aakhri 4 digits dikhte hain, baaki xxxx-xxxx. Share karne ke liye safer hai.\nKya aap masked Aadhaar use karte ho? Comment karo.\nilovedocuments.ai\n\n#Aadhaar #MaskedAadhaar #eAadhaar #DocumentTips #Hinglish",
+    "video": "20261219-035925-hinglish.mp4",
+    "media_id": "18099975029702117",
+    "permalink": "https://www.instagram.com/reel/DhHbbnszmem/",
+    "posted_at": "2026-12-19T05:00:12+00:00",
+    "checked": [],
+    "slot": "10:30"
   }
 ]

@@ -1,65 +1,5 @@
 [
   {
-    "tool": "bank_statement_excel",
-    "format": "honest_confession_then_fix",
-    "hook_en": "I spent 2 hours retyping my bank statement into Excel. Here's what I should have done.",
-    "hook_hinglish": "Maine 2 ghante bank statement Excel mein type kiya. Ye pehle pata hota to...",
-    "angle": "A tired character types rows by hand. The narrator admits the mistake, the file is converted in one click, and the clean Excel sheet appears.",
-    "from": "https://www.instagram.com/reel/DgwueR0Tone/",
-    "added": "2026-12-10T18:53:18+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "found_a_free_site_demo",
-    "hook_en": "Look what I found: a free site that shrinks your PDF to the exact KB the form wants.",
-    "hook_hinglish": "Bhai dekho kya mila: free site jo PDF ko exact KB mein compress kar deti hai, jitna form maange.",
-    "angle": "A student's PDF is 4 MB and the form says 200 KB max. He types the limit, taps once, and the panel shows 4 MB turn into 190 KB, then he does it again with a second file.",
-    "from": "https://www.instagram.com/reel/Dgzkm-HRHkP/",
-    "added": "2026-12-11T20:07:58+00:00",
-    "used": 0
-  },
-  {
-    "tool": "remove_background",
-    "format": "free_no_download_claim",
-    "hook_en": "Photo editors charge for this, but this one runs free in your browser with no app.",
-    "hook_hinglish": "Photo background hatane ke paise lagte hain? Ye free hai, browser mein, koi app nahi.",
-    "angle": "A job seeker is about to pay a studio for a plain-background photo. His friend shows the free tool, with no install, no login and no watermark, and the 3D panels show each worry crossed out.",
-    "from": "https://www.instagram.com/reel/DgzSInWRfc6/",
-    "added": "2026-12-11T20:07:58+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "superlative_feature_stack",
-    "hook_en": "The most annoying form rule in India: your signature must be 10 to 20 KB. Watch this.",
-    "hook_hinglish": "Form ka sabse irritating rule: signature 10 se 20 KB ka hona chahiye. Ye dekho.",
-    "angle": "A big 3D signature file is rejected three times with a red error, and each time the size panel gets closer to the limit until it shows a green success at 18 KB.",
-    "from": "https://www.instagram.com/reel/Dgzi0QNx-Bz/",
-    "added": "2026-12-11T20:07:58+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "easy_vs_hard_contrast",
-    "hook_en": "Your Aadhaar PDF is locked and you can't remember the password rule? Here's the 10-second way.",
-    "hook_hinglish": "Aadhaar PDF khul nahi rahi aur password ka rule yaad nahi? Ye raha 10 second ka tarika.",
-    "angle": "One character guesses passwords for ages while the other opens the site and has the PDF unlocked at once, with a timer panel beside each.",
-    "from": "https://www.instagram.com/reel/Dgzkm-HRHkP/",
-    "added": "2026-12-11T20:07:58+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "free_feature_checklist",
-    "hook_en": "Merge all your documents into one PDF: free, no watermark, no login.",
-    "hook_hinglish": "Saare documents ek PDF mein merge karo: free, no watermark, no login.",
-    "angle": "A student with ten scattered files at a form-fill deadline watches the narrator tick off three 'no catch' boxes as the files snap into a single PDF.",
-    "from": "https://www.instagram.com/reel/DgzuNSpRWfw/",
-    "added": "2026-12-11T20:07:58+00:00",
-    "used": 0
-  },
-  {
     "tool": "resize_photo_kb",
     "format": "deadline_story",
     "hook_en": "Last date is tonight, and the form says photo must be 20 to 50 KB. Don't panic.",
@@ -797,6 +737,66 @@
     "angle": "One character retakes the signature photo many times, and the other uses the tool once. Both end up with a clean signature on the form.",
     "from": "https://www.instagram.com/reel/DhCw704xHwp/",
     "added": "2026-12-18T10:02:06+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "hidden_cost_avoided",
+    "hook_en": "Your PDF was rejected for 40 KB. Don't pay a cyber cafe 50 rupees to fix it.",
+    "hook_hinglish": "Aapka PDF 40 KB ki wajah se reject hua? Cyber cafe ko 50 rupaye mat do.",
+    "angle": "A student pays a cyber cafe to shrink a PDF, then learns the free tool does it in seconds.",
+    "from": "https://www.instagram.com/reel/Dgj6xNERs70/",
+    "added": "2026-12-19T00:57:32+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "hours_saved_promise",
+    "hook_en": "Stop losing hours on one photo upload. Do it in under a minute.",
+    "hook_hinglish": "Ek photo upload mein ghante mat gawao. Ek minute mein ho jayega.",
+    "angle": "A job seeker tries five apps to get a photo between 20 and 50 KB, then does it in one step.",
+    "from": "https://www.instagram.com/reel/DhFKViIJmsc/",
+    "added": "2026-12-19T00:57:32+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "headline_stays_on_screen",
+    "hook_en": "Last date tonight: one PDF, five documents.",
+    "hook_hinglish": "Aaj last date hai: ek PDF, paanch documents.",
+    "angle": "A big headline stays on screen while the character merges five scattered documents into one file before the deadline.",
+    "from": "https://www.instagram.com/reel/DhE5U9hxn15/",
+    "added": "2026-12-19T00:57:32+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "do_you_often_freebie",
+    "hook_en": "Do you keep opening your Aadhaar PDF? Here's the password trick.",
+    "hook_hinglish": "Aadhaar PDF baar baar kholte ho? Password ka trick yeh hai.",
+    "angle": "A character is locked out of the Aadhaar PDF before a form, and the free tool opens it.",
+    "from": "https://www.instagram.com/reel/DhF2rQ5Rwbl/",
+    "added": "2026-12-19T00:57:32+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "hours_saved_promise",
+    "hook_en": "Five hours of typing your bank statement into Excel. Or one step.",
+    "hook_hinglish": "Bank statement Excel mein type karne mein paanch ghante. Ya sirf ek step.",
+    "angle": "A character retypes a statement row by row, while a friend converts the PDF to Excel instantly.",
+    "from": "https://www.instagram.com/reel/DhFKViIJmsc/",
+    "added": "2026-12-19T00:57:32+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "hidden_cost_avoided",
+    "hook_en": "One signature, rejected three times. The size was the problem.",
+    "hook_hinglish": "Ek signature, teen baar reject hua. Problem size ki thi.",
+    "angle": "A student's signature keeps being rejected on a form portal until it is resized to 10-20 KB.",
+    "from": "https://www.instagram.com/reel/Dgj6xNERs70/",
+    "added": "2026-12-19T00:57:32+00:00",
     "used": 0
   }
 ]

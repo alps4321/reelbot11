@@ -241,8 +241,8 @@
       "per_k": 3.7
     }
   ],
-  "notes": "The best speakers here keep a quick, upbeat pace (about 3 words a second) with very few pauses, and they put stress on the big numbers and on 'historic'. For our reels: hold a short beat before the key number or fix, and keep the pace brisk everywhere else.",
-  "updated": "2026-12-18T10:02:06+00:00",
+  "notes": "No speech data was available, so this is inferred from the captions. The strongest ones lead with the payoff or the problem in the first line, and then explain in short steps. Keep the narration brisk, pause just before the reveal, and stress the number (hours, KB, rupees).",
+  "updated": "2026-12-19T00:57:32+00:00",
   "words_per_second": 3.22,
   "pause_s": 0.32
 }

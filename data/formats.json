@@ -1,29 +1,5 @@
 {
   "learned": {
-    "proud_pro_joke": {
-      "description": "A narrator brags humorously about how easy the task is for people who know the trick, while the character does it in seconds.",
-      "from": "https://www.instagram.com/reel/DggvfBZMbRn/",
-      "hook_pattern": "The only [bad thing] about us is how good we are at [skill]",
-      "added": "2026-12-14T09:09:09+00:00"
-    },
-    "automatic_in_one_step": {
-      "description": "Have the narrator promise an automatic result in one line, show a character doing it the slow way, then show the tool doing it in one click.",
-      "from": "https://www.instagram.com/reel/Dgc-FRUM3er/",
-      "hook_pattern": "Automatically [do tedious thing] in one step",
-      "added": "2026-12-14T09:09:09+00:00"
-    },
-    "many_people_one_fix": {
-      "description": "Show three 3D characters with different habits all hitting the same document problem, and let the narrator point to one tool that fixes it for each.",
-      "from": "https://www.instagram.com/reel/Dgje3lEFY6s/",
-      "hook_pattern": "Different styles, one solution: [tool]",
-      "added": "2026-12-14T09:09:09+00:00"
-    },
-    "share_less_stay_safe": {
-      "description": "Narrate a character about to share a sensitive document, stop them, and show a safer way using the tool, with a panel for each step.",
-      "from": "https://www.instagram.com/reel/DgpKkWzJHMJ/",
-      "hook_pattern": "Verify yourself without sharing [sensitive thing]",
-      "added": "2026-12-14T09:09:09+00:00"
-    },
     "hard_way_vs_easy_way": {
       "description": "Show a character struggling through a slow manual job, with the clock or file size piling up. Then the narrator walks through the easy way in numbered beats, and the last panel shows the finished result.",
       "from": "https://www.instagram.com/reel/Dg1N2aiMUSV/",
@@ -59,6 +35,30 @@
       "from": "https://www.instagram.com/reel/Dg899zozcyE/",
       "hook_pattern": "It has never been easier to [do X]. But when everyone does it the same way, everything ends the same.",
       "added": "2026-12-18T00:58:34+00:00"
+    },
+    "hours_saved_promise": {
+      "description": "Open by naming the exact time or effort the character saves each week. Then act out the slow way and the one-step fix, and end on the total saved, with the narrator keeping a brisk pace.",
+      "from": "https://www.instagram.com/reel/DhFKViIJmsc/",
+      "hook_pattern": "Save N hours every week by doing X with [trending tool]",
+      "added": "2026-12-19T00:57:32+00:00"
+    },
+    "do_you_often_freebie": {
+      "description": "Start by asking whether the character does a task often, such as submitting forms. Then reveal the free tool that makes it painless, and the narrator walks through the steps calmly.",
+      "from": "https://www.instagram.com/reel/DhF2rQ5Rwbl/",
+      "hook_pattern": "Do you do X a lot? Here's how to get Y for free",
+      "added": "2026-12-19T00:57:32+00:00"
+    },
+    "unknown_visual_first": {
+      "description": "Let the 3D scene carry the story, with a short caption and a narrator who lets one clear moment land before moving on.",
+      "from": "https://www.instagram.com/reel/DgxRrgDB0_w/",
+      "hook_pattern": "Unknown (no caption or speech)",
+      "added": "2026-12-19T00:57:32+00:00"
+    },
+    "hidden_cost_avoided": {
+      "description": "Open with a cost or fee the character didn't know they were paying, such as a paid converter or a rejected upload. Then show the free one-step fix, and the narrator names the saved cost at the end.",
+      "from": "https://www.instagram.com/reel/Dgj6xNERs70/",
+      "hook_pattern": "How to buy X without paying the hidden Y",
+      "added": "2026-12-19T00:57:32+00:00"
     }
   }
 }

@@ -1,12 +1,12 @@
 # Live reel stats
 
-Updated 19 Dec 2026, 03:59 AM India time (refreshed about every 5 minutes)
+Updated 19 Dec 2026, 07:06 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-12-18 | CM Kamal Yojana ke liye mobile se apply karne ki k | 2 | +0 | 0.3 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhFfi63TVgG/) |
-| 2026-12-18 | e-PAN PDF ka password = DOB (DDMMYYYY). Example: 1 | 214 | +0 | 7.0 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhE3Ab3IKH-/) |
-| 2026-12-18 | Aadhaar printout nakli nahi hota. e-Aadhaar print  | 112 | +1 | 7.1 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhEh3bgOfLA/) |
+| 2026-12-18 | e-PAN PDF ka password = DOB (DDMMYYYY). Example: 1 | 215 | +1 | 7.0 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhE3Ab3IKH-/) |
+| 2026-12-18 | Aadhaar printout nakli nahi hota. e-Aadhaar print  | 112 | +0 | 7.1 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhEh3bgOfLA/) |
 | 2026-12-17 | Eastern Railway Apprentice 2026 ke 3,304 posts ka  | 369 | +0 | 3.5 | 2 | 0 | 2 | 1 | [open](https://www.instagram.com/reel/DhC6tkFBG66/) |
 | 2026-12-17 | Aadhaar PDF ka password: naam ke pehle 4 CAPITAL l | 453 | +0 | 5.5 | 6 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhCSjmDRkzT/) |
 | 2026-12-17 | Poora Aadhaar bhejna zaroori nahi. Masked Aadhaar  | 322 | +0 | 5.4 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhB9JoOMZ4f/) |

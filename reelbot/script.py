@@ -55,7 +55,7 @@ Rules:
 - "broll" (hook scene only): 2-3 English words describing a stock video for the background,
   for example "stressed student laptop".
 - The cta scene's screen text is "{cta}".
-- Caption: 2-3 short lines in the same language, a question to invite comments, then the site.
+- Caption: 2-3 short lines in the same language, a question to invite comments, then the site. Never ask viewers to write a password, Aadhaar/PAN/account number, date of birth or any personal detail in the comments.
   At most {max_tags} hashtags.
 
 Return:
@@ -154,7 +154,7 @@ Each shot has:
    {{"type": "paper"}}
   Use a panel in at least 2 shots: it is how the viewer sees the answer and the fix.
 
-Caption: 2-3 short lines in the same language, a comment prompt, then the site. At most {max_tags} hashtags.
+Caption: 2-3 short lines in the same language, a comment prompt, then the site. At most {max_tags} hashtags. Never ask viewers to write a password, Aadhaar/PAN/account number, date of birth or any personal detail in the comments.
 
 Return:
 {{"title": "...", "scenes": [{{"kind": "hook", "screen": "...", "emphasis": ["..."], "voice": "...", "say": "...",
@@ -211,7 +211,7 @@ Each shot has:
    {{"app": "files", "files": [{{"name": "e-PAN.pdf", "size": "120 KB"}}], "pick": 0}}
   Use at least 3 different apps. Shot 1 is usually "notes" (the answer written out) or "news".
 
-Caption: 2-3 short lines in the same language, a comment prompt, then the site. At most {max_tags} hashtags.
+Caption: 2-3 short lines in the same language, a comment prompt, then the site. At most {max_tags} hashtags. Never ask viewers to write a password, Aadhaar/PAN/account number, date of birth or any personal detail in the comments.
 
 Return:
 {{"title": "...", "scenes": [{{"kind": "hook", "screen": "...", "emphasis": ["..."], "voice": "...", {say_field}"phone": {{"app": "notes", "title": "...", "lines": ["..."], "example": "..."}}}}],
@@ -324,6 +324,7 @@ How to write it:
 
 Caption: 2-3 short lines in the same language as the reel that continue the story (not an advert), a question that
 invites a comment, then the site. At most {max_tags} hashtags.
+  Never ask viewers to write a password, Aadhaar/PAN/account number, date of birth or any personal detail in the comments.
 
 Return:
 {{"title": "...", "scenes": [{{"say": "...", "voice": "...", "accent": ["..."], "tag": "...",
@@ -491,6 +492,10 @@ def validate(cfg, s, lang):
             raise ScriptError(f"the site may only come in the last two sentences, not: {early[0]}")
         if not any("ilovedocuments" in sc["say"].lower().replace(" ", "") for sc in scenes[-2:]):
             raise ScriptError("the last two sentences must name ilovedocuments.ai")
+    cap = (s.get("caption") or "").lower()
+    if re.search(r"\b(password|aadhaar|aadhar|pan|dob|birth|account)\b[^.!?\n]{0,40}\b(likho|batao|comment|type)"
+                 r"|\b(comment|likho|batao)\b[^.!?\n]{0,30}\b(password|aadhaar number|pan number|dob|birth date)", cap):
+        raise ScriptError("the caption asks viewers to post personal data in the comments; ask a harmless question instead")
     words = sum(len(sc["say"].split()) for sc in scenes)
     lo_w, hi_w = (16, 36) if (story or phone) else (30, 150)   # 10-14 s reels since 16 Dec 2026 (answer first);
     # 45-word scripts came out at 18-19 s on 17 Dec, so the cap is 36 words

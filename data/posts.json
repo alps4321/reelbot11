@@ -34811,7 +34811,239 @@
     "media_id": "18135827572873325",
     "permalink": "https://www.instagram.com/reel/DhIER7eBtYG/",
     "posted_at": "2026-12-19T11:00:11+00:00",
+    "checked": [
+      6
+    ],
+    "slot": "16:30",
+    "metrics": {
+      "views": 185,
+      "reach": 147,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 3,
+      "avg_watch_s": 3.8
+    },
+    "history": [
+      {
+        "at": "2026-12-20T00:58:34+00:00",
+        "hours": 6,
+        "views": 185,
+        "reach": 147,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 3,
+        "avg_watch_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "20261220-005920-hinglish",
+    "created_at": "2026-12-20T01:06:53+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "calm",
+    "distance": "near",
+    "style": "story3d",
+    "answer": "aadhaar_all_forms_valid",
+    "idea": "",
+    "plan_reason": "proven tool (top 5, rotating); proven formula slot; hook style: explore; format: new test; pace: explore",
+    "title": "Aadhaar printout bhi valid hai",
+    "hook": "PRINTOUT = ORIGINAL JITNA VALID",
+    "seconds": 16.1,
+    "script": {
+      "title": "Aadhaar printout bhi valid hai",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "PRINTOUT = ORIGINAL JITNA VALID",
+          "emphasis": [
+            "VALID"
+          ],
+          "voice": "आधार प्रिंटआउट नकली नहीं, ओरिजिनल जितना वैलिड!",
+          "say": "Aadhaar printout nakli nahi, original jitna valid!",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.5,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "e-AADHAAR = VALID"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "FORM KA LAST DAY",
+          "emphasis": [],
+          "voice": "पप्पू बोला, ओरिजिनल कार्ड चाहिए।",
+          "say": "Pappu bola, original card chahiye.",
+          "label": "FORM KA LAST DAY",
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.6,
+              "look": "camera",
+              "float": {
+                "text": "Original?!",
+                "color": "#ff5a66"
+              }
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "यूआईडीएआई: ई-आधार, पीवीसी, सब बराबर वैलिड।",
+          "say": "UIDAI: e-Aadhaar, PVC, sab barabar valid.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "e-Aadhaar.pdf",
+              "size": "1.2 MB",
+              "message": "Equally valid"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "फ्रंट-बैक एक A4 पे? डॉक्यू, हेल्प!",
+          "say": "Front-back ek A4 pe? Docu, help!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": -0.5,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "ID Card Print: front + back, 1 A4",
+          "emphasis": [
+            "1 A4"
+          ],
+          "voice": "आईडी कार्ड प्रिंट से हो गया।",
+          "say": "ID Card Print se ho gaya.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "id-card.pdf",
+              "size": "",
+              "message": "Front + Back on A4"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो, आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo, ilovedocuments.ai.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Aadhaar ka printout original jitna hi valid hai (UIDAI). Aap kaunsa form bharne wale ho? Comment mein batao.\nFront-back ek A4 page pe: ilovedocuments.ai",
+      "hashtags": [
+        "#aadhaar",
+        "#eaadhaar",
+        "#idcardprint",
+        "#pdftools",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "Aadhaar ka printout original jitna hi valid hai (UIDAI). Aap kaunsa form bharne wale ho? Comment mein batao.\nFront-back ek A4 page pe: ilovedocuments.ai\n\n#aadhaar #eaadhaar #idcardprint #pdftools #ilovedocuments",
+    "video": "20261220-005920-hinglish.mp4",
+    "media_id": "17903024232405129",
+    "permalink": "https://www.instagram.com/reel/DhJr1oCpNPH/",
+    "posted_at": "2026-12-20T02:00:11+00:00",
     "checked": [],
-    "slot": "16:30"
+    "slot": "07:30"
   }
 ]

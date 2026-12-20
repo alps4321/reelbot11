@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-20T05:45:49+00:00
+Updated 2026-12-20T09:48:06+00:00
 
-Reels made: 120. Posted: 108. Measured: 105.
+Reels made: 120. Posted: 108. Measured: 106.
 
 ## english: results by topic
 
@@ -203,7 +203,7 @@ Reels made: 120. Posted: 108. Measured: 105.
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-20 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF password: SURE1990 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhKAM4Jt8It/) |
-| 2026-12-20 | hinglish | id_card_print | secret_answer | PRINTOUT = ORIGINAL JITNA VALID |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhJr1oCpNPH/) |
+| 2026-12-20 | hinglish | id_card_print | secret_answer | PRINTOUT = ORIGINAL JITNA VALID | 148 | 5.0 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhJr1oCpNPH/) |
 | 2026-12-19 | hinglish | unlock_aadhaar | news | AADHAAR EMAIL UPDATE: 31 DECEMBER TAK FREE | 185 | 3.8 | 2 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DhIER7eBtYG/) |
 | 2026-12-19 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = xxxx-xxxx + LAST 4 | 1049 | 7.0 | 7 | 0 | 1 | 0 | 1114 | [open](https://www.instagram.com/reel/DhHbbnszmem/) |
 | 2026-12-19 | hinglish | bank_statement_excel | secret_answer | PASSWORD = CUSTOMER ID | 294 | 5.1 | 3 | 0 | 0 | 2 | 294 | [open](https://www.instagram.com/reel/DhHGzIqS4Vx/) |

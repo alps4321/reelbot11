@@ -1,13 +1,14 @@
 # Live reel stats
 
-Updated 20 Dec 2026, 07:35 AM India time (refreshed about every 5 minutes)
+Updated 20 Dec 2026, 01:28 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-20 | Aadhaar ka printout original jitna hi valid hai (U | 0 | +0 | 0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhJr1oCpNPH/) |
-| 2026-12-19 | Aadhaar email update free hai, par sirf 31 Decembe | 185 | +0 | 3.8 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhIER7eBtYG/) |
-| 2026-12-19 | Masked Aadhaar mein sirf aakhri 4 digits dikhte ha | 959 | +25 | 6.8 | 6 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/DhHbbnszmem/) |
-| 2026-12-19 | HDFC NetBanking/app statement ka password = Custom | 293 | +0 | 5.1 | 3 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/DhHGzIqS4Vx/) |
+| 2026-12-20 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 374 | +0 | 5.2 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhKAM4Jt8It/) |
+| 2026-12-20 | Aadhaar ka printout original jitna hi valid hai (U | 148 | +148 | 5.0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhJr1oCpNPH/) |
+| 2026-12-19 | Aadhaar email update free hai, par sirf 31 Decembe | 186 | +1 | 3.8 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhIER7eBtYG/) |
+| 2026-12-19 | Masked Aadhaar mein sirf aakhri 4 digits dikhte ha | 1054 | +95 | 7.0 | 7 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/DhHbbnszmem/) |
+| 2026-12-19 | HDFC NetBanking/app statement ka password = Custom | 294 | +1 | 5.1 | 3 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/DhHGzIqS4Vx/) |
 | 2026-12-18 | CM Kamal Yojana ke liye mobile se apply karne ki k | 4 | +0 | 0.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhFfi63TVgG/) |
 | 2026-12-18 | e-PAN PDF ka password = DOB (DDMMYYYY). Example: 1 | 215 | +0 | 7.0 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhE3Ab3IKH-/) |
 | 2026-12-18 | Aadhaar printout nakli nahi hota. e-Aadhaar print  | 114 | +0 | 6.9 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhEh3bgOfLA/) |
@@ -53,4 +54,3 @@ Updated 20 Dec 2026, 07:35 AM India time (refreshed about every 5 minutes)
 | 2026-12-04 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 293 | +0 | 7.6 | 6 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgg0I7SOd_t/) |
 | 2026-12-04 | Masked Aadhaar: pehle 8 digit xxxx-xxxx, sirf last | 304 | +0 | 7.2 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dgf2WCwi8I7/) |
 | 2026-12-03 | HDFC NetBanking ya app se download kiye statement  | 231 | +0 | 6.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgfisC6BVki/) |
-| 2026-12-03 | Pappu signed on paper. The form wanted a PDF. 😅 | 134 | +0 | 5.3 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgekDbHTsUF/) |

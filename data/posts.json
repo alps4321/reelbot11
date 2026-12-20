@@ -35385,5 +35385,126 @@
     "posted_at": "2026-12-20T05:00:10+00:00",
     "checked": [],
     "slot": "10:30"
+  },
+  {
+    "id": "20261220-095914-hinglish",
+    "created_at": "2026-12-20T10:02:20+00:00",
+    "language": "hinglish",
+    "topic": "unlock_aadhaar",
+    "hook_style": "problem",
+    "format": "news",
+    "pace": "natural",
+    "distance": null,
+    "style": "phone",
+    "answer": null,
+    "idea": "3 crore Aadhaar numbers deactivated! Keep your own Aadhaar PDF safe",
+    "plan_reason": "testing a less-tried tool; hook style: explore; format: new test; pace: best so far; news from Livemint: UIDAI deactivates over 3 crore Aadhaar numbers of deceased individuals to prevent misuse of welfare, identity fraud",
+    "title": "3 crore Aadhaar band: PDF ready rakho",
+    "hook": "3 CRORE AADHAAR DEACTIVATE HUE",
+    "seconds": 12.8,
+    "script": {
+      "title": "3 crore Aadhaar band: PDF ready rakho",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "3 CRORE AADHAAR DEACTIVATE HUE",
+          "emphasis": [
+            "3 CRORE"
+          ],
+          "voice": "यूआईडीएआई ने तीन करोड़ से ज़्यादा मृत लोगों के आधार बंद किए।",
+          "say": "UIDAI ne 3 crore se zyada deceased logon ke Aadhaar band kiye.",
+          "phone": {
+            "app": "news",
+            "source": "Livemint",
+            "headline": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased individuals to prevent misuse of welfare, identity fraud",
+            "when": "26 h ago"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "अपना e-Aadhaar PDF संभाल कर रखो।",
+          "say": "Apna e-Aadhaar PDF sambhal kar rakho.",
+          "phone": {
+            "app": "files",
+            "files": [
+              {
+                "name": "e-Aadhaar.pdf",
+                "size": "310 KB"
+              }
+            ],
+            "pick": 0
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "खोलने पर पासवर्ड माँगता है।",
+          "say": "Kholne par password maangta hai.",
+          "phone": {
+            "app": "pdf",
+            "file": "e-Aadhaar.pdf",
+            "typed": "RAHU1998",
+            "result": "ok"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "अनलॉक आधार पीडीएफ से पासवर्ड हटाओ।",
+          "say": "Unlock Aadhaar PDF se password hatao.",
+          "phone": {
+            "app": "site",
+            "tool": "Unlock Aadhaar PDF",
+            "action": "Unlock",
+            "file": "e-Aadhaar.pdf",
+            "from": "Locked",
+            "to": "Unlocked",
+            "out_file": "e-Aadhaar-unlocked.pdf"
+          },
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो, आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo, ilovedocuments.ai.",
+          "phone": {
+            "app": "notes",
+            "title": "Aadhaar PDF safe",
+            "lines": [
+              "Keep e-Aadhaar ready",
+              "Unlock when needed"
+            ],
+            "example": "RAHU1998"
+          },
+          "visual": null
+        }
+      ],
+      "caption": "UIDAI ne 3 crore se zyada deceased logon ke Aadhaar deactivate kiye (source: Livemint). Apna e-Aadhaar PDF ready rakho. Kisi ke guzar jaane par unka Aadhaar UIDAI ko report karo.\nKya aap apna e-Aadhaar PDF ready rakhte ho? Comment karo.\nilovedocuments.ai",
+      "hashtags": [
+        "#Aadhaar",
+        "#UIDAI",
+        "#eAadhaar",
+        "#PDF",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "UIDAI ne 3 crore se zyada deceased logon ke Aadhaar deactivate kiye (source: Livemint). Apna e-Aadhaar PDF ready rakho. Kisi ke guzar jaane par unka Aadhaar UIDAI ko report karo.\nKya aap apna e-Aadhaar PDF ready rakhte ho? Comment karo.\nilovedocuments.ai\n\n#Aadhaar #UIDAI #eAadhaar #PDF #ilovedocuments",
+    "video": "20261220-095914-hinglish.mp4",
+    "media_id": "18512966344099354",
+    "permalink": "https://www.instagram.com/reel/DhKpHZeMBl1/",
+    "posted_at": "2026-12-20T11:00:12+00:00",
+    "checked": [],
+    "slot": "16:30"
   }
 ]

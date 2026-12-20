@@ -1,75 +1,5 @@
 [
   {
-    "tool": "unlock_pdf",
-    "format": "impossible_promise_proof",
-    "hook_en": "A locked PDF you can't copy or print? This is how you open it.",
-    "hook_hinglish": "Locked PDF jo copy ya print nahi hota? Aise khulta hai.",
-    "angle": "A character is stuck with a locked file and a padlock error panel, then the tool opens it and the lock icon breaks on screen.",
-    "from": "https://www.instagram.com/reel/DgzIRpDRlwy/",
-    "added": "2026-12-12T18:56:14+00:00",
-    "used": 1
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "easy_vs_hard_contrast",
-    "hook_en": "Signature rejected for size? It needs to be 10 to 20 KB, here is the fix.",
-    "hook_hinglish": "Signature size ki wajah se reject? 10 se 20 KB chahiye, ye raha fix.",
-    "angle": "Hard way: re-sign on paper again and again. Easy way: upload once and the size panel lands at 15 KB. End with the save-this-for-your-next-form line and the site name on screen.",
-    "from": "https://www.instagram.com/reel/Dg1pUp6IWYW/",
-    "added": "2026-12-12T18:56:14+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "secret_answer",
-    "hook_en": "Your form says 'max 200 KB' and your PDF is 4 MB. Here's the trick nobody tells you.",
-    "hook_hinglish": "Form bol raha hai 'max 200 KB' aur tumhari PDF 4 MB ki hai. Ye trick koi nahi batata.",
-    "angle": "A student is stuck at an upload error the night before the deadline. The narrator reveals the one place that shrinks the file to under 200 KB, and the panel shows the size going from 4 MB to 190 KB.",
-    "from": "https://www.instagram.com/reel/Dg25YYKOR3Q/",
-    "added": "2026-12-13T18:27:35+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "superlative_feature_stack",
-    "hook_en": "This is not a normal photo resizer. It gets your photo to exactly 20-50 KB.",
-    "hook_hinglish": "Ye normal photo resizer nahi hai. Ye tumhari photo ko exactly 20-50 KB mein la deta hai.",
-    "angle": "A 3D character tries three bad resizers, then the narrator stacks three facts about our tool as big-number panels: 20-50 KB, free, no download.",
-    "from": "https://www.instagram.com/reel/Dg37Uzqou1K/",
-    "added": "2026-12-13T18:27:35+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "free_feature_checklist",
-    "hook_en": "Students, these 4 document jobs cost money at a cyber cafe. Here they are free.",
-    "hook_hinglish": "Students, ye 4 document ke kaam cyber cafe mein paise lete hain. Yahan free hain.",
-    "angle": "A character walks past a cyber cafe price board and ticks off four jobs on our site: unlock Aadhaar, compress, merge, sign. Each tick shows ₹0.",
-    "from": "https://www.instagram.com/reel/DgznXGLxjGo/",
-    "added": "2026-12-13T18:27:35+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "superlative_feature_stack",
-    "hook_en": "The fastest passport photo you'll ever make, with no studio and no queue.",
-    "hook_hinglish": "Sabse fast passport photo jo tum bana sakte ho, na studio, na line.",
-    "angle": "A character with a selfie gets a correct-size passport photo in three panels: background removed, size set, ready to print.",
-    "from": "https://www.instagram.com/reel/Dg40P0gP54K/",
-    "added": "2026-12-13T18:27:35+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "two_friends",
-    "hook_en": "Share this with the friend who sends 7 separate PDFs for one application.",
-    "hook_hinglish": "Ye us dost ko bhejo jo ek application ke liye 7 alag PDF bhejta hai.",
-    "angle": "Two friends: one uploads 7 files and the portal rejects them. The other merges them into one in seconds. The narrator ends on the save-for-your-next-form call to action.",
-    "from": "https://www.instagram.com/reel/Dg25YYKOR3Q/",
-    "added": "2026-12-13T18:27:35+00:00",
-    "used": 0
-  },
-  {
     "tool": "resize_signature_kb",
     "format": "secret_answer",
     "hook_en": "The signature size error that makes everyone panic has a 10-second fix.",
@@ -797,6 +727,76 @@
     "angle": "A character is buried under paper-like PDF pages, then one conversion turns them into a tidy Excel sheet with totals.",
     "from": "https://www.instagram.com/reel/DhHCgtjsGKa/",
     "added": "2026-12-19T09:37:17+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "headline_number_story",
+    "hook_en": "A 12 MB PDF. A 200 KB limit. One deadline tonight.",
+    "hook_hinglish": "12 MB ki PDF, 200 KB ki limit, aur deadline aaj raat ki.",
+    "angle": "A student's form upload keeps failing with a size error. The size drops from 12 MB to 190 KB and the form goes through.",
+    "from": "https://www.instagram.com/reel/DhGOLj_R-_j/",
+    "added": "2026-12-20T00:57:57+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "hours_saved_promise",
+    "hook_en": "Have you tried this photo trick before your next form?",
+    "hook_hinglish": "Form bharne se pehle ye photo trick try ki kya?",
+    "angle": "A job seeker's photo is rejected because it is over 50 KB. The photo is resized to 20-50 KB in seconds and the form is submitted.",
+    "from": "https://www.instagram.com/reel/DhG-tkPMn3v/",
+    "added": "2026-12-20T00:57:57+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "hours_saved_promise",
+    "hook_en": "Stop retyping your bank statement into Excel.",
+    "hook_hinglish": "Bank statement ko Excel mein haath se type karna band karo.",
+    "angle": "A character spends hours copying rows from a PDF statement into a sheet. The converter produces a clean Excel file in seconds.",
+    "from": "https://www.instagram.com/reel/DhG-tkPMn3v/",
+    "added": "2026-12-20T00:57:57+00:00",
+    "used": 0
+  },
+  {
+    "tool": "pdf_to_excel",
+    "format": "unknown_visual_first",
+    "hook_en": "This messy PDF table became a clean spreadsheet.",
+    "hook_hinglish": "Ye ulajhi hui PDF table ek saaf spreadsheet ban gayi.",
+    "angle": "The first panel shows a finished, tidy sheet. The narrator then rewinds to a locked PDF table that couldn't be copied.",
+    "from": "https://www.instagram.com/reel/DhJDigzMMJm/",
+    "added": "2026-12-20T00:57:57+00:00",
+    "used": 0
+  },
+  {
+    "tool": "signature_bg_remover",
+    "format": "secret_answer",
+    "hook_en": "Did you know your signature can have no white box around it?",
+    "hook_hinglish": "Kya aapko pata hai signature ke aas-paas ka white box hat sakta hai?",
+    "angle": "A signed scan has an ugly white box when pasted onto a document. The background is removed and the signature sits cleanly on the page.",
+    "from": "https://www.instagram.com/reel/DgxSYEGR4LF/",
+    "added": "2026-12-20T00:57:57+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "one_question_series",
+    "hook_en": "What's stopping you from sending one single PDF?",
+    "hook_hinglish": "Ek single PDF bhejne se aapko kya rok raha hai?",
+    "angle": "A character has five separate files for one application. The narrator asks the question, and the files are merged into one in order.",
+    "from": "https://www.instagram.com/reel/Dg8YXKaAcvP/",
+    "added": "2026-12-20T00:57:57+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "dream_made_real",
+    "hook_en": "From a selfie to a form-ready passport photo.",
+    "hook_hinglish": "Selfie se form-ready passport photo tak ka safar.",
+    "angle": "A character needs a passport photo and has only a selfie. Each tool step cleans it up until it meets the form's rules.",
+    "from": "https://www.instagram.com/reel/DgxUeMOh0CT/",
+    "added": "2026-12-20T00:57:57+00:00",
     "used": 0
   }
 ]

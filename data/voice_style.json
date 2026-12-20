@@ -1,12 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.86,
-      "pause_s": 0.31,
-      "lang": "en",
-      "per_k": 8.2
-    },
-    {
       "wps": 2.98,
       "pause_s": 0.32,
       "lang": "en",
@@ -239,10 +233,16 @@
       "pause_s": 0.47,
       "lang": "en",
       "per_k": 3.7
+    },
+    {
+      "wps": 2.47,
+      "pause_s": 0.39,
+      "lang": "en",
+      "per_k": 8.9
     }
   ],
-  "notes": "The strongest speakers open fast and punchy on the problem, then slow slightly and drop the energy for the fix so it feels like relief. They stress the number or the key word and leave a short pause before the reveal.",
-  "updated": "2026-12-19T09:37:17+00:00",
-  "words_per_second": 3.22,
-  "pause_s": 0.32
+  "notes": "The one speaker I could hear (the Mauritius PM) was slow and formal at about 2.5 words per second, with short pauses between sentences. For our narrator, keep that steady pace and stress the key number or file size, then pause just before the fix.",
+  "updated": "2026-12-20T00:57:57+00:00",
+  "words_per_second": 3.08,
+  "pause_s": 0.34
 }

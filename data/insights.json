@@ -1,89 +1,5 @@
 [
   {
-    "at": "2026-12-14T04:30:51+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg1jNqbxn8U/",
-    "why": "The topic is a price hike, which hits the viewer's own wallet. Asking people to share it with family gives them a reason to send it on, and the headline is timely and emotional.",
-    "hook_pattern": "[Everyday thing] just got costlier again — here's what it means for you",
-    "structure": [
-      "Bad-news headline",
-      "The numbers",
-      "Who is affected",
-      "Share prompt"
-    ],
-    "visual": "A news-style reel with price graphics and phone images (inferred from the caption, as no frames or speech were available).",
-    "speaking": "Unknown (no speech available). Probably a clear, newsreader-like tone."
-  },
-  {
-    "at": "2026-12-14T04:30:51+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg4xt1lxMFV/",
-    "why": "It names a free app up front and uses an emoji reaction in the caption. The comment-for-link bait pushed comments very high, but we cannot copy it because we cannot send DMs or links.",
-    "hook_pattern": "Free [app] that [normally costs money]",
-    "structure": [
-      "Free app named in the headline"
-    ],
-    "visual": "Unknown (no frames or speech were available).",
-    "speaking": "Unknown."
-  },
-  {
-    "at": "2026-12-14T09:06:21+00:00",
-    "permalink": "https://www.instagram.com/reel/DgFXRfsoA5Q/",
-    "why": "The hook states a big payoff in one line ('three ads, one instruction, no manual editing'). It then walks through the steps in order, with one bold keyword caption per phrase. The pace is fast. I only saw the screen recordings in the six frames, so the sales pitch at the end looks like the weak part",
-    "hook_pattern": "N results, one instruction, zero manual work. Watch how X does it.",
-    "structure": [
-      "Promise N outcomes from one action",
-      "Name the old painful way (repeat everything per version)",
-      "Numbered steps: open, click, paste",
-      "Show the result being built",
-      "Say a change can be made without starting over",
-      "Reveal the final results"
-    ],
-    "visual": "A glossy product image first, then dark screen recordings of the tool. Word-by-word karaoke captions with one highlighted keyword each. A branded badge stays in the corner.",
-    "speaking": "Fast and even at about 2.9 words per second, with short pauses and a confident explainer tone. It starts speaking at 0.0 s."
-  },
-  {
-    "at": "2026-12-14T09:06:21+00:00",
-    "permalink": "https://www.instagram.com/reel/Df7YUZ7IJ32/",
-    "why": "It begins with a before/after split of a trend the viewer already knows, then explains how the new version was made. Because the original and the remake are shown together, the proof is visible immediately.",
-    "hook_pattern": "This viral X just got a crazy new twist: top is the original, bottom is mine.",
-    "structure": [
-      "Show the original and the remake together",
-      "Say 'here's how I made it'",
-      "Break the process into 3 to 4 steps",
-      "Reveal the final result",
-      "Add a curiosity extra (see how others made theirs)"
-    ],
-    "visual": "A stacked split screen with the original above and the remake below, then screen recordings of the steps with bold captions.",
-    "speaking": "Brisk, at about 3 words per second, with short pauses at step changes and an excited tone on the reveal."
-  },
-  {
-    "at": "2026-12-14T09:06:21+00:00",
-    "permalink": "https://www.instagram.com/reel/DgivyNEon5t/",
-    "why": "The hook opens with social proof ('exploding right now, millions of views'). It then gives a copy-paste recipe with a clear numbered order, so the viewer feels they could do it themselves. The visuals are very satisfying: tiny people solving a big problem.",
-    "hook_pattern": "These tiny X scenes are exploding right now. Here's how to make them in N steps.",
-    "structure": [
-      "Social proof of the trend",
-      "Step 1 to 5 in strict order",
-      "Name what to copy and where to paste it",
-      "Promise of the finished result in minutes"
-    ],
-    "visual": "A tiny miniature rescue clip on top, a talking presenter, then phone screen recordings with big pop-in words.",
-    "speaking": "Steady, instructional, about 3.1 words per second, with clear sequence words like 'first' and 'next'."
-  },
-  {
-    "at": "2026-12-14T09:06:21+00:00",
-    "permalink": "https://www.instagram.com/reel/Df-K-ntqZVs/",
-    "why": "It leads with a huge number ('millions of views') and then promises it can be done free in minutes. The short 30-second runtime keeps the viewer to the end. Its weakness is the vague steps and the comment-for-guide ending.",
-    "hook_pattern": "This pulled millions of views, and you can make one free in minutes.",
-    "structure": [
-      "Big-number claim",
-      "Free + fast promise",
-      "Three quick steps",
-      "Closing prompt"
-    ],
-    "visual": "A short viral clip, then a simple screen of the site.",
-    "speaking": "The fastest of the set at about 3.6 words per second, with few pauses and a punchy delivery."
-  },
-  {
     "at": "2026-12-14T09:06:21+00:00",
     "permalink": "https://www.instagram.com/reel/Dgt1NRPNMVJ/",
     "why": "It opens with a question that makes the viewer check their own status ('is your email updated?'). Each narrated phrase gets its own simple diagram, and a deadline gives a reason to act now. A mascot character on screen makes it friendly.",
@@ -830,5 +746,90 @@
     ],
     "visual": "Not available.",
     "speaking": "Not available."
+  },
+  {
+    "at": "2026-12-20T00:57:57+00:00",
+    "permalink": "https://www.instagram.com/reel/DhG-tkPMn3v/",
+    "why": "It promises a hack that saves time, so the viewer expects a quick payoff. The caption also names the audience, which is office workers who want Excel shortcuts. Its views were about 40 times its comment count, so most viewers watched without engaging. I couldn't see the video or hear speech, so this",
+    "hook_pattern": "Have you tried this [tool] [task] hack yet?",
+    "structure": [
+      "Question hook that implies the viewer is missing a shortcut",
+      "Show the messy starting data",
+      "Do the hack in a few quick steps",
+      "Show the clean result",
+      "Prompt to follow for more shortcuts"
+    ],
+    "visual": "Screen recording of a spreadsheet with a before and after result. (Inferred from the caption, since the video wasn't available.)",
+    "speaking": "Unknown, because there was no speech. Caption tone is upbeat and brisk."
+  },
+  {
+    "at": "2026-12-20T00:57:57+00:00",
+    "permalink": "https://www.instagram.com/reel/DhJDigzMMJm/",
+    "why": "It names a single, visual end result (a speedometer gauge) that people want to copy. The racing emojis add energy. It did only about half as well as her other reel, probably because the result is decorative and doesn't solve a pressing problem.",
+    "hook_pattern": "Build a [impressive-looking thing] in [tool]",
+    "structure": [
+      "Name the finished object in the hook",
+      "Show the end result first",
+      "Walk through the build step by step",
+      "Reveal the finished thing working"
+    ],
+    "visual": "Screen recording of the build, with the finished gauge as the payoff. (Inferred from the caption.)",
+    "speaking": "Unknown, because there was no speech. Caption is short and playful."
+  },
+  {
+    "at": "2026-12-20T00:57:57+00:00",
+    "permalink": "https://www.instagram.com/reel/DhGOLj_R-_j/",
+    "why": "A big number (360 kg, 5.4 billion rupees) and national pride make the news feel important. A two-line headline stays on screen the whole time, so a viewer who joins late still knows what the reel is about. A dramatic, official speaker adds authority.",
+    "hook_pattern": "[Big number] + [authority figure] thanks [our side] for [achievement]",
+    "structure": [
+      "Headline with the key number and the outcome, shown for the whole reel",
+      "The request for help, then the action taken",
+      "The result, with figures",
+      "The thanks and closing statement"
+    ],
+    "visual": "A black background with a gold and white two-line headline on top. The speaker footage sits in the middle, with a word-by-word caption underneath. The channel logo is in the corner.",
+    "speaking": "Slow and formal at about 2.5 words per second, with short pauses between sentences. The tone is serious and it is not rushed."
+  },
+  {
+    "at": "2026-12-20T00:57:57+00:00",
+    "permalink": "https://www.instagram.com/reel/DgxSYEGR4LF/",
+    "why": "A curiosity question (\"Did you know this?\") plus a money topic (P2P lending) draws people in with a vague promise of useful knowledge. It had the highest engagement per follower of the six reels. The disclaimer shows the creator is careful about risk.",
+    "hook_pattern": "Did you know this? [Vague teaser about money or risk]",
+    "structure": [
+      "Curiosity question as the hook",
+      "Explain a surprising fact",
+      "Show how it works or what can go wrong",
+      "Short disclaimer and a prompt to follow"
+    ],
+    "visual": "Not visible. The caption suggests an informative explainer. (Inferred.)",
+    "speaking": "Unknown, because there was no speech. Caption uses a Telugu question with emojis."
+  },
+  {
+    "at": "2026-12-20T00:57:57+00:00",
+    "permalink": "https://www.instagram.com/reel/DgxUeMOh0CT/",
+    "why": "It is a behind-the-scenes story of how a real campaign was made. Seeing a tool used on a real project makes it feel useful and gives it credibility. The audience and follower count are large, but I can't tell which part of the reel did the work.",
+    "hook_pattern": "See how [tool] was used to make [real project]",
+    "structure": [
+      "Name the project and the creator",
+      "Show the idea turning into the finished piece",
+      "Show the tool in use at each step",
+      "Show the finished campaign"
+    ],
+    "visual": "Not visible. Likely polished behind-the-scenes clips. (Inferred, and it is a paid partnership.)",
+    "speaking": "Unknown, because there was no speech."
+  },
+  {
+    "at": "2026-12-20T00:57:57+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg8YXKaAcvP/",
+    "why": "The series framing (\"new series, who dis\") and a famous guest make people curious about future episodes. A single question (\"what's stopping you?\") is easy to relate to. It had low engagement, probably because there is no practical takeaway.",
+    "hook_pattern": "New series: asking [experts] one question, [relatable question]",
+    "structure": [
+      "Announce the series",
+      "Introduce the guest",
+      "Ask the single question",
+      "Share the answer"
+    ],
+    "visual": "Not visible. Likely interview clips. (Inferred.)",
+    "speaking": "Unknown, because there was no speech. Caption is playful and uses emojis."
   }
 ]

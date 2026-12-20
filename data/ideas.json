@@ -1,65 +1,5 @@
 [
   {
-    "tool": "resize_signature_kb",
-    "format": "secret_answer",
-    "hook_en": "The signature size error that makes everyone panic has a 10-second fix.",
-    "hook_hinglish": "Signature size error jo sabko panic karata hai, uska 10 second ka fix hai.",
-    "angle": "A job seeker's signature is rejected for being over 20 KB. The narrator reveals the fix, and the panel shows 80 KB becoming 15 KB.",
-    "from": "https://www.instagram.com/reel/Dg25YYKOR3Q/",
-    "added": "2026-12-13T18:27:35+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "free_worth_value_stack",
-    "hook_en": "Companies charge ₹500 a month to shrink a PDF. This does it for ₹0.",
-    "hook_hinglish": "PDF chhota karne ke liye log ₹500 mahina dete hain. Yahan ₹0 lagta hai.",
-    "angle": "A student is about to buy a paid PDF plan. His friend shows the free site, the file drops from 4 MB to 180 KB, and the form uploads.",
-    "from": "https://www.instagram.com/reel/Dg208iUNSUY/",
-    "added": "2026-12-14T04:30:51+00:00",
-    "used": 0
-  },
-  {
-    "tool": "remove_background",
-    "format": "paid_app_free_alternative_list",
-    "hook_en": "You don't need paid Photoshop to remove a photo background.",
-    "hook_hinglish": "Photo ka background hatane ke liye Photoshop kharidne ki zaroorat nahi.",
-    "angle": "A job seeker looks at a Photoshop price tag. The narrator reveals a free tool, and the background vanishes in one click.",
-    "from": "https://www.instagram.com/reel/DgzzVWIxNgC/",
-    "added": "2026-12-14T04:30:51+00:00",
-    "used": 0
-  },
-  {
-    "tool": "pdf_to_word",
-    "format": "free_worth_value_stack",
-    "hook_en": "A ₹2,000 software licence just to edit one PDF? Skip it.",
-    "hook_hinglish": "Ek PDF edit karne ke liye ₹2,000 ka software? Rehne do.",
-    "angle": "A character has a resume locked in PDF and a deadline. The free converter turns it into an editable Word file in seconds.",
-    "from": "https://www.instagram.com/reel/Dg208iUNSUY/",
-    "added": "2026-12-14T04:30:51+00:00",
-    "used": 1
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "stakes_then_bar_compare",
-    "hook_en": "Your photo is 2 MB and the form says 50 KB max. Watch this.",
-    "hook_hinglish": "Photo 2 MB hai aur form bolta hai 50 KB max. Ab dekho.",
-    "angle": "The upload fails with a red error. A progress bar compares the sizes, and the file drops to 48 KB and is accepted.",
-    "from": "https://www.instagram.com/reel/Dg1jNqbxn8U/",
-    "added": "2026-12-14T04:30:51+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "cost_rise_alert",
-    "hook_en": "Everything is getting costlier, but merging PDFs is still free.",
-    "hook_hinglish": "Sab kuch mehnga ho raha hai, par PDF merge karna abhi bhi free hai.",
-    "angle": "A character reads about price hikes on every app. The narrator shows that merging all his documents into one PDF still costs nothing.",
-    "from": "https://www.instagram.com/reel/Dg1jNqbxn8U/",
-    "added": "2026-12-14T04:30:51+00:00",
-    "used": 0
-  },
-  {
     "tool": "bank_statement_excel",
     "format": "paid_app_free_alternative_list",
     "hook_en": "Paid converters ask money for your bank statement. This one is free.",
@@ -797,6 +737,66 @@
     "angle": "A character needs a passport photo and has only a selfie. Each tool step cleans it up until it meets the form's rules.",
     "from": "https://www.instagram.com/reel/DgxUeMOh0CT/",
     "added": "2026-12-20T00:57:57+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "warning_then_protection",
+    "hook_en": "Bad news for everyone filling an exam form: your photo is probably over the limit.",
+    "hook_hinglish": "Exam form bharne walon ke liye bad news: aapki photo shayad size limit se bahar hai.",
+    "angle": "A student uploads a 2 MB photo, the portal shows a red error just before the deadline, and the photo is shrunk to 40 KB in one step and accepted.",
+    "from": "https://www.instagram.com/reel/Dg4BpJqxs9D/",
+    "added": "2026-12-20T09:43:48+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "hours_saved_promise",
+    "hook_en": "Stop wasting an hour on every upload: shrink any PDF under 100 KB in seconds.",
+    "hook_hinglish": "Har upload pe ek ghanta mat barbaad karo: koi bhi PDF seconds mein 100 KB ke neeche.",
+    "angle": "A job seeker keeps retrying a 3 MB marksheet that gets rejected, then compresses it and the upload goes through, with the time saved shown at the end.",
+    "from": "https://www.instagram.com/reel/DhCO7vssoq5/",
+    "added": "2026-12-20T09:43:48+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "explainer",
+    "hook_en": "Bank Statement Converter 101: turn a locked PDF statement into Excel in one go.",
+    "hook_hinglish": "Bank Statement Converter 101: PDF statement ko ek step mein Excel bana lo.",
+    "angle": "A character is stuck copying rows by hand from a 40-page statement, and the tool turns it into a clean sheet ready for the loan form.",
+    "from": "https://www.instagram.com/reel/DhJSDF6sTsW/",
+    "added": "2026-12-20T09:43:48+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "headline_number_story",
+    "hook_en": "7 documents, 1 PDF, 1 upload: here is the number that decides your application.",
+    "hook_hinglish": "7 documents, 1 PDF, 1 upload: yehi number decide karta hai aapki application.",
+    "angle": "A portal accepts only one file, a student has 7 scattered scans, and merging them into one 1.2 MB PDF gets the application submitted.",
+    "from": "https://www.instagram.com/reel/Dg0Ckr1xuRj/",
+    "added": "2026-12-20T09:43:48+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "hidden_cost_avoided",
+    "hook_en": "Taking an exam form? A signature that is 5 KB too big can cost you the whole form fee.",
+    "hook_hinglish": "Exam form bhar rahe ho? 5 KB zyada ki signature poori form fee barbaad kar sakti hai.",
+    "angle": "A student pays the fee but the signature upload fails at 28 KB, and resizing it to 15 KB saves the form.",
+    "from": "https://www.instagram.com/reel/DgXZUaRJ9aL/",
+    "added": "2026-12-20T09:43:48+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "safe_space_reassurance",
+    "hook_en": "Cannot open your Aadhaar PDF? Here is the password pattern nobody explains.",
+    "hook_hinglish": "Aadhaar PDF nahi khul rahi? Yeh password pattern koi nahi samjhata.",
+    "angle": "A worried applicant sees a password prompt the night before a verification, and the tool opens the file calmly so the form can be finished.",
+    "from": "https://www.instagram.com/reel/Dg4BpJqxs9D/",
+    "added": "2026-12-20T09:43:48+00:00",
     "used": 0
   }
 ]

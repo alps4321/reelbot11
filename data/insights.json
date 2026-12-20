@@ -1,74 +1,5 @@
 [
   {
-    "at": "2026-12-14T09:06:21+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgt1NRPNMVJ/",
-    "why": "It opens with a question that makes the viewer check their own status ('is your email updated?'). Each narrated phrase gets its own simple diagram, and a deadline gives a reason to act now. A mascot character on screen makes it friendly.",
-    "hook_pattern": "You keep X updated everywhere, but have you updated Y?",
-    "structure": [
-      "Relatable question",
-      "Why it matters (what you'd miss)",
-      "Quick check option",
-      "Steps: enter, verify OTP, face scan, submit",
-      "Deadline or fee waiver",
-      "Why wait?"
-    ],
-    "visual": "A mascot with a phone on the title card, then a purple background where each phrase gets an icon diagram, a phone mockup or a notification card. Two-tone captions with one highlighted word.",
-    "speaking": "Slower and calm at about 2.6 words per second, with clear pauses, friendly and official in tone."
-  },
-  {
-    "at": "2026-12-14T09:06:21+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg3waNSBfO9/",
-    "why": "It is a news-style speech clip, so it is not relevant to our niche. Its reach comes from the account's 4 million followers, not from a format we can use.",
-    "hook_pattern": "Not applicable (political statement)",
-    "structure": [
-      "Speech excerpt"
-    ],
-    "visual": "Footage of a speaker at a podium.",
-    "speaking": "Slow, formal Hindi at about 2.1 words per second."
-  },
-  {
-    "at": "2026-12-14T09:09:09+00:00",
-    "permalink": "https://www.instagram.com/reel/DgUYI9CxgHB/",
-    "why": "A big, specific rupee figure (₹892/month for ₹2 crore cover) makes a huge benefit feel absurdly cheap, and the 'you must know this' hook creates urgency and fear of missing out. Huge reach comes from a universally relevant money topic, not from the follower count.",
-    "hook_pattern": "You absolutely must know this: [tiny monthly cost] gets you [huge benefit]",
-    "structure": [
-      "Urgent 'you must know this' hook",
-      "Reveal the small monthly price",
-      "Contrast it with the huge payout",
-      "Short caveat that it varies",
-      "Save/follow prompt"
-    ],
-    "visual": "Bold caption text with big rupee numbers on screen, simple graphics emphasising the small cost against the large benefit.",
-    "speaking": "Fast, urgent, confident; the numbers are stressed and followed by a short pause."
-  },
-  {
-    "at": "2026-12-14T09:09:09+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgc1cOpRr5r/",
-    "why": "The 'BAD NEWS' hook with emoji targets a clear group (bike or car owners), so the people it applies to feel they must keep watching. It promises a rule change that affects their wallet or legality.",
-    "hook_pattern": "Bad news for everyone who owns [thing]",
-    "structure": [
-      "Warning hook naming the audience",
-      "State the new rule or change",
-      "Explain the consequence",
-      "What to do now"
-    ],
-    "visual": "Alarm-style caption with vehicle emojis and a headline-like text overlay.",
-    "speaking": "Serious news-anchor tone, a deliberate pause after 'bad news', then quick facts."
-  },
-  {
-    "at": "2026-12-14T09:09:09+00:00",
-    "permalink": "https://www.instagram.com/reel/DggvfBZMbRn/",
-    "why": "A playful, identity-based line makes viewers feel part of an in-group that is good at Excel. It is shared for fun rather than for information.",
-    "hook_pattern": "The only [bad thing] about us is how good we are at [skill]",
-    "structure": [
-      "Witty self-praise line",
-      "Quick skill display",
-      "Smile/relatable ending"
-    ],
-    "visual": "Light screen-recording or personality clip with a humorous caption.",
-    "speaking": "Playful, light, with a wink at the end."
-  },
-  {
     "at": "2026-12-14T09:09:09+00:00",
     "permalink": "https://www.instagram.com/reel/Dgc-FRUM3er/",
     "why": "The result is stated in one short line ('Automatically pull logos'), so the viewer understands the payoff at once and sees a task that normally takes effort done automatically.",
@@ -831,5 +762,80 @@
     ],
     "visual": "Not visible. Likely interview clips. (Inferred.)",
     "speaking": "Unknown, because there was no speech. Caption is playful and uses emojis."
+  },
+  {
+    "at": "2026-12-20T09:43:48+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg4BpJqxs9D/",
+    "why": "It opens with a bad-news warning aimed at a specific group (ICICI card holders) and a hard date, so viewers feel personal money risk and watch to see if they are affected. A short list of concrete changes makes it very easy to save and share.",
+    "hook_pattern": "Bad news for [specific group]: from [date], [thing they own] is going to cost you more",
+    "structure": [
+      "Warning aimed at one group plus a date",
+      "Name the first change with a rupee or percent figure",
+      "Run through the remaining changes quickly, one per line",
+      "Say who is affected and what to do",
+      "Prompt to save or follow"
+    ],
+    "visual": "Bold on-screen text with a bullet list of changes, icons and numbers, a Telugu headline and emoji markers.",
+    "speaking": "Fast, urgent news-anchor delivery. Short sentences, a beat after the date, and emphasis on the numbers."
+  },
+  {
+    "at": "2026-12-20T09:43:48+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg0Ckr1xuRj/",
+    "why": "It takes a trending headline (an IPO) and promises a short verdict on one yes/no question, 'is this company profitable?'. The answer is built from numbers, which makes it feel credible and quick.",
+    "hook_pattern": "[Trending thing] short review: is it actually [making money / worth it]?",
+    "structure": [
+      "Name the trending thing and ask the one question",
+      "Give the key number first",
+      "Add two or three supporting figures",
+      "State the verdict in plain words",
+      "Add a disclaimer and prompt to follow"
+    ],
+    "visual": "Charts, number cards and bold headline text over stock-style footage.",
+    "speaking": "Confident explainer pace. Numbers are stressed and followed by a short pause, and the tone stays neutral."
+  },
+  {
+    "at": "2026-12-20T09:43:48+00:00",
+    "permalink": "https://www.instagram.com/reel/DhJSDF6sTsW/",
+    "why": "It is a '101' on one function, with a clear promise that the viewer will use it at work. The low-effort ✅ prompt invites a response, and the topic suits a quick save.",
+    "hook_pattern": "[Tool] 101: the one trick you will use at work this week",
+    "structure": [
+      "Name the tip as a 101",
+      "Show the messy before state",
+      "Apply the one trick",
+      "Show the clean result",
+      "Prompt to try it"
+    ],
+    "visual": "Screen recording of a spreadsheet with a clear before and after.",
+    "speaking": "Calm and friendly, step by step, with a pause while each action shows on screen."
+  },
+  {
+    "at": "2026-12-20T09:43:48+00:00",
+    "permalink": "https://www.instagram.com/reel/DhCO7vssoq5/",
+    "why": "It leads with a large, specific time promise (5+ hours every week) and ties it to a task the viewer already repeats. The personal 'I used to feel overwhelmed' line makes the promise believable.",
+    "hook_pattern": "I can help you save [N] hours every week if you do [repeated task]",
+    "structure": [
+      "Time-saving promise",
+      "Relatable repeated chore",
+      "Personal overwhelmed-to-calm line",
+      "The simple fix",
+      "Prompt to try it"
+    ],
+    "visual": "Presenter to camera with text overlays, possibly a workflow demo.",
+    "speaking": "Warm, direct and reassuring. Mid pace, with a pause after the number of hours."
+  },
+  {
+    "at": "2026-12-20T09:43:48+00:00",
+    "permalink": "https://www.instagram.com/reel/DgXZUaRJ9aL/",
+    "why": "It names a benefit the viewer may not know they qualify for (a tax deduction on an education loan) and then lists the rules with ticks, so it reads like a checklist. Its low views show that a bare caption with no strong visual hook does not spread.",
+    "hook_pattern": "Taking a [loan / form]? You may be eligible for [benefit] you did not know about",
+    "structure": [
+      "Question to the target viewer",
+      "Name the hidden benefit and its rule",
+      "Tick-list of conditions",
+      "Short caveat",
+      "Prompt to save"
+    ],
+    "visual": "Static text cards with ticks and the Section 80E reference.",
+    "speaking": "Informative and even, a little flat. It needs more emphasis to hold attention."
   }
 ]

@@ -1,65 +1,5 @@
 [
   {
-    "tool": "bank_statement_excel",
-    "format": "paid_app_free_alternative_list",
-    "hook_en": "Paid converters ask money for your bank statement. This one is free.",
-    "hook_hinglish": "Bank statement ko Excel mein badalne ke paise lete hain. Ye free hai.",
-    "angle": "An accountant junior is shown a paid converter quote. A free tool turns the PDF statement into a clean Excel sheet.",
-    "from": "https://www.instagram.com/reel/DgzzVWIxNgC/",
-    "added": "2026-12-14T04:30:51+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "one_instruction_many_results",
-    "hook_en": "One tap, and three bulky PDFs all fit under the upload limit.",
-    "hook_hinglish": "Ek tap, aur teeno bhari PDF upload limit ke andar.",
-    "angle": "A student's three documents are each rejected for size. One drop into Compress PDF turns every file into a small KB result, with green success panels.",
-    "from": "https://www.instagram.com/reel/DgFXRfsoA5Q/",
-    "added": "2026-12-14T09:06:21+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "have_you_checked_deadline",
-    "hook_en": "You can open every app with your phone, but can you open your own Aadhaar PDF?",
-    "hook_hinglish": "Har app phone se khul jaata hai, par kya apna Aadhaar PDF khul sakta hai?",
-    "angle": "A job seeker has a form deadline tonight and the Aadhaar PDF asks for a password. Unlock Aadhaar PDF opens it and the form goes through.",
-    "from": "https://www.instagram.com/reel/Dgt1NRPNMVJ/",
-    "added": "2026-12-14T09:06:21+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "original_vs_remake_split",
-    "hook_en": "Left: a signature photo that got rejected. Right: the same one at 15 KB, accepted.",
-    "hook_hinglish": "Left mein rejected signature photo. Right mein wahi photo 15 KB mein, accepted.",
-    "angle": "The split panel shows a huge signature file with a red error beside the resized one with a green tick. The narrator shows the three steps in between.",
-    "from": "https://www.instagram.com/reel/Df7YUZ7IJ32/",
-    "added": "2026-12-14T09:06:21+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "tiny_scale_rescue",
-    "hook_en": "Tiny rescuers carry 12 scattered pages into one file before the deadline.",
-    "hook_hinglish": "Chhote rescuers 12 bikhre pages ko deadline se pehle ek file mein laate hain.",
-    "angle": "Low-poly figures drag loose pages out of a flood of folders and stack them in one PDF. Merge PDF is the rope that pulls them together.",
-    "from": "https://www.instagram.com/reel/DgivyNEon5t/",
-    "added": "2026-12-14T09:06:21+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "free_in_minutes_claim",
-    "hook_en": "A passport photo for Rs 0, in under a minute, from your own phone.",
-    "hook_hinglish": "Passport photo Rs 0 mein, ek minute se kam mein, apne phone se.",
-    "angle": "A boy is told the studio charges Rs 100 and a day of waiting. The narrator makes a correct-size photo on the site and the price tag drops to zero.",
-    "from": "https://www.instagram.com/reel/Df-K-ntqZVs/",
-    "added": "2026-12-14T09:06:21+00:00",
-    "used": 0
-  },
-  {
     "tool": "resize_photo_kb",
     "format": "have_you_checked_deadline",
     "hook_en": "You checked your marks, but did you check your photo size before submitting?",
@@ -797,6 +737,66 @@
     "angle": "A worried applicant sees a password prompt the night before a verification, and the tool opens the file calmly so the form can be finished.",
     "from": "https://www.instagram.com/reel/Dg4BpJqxs9D/",
     "added": "2026-12-20T09:43:48+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "pain_prevented_feature",
+    "hook_en": "Your form got rejected for one photo that was 3 KB too big. This takes 10 seconds to fix.",
+    "hook_hinglish": "Sirf 3 KB zyada hone ki wajah se aapka form reject ho gaya? Isse 10 second mein fix karo.",
+    "angle": "A student's exam form is rejected over photo size. The narrator shows the fix: resize to 20-50 KB, and he submits it with relief.",
+    "from": "https://www.instagram.com/reel/DhHZ-3fRBG-/",
+    "added": "2026-12-21T00:58:16+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "catchphrase_roundup",
+    "hook_en": "POV: you think your PDF will never fit the 200 KB limit. Well, well, well.",
+    "hook_hinglish": "POV: aapko lagta hai PDF kabhi 200 KB mein nahi aayega. Well, well, well...",
+    "angle": "Three heavy files (a marksheet, a resume and a certificate) get squeezed below the limit. After each one the narrator says the same catchphrase.",
+    "from": "https://www.instagram.com/reel/DhF-MddBjMC/",
+    "added": "2026-12-21T00:58:16+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "just_dropped_full_breakdown",
+    "hook_en": "Your Aadhaar PDF won't open and you don't know the password. Here's the 2-part rule.",
+    "hook_hinglish": "Aadhaar PDF khul nahi raha aur password nahi pata? Ye hai 2 part ka rule.",
+    "angle": "A job seeker is stuck at a portal upload. The narrator walks through the password pattern on two panels, and the file opens.",
+    "from": "https://www.instagram.com/reel/DgwFegZhVw6/",
+    "added": "2026-12-21T00:58:16+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "one_site_many_tools",
+    "hook_en": "One site merged my 5 documents into a single PDF, and it didn't cost a rupee.",
+    "hook_hinglish": "Ek hi site ne mere 5 documents ek PDF mein jod diye, aur ek rupaya nahi laga.",
+    "angle": "A job seeker has five loose scans. They are merged, then compressed, then renamed. The finished page count shows on screen.",
+    "from": "https://www.instagram.com/reel/DgAhBbxhT5l/",
+    "added": "2026-12-21T00:58:16+00:00",
+    "used": 0
+  },
+  {
+    "tool": "signature_bg_remover",
+    "format": "pain_prevented_feature",
+    "hook_en": "Your signature has a grey box around it on the form. Here is how to get rid of it.",
+    "hook_hinglish": "Form par aapke signature ke around grey box aa raha hai? Isse hatane ka tarika ye hai.",
+    "angle": "A character signs on paper, scans it, and sees an ugly grey background. One tool step leaves a clean signature on a white form.",
+    "from": "https://www.instagram.com/reel/DhHZ-3fRBG-/",
+    "added": "2026-12-21T00:58:16+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "headline_number_story",
+    "hook_en": "383% more people are starting up, but nobody tells you how to read 12 months of statements.",
+    "hook_hinglish": "383% zyada log startup shuru kar rahe hain, par 12 mahine ka statement padhna koi nahi sikhata.",
+    "angle": "A young founder needs a loan and has 12 months of bank statements as PDFs. They are converted to Excel and the totals show on screen.",
+    "from": "https://www.instagram.com/reel/DhF-MddBjMC/",
+    "added": "2026-12-21T00:58:16+00:00",
     "used": 0
   }
 ]

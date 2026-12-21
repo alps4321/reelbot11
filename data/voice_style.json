@@ -1,12 +1,6 @@
 {
   "samples": [
     {
-      "wps": 2.98,
-      "pause_s": 0.32,
-      "lang": "en",
-      "per_k": 7.0
-    },
-    {
       "wps": 4.04,
       "pause_s": 0.32,
       "lang": "en",
@@ -239,10 +233,16 @@
       "pause_s": 0.39,
       "lang": "en",
       "per_k": 8.9
+    },
+    {
+      "wps": 2.63,
+      "pause_s": 0.33,
+      "lang": "en",
+      "per_k": 1.3
     }
   ],
-  "notes": "The strongest speakers here lead with the number or the deadline and stress it, then pause for a beat before the consequence. They keep sentences short and keep an urgent but friendly pace, slowing down only on the one figure that matters.",
-  "updated": "2026-12-20T09:43:48+00:00",
-  "words_per_second": 3.08,
-  "pause_s": 0.34
+  "notes": "The strongest speaker here (the roundup reel) keeps a quick pace of about 2.6 words per second with very short pauses. It then repeats one catchphrase so the viewer can anticipate it. The Telugu and breakdown reels use a confident, steady voice, giving each fact its own beat and putting the stress on the one number or name that matters.",
+  "updated": "2026-12-21T00:58:16+00:00",
+  "words_per_second": 3.22,
+  "pause_s": 0.37
 }

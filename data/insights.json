@@ -1,61 +1,5 @@
 [
   {
-    "at": "2026-12-14T09:09:09+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgc-FRUM3er/",
-    "why": "The result is stated in one short line ('Automatically pull logos'), so the viewer understands the payoff at once and sees a task that normally takes effort done automatically.",
-    "hook_pattern": "Automatically [do tedious thing] in one step",
-    "structure": [
-      "One-line promise",
-      "Show the manual pain briefly",
-      "Show the automatic result",
-      "Save prompt"
-    ],
-    "visual": "Screen demo of the result appearing instantly, with a short caption.",
-    "speaking": "Brisk and upbeat, with one beat of emphasis on the result."
-  },
-  {
-    "at": "2026-12-14T09:09:09+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgje3lEFY6s/",
-    "why": "Different 'styles' all lead to one solution, so many people see themselves in the video, and an official source adds trust. Reach is modest because the tone is promotional.",
-    "hook_pattern": "Different styles, one solution: [tool]",
-    "structure": [
-      "Several characters with different habits",
-      "Each has the same problem",
-      "One tool solves all of them",
-      "Closing question to the viewer"
-    ],
-    "visual": "Several personalities shown in turn, followed by the app on screen.",
-    "speaking": "Cheerful and even, one beat per character."
-  },
-  {
-    "at": "2026-12-14T09:09:09+00:00",
-    "permalink": "https://www.instagram.com/reel/DgpKkWzJHMJ/",
-    "why": "It speaks to a real privacy worry (sharing your Aadhaar number) and offers a safer alternative, so the viewer feels protected and learns a useful trick.",
-    "hook_pattern": "Verify yourself without sharing [sensitive thing]",
-    "structure": [
-      "Privacy concern",
-      "Safer alternative named",
-      "Steps to make it",
-      "Reminder to use it"
-    ],
-    "visual": "Step-by-step app screens with numbered captions.",
-    "speaking": "Calm, clear, one step per sentence."
-  },
-  {
-    "at": "2026-12-14T19:58:23+00:00",
-    "permalink": "https://www.instagram.com/reel/DgXusUHOBVx/",
-    "why": "It opens on a money leak every Indian viewer feels (forgotten subscriptions), then promises one place to fix it. The payoff is a concrete control (view, pause, cancel), so people save it for later.",
-    "hook_pattern": "Still paying for X you no longer use?",
-    "structure": [
-      "Pain question about quiet money loss",
-      "Reveal one official place that fixes it",
-      "List the 3-4 things you can do there",
-      "Short stay-in-control closer"
-    ],
-    "visual": "Clean screen walkthrough of the app with big text and a money emoji accent.",
-    "speaking": "Friendly, brisk, one idea per sentence, with a short pause after the opening question."
-  },
-  {
     "at": "2026-12-14T19:58:23+00:00",
     "permalink": "https://www.instagram.com/reel/Dg1_Ensxqva/",
     "why": "A big, specific number (up to 3 lakh off) promises a large gain from a small trick. The Telugu caption speaks to viewers in their own language.",
@@ -837,5 +781,63 @@
     ],
     "visual": "Static text cards with ticks and the Section 80E reference.",
     "speaking": "Informative and even, a little flat. It needs more emphasis to hold attention."
+  },
+  {
+    "at": "2026-12-21T00:58:16+00:00",
+    "permalink": "https://www.instagram.com/reel/DhHZ-3fRBG-/",
+    "why": "It announces a new feature that solves a small, relatable embarrassment: forgetting to wish someone and getting scolded. The viewer thinks of a specific person and shares the reel with them. The caption's share prompt ('friends who wish late') gives the viewer an easy reason to send it on.",
+    "hook_pattern": "New [popular thing] feature just dropped, and it saves you from [familiar social/consequence pain]",
+    "structure": [
+      "Name the new feature with a fire/urgency cue",
+      "Show the pain it prevents (the scolding, the missed moment)",
+      "Demo the feature in a few quick steps",
+      "Land the payoff: no more trouble",
+      "Tell the viewer to share it with the friend who always forgets"
+    ],
+    "visual": "Screen-style demo of the app with a big bold title and a light, joking tone. The text is in Telugu, and emoji carry the mood.",
+    "speaking": "Quick, upbeat and conversational, with a teasing tone and a pause before the payoff."
+  },
+  {
+    "at": "2026-12-21T00:58:16+00:00",
+    "permalink": "https://www.instagram.com/reel/DgwFegZhVw6/",
+    "why": "The hook is a fresh, time-limited event ('new IPO is here') with a question and surprise emoji. It promises a complete summary in one reel, so the viewer doesn't have to research it. People watch to avoid missing out on something current.",
+    "hook_pattern": "[Fresh thing] just arrived. Here is everything you need to know in one reel",
+    "structure": [
+      "Announce that something new just arrived, with a surprised tone",
+      "Say who or what it is in one line",
+      "Walk through the key details in a numbered, scannable order",
+      "Close with a recap and a follow/save prompt"
+    ],
+    "visual": "Bold headline text over simple graphics and data cards, with clear numbers on screen. The creator's branding appears in a corner.",
+    "speaking": "Steady, informative and confident, with each fact on its own beat and no filler."
+  },
+  {
+    "at": "2026-12-21T00:58:16+00:00",
+    "permalink": "https://www.instagram.com/reel/DhF-MddBjMC/",
+    "why": "A POV hook with a character (a smug devil cat) makes a news roundup feel like entertainment. The same catchphrase ('Well, well, well...') comes back after every item. The viewer learns the rhythm and keeps watching for the next one. Each item is one big number on screen, so it's easy to follow even ",
+    "hook_pattern": "POV: when you think [a boring topic] has nothing new, then [catchphrase] and a stack of surprising numbers",
+    "structure": [
+      "POV caption over a mascot character that sets up a doubt",
+      "Glitchy, punchy transition into the title",
+      "Item 1 with one big stat as a caption",
+      "Repeat the catchphrase, then item 2, 3 and 4",
+      "A final catchphrase and a teaser for the next episode"
+    ],
+    "visual": "A cartoon or 3D mascot on a bold sunburst background, high-contrast big white captions with a number highlighted, logo icons, and glitch transitions.",
+    "speaking": "Fast, at about 2.6 words per second, with short pauses and a theatrical, sarcastic catchphrase at the end of each item."
+  },
+  {
+    "at": "2026-12-21T00:58:16+00:00",
+    "permalink": "https://www.instagram.com/reel/DgAhBbxhT5l/",
+    "why": "It names a familiar paid rival (iLovePDF, PDF24) and offers a free alternative in one place, which is a clear value proposition. The list of tools (shrink, split, merge, convert) lets the viewer find the one they need. However, it got very few likes and comments, which suggests a flat, caption-only ",
+    "hook_pattern": "This one free website replaces [a list of tools you pay for or juggle]",
+    "structure": [
+      "Say that one site does many tasks",
+      "List 4 tools quickly",
+      "Name the paid alternative it beats",
+      "Ask whether it's useful"
+    ],
+    "visual": "Screen recording of a website with simple text overlays.",
+    "speaking": "No narration at all, which is probably why it earned so few likes and comments. This is a reason for us to keep a narrator speaking throughout."
   }
 ]

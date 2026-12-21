@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-21T11:16:43+00:00
+Updated 2026-12-21T19:33:36+00:00
 
-Reels made: 124. Posted: 112. Measured: 110.
+Reels made: 124. Posted: 112. Measured: 111.
 
 ## english: results by topic
 
@@ -202,7 +202,7 @@ Reels made: 124. Posted: 112. Measured: 110.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-21 | hinglish | image_to_pdf | news | Aadhaar email update: documents ek PDF rakho |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhNN2Hzx12C/) |
+| 2026-12-21 | hinglish | image_to_pdf | news | Aadhaar email update: documents ek PDF rakho | 150 | 3.1 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhNN2Hzx12C/) |
 | 2026-12-21 | hinglish | bank_statement_excel | secret_answer | HDFC PASSWORD = CUSTOMER ID | 267 | 5.8 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhMlA29xANH/) |
 | 2026-12-21 | hinglish | unlock_pdf | secret_answer | e-PAN PASSWORD = DOB DDMMYYYY | 1287 | 8.0 | 13 | 0 | 1 | 7 |  | [open](https://www.instagram.com/reel/DhMQWU9luQT/) |
 | 2026-12-20 | hinglish | unlock_aadhaar | news | 3 CRORE AADHAAR DEACTIVATE HUE | 221 | 4.3 | 1 | 0 | 0 | 1 | 191 | [open](https://www.instagram.com/reel/DhKpHZeMBl1/) |

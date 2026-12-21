@@ -31862,7 +31862,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "07:30",
     "metrics": {
@@ -31872,8 +31873,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 8,
-      "avg_watch_s": 9.3,
-      "views_last_hour": 0
+      "total_interactions": 15,
+      "avg_watch_s": 9.3
     },
     "history": [
       {
@@ -31915,6 +31916,18 @@
       {
         "at": "2026-12-19T03:58:51+00:00",
         "hours": 72,
+        "views": 1613,
+        "reach": 1269,
+        "likes": 7,
+        "comments": 0,
+        "shares": 0,
+        "saved": 8,
+        "total_interactions": 15,
+        "avg_watch_s": 9.3
+      },
+      {
+        "at": "2026-12-21T03:58:24+00:00",
+        "hours": 120,
         "views": 1613,
         "reach": 1269,
         "likes": 7,
@@ -33883,7 +33896,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "07:30",
     "metrics": {
@@ -33893,8 +33907,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "avg_watch_s": 7.0,
-      "views_last_hour": 0
+      "total_interactions": 2,
+      "avg_watch_s": 7.0
     },
     "history": [
       {
@@ -33932,6 +33946,18 @@
         "saved": 1,
         "total_interactions": 2,
         "avg_watch_s": 6.9
+      },
+      {
+        "at": "2026-12-21T03:58:25+00:00",
+        "hours": 72,
+        "views": 115,
+        "reach": 197,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 2,
+        "avg_watch_s": 7.0
       }
     ]
   },
@@ -34593,7 +34619,8 @@
     "posted_at": "2026-12-19T02:00:11+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "07:30",
     "metrics": {
@@ -34603,8 +34630,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 2,
-      "avg_watch_s": 5.0,
-      "views_last_hour": 0
+      "total_interactions": 5,
+      "avg_watch_s": 5.0
     },
     "history": [
       {
@@ -34630,6 +34657,18 @@
         "saved": 2,
         "total_interactions": 5,
         "avg_watch_s": 5.1
+      },
+      {
+        "at": "2026-12-21T03:58:25+00:00",
+        "hours": 48,
+        "views": 297,
+        "reach": 251,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 2,
+        "total_interactions": 5,
+        "avg_watch_s": 5.0
       }
     ]
   },
@@ -35232,7 +35271,8 @@
     "permalink": "https://www.instagram.com/reel/DhJr1oCpNPH/",
     "posted_at": "2026-12-20T02:00:11+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "07:30",
     "metrics": {
@@ -35242,8 +35282,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 5.0,
-      "views_last_hour": 0
+      "total_interactions": 0,
+      "avg_watch_s": 5.0
     },
     "history": [
       {
@@ -35251,6 +35291,18 @@
         "hours": 6,
         "views": 148,
         "reach": 133,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 5.0
+      },
+      {
+        "at": "2026-12-21T03:58:25+00:00",
+        "hours": 24,
+        "views": 151,
+        "reach": 136,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -35801,5 +35853,197 @@
     "posted_at": "2026-12-21T02:00:11+00:00",
     "checked": [],
     "slot": "07:30"
+  },
+  {
+    "id": "20261221-035850-hinglish",
+    "created_at": "2026-12-21T04:04:59+00:00",
+    "language": "hinglish",
+    "topic": "bank_statement_excel",
+    "hook_style": "question",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "style": "story3d",
+    "answer": "hdfc_statement_password",
+    "idea": "",
+    "plan_reason": "testing a less-tried tool; proven formula slot; hook style: best so far; format: new test; pace: best so far",
+    "title": "HDFC statement password: Customer ID",
+    "hook": "HDFC PASSWORD = CUSTOMER ID",
+    "seconds": 11.2,
+    "script": {
+      "title": "HDFC statement password: Customer ID",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "HDFC PASSWORD = CUSTOMER ID",
+          "emphasis": [
+            "CUSTOMER ID"
+          ],
+          "voice": "एच डी एफ सी पासवर्ड, कस्टमर आई डी है।",
+          "say": "HDFC password, Customer ID hai.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "PASSWORD = CUSTOMER ID"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Pappu: naam? Galat!",
+          "emphasis": [
+            "Galat"
+          ],
+          "voice": "पप्पू ने अपना नाम डाला। गलत!",
+          "say": "Pappu ne apna naam daala. Galat!",
+          "label": "11:58 PM",
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera",
+              "float": {
+                "text": "PAPPU?",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "statement.pdf",
+              "size": "310 KB",
+              "message": "Wrong password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "NetBanking/app download only",
+          "emphasis": [
+            "NetBanking",
+            "app"
+          ],
+          "voice": "ये नेटबैंकिंग, ऐप वाले स्टेटमेंट का है।",
+          "say": "Ye NetBanking, app wale statement ka hai.",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.2,
+              "look": "right"
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "NetBanking/app = Custome"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Bank Statement Converter: Excel",
+          "emphasis": [
+            "Excel"
+          ],
+          "voice": "डॉकू, इसे एक्सेल बना दो!",
+          "say": "Docu, isse Excel bana do!",
+          "label": null,
+          "set": "office",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "statement.xlsx",
+              "size": "",
+              "message": "Excel ready"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो। आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo. ilovedocuments.ai",
+          "label": null,
+          "set": "park",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "HDFC NetBanking ya app se download kiya statement? Password = Customer ID. Credit card ya email wale statement ka format alag ho sakta hai.\nPDF ko Excel mein badalna ho to Bank Statement Converter use karo, free aur browser mein.\nPappu ne kya try kiya tha, comment mein batao. ilovedocuments.ai",
+      "hashtags": [
+        "#HDFC",
+        "#BankStatement",
+        "#PDFtoExcel",
+        "#ilovedocuments",
+        "#Hinglish"
+      ]
+    },
+    "caption": "HDFC NetBanking ya app se download kiya statement? Password = Customer ID. Credit card ya email wale statement ka format alag ho sakta hai.\nPDF ko Excel mein badalna ho to Bank Statement Converter use karo, free aur browser mein.\nPappu ne kya try kiya tha, comment mein batao. ilovedocuments.ai\n\n#HDFC #BankStatement #PDFtoExcel #ilovedocuments #Hinglish",
+    "video": "20261221-035850-hinglish.mp4",
+    "media_id": "18139858723584378",
+    "permalink": "https://www.instagram.com/reel/DhMlA29xANH/",
+    "posted_at": "2026-12-21T05:00:12+00:00",
+    "checked": [],
+    "slot": "10:30"
   }
 ]

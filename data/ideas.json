@@ -1,65 +1,5 @@
 [
   {
-    "tool": "resize_photo_kb",
-    "format": "have_you_checked_deadline",
-    "hook_en": "You checked your marks, but did you check your photo size before submitting?",
-    "hook_hinglish": "Marks toh check kar liye, par submit karne se pehle photo ka size check kiya?",
-    "angle": "A character reaches the last step of an exam form, and the portal says the photo must be 20-50 KB. Resize Photo to 20-50 KB fixes it in seconds.",
-    "from": "https://www.instagram.com/reel/Dgt1NRPNMVJ/",
-    "added": "2026-12-14T09:06:21+00:00",
-    "used": 0
-  },
-  {
-    "tool": "jpg_to_pdf",
-    "format": "one_instruction_many_results",
-    "hook_en": "Ten photos of your certificates, one tap, one clean PDF.",
-    "hook_hinglish": "Certificates ki das photos, ek tap, ek saaf PDF.",
-    "angle": "A job seeker has marksheet photos scattered across the phone. JPG to PDF puts them in order as one file the portal accepts.",
-    "from": "https://www.instagram.com/reel/DgFXRfsoA5Q/",
-    "added": "2026-12-14T09:06:21+00:00",
-    "used": 0
-  },
-  {
-    "tool": "redact_pdf",
-    "format": "share_less_stay_safe",
-    "hook_en": "Never send your Aadhaar or bank details to anyone without doing this first.",
-    "hook_hinglish": "Aadhaar ya bank details kisi ko bhejne se pehle ye ek kaam zaroor karo.",
-    "angle": "A student is about to email a full document to a recruiter; the narrator stops them, they black out the sensitive lines, and the panel shows 'Redacted'.",
-    "from": "https://www.instagram.com/reel/DgpKkWzJHMJ/",
-    "added": "2026-12-14T09:09:09+00:00",
-    "used": 1
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "tiny_cost_huge_gain",
-    "hook_en": "Just 50 KB stands between you and your exam form.",
-    "hook_hinglish": "Bas 50 KB ka farak aur aapka exam form reject ho jaata hai.",
-    "angle": "A character's photo is 2 MB and the form rejects it; the panel shows 2 MB shrinking to 48 KB and a green success tick.",
-    "from": "https://www.instagram.com/reel/DgUYI9CxgHB/",
-    "added": "2026-12-14T09:09:09+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "bad_news_for_group",
-    "hook_en": "Bad news for everyone who downloaded their Aadhaar PDF.",
-    "hook_hinglish": "Bad news un sabke liye jinhone Aadhaar PDF download kiya hai.",
-    "angle": "A job seeker cannot open the PDF because it is locked; the narrator explains the password pattern and the tool unlocks it.",
-    "from": "https://www.instagram.com/reel/Dgc1cOpRr5r/",
-    "added": "2026-12-14T09:09:09+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "automatic_in_one_step",
-    "hook_en": "Make your PDF smaller automatically, in one click.",
-    "hook_hinglish": "PDF ko automatically chhota karo, bas ek click mein.",
-    "angle": "One friend struggles with 5 MB resume upload limits while the other drops the file into the tool and it comes out under 200 KB.",
-    "from": "https://www.instagram.com/reel/Dgc-FRUM3er/",
-    "added": "2026-12-14T09:09:09+00:00",
-    "used": 0
-  },
-  {
     "tool": "bank_statement_excel",
     "format": "automatic_in_one_step",
     "hook_en": "Turn your bank statement into Excel automatically.",
@@ -797,6 +737,66 @@
     "angle": "A young founder needs a loan and has 12 months of bank statements as PDFs. They are converted to Excel and the totals show on screen.",
     "from": "https://www.instagram.com/reel/DhF-MddBjMC/",
     "added": "2026-12-21T00:58:16+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "rejected_then_workaround",
+    "hook_en": "The portal said your signature is too big. You don't need a new pen, just 10 to 20 KB.",
+    "hook_hinglish": "Portal ne bola signature bahut bada hai. Naya pen nahi chahiye, bas 10 se 20 KB chahiye.",
+    "angle": "A student sees a red error on the upload box. The narrator shows the signature shrinking until the green tick appears.",
+    "from": "https://www.instagram.com/reel/DhA2KT7xB8M/",
+    "added": "2026-12-21T11:08:29+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "rejected_then_workaround",
+    "hook_en": "No idea what your Aadhaar PDF password is? Here's the pattern, and you can open it in seconds.",
+    "hook_hinglish": "Aadhaar PDF ka password nahi pata? Pattern yeh hai, aur ek minute mein khul jayegi.",
+    "angle": "A job seeker is stuck at a locked PDF before a form deadline. The narrator explains the password pattern, then the file opens.",
+    "from": "https://www.instagram.com/reel/DhA2KT7xB8M/",
+    "added": "2026-12-21T11:08:29+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "good_news_for_owners",
+    "hook_en": "Good news for everyone who downloads bank statements as PDFs: you can turn them into Excel.",
+    "hook_hinglish": "Good news un sabke liye jo bank statement PDF mein download karte hain: ab woh Excel ban sakti hai.",
+    "angle": "A character is stuck with a long PDF statement. A headline panel announces the change, and the rows land neatly in a sheet.",
+    "from": "https://www.instagram.com/reel/DhLFzPHuj-5/",
+    "added": "2026-12-21T11:08:29+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "boring_but_make_it_fun",
+    "hook_en": "Your 5 MB marksheet PDF, but make it feather light.",
+    "hook_hinglish": "Aapki 5 MB ki marksheet PDF, but isse feather jaisa halka bana do.",
+    "angle": "A chunky, heavy PDF block gets squeezed into a small light one that floats up and passes the size limit.",
+    "from": "https://www.instagram.com/reel/DhKo29CQsq6/",
+    "added": "2026-12-21T11:08:29+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "result_first_showcase",
+    "hook_en": "This clean passport photo started as a selfie on a messy bed.",
+    "hook_hinglish": "Yeh clean passport photo ek messy bed pe li hui selfie se bani thi.",
+    "angle": "Open on the finished photo with a tick, then rewind to the selfie and show the background and size being fixed.",
+    "from": "https://www.instagram.com/reel/DgxUeeABZ4C/",
+    "added": "2026-12-21T11:08:29+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "boring_but_make_it_fun",
+    "hook_en": "Your 6 scattered documents, but make them one neat file.",
+    "hook_hinglish": "Aapke 6 bikhre documents, but inhe ek neat file bana do.",
+    "angle": "Papers fly around a desk and snap together into one stack right before an application deadline.",
+    "from": "https://www.instagram.com/reel/DhKo29CQsq6/",
+    "added": "2026-12-21T11:08:29+00:00",
     "used": 0
   }
 ]

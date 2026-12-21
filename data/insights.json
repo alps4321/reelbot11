@@ -1,59 +1,5 @@
 [
   {
-    "at": "2026-12-14T19:58:23+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg1_Ensxqva/",
-    "why": "A big, specific number (up to 3 lakh off) promises a large gain from a small trick. The Telugu caption speaks to viewers in their own language.",
-    "hook_pattern": "Get up to BIG NUMBER off on X by doing this",
-    "structure": [
-      "Headline with a big saving",
-      "Reveal the trick in a few steps",
-      "Show the final saving",
-      "Follow prompt"
-    ],
-    "visual": "Bold text overlays with the car and number emphasised, with a trending feel.",
-    "speaking": "Energetic, confident, with stress on the number and a pause before the reveal."
-  },
-  {
-    "at": "2026-12-14T19:58:23+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg1N2aiMUSV/",
-    "why": "The title promises less pain (the hard way versus an easy way), and it breaks the fix into five ready steps. A numbered list is easy to save and reuse.",
-    "hook_pattern": "Stop doing X the hard way: N steps that make it easy",
-    "structure": [
-      "Stop-doing-it-the-hard-way hook",
-      "Numbered steps, each with one clear action",
-      "Result at the end"
-    ],
-    "visual": "Numbered cards, each showing one step, over a clean screen.",
-    "speaking": "Quick and crisp, with a beat between steps so each lands."
-  },
-  {
-    "at": "2026-12-14T19:58:23+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg4BnqBE1mX/",
-    "why": "It tells people about a record they didn't know they could check, which makes them want to look at once. It is official and trustworthy, but low energy, so reach stays modest.",
-    "hook_pattern": "You can now check X anytime, here's where",
-    "structure": [
-      "Announce the new check",
-      "Say where to tap, step by step",
-      "Stay-informed closer"
-    ],
-    "visual": "App screen steps with simple captions.",
-    "speaking": "Calm, even and instructional."
-  },
-  {
-    "at": "2026-12-14T19:58:23+00:00",
-    "permalink": "https://www.instagram.com/reel/DguDP5tpzfG/",
-    "why": "A deadline with a second chance creates urgency and relief together. Reach is small, but the hook pattern is sound.",
-    "hook_pattern": "Missed X? There is still a chance, until DATE",
-    "structure": [
-      "Missed-it alarm",
-      "Relief: a later date exists",
-      "Cost of waiting",
-      "Get documents ready"
-    ],
-    "visual": "Warning-style text and emoji.",
-    "speaking": "Urgent but reassuring."
-  },
-  {
     "at": "2026-12-15T23:45:54+00:00",
     "permalink": "https://www.instagram.com/reel/Dg9XNADxhiM/",
     "why": "A hard deadline (Dec 31) tied to something almost every Indian holds (Aadhaar) creates instant fear of missing out. The caption gives no detail, so people watch to the end to find out what the task is.",
@@ -839,5 +785,62 @@
     ],
     "visual": "Screen recording of a website with simple text overlays.",
     "speaking": "No narration at all, which is probably why it earned so few likes and comments. This is a reason for us to keep a narrator speaking throughout."
+  },
+  {
+    "at": "2026-12-21T11:08:29+00:00",
+    "permalink": "https://www.instagram.com/reel/DhA2KT7xB8M/",
+    "why": "It opens on a fear that many young Indians share (the bank said no to a credit card) and promises a fix in the same breath. The 'no job, no score, still want X' list makes a wide audience see themselves in it, and the answer feels like a loophole.",
+    "hook_pattern": "Bank/system says NO to you? Here's the workaround when you have no [job/score/proof].",
+    "structure": [
+      "Name the rejection in the viewer's own words",
+      "List the missing things (no job, no score, no proof)",
+      "Say there is still a way",
+      "Walk through the fix in 3 short steps",
+      "Close with a reminder to save it"
+    ],
+    "visual": "Talking-head explainer with big text overlays listing the missing items, then a step-by-step list on screen.",
+    "speaking": "Fast, confident and conversational, with a short pause after the problem and more energy on the fix."
+  },
+  {
+    "at": "2026-12-21T11:08:29+00:00",
+    "permalink": "https://www.instagram.com/reel/DhLFzPHuj-5/",
+    "why": "'Good news for people who have X' targets a defined group and promises a benefit, so those viewers stop scrolling and others share it with someone who qualifies. The news framing adds urgency without needing a long explanation.",
+    "hook_pattern": "Good news for everyone who has [thing they already use]!",
+    "structure": [
+      "Address the group that holds the item",
+      "Announce the good news in one line",
+      "Say what changed and what it means for them",
+      "Say what to do now"
+    ],
+    "visual": "Short news-style clip with a bold headline overlay naming the product and the change.",
+    "speaking": "Upbeat and quick, with an emphasised 'good news' and a beat before the details."
+  },
+  {
+    "at": "2026-12-21T11:08:29+00:00",
+    "permalink": "https://www.instagram.com/reel/DhKo29CQsq6/",
+    "why": "'Your website, but make it a fidget toy' is a surprising twist on something boring, so curiosity makes people watch to see how. Offering a prompt to copy makes the result feel doable.",
+    "hook_pattern": "Your [boring thing], but make it [playful unexpected thing].",
+    "structure": [
+      "State the odd mashup in one line",
+      "Show the plain version",
+      "Show the playful transformation",
+      "Show how little it took"
+    ],
+    "visual": "Before and after screen visuals with a satisfying, tactile transformation.",
+    "speaking": "Playful and light, with a smile in the voice and a short beat before the reveal."
+  },
+  {
+    "at": "2026-12-21T11:08:29+00:00",
+    "permalink": "https://www.instagram.com/reel/DgxUeeABZ4C/",
+    "why": "A real before-and-after of finished work shows the result before any explanation, so the viewer already wants it. Tying it to a named project adds credibility.",
+    "hook_pattern": "See how [named real result] was made with [tool].",
+    "structure": [
+      "Show the finished result first",
+      "Name who or what it was for",
+      "Reveal the tool and the quick process",
+      "End on the result again"
+    ],
+    "visual": "Polished showcase footage of the finished work with a short caption.",
+    "speaking": "Calm and proud, with few words and long pauses so the visuals carry the story."
   }
 ]

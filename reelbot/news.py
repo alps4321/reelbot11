@@ -87,6 +87,9 @@ Rules for what you write:
 - "hook_hinglish": a spoken Hinglish hook (Roman script) built on that fact, under 12 words, no "breaking".
 - "hook_en": the same hook in English.
 - "angle": 1-2 sentences on how the reel goes from the news to what the viewer should do and the tool.
+  Never claim or show that the news process itself needs a document, upload or file the headline does not
+  mention (an Aadhaar email or mobile update, for example, needs no documents). If the tool is not part of
+  that process, present it as a separate tip ("aur kisi form ke liye...").
 
 Return {{"pick": <number or null>, "tool": "<tool id>", "fact": "...", "hook_hinglish": "...", "hook_en": "...", "angle": "..."}}"""
     try:

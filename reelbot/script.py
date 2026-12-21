@@ -639,6 +639,8 @@ def idea_text(idea, lang):
         return (f'Build this reel on today\'s news ({idea.get("source")}, {idea.get("hours_ago")} hours ago): "{idea.get("title")}". '
                 f'The only news fact you may state: {idea.get("fact")} Do not add any date, amount, deadline or rule that is not '
                 f'in that sentence. Hook idea: "{hook}"; story: {idea.get("angle", "")} '
+                f'Do not say or show that this news process needs a document, upload or file unless the headline says so; '
+                f'if our tool is not part of it, bring the tool in as a separate tip ("aur kisi form ke liye..."). '
                 f'In the caption, name {idea.get("source")} as the source of the news.\n')
     hook = idea.get("hook_hinglish") if lang.get("tts_script") and idea.get("hook_hinglish") else idea.get("hook_en")
     return (f"Idea to build on (from studying a top reel in the niche; make it fit the story format, improve it if you can): "

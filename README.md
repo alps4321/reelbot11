@@ -1,12 +1,12 @@
 # Live reel stats
 
-Updated 21 Dec 2026, 03:26 AM India time (refreshed about every 5 minutes)
+Updated 21 Dec 2026, 06:27 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-12-20 | UIDAI ne 3 crore se zyada deceased logon ke Aadhaa | 218 | +0 | 4.3 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhKpHZeMBl1/) |
 | 2026-12-20 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 396 | +0 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhKAM4Jt8It/) |
-| 2026-12-20 | Aadhaar ka printout original jitna hi valid hai (U | 151 | +1 | 5.0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhJr1oCpNPH/) |
+| 2026-12-20 | Aadhaar ka printout original jitna hi valid hai (U | 151 | +0 | 5.0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhJr1oCpNPH/) |
 | 2026-12-19 | Aadhaar email update free hai, par sirf 31 Decembe | 188 | +0 | 3.7 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhIER7eBtYG/) |
 | 2026-12-19 | Masked Aadhaar mein sirf aakhri 4 digits dikhte ha | 1107 | +0 | 7.0 | 7 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/DhHbbnszmem/) |
 | 2026-12-19 | HDFC NetBanking/app statement ka password = Custom | 297 | +0 | 5.0 | 3 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/DhHGzIqS4Vx/) |

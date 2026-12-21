@@ -30192,7 +30192,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "13:00",
     "metrics": {
@@ -30263,6 +30264,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 0,
+        "avg_watch_s": 4.1
+      },
+      {
+        "at": "2026-12-21T07:00:44+00:00",
+        "hours": 168,
+        "views": 104,
+        "reach": 94,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 4.1
       }
     ]
@@ -35903,8 +35915,34 @@
     "media_id": "17984666912984684",
     "permalink": "https://www.instagram.com/reel/DhMQWU9luQT/",
     "posted_at": "2026-12-21T02:00:11+00:00",
-    "checked": [],
-    "slot": "07:30"
+    "checked": [
+      6
+    ],
+    "slot": "07:30",
+    "metrics": {
+      "views": 1287,
+      "reach": 1031,
+      "likes": 13,
+      "comments": 0,
+      "shares": 1,
+      "saved": 7,
+      "total_interactions": 21,
+      "avg_watch_s": 8.0
+    },
+    "history": [
+      {
+        "at": "2026-12-21T09:58:30+00:00",
+        "hours": 6,
+        "views": 1287,
+        "reach": 1031,
+        "likes": 13,
+        "comments": 0,
+        "shares": 1,
+        "saved": 7,
+        "total_interactions": 21,
+        "avg_watch_s": 8.0
+      }
+    ]
   },
   {
     "id": "20261221-035850-hinglish",
@@ -36097,5 +36135,137 @@
     "posted_at": "2026-12-21T05:00:12+00:00",
     "checked": [],
     "slot": "10:30"
+  },
+  {
+    "id": "20261221-095915-hinglish",
+    "created_at": "2026-12-21T10:01:46+00:00",
+    "language": "hinglish",
+    "topic": "image_to_pdf",
+    "hook_style": "problem",
+    "format": "news",
+    "pace": "natural",
+    "distance": null,
+    "style": "phone",
+    "answer": null,
+    "idea": "Want to update your Aadhaar email? You have until December 31",
+    "plan_reason": "testing a less-tried tool; hook style: explore; format: new test; pace: best so far; news from India Today: Aadhaar email update till December 31: How to update your email id using the app",
+    "title": "Aadhaar email update: documents ek PDF mein",
+    "hook": "Aadhaar email update: documents ek PDF rakho",
+    "seconds": 11.8,
+    "script": {
+      "title": "Aadhaar email update: documents ek PDF mein",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Aadhaar email update: documents ek PDF rakho",
+          "emphasis": [
+            "ek PDF"
+          ],
+          "voice": "इंडिया टुडे: आधार ईमेल अपडेट 31 दिसंबर तक।",
+          "say": "India Today: Aadhaar email update 31 December tak.",
+          "phone": {
+            "app": "news",
+            "source": "India Today",
+            "headline": "Aadhaar email update till December 31: How to update your email id using the app",
+            "when": "0.6 h ago"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "डॉक्यूमेंट्स की फोटो एक PDF बना लो।",
+          "say": "Documents ki photo ek PDF bana lo.",
+          "phone": {
+            "app": "files",
+            "files": [
+              {
+                "name": "aadhaar-front.jpg",
+                "size": "1.2 MB"
+              },
+              {
+                "name": "aadhaar-back.jpg",
+                "size": "1.1 MB"
+              },
+              {
+                "name": "proof.png",
+                "size": "900 KB"
+              }
+            ],
+            "pick": 0
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "इमेज टू PDF खोलो, फोटो चुनो।",
+          "say": "Image to PDF kholo, photos chuno.",
+          "phone": {
+            "app": "site",
+            "tool": "Image to PDF",
+            "action": "Create PDF",
+            "file": "3 images",
+            "from": "3 files",
+            "to": "1 PDF",
+            "out_file": "documents.pdf"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "",
+          "emphasis": [],
+          "voice": "फिर एक ही फाइल अपलोड करो।",
+          "say": "Phir ek hi file upload karo.",
+          "phone": {
+            "app": "form",
+            "title": "Application Form",
+            "field": "Upload documents",
+            "file": "documents.pdf",
+            "size": "600 KB",
+            "message": "File added",
+            "result": "ok"
+          },
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो, आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo, ilovedocuments.ai.",
+          "phone": {
+            "app": "site",
+            "tool": "Image to PDF",
+            "action": "Download PDF",
+            "file": "3 images",
+            "from": "3 files",
+            "to": "1 PDF",
+            "out_file": "documents.pdf"
+          },
+          "visual": null
+        }
+      ],
+      "caption": "India Today ke mutabiq Aadhaar email update 31 December tak possible hai. Documents ki photos ek PDF mein jodne ke liye Image to PDF use karo. Files aapke device par hi process hoti hain. Kaunsa tool chahiye? Comment mein batao. Save kar lo. ilovedocuments.ai",
+      "hashtags": [
+        "#aadhaar",
+        "#imagetopdf",
+        "#pdftools",
+        "#indiatoday",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "India Today ke mutabiq Aadhaar email update 31 December tak possible hai. Documents ki photos ek PDF mein jodne ke liye Image to PDF use karo. Files aapke device par hi process hoti hain. Kaunsa tool chahiye? Comment mein batao. Save kar lo. ilovedocuments.ai\n\n#aadhaar #imagetopdf #pdftools #indiatoday #ilovedocuments",
+    "video": "20261221-095915-hinglish.mp4",
+    "media_id": "18096532964505725",
+    "permalink": "https://www.instagram.com/reel/DhNN2Hzx12C/",
+    "posted_at": "2026-12-21T11:00:12+00:00",
+    "checked": [],
+    "slot": "16:30"
   }
 ]

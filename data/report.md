@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-22T11:00:12+00:00
+Updated 2026-12-22T11:02:59+00:00
 
-Reels made: 127. Posted: 115. Measured: 112.
+Reels made: 126. Posted: 114. Measured: 113.
 
 ## english: results by topic
 
@@ -122,14 +122,14 @@ Reels made: 127. Posted: 115. Measured: 112.
 | passport_photo | 1 | 971.0 |
 | unlock_pdf | 14 | 842.9 |
 | id_card_print | 24 | 685.9 |
-| unlock_aadhaar | 15 | 559.5 |
+| unlock_aadhaar | 15 | 559.4 |
 | resize_image_kb | 1 | 348.0 |
 | bank_statement_excel | 13 | 270.6 |
 | resize_photo_kb | 4 | 211.2 |
 | pdf_to_jpg | 1 | 157.0 |
 | general | 1 | 119.0 |
+| image_to_pdf | 2 | 97.0 |
 | pdf_to_excel | 1 | 85.0 |
-| image_to_pdf | 1 | 78.0 |
 | jpg_to_pdf | 1 | 3.0 |
 
 ## hinglish: results by hook style
@@ -139,7 +139,7 @@ Reels made: 127. Posted: 115. Measured: 112.
 | contrarian | 26 | 851.9 |
 | manual | 2 | 648.0 |
 | question | 33 | 541.5 |
-| problem | 12 | 256.0 |
+| problem | 13 | 245.2 |
 | story_open | 1 | 200.0 |
 | bold_claim | 1 | 157.0 |
 | how_to | 2 | 151.0 |
@@ -156,14 +156,14 @@ Reels made: 127. Posted: 115. Measured: 112.
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
-| news | 6 | 145.3 |
+| news | 7 | 141.0 |
 | magic_trick | 1 | 119.0 |
 
 ## hinglish: results by pace
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 56 | 602.8 |
+| natural | 57 | 594.2 |
 | brisk | 12 | 415.3 |
 | calm | 7 | 409.4 |
 
@@ -202,13 +202,12 @@ Reels made: 127. Posted: 115. Measured: 112.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-22 | hinglish | resize_photo_kb | news | CUET PG 2027: 11 JAN TAK APPLY |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhPy0ORRcUQ/) |
-| 2026-12-22 | hinglish | unlock_aadhaar | secret_answer | DOB NAHI! NAAM KE 4 LETTERS + YYYY |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhPKEKYgFsW/) |
-| 2026-12-22 | hinglish | id_card_print | secret_answer | MASKED AADHAAR BHEJO, POORA NUMBER NAHI | 316 | 5.8 | 3 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DhO1GqsM1I-/) |
-| 2026-12-21 | hinglish | image_to_pdf | news | Aadhaar email update: documents ek PDF rakho | 150 | 3.1 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhNN2Hzx12C/) |
+| 2026-12-22 | hinglish | unlock_aadhaar | secret_answer | DOB NAHI! NAAM KE 4 LETTERS + YYYY | 160 | 7.4 | 3 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhPKEKYgFsW/) |
+| 2026-12-22 | hinglish | id_card_print | secret_answer | MASKED AADHAAR BHEJO, POORA NUMBER NAHI | 323 | 5.8 | 4 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DhO1GqsM1I-/) |
+| 2026-12-21 | hinglish | image_to_pdf | news | Aadhaar email update: documents ek PDF rakho | 150 | 3.1 | 1 | 0 | 0 | 0 | 116 | [open](https://www.instagram.com/reel/DhNN2Hzx12C/) |
 | 2026-12-21 | hinglish | bank_statement_excel | secret_answer | HDFC PASSWORD = CUSTOMER ID | 275 | 5.9 | 2 | 0 | 0 | 0 | 286 | [open](https://www.instagram.com/reel/DhMlA29xANH/) |
 | 2026-12-21 | hinglish | unlock_pdf | secret_answer | e-PAN PASSWORD = DOB DDMMYYYY | 1546 | 7.9 | 15 | 0 | 1 | 11 | 1681 | [open](https://www.instagram.com/reel/DhMQWU9luQT/) |
-| 2026-12-20 | hinglish | unlock_aadhaar | news | 3 CRORE AADHAAR DEACTIVATE HUE | 221 | 4.3 | 1 | 0 | 0 | 1 | 191 | [open](https://www.instagram.com/reel/DhKpHZeMBl1/) |
+| 2026-12-20 | hinglish | unlock_aadhaar | news | 3 CRORE AADHAAR DEACTIVATE HUE | 222 | 4.2 | 1 | 0 | 0 | 1 | 190 | [open](https://www.instagram.com/reel/DhKpHZeMBl1/) |
 | 2026-12-20 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF password: SURE1990 | 398 | 5.5 | 1 | 0 | 0 | 0 | 370 | [open](https://www.instagram.com/reel/DhKAM4Jt8It/) |
 | 2026-12-20 | hinglish | id_card_print | secret_answer | PRINTOUT = ORIGINAL JITNA VALID | 154 | 5.0 | 0 | 0 | 0 | 0 | 125 | [open](https://www.instagram.com/reel/DhJr1oCpNPH/) |
 | 2026-12-19 | hinglish | unlock_aadhaar | news | AADHAAR EMAIL UPDATE: 31 DECEMBER TAK FREE | 188 | 3.7 | 2 | 0 | 0 | 1 | 158 | [open](https://www.instagram.com/reel/DhIER7eBtYG/) |

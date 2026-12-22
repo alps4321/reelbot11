@@ -23568,14 +23568,14 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 314,
+      "views": 315,
       "reach": 251,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 4,
-      "avg_watch_s": 8.1,
-      "views_last_hour": 4
+      "avg_watch_s": 8.0,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -36383,5 +36383,229 @@
         "avg_watch_s": 3.1
       }
     ]
+  },
+  {
+    "id": "20261222-005845-hinglish",
+    "created_at": "2026-12-22T01:04:04+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "brisk",
+    "distance": "near",
+    "style": "story3d",
+    "answer": "masked_aadhaar",
+    "idea": "",
+    "plan_reason": "winner day: unlock_pdf has the best average score; proven formula slot; hook style: best so far; format: new test; pace: explore",
+    "title": "Poora Aadhaar Number Mat Bhejo",
+    "hook": "MASKED AADHAAR BHEJO, POORA NUMBER NAHI",
+    "seconds": 11.1,
+    "script": {
+      "title": "Poora Aadhaar Number Mat Bhejo",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "MASKED AADHAAR BHEJO, POORA NUMBER NAHI",
+          "emphasis": [
+            "MASKED",
+            "NAHI"
+          ],
+          "voice": "मास्क्ड आधार भेजो, पूरा नंबर नहीं!",
+          "say": "Masked Aadhaar bhejo, poora number nahi!",
+          "label": "11:58 PM",
+          "set": "night",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.7,
+              "look": "camera",
+              "float": {
+                "text": "POORA NUMB",
+                "color": "#ff5a66"
+              }
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "XXXX-XXXX-1234"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "8 DIGITS CHHUPE, LAST 4 DIKHE",
+          "emphasis": [
+            "LAST 4"
+          ],
+          "voice": "सिर्फ़ लास्ट फ़ोर डिजिट्स दिखते हैं।",
+          "say": "Sirf last 4 digits dikhte hain.",
+          "label": "EXAMPLE",
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": -0.6,
+              "look": "camera"
+            },
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "XXXX-XXXX-1234"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "e-AADHAAR DOWNLOAD PE MASKED CHUNO",
+          "emphasis": [
+            "MASKED CHUNO"
+          ],
+          "voice": "डाउनलोड करते वक़्त चुनो, पप्पू!",
+          "say": "Download karte waqt chuno, Pappu!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": -1.05,
+              "look": "right"
+            },
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": -0.2,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "☑ MASKED AADHAAR"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "FRONT + BACK = EK A4",
+          "emphasis": [
+            "EK A4"
+          ],
+          "voice": "दो पेज? आई डी कार्ड प्रिंट, एक ए फ़ोर!",
+          "say": "2 page? ID Card Print, ek A4!",
+          "label": "NEXT MORNING",
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": -0.8,
+              "look": "right",
+              "tie": true,
+              "float": {
+                "text": "2 PAGE?!",
+                "color": "#ff5a66"
+              }
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "aadhaar_A4.pdf",
+              "size": "",
+              "message": "Front + Back ready"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो... अंकल ने भी किया!",
+          "say": "Save kar lo Uncle ne bhi kiya!",
+          "label": null,
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "phone",
+              "x": 0.2,
+              "look": "camera",
+              "tie": true,
+              "float": {
+                "text": "chupke se ",
+                "color": "#ffffff"
+              }
+            },
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 1.05,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 0.9,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Masked Aadhaar mein sirf last 4 digits dikhte hain. Front-back ek A4 pe chahiye? ID Card Print try karo, save kar lo.\nAapke ghar ka Pappu kaun hai? Comment karo 😄\nilovedocuments.ai",
+      "hashtags": [
+        "#MaskedAadhaar",
+        "#Aadhaar",
+        "#IDCardPrint",
+        "#PDFTools",
+        "#SarkariForm"
+      ]
+    },
+    "caption": "Masked Aadhaar mein sirf last 4 digits dikhte hain. Front-back ek A4 pe chahiye? ID Card Print try karo, save kar lo.\nAapke ghar ka Pappu kaun hai? Comment karo 😄\nilovedocuments.ai\n\n#MaskedAadhaar #Aadhaar #IDCardPrint #PDFTools #SarkariForm",
+    "video": "20261222-005845-hinglish.mp4",
+    "media_id": "17920006875473787",
+    "permalink": "https://www.instagram.com/reel/DhO1GqsM1I-/",
+    "posted_at": "2026-12-22T02:00:16+00:00",
+    "checked": [],
+    "slot": "07:30"
   }
 ]

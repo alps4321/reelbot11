@@ -1,11 +1,5 @@
 {
   "learned": {
-    "headline_number_story": {
-      "description": "Put a fixed two-line headline with one striking number on screen from the first frame. Have the narrator tell the story in order: the problem, the action, the result with its number, and the thanks.",
-      "from": "https://www.instagram.com/reel/DhGOLj_R-_j/",
-      "hook_pattern": "[Big number] + [authority figure] thanks [our side] for [achievement]",
-      "added": "2026-12-20T00:57:57+00:00"
-    },
     "one_question_series": {
       "description": "Have the narrator ask one question the character is stuck on, such as \"what's stopping you?\". Answer it with a single tool step in a few lines.",
       "from": "https://www.instagram.com/reel/Dg8YXKaAcvP/",
@@ -59,6 +53,12 @@
       "from": "https://www.instagram.com/reel/DgxUeeABZ4C/",
       "hook_pattern": "See how [named real result] was made with [tool].",
       "added": "2026-12-21T11:08:29+00:00"
+    },
+    "paid_swap_search": {
+      "description": "Open on a character about to pay for a small file job, then have them type the need into our site, watch the free tool do it on a panel, and end with the money still in their pocket.",
+      "from": "https://www.instagram.com/reel/DhN3TpRBW5o/",
+      "hook_pattern": "A website that can help you replace [expensive thing]",
+      "added": "2026-12-22T00:57:28+00:00"
     }
   }
 }

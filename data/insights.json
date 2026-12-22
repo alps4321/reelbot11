@@ -1,91 +1,5 @@
 [
   {
-    "at": "2026-12-15T23:45:54+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg9XNADxhiM/",
-    "why": "A hard deadline (Dec 31) tied to something almost every Indian holds (Aadhaar) creates instant fear of missing out. The caption gives no detail, so people watch to the end to find out what the task is.",
-    "hook_pattern": "Before [date], do this one thing with your [document everyone has]!",
-    "structure": [
-      "Name the deadline and the document in the first line",
-      "Withhold exactly what the task is",
-      "Reveal the single action in a few plain steps",
-      "Say what happens if you miss the date",
-      "Tell the viewer to follow or save it"
-    ],
-    "visual": "Telugu caption text over a simple explainer visual. Caption and hashtags centre on the Aadhaar update and the Dec 31 date. Speech and frames were not available, so the visuals are inferred from the ca",
-    "speaking": "Urgent and direct, with a short pause before the reveal. Inferred from the caption, since no speech was available."
-  },
-  {
-    "at": "2026-12-15T23:45:54+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg-MDJ0OumZ/",
-    "why": "It poses a question every viewer has quietly wondered about (do I have to pay for air at a petrol pump?) and answers it with a surprising right they didn't know. The closing helpline numbers make it feel useful and worth saving.",
-    "hook_pattern": "Are they allowed to charge you for [everyday thing]? Most people pay anyway.",
-    "structure": [
-      "Ask the everyday question as a hook",
-      "Reveal that it is actually your right or free",
-      "Say what to do if someone asks for money",
-      "Give concrete proof such as numbers or rules",
-      "Tell the viewer to save it"
-    ],
-    "visual": "An everyday street scene with a bold question caption, followed by a list of helpline numbers. Inferred from the caption.",
-    "speaking": "Curious and conversational, with a dramatic pause before 'it's free'. Inferred from the caption."
-  },
-  {
-    "at": "2026-12-15T23:45:54+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg6WxFgMd9E/",
-    "why": "It leads with a concrete payoff (5+ hours saved every week) aimed at a clear audience of office workers. It is labelled beginner friendly, which lowers the barrier to watching.",
-    "hook_pattern": "I can save you [number] hours a week at work.",
-    "structure": [
-      "State the time saved as a number",
-      "Name who it is for and say it is beginner friendly",
-      "Show the before and after of the workflow",
-      "Close with the payoff"
-    ],
-    "visual": "A talking creator with spreadsheet and dashboard screens. Inferred from the caption.",
-    "speaking": "Confident and brisk, with the number emphasised. Inferred from the caption."
-  },
-  {
-    "at": "2026-12-15T23:45:54+00:00",
-    "permalink": "https://www.instagram.com/reel/DgyNLMesNOK/",
-    "why": "It uses a workplace scene where the boss makes a sudden request and the viewer is rescued by a hidden feature. The 'WILD' reaction word teases a feature the viewer doesn't know yet.",
-    "hook_pattern": "Next time your boss asks for [thing] mid-meeting, do this.",
-    "structure": [
-      "Set up the pressure moment with the boss",
-      "Tease a hidden feature",
-      "Show the few clicks that solve it",
-      "Show the boss impressed"
-    ],
-    "visual": "Screen recording of PowerPoint with an emoji-heavy caption. Inferred from the caption.",
-    "speaking": "Excited, with emphasis on the big reveal. Inferred from the caption."
-  },
-  {
-    "at": "2026-12-15T23:45:54+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg8s6q9R_VD/",
-    "why": "It reports a big national moment with a clear headline and an authoritative source, so it draws heavy reach. The frames show a signing ceremony with a document held up, and the repeated title card stays on screen throughout.",
-    "hook_pattern": "[Big news headline]: a historic [event] was just signed.",
-    "structure": [
-      "Headline card stays on screen the whole time",
-      "Show the signing and the handshake",
-      "Show the group photo at the end"
-    ],
-    "visual": "Wide ceremony footage on a black background. A yellow headline is fixed above the video and a small logo sits at the top.",
-    "speaking": "Formal, steady news-style delivery."
-  },
-  {
-    "at": "2026-12-15T23:45:54+00:00",
-    "permalink": "https://www.instagram.com/reel/Dfz6n1WD3GC/",
-    "why": "It gives a short numbered list of tips for a concrete job (a seasonal campaign), and the 'cakewalk' promise makes it feel easy. Each tip is a single action, so it is easy to save.",
-    "hook_pattern": "Make [big task] a cakewalk with these [number] tips.",
-    "structure": [
-      "Promise the task will be easy",
-      "Give tip 1: start from a template",
-      "Give tip 2: customise it",
-      "Give tip 3: resize for every format",
-      "Close with the result"
-    ],
-    "visual": "Branded template screens with step-by-step tips. Inferred from the caption.",
-    "speaking": "Friendly and upbeat, with one beat per tip. Inferred from the caption."
-  },
-  {
     "at": "2026-12-16T14:49:59+00:00",
     "permalink": "https://www.instagram.com/reel/DgfOGsAxqo2/",
     "why": "The caption promises a Good News and a Bad News about something millions of people use every day (a Jio SIM). Viewers have to watch to the end to learn both halves, and the topic touches their money. The hook is an emoji-split promise, so the reel is easy to share with friends on the same network.",
@@ -842,5 +756,91 @@
     ],
     "visual": "Polished showcase footage of the finished work with a short caption.",
     "speaking": "Calm and proud, with few words and long pauses so the visuals carry the story."
+  },
+  {
+    "at": "2026-12-22T00:57:28+00:00",
+    "permalink": "https://www.instagram.com/reel/DhN3TpRBW5o/",
+    "why": "It opens on a money-saving promise in the first second and then shows the search actually returning a free alternative, so the claim is proved on screen. At 2.9 engagement per 1,000 followers it is the stronger of the two reels with speech, though that is modest evidence.",
+    "hook_pattern": "A website that can help you replace [expensive thing]",
+    "structure": [
+      "Promise the saving in the first line",
+      "'Did you know' reveal of the site and what it finds",
+      "Show searching for a familiar paid product",
+      "Result appears with a free alternative",
+      "Remove friction (no login) and end on one word"
+    ],
+    "visual": "Screen recording of the site on a plain textured background, zooming in step by step, with one large caption word at a time and a big stacked headline with a green highlight in the opening frame.",
+    "speaking": "Fast (3.5 words/s), very few short pauses (0.29 s), starts at 0.0 s, plain and matter-of-fact with a clipped one-word close."
+  },
+  {
+    "at": "2026-12-22T00:57:28+00:00",
+    "permalink": "https://www.instagram.com/reel/DhM7YcmMx_g/",
+    "why": "Judging from the caption only, it ties a dull office skill to the festive season and offers a visible upgrade to something viewers already make. Its engagement is low (0.9 per 1,000 followers), so treat it as a weak signal.",
+    "hook_pattern": "Make your boring [work file] look [seasonal or impressive] with this one trick",
+    "structure": [
+      "Seasonal or visual teaser",
+      "Name the boring file",
+      "Show the trick",
+      "Reveal the finished result"
+    ],
+    "visual": "Not available: no frames or video for this reel.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-22T00:57:28+00:00",
+    "permalink": "https://www.instagram.com/reel/DhNX9qHpUpk/",
+    "why": "Judging from the caption only, it tells people who already own something that a routine chore just became easier, naming the exact three things they can change. Engagement is low (0.7 per 1,000 followers).",
+    "hook_pattern": "Your [document they own] updates are now just a few taps away",
+    "structure": [
+      "Good news addressed to owners",
+      "List the specific things now possible",
+      "Stress ease and access",
+      "Tell them where to get it"
+    ],
+    "visual": "Not available: no frames or video for this reel.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-22T00:57:28+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg-Mf_Bgho1/",
+    "why": "Judging from the caption only, it frames a launch as one place holding many capabilities and shows the range from a simple input. The 982 likes likely owe a lot to the brand's large following, as engagement per follower is only 1.2.",
+    "hook_pattern": "Meet [new place]: [big number] of [powerful things] in one spot",
+    "structure": [
+      "Announce what is new",
+      "Give the number gathered in one place",
+      "Show input turning into output",
+      "Show extra options"
+    ],
+    "visual": "Not available: no frames or video for this reel.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-22T00:57:28+00:00",
+    "permalink": "https://www.instagram.com/reel/DhNt8WvO2kg/",
+    "why": "The caption opens with a warning that you will get stuck like this, which makes viewers check whether they are exposed to the same costly surprise. It has the best engagement here (6.1 per 1,000 followers), though it is a paid partnership and only the caption was available.",
+    "hook_pattern": "Careful, or you will get stuck like this at [high-stakes moment]",
+    "structure": [
+      "Warning about a painful surprise",
+      "Show the person caught by it",
+      "Explain the hidden detail that caused it",
+      "Give the protective fix"
+    ],
+    "visual": "Not available: no frames or video for this reel.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-22T00:57:28+00:00",
+    "permalink": "https://www.instagram.com/reel/DgP7KTjBQ4j/",
+    "why": "The surprising free experience is visible from the first frame and each new line adds one more control, giving a reason to keep watching. Engagement is weak (0.8 per 1,000 followers), so copy the layering rather than the topic.",
+    "hook_pattern": "Did you know this website lets you [surprising thing] for free",
+    "structure": [
+      "Curiosity opener with the free payoff",
+      "Show the main experience",
+      "Add a second option",
+      "Add one more delightful extra",
+      "Two-word invitation to try"
+    ],
+    "visual": "Full screen recording of the website on a dark background, zooming slightly between frames, with a dropdown and toggles clicked and one caption word at a time in the lower middle.",
+    "speaking": "Fast (3.7 words/s) with more breathing room than reel 1 (0.58 s pauses, 3.3 per 10 s), friendly, ending on a short command."
   }
 ]

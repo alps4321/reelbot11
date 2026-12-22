@@ -1,18 +1,6 @@
 {
   "samples": [
     {
-      "wps": 4.04,
-      "pause_s": 0.32,
-      "lang": "en",
-      "per_k": 3.6
-    },
-    {
-      "wps": 3.29,
-      "pause_s": 0.3,
-      "lang": "en",
-      "per_k": 13.7
-    },
-    {
       "wps": 3.97,
       "pause_s": 0.28,
       "lang": "en",
@@ -239,10 +227,22 @@
       "pause_s": 0.33,
       "lang": "en",
       "per_k": 1.3
+    },
+    {
+      "wps": 3.52,
+      "pause_s": 0.29,
+      "lang": "en",
+      "per_k": 2.9
+    },
+    {
+      "wps": 3.67,
+      "pause_s": 0.58,
+      "lang": "en",
+      "per_k": 0.8
     }
   ],
-  "notes": "The best speakers here name the problem fast, stop for a beat, then speed up on the fix and put weight on the key word, such as 'good news', 'no job' or 'but make it'. They use short sentences and leave long pauses where the visuals carry the story.",
-  "updated": "2026-12-21T11:08:29+00:00",
-  "words_per_second": 3.22,
+  "notes": "The two reels with speech start talking at 0.0 s, run at about 3.5 to 3.7 words per second with short pauses, and close on a tiny two-word or one-word beat. Keep that pace with a brief pause before the reveal and stress on the pain word and the result; emphasis could not be judged from the transcripts and timing data, so that part is a recommendation.",
+  "updated": "2026-12-22T00:57:28+00:00",
+  "words_per_second": 3.26,
   "pause_s": 0.37
 }

@@ -36733,8 +36733,34 @@
     "media_id": "17920006875473787",
     "permalink": "https://www.instagram.com/reel/DhO1GqsM1I-/",
     "posted_at": "2026-12-22T02:00:16+00:00",
-    "checked": [],
-    "slot": "07:30"
+    "checked": [
+      6
+    ],
+    "slot": "07:30",
+    "metrics": {
+      "views": 316,
+      "reach": 247,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 4,
+      "avg_watch_s": 5.8
+    },
+    "history": [
+      {
+        "at": "2026-12-22T09:58:15+00:00",
+        "hours": 6,
+        "views": 316,
+        "reach": 247,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 4,
+        "avg_watch_s": 5.8
+      }
+    ]
   },
   {
     "id": "20261222-035911-hinglish",
@@ -36927,5 +36953,146 @@
     "posted_at": "2026-12-22T05:00:15+00:00",
     "checked": [],
     "slot": "10:30"
+  },
+  {
+    "id": "20261222-095906-hinglish",
+    "created_at": "2026-12-22T10:03:18+00:00",
+    "language": "hinglish",
+    "topic": "resize_photo_kb",
+    "hook_style": "problem",
+    "format": "news",
+    "pace": "natural",
+    "distance": null,
+    "style": "phone",
+    "answer": null,
+    "idea": "CUET PG 2027 registration is open, apply by January 11",
+    "plan_reason": "winner day: unlock_pdf has the best average score; hook style: best so far; format: new test; pace: best so far; news from Jagran Josh: CUET PG 2027 Registration Open, Apply until January 11 at nta.gov.in",
+    "title": "CUET PG 2027: 11 January tak apply karo",
+    "hook": "CUET PG 2027: 11 JAN TAK APPLY",
+    "seconds": 11.4,
+    "script": {
+      "title": "CUET PG 2027: 11 January tak apply karo",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "CUET PG 2027: 11 JAN TAK APPLY",
+          "emphasis": [
+            "11 JAN"
+          ],
+          "voice": "सी यू ई टी पी जी दो हज़ार सत्ताईस रजिस्ट्रेशन ओपन है।",
+          "say": "CUET PG 2027 registration open hai.",
+          "phone": {
+            "app": "news",
+            "source": "Jagran Josh",
+            "headline": "CUET PG 2027 Registration Open, Apply until January 11 at nta.gov.in",
+            "when": "8 h ago"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "एन टी ए डॉट जी ओ वी डॉट इन पे, ग्यारह जनवरी तक।",
+          "say": "nta.gov.in pe, 11 January tak.",
+          "phone": {
+            "app": "notes",
+            "title": "CUET PG 2027 apply",
+            "lines": [
+              "Website: nta.gov.in",
+              "Apply until: January 11"
+            ],
+            "example": "nta.gov.in"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "ऑफिशियल इंस्ट्रक्शन्स चेक करो।",
+          "say": "Official instructions check karo.",
+          "phone": {
+            "app": "notes",
+            "title": "Apply se pehle",
+            "lines": [
+              "Official instructions padho",
+              "Dekho form kya maangta hai"
+            ],
+            "example": "nta.gov.in"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "और फ़ॉर्म में के बी लिमिट?",
+          "say": "Aur form mein KB limit?",
+          "phone": {
+            "app": "form",
+            "title": "Application Form",
+            "field": "Upload photo",
+            "file": "photo.jpg",
+            "size": "2.4 MB",
+            "message": "File too large",
+            "result": "error"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "फ़ोटो यहाँ रीसाइज़ करो।",
+          "say": "Photo yahan resize karo.",
+          "phone": {
+            "app": "site",
+            "tool": "Resize Photo to 20-50 KB",
+            "action": "Resize Photo",
+            "file": "photo.jpg",
+            "from": "2.4 MB",
+            "to": "48 KB",
+            "out_file": "photo-small.jpg"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो।",
+          "say": "Save kar lo.",
+          "phone": {
+            "app": "files",
+            "files": [
+              {
+                "name": "photo-small.jpg",
+                "size": "48 KB"
+              }
+            ],
+            "pick": 0
+          },
+          "visual": null
+        }
+      ],
+      "caption": "CUET PG 2027 registration open hai, 11 January tak nta.gov.in pe apply karo. Source: Jagran Josh.\nAlag tip: kisi form mein photo ki KB limit ho toh reel save kar lo.\nPG aspirant ho? Comment mein \"PG\" likho. ilovedocuments.ai",
+      "hashtags": [
+        "#CUETPG2027",
+        "#CUETPG",
+        "#PhotoResize",
+        "#ExamForm",
+        "#iLoveDocuments"
+      ]
+    },
+    "caption": "CUET PG 2027 registration open hai, 11 January tak nta.gov.in pe apply karo. Source: Jagran Josh.\nAlag tip: kisi form mein photo ki KB limit ho toh reel save kar lo.\nPG aspirant ho? Comment mein \"PG\" likho. ilovedocuments.ai\n\n#CUETPG2027 #CUETPG #PhotoResize #ExamForm #iLoveDocuments",
+    "video": "20261222-095906-hinglish.mp4",
+    "media_id": "18512278915098714",
+    "permalink": "https://www.instagram.com/reel/DhPy0ORRcUQ/",
+    "posted_at": "2026-12-22T11:00:12+00:00",
+    "checked": [],
+    "slot": "16:30"
   }
 ]

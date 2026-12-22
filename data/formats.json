@@ -1,11 +1,5 @@
 {
   "learned": {
-    "one_question_series": {
-      "description": "Have the narrator ask one question the character is stuck on, such as \"what's stopping you?\". Answer it with a single tool step in a few lines.",
-      "from": "https://www.instagram.com/reel/Dg8YXKaAcvP/",
-      "hook_pattern": "New series: asking [experts] one question, [relatable question]",
-      "added": "2026-12-20T00:57:57+00:00"
-    },
     "pain_prevented_feature": {
       "description": "Open with a character already in trouble over a small slip, such as a missed form or a wrong file size. Then have the narrator reveal the one tool step that would have prevented it, and end on the relief.",
       "from": "https://www.instagram.com/reel/DhHZ-3fRBG-/",
@@ -59,6 +53,12 @@
       "from": "https://www.instagram.com/reel/DhN3TpRBW5o/",
       "hook_pattern": "A website that can help you replace [expensive thing]",
       "added": "2026-12-22T00:57:28+00:00"
+    },
+    "role_roll_call": {
+      "description": "Have the narrator call out three characters by role, such as student, job seeker and office fresher, and give each one a single file problem and its fix.",
+      "from": "https://www.instagram.com/reel/DhO-H53MUTt/",
+      "hook_pattern": "New year, [N] skills to get ahead if you work as [role]",
+      "added": "2026-12-22T10:43:48+00:00"
     }
   }
 }

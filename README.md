@@ -1,15 +1,15 @@
 # Live reel stats
 
-Updated 22 Dec 2026, 04:49 PM India time (refreshed about every 5 minutes)
+Updated 22 Dec 2026, 11:33 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-22 | CUET PG 2027 registration open hai, 11 January tak | 36 | +0 | 0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhPy0ORRcUQ/) |
-| 2026-12-22 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 160 | +0 | 7.4 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhPKEKYgFsW/) |
-| 2026-12-22 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 324 | +27 | 5.8 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhO1GqsM1I-/) |
+| 2026-12-22 | CUET PG 2027 registration open hai, 11 January tak | 39 | +3 | 1.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhPy0ORRcUQ/) |
+| 2026-12-22 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 165 | +5 | 7.2 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhPKEKYgFsW/) |
+| 2026-12-22 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 340 | +16 | 5.8 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhO1GqsM1I-/) |
 | 2026-12-21 | India Today ke mutabiq Aadhaar email update 31 Dec | 150 | +0 | 3.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhNN2Hzx12C/) |
 | 2026-12-21 | HDFC NetBanking ya app se download kiya statement? | 275 | +0 | 5.9 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhMlA29xANH/) |
-| 2026-12-21 | e-PAN PDF ka password = DOB as DDMMYYYY, bina spac | 1599 | +53 | 8.0 | 15 | 0 | 1 | 11 | [open](https://www.instagram.com/reel/DhMQWU9luQT/) |
+| 2026-12-21 | e-PAN PDF ka password = DOB as DDMMYYYY, bina spac | 1599 | +0 | 8.0 | 15 | 0 | 1 | 11 | [open](https://www.instagram.com/reel/DhMQWU9luQT/) |
 | 2026-12-20 | UIDAI ne 3 crore se zyada deceased logon ke Aadhaa | 222 | +0 | 4.2 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhKpHZeMBl1/) |
 | 2026-12-20 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 398 | +0 | 5.5 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhKAM4Jt8It/) |
 | 2026-12-20 | Aadhaar ka printout original jitna hi valid hai (U | 154 | +0 | 5.0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhJr1oCpNPH/) |
@@ -24,7 +24,7 @@ Updated 22 Dec 2026, 04:49 PM India time (refreshed about every 5 minutes)
 | 2026-12-17 | Poora Aadhaar bhejna zaroori nahi. Masked Aadhaar  | 322 | +0 | 5.4 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhB9JoOMZ4f/) |
 | 2026-12-16 | GUJCET 2027 registration shuru, 30 December tak gu | 179 | +0 | 5.4 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhAWgKNp9G1/) |
 | 2026-12-16 | HDFC NetBanking/app statement ka password = numeri | 187 | +0 | 7.3 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg_tuUuAVDZ/) |
-| 2026-12-16 | e-PAN ka password = DOB in DDMMYYYY. 15 Aug 1990 - | 1615 | +2 | 9.4 | 7 | 0 | 0 | 8 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
+| 2026-12-16 | e-PAN ka password = DOB in DDMMYYYY. 15 Aug 1990 - | 1615 | +0 | 9.4 | 7 | 0 | 0 | 8 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
 | 2026-12-15 | NTA ne CUET PG 2027 candidates ke liye advisory ni | 165 | +0 | 5.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg9yCeFJ7Hu/) |
 | 2026-12-15 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 326 | +0 | 5.5 | 3 | 0 | 1 | 2 | [open](https://www.instagram.com/reel/Dg9Ip8hBIu9/) |
 | 2026-12-15 | Printout wala Aadhaar bhi utna hi valid hai. UIDAI | 286 | +0 | 7.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg8zonFKwX-/) |

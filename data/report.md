@@ -1,6 +1,6 @@
 # ReelBot report
 
-Updated 2026-12-22T05:00:16+00:00
+Updated 2026-12-22T07:08:26+00:00
 
 Reels made: 126. Posted: 114. Measured: 111.
 
@@ -122,9 +122,9 @@ Reels made: 126. Posted: 114. Measured: 111.
 | passport_photo | 1 | 971.0 |
 | unlock_pdf | 14 | 842.9 |
 | id_card_print | 24 | 685.9 |
-| unlock_aadhaar | 15 | 559.2 |
+| unlock_aadhaar | 15 | 559.5 |
 | resize_image_kb | 1 | 348.0 |
-| bank_statement_excel | 12 | 269.3 |
+| bank_statement_excel | 13 | 270.6 |
 | resize_photo_kb | 4 | 211.2 |
 | pdf_to_jpg | 1 | 157.0 |
 | general | 1 | 119.0 |
@@ -138,7 +138,7 @@ Reels made: 126. Posted: 114. Measured: 111.
 |---|---|---|
 | contrarian | 26 | 851.9 |
 | manual | 2 | 648.0 |
-| question | 32 | 549.3 |
+| question | 33 | 541.5 |
 | problem | 12 | 256.0 |
 | story_open | 1 | 200.0 |
 | bold_claim | 1 | 157.0 |
@@ -152,7 +152,7 @@ Reels made: 126. Posted: 114. Measured: 111.
 |---|---|---|
 | what_if | 1 | 1293.0 |
 | manual | 2 | 648.0 |
-| secret_answer | 65 | 626.6 |
+| secret_answer | 66 | 621.5 |
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
@@ -163,7 +163,7 @@ Reels made: 126. Posted: 114. Measured: 111.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 55 | 608.5 |
+| natural | 56 | 602.8 |
 | brisk | 12 | 415.3 |
 | calm | 7 | 409.4 |
 
@@ -171,7 +171,7 @@ Reels made: 126. Posted: 114. Measured: 111.
 
 | distance | reels | avg score |
 |---|---|---|
-| near | 64 | 583.8 |
+| near | 65 | 579.3 |
 | far | 2 | 274.0 |
 
 ## hinglish: what the bot has learned
@@ -205,19 +205,19 @@ Reels made: 126. Posted: 114. Measured: 111.
 | 2026-12-22 | hinglish | unlock_aadhaar | secret_answer | DOB NAHI! NAAM KE 4 LETTERS + YYYY |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhPKEKYgFsW/) |
 | 2026-12-22 | hinglish | id_card_print | secret_answer | MASKED AADHAAR BHEJO, POORA NUMBER NAHI |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhO1GqsM1I-/) |
 | 2026-12-21 | hinglish | image_to_pdf | news | Aadhaar email update: documents ek PDF rakho | 150 | 3.1 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhNN2Hzx12C/) |
-| 2026-12-21 | hinglish | bank_statement_excel | secret_answer | HDFC PASSWORD = CUSTOMER ID | 267 | 5.8 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhMlA29xANH/) |
+| 2026-12-21 | hinglish | bank_statement_excel | secret_answer | HDFC PASSWORD = CUSTOMER ID | 275 | 5.9 | 2 | 0 | 0 | 0 | 286 | [open](https://www.instagram.com/reel/DhMlA29xANH/) |
 | 2026-12-21 | hinglish | unlock_pdf | secret_answer | e-PAN PASSWORD = DOB DDMMYYYY | 1546 | 7.9 | 15 | 0 | 1 | 11 | 1681 | [open](https://www.instagram.com/reel/DhMQWU9luQT/) |
 | 2026-12-20 | hinglish | unlock_aadhaar | news | 3 CRORE AADHAAR DEACTIVATE HUE | 221 | 4.3 | 1 | 0 | 0 | 1 | 191 | [open](https://www.instagram.com/reel/DhKpHZeMBl1/) |
-| 2026-12-20 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF password: SURE1990 | 396 | 5.4 | 1 | 0 | 0 | 0 | 366 | [open](https://www.instagram.com/reel/DhKAM4Jt8It/) |
+| 2026-12-20 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF password: SURE1990 | 398 | 5.5 | 1 | 0 | 0 | 0 | 370 | [open](https://www.instagram.com/reel/DhKAM4Jt8It/) |
 | 2026-12-20 | hinglish | id_card_print | secret_answer | PRINTOUT = ORIGINAL JITNA VALID | 154 | 5.0 | 0 | 0 | 0 | 0 | 125 | [open](https://www.instagram.com/reel/DhJr1oCpNPH/) |
 | 2026-12-19 | hinglish | unlock_aadhaar | news | AADHAAR EMAIL UPDATE: 31 DECEMBER TAK FREE | 188 | 3.7 | 2 | 0 | 0 | 1 | 158 | [open](https://www.instagram.com/reel/DhIER7eBtYG/) |
-| 2026-12-19 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = xxxx-xxxx + LAST 4 | 1107 | 7.0 | 7 | 0 | 1 | 0 | 1170 | [open](https://www.instagram.com/reel/DhHbbnszmem/) |
+| 2026-12-19 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = xxxx-xxxx + LAST 4 | 1108 | 7.0 | 7 | 0 | 1 | 0 | 1170 | [open](https://www.instagram.com/reel/DhHbbnszmem/) |
 | 2026-12-19 | hinglish | bank_statement_excel | secret_answer | PASSWORD = CUSTOMER ID | 297 | 5.0 | 3 | 0 | 0 | 2 | 293 | [open](https://www.instagram.com/reel/DhHGzIqS4Vx/) |
 | 2026-12-18 | hinglish | jpg_to_pdf | news | CM KAMAL YOJANA: MOBILE SE APPLY, CSC NAHI | 6 | 0.4 | 0 | 0 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DhFfi63TVgG/) |
 | 2026-12-18 | hinglish | unlock_pdf | secret_answer | e-PAN PASSWORD = DOB (DDMMYYYY) | 216 | 6.9 | 3 | 0 | 0 | 0 | 203 | [open](https://www.instagram.com/reel/DhE3Ab3IKH-/) |
 | 2026-12-18 | hinglish | id_card_print | secret_answer | AADHAAR PRINTOUT = ORIGINAL JITNA VALID | 115 | 7.0 | 1 | 0 | 0 | 1 | 129 | [open](https://www.instagram.com/reel/DhEh3bgOfLA/) |
 | 2026-12-17 | hinglish | resize_photo_kb | news | RAILWAY FORM: PHOTO PEHLE READY RAKHO | 369 | 3.5 | 2 | 0 | 2 | 1 | 271 | [open](https://www.instagram.com/reel/DhC6tkFBG66/) |
-| 2026-12-17 | hinglish | unlock_aadhaar | secret_answer | PASSWORD = NAAM ke 4 LETTERS + YEAR | 453 | 5.5 | 6 | 0 | 0 | 0 | 362 | [open](https://www.instagram.com/reel/DhCSjmDRkzT/) |
+| 2026-12-17 | hinglish | unlock_aadhaar | secret_answer | PASSWORD = NAAM ke 4 LETTERS + YEAR | 454 | 5.5 | 6 | 0 | 0 | 0 | 362 | [open](https://www.instagram.com/reel/DhCSjmDRkzT/) |
 | 2026-12-17 | hinglish | id_card_print | secret_answer | POORA AADHAAR NAHI, MASKED! | 322 | 5.4 | 1 | 0 | 0 | 1 | 293 | [open](https://www.instagram.com/reel/DhB9JoOMZ4f/) |
 | 2026-12-16 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = xxxx-xxxx + 4 DIGITS |  |  |  |  |  |  |  | dry run |
 | 2026-12-16 | hinglish | resize_photo_kb | news | CUET PG 2027: NTA ke 5 instructions |  |  |  |  |  |  |  | dry run |

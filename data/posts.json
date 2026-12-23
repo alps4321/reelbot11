@@ -23568,7 +23568,7 @@
     ],
     "slot": "19:00",
     "metrics": {
-      "views": 315,
+      "views": 316,
       "reach": 251,
       "likes": 0,
       "comments": 0,
@@ -37210,5 +37210,227 @@
         "avg_watch_s": 1.4
       }
     ]
+  },
+  {
+    "id": "20261223-005849-hinglish",
+    "created_at": "2026-12-23T01:05:54+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "style": "story3d",
+    "answer": "aadhaar_all_forms_valid",
+    "idea": "",
+    "plan_reason": "proven tool (top 5, rotating); proven formula slot; hook style: best so far; format: best so far; pace: best so far",
+    "title": "PVC Card Zaroori Nahi",
+    "hook": "PVC ZAROORI NAHI! E-AADHAAR PRINT VALID",
+    "seconds": 13.6,
+    "script": {
+      "title": "PVC Card Zaroori Nahi",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "PVC ZAROORI NAHI! E-AADHAAR PRINT VALID",
+          "emphasis": [
+            "NAHI",
+            "VALID"
+          ],
+          "voice": "पी वी सी कार्ड ज़रूरी नहीं, ई-आधार प्रिंट वैलिड!",
+          "say": "PVC card zaroori nahi, e-Aadhaar print valid!",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "E-AADHAAR PRINT = VALID "
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "PAPPU: MERA CARD KHO GAYA!",
+          "emphasis": [
+            "KHO GAYA"
+          ],
+          "voice": "पप्पू: \"हाय, मेरा कार्ड खो गया!\"",
+          "say": "Pappu: \"Haay, mera card kho gaya!\"",
+          "label": "FORM SE PEHLE",
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera",
+              "float": {
+                "text": "HAAY!",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "9:55 AM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "UIDAI: PVC CARD = E-AADHAAR",
+          "emphasis": [
+            "UIDAI"
+          ],
+          "voice": "यू आई डी ए आई: दोनों बराबर वैलिड।",
+          "say": "UIDAI: dono barabar valid.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.2,
+              "look": "right"
+            },
+            {
+              "color": "orange",
+              "pose": "stand",
+              "x": 1.05,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "PVC CARD = E-AADHAAR\nDON"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "FRONT + BACK, EK A4 PAGE",
+          "emphasis": [
+            "EK A4"
+          ],
+          "voice": "डॉक्यू, फ्रंट-बैक एक ए-फ़ोर पे!",
+          "say": "Docu, front-back ek A4 pe!",
+          "label": "ID CARD PRINT",
+          "set": "office",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "e-aadhaar-A4.pdf",
+              "size": "",
+              "message": "Front + Back ready"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "UNCLE: YE KAISE KIYA?",
+          "emphasis": [
+            "KAISE"
+          ],
+          "voice": "अंकल, धीरे से: \"मेरा भी करदे...\"",
+          "say": "Uncle, dheere se: \"Mera bhi karde \"",
+          "label": "2 MINUTE BAAD",
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "phone",
+              "x": -0.6,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "stand",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो! आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo! ilovedocuments.ai",
+          "label": null,
+          "set": "park",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "PVC card nahi hai? UIDAI ke hisaab se e-Aadhaar bhi utna hi valid hai. Agle form ke liye save kar lo 📌\nTumhare ghar ka Pappu kaun hai? Comment mein 😂\nilovedocuments.ai",
+      "hashtags": [
+        "#aadhaar",
+        "#eaadhaar",
+        "#idcardprint",
+        "#onlineform",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "PVC card nahi hai? UIDAI ke hisaab se e-Aadhaar bhi utna hi valid hai. Agle form ke liye save kar lo 📌\nTumhare ghar ka Pappu kaun hai? Comment mein 😂\nilovedocuments.ai\n\n#aadhaar #eaadhaar #idcardprint #onlineform #ilovedocuments",
+    "video": "20261223-005849-hinglish.mp4",
+    "media_id": "18131860160294803",
+    "permalink": "https://www.instagram.com/reel/DhRaHAvByME/",
+    "posted_at": "2026-12-23T02:00:10+00:00",
+    "checked": [],
+    "slot": "07:30"
   }
 ]

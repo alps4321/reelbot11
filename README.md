@@ -1,12 +1,13 @@
 # Live reel stats
 
-Updated 23 Dec 2026, 04:27 AM India time (refreshed about every 5 minutes)
+Updated 23 Dec 2026, 08:42 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-23 | PVC card nahi hai? UIDAI ke hisaab se e-Aadhaar bh | 265 | +0 | 5.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRaHAvByME/) |
 | 2026-12-22 | CUET PG 2027 registration open hai, 11 January tak | 39 | +0 | 1.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhPy0ORRcUQ/) |
 | 2026-12-22 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 165 | +0 | 7.2 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhPKEKYgFsW/) |
-| 2026-12-22 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 352 | +12 | 5.8 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhO1GqsM1I-/) |
+| 2026-12-22 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 358 | +6 | 5.9 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhO1GqsM1I-/) |
 | 2026-12-21 | India Today ke mutabiq Aadhaar email update 31 Dec | 150 | +0 | 3.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhNN2Hzx12C/) |
 | 2026-12-21 | HDFC NetBanking ya app se download kiya statement? | 275 | +0 | 5.9 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhMlA29xANH/) |
 | 2026-12-21 | e-PAN PDF ka password = DOB as DDMMYYYY, bina spac | 1599 | +0 | 8.0 | 15 | 0 | 1 | 11 | [open](https://www.instagram.com/reel/DhMQWU9luQT/) |
@@ -53,4 +54,3 @@ Updated 23 Dec 2026, 04:27 AM India time (refreshed about every 5 minutes)
 | 2026-12-07 | Aadhaar ka print out nakli nahi hota. UIDAI ke his | 208 | +0 | 6.7 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgomAi-TYy_/) |
 | 2026-12-06 | Pappu renamed the file. Chinki compressed it. Save | 119 | +0 | 4.6 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgnPjfsiyw9/) |
 | 2026-12-06 | Masked Aadhaar = pehle 8 digits xxxx-xxxx, sirf la | 166 | +0 | 6.1 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dgmm0tvsMTF/) |
-| 2026-12-06 | HDFC NetBanking/app statement ka password = Custom | 1105 | +0 | 8.1 | 8 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/DglpIBxhVSk/) |

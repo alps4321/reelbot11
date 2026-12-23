@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-23T11:02:47+00:00
+Updated 2026-12-23T16:56:12+00:00
 
-Reels made: 129. Posted: 117. Measured: 116.
+Reels made: 130. Posted: 118. Measured: 116.
 
 ## english: results by topic
 
@@ -202,6 +202,7 @@ Reels made: 129. Posted: 117. Measured: 116.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-23 | hinglish | resize_photo_kb | news | IGNOU ADMISSION: 15 FEB TAK APPLY KARO |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhSXXqpP1NF/) |
 | 2026-12-23 | hinglish | unlock_pdf | secret_answer | PAN number NAHI! e-PAN password: DDMMYYYY | 215 | 6.5 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhRum70gscb/) |
 | 2026-12-23 | hinglish | id_card_print | secret_answer | PVC ZAROORI NAHI! E-AADHAAR PRINT VALID | 313 | 5.4 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhRaHAvByME/) |
 | 2026-12-22 | hinglish | resize_photo_kb | news | CUET PG 2027: 11 JAN TAK APPLY | 40 | 1.4 | 0 | 0 | 0 | 0 | 25 | [open](https://www.instagram.com/reel/DhPy0ORRcUQ/) |

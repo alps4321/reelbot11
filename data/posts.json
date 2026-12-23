@@ -34366,8 +34366,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 3,
-      "avg_watch_s": 6.9
+      "avg_watch_s": 6.9,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -35799,8 +35799,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 5.5
+      "avg_watch_s": 5.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -36462,8 +36462,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 2,
-      "avg_watch_s": 5.9
+      "avg_watch_s": 5.9,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -36909,7 +36909,7 @@
       "shares": 0,
       "saved": 1,
       "avg_watch_s": 5.9,
-      "views_last_hour": 6
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -37138,8 +37138,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 3,
-      "avg_watch_s": 7.2
+      "avg_watch_s": 7.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -37311,14 +37311,14 @@
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 39,
-      "reach": 26,
+      "views": 40,
+      "reach": 27,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 1.4,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -37554,18 +37554,33 @@
     "media_id": "18131860160294803",
     "permalink": "https://www.instagram.com/reel/DhRaHAvByME/",
     "posted_at": "2026-12-23T02:00:10+00:00",
-    "checked": [],
+    "checked": [
+      6
+    ],
     "slot": "07:30",
     "metrics": {
-      "views": 265,
-      "reach": 208,
-      "likes": 0,
+      "views": 313,
+      "reach": 259,
+      "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 5.1,
-      "views_last_hour": 0
-    }
+      "avg_watch_s": 5.4,
+      "views_last_hour": 48
+    },
+    "history": [
+      {
+        "at": "2026-12-23T09:56:12+00:00",
+        "hours": 6,
+        "views": 313,
+        "reach": 259,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 5.4
+      }
+    ]
   },
   {
     "id": "20261223-035852-hinglish",
@@ -37813,6 +37828,144 @@
     "permalink": "https://www.instagram.com/reel/DhRum70gscb/",
     "posted_at": "2026-12-23T05:00:10+00:00",
     "checked": [],
-    "slot": "10:30"
+    "slot": "10:30",
+    "metrics": {
+      "views": 215,
+      "reach": 158,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "avg_watch_s": 6.6,
+      "views_last_hour": 0
+    }
+  },
+  {
+    "id": "20261223-095915-hinglish",
+    "created_at": "2026-12-23T10:01:11+00:00",
+    "language": "hinglish",
+    "topic": "resize_photo_kb",
+    "hook_style": "problem",
+    "format": "news",
+    "pace": "natural",
+    "distance": null,
+    "style": "phone",
+    "answer": null,
+    "idea": "IGNOU January 2027 admissions are open, apply by February 15",
+    "plan_reason": "testing a less-tried tool; hook style: best so far; format: best so far; pace: best so far; news from The Times of India: IGNOU January 2027 admission begins, last date to apply February 15",
+    "title": "IGNOU January 2027 admission: 15 February last date",
+    "hook": "IGNOU ADMISSION: 15 FEB TAK APPLY KARO",
+    "seconds": 11.1,
+    "script": {
+      "title": "IGNOU January 2027 admission: 15 February last date",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "IGNOU ADMISSION: 15 FEB TAK APPLY KARO",
+          "emphasis": [
+            "15 FEB"
+          ],
+          "voice": "इग्नू एडमिशन शुरू, लास्ट डेट पंद्रह फ़रवरी।",
+          "say": "IGNOU admission shuru, last date 15 February.",
+          "phone": {
+            "app": "news",
+            "source": "The Times of India",
+            "headline": "IGNOU January 2027 admission begins, last date to apply February 15",
+            "when": "3 h ago"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "ऑफ़िशियल फ़ॉर्म की इंस्ट्रक्शन्स पढ़िए।",
+          "say": "Official form ki instructions padhiye.",
+          "phone": {
+            "app": "notes",
+            "title": "15 February se pehle",
+            "lines": [
+              "Official IGNOU admission form check kare",
+              "Uski instructions dhyan se padhein"
+            ],
+            "example": "Last date: 15 February"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "और कहीं फ़ोटो बड़ी है?",
+          "say": "Aur kahin photo badi hai?",
+          "phone": {
+            "app": "form",
+            "title": "Application Form",
+            "field": "Upload photo",
+            "file": "photo.jpg",
+            "size": "2.4 MB",
+            "message": "File too large",
+            "result": "error"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "बीस से पचास के बी टूल चलाइए।",
+          "say": "20 se 50 KB tool chalaiye.",
+          "phone": {
+            "app": "site",
+            "tool": "Resize Photo to 20-50 KB",
+            "action": "Resize Photo",
+            "file": "photo.jpg",
+            "from": "2.4 MB",
+            "to": "48 KB",
+            "out_file": "photo-small.jpg"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "बाद के लिए सेव करें।",
+          "say": "Baad ke liye save karein.",
+          "phone": {
+            "app": "files",
+            "files": [
+              {
+                "name": "photo-small.jpg",
+                "size": "48 KB"
+              },
+              {
+                "name": "photo.jpg",
+                "size": "2.4 MB"
+              }
+            ],
+            "pick": 0
+          },
+          "visual": null
+        }
+      ],
+      "caption": "IGNOU January 2027 admission shuru, apply karne ki last date 15 February. Source: The Times of India.\nKisi form mein photo ki KB limit ho to yeh reel save kar lo. Aapko kis tool ki zaroorat padti hai? Comment karein.\nilovedocuments.ai",
+      "hashtags": [
+        "#IGNOU",
+        "#IGNOUAdmission",
+        "#IGNOU2027",
+        "#PhotoResize",
+        "#iLoveDocuments"
+      ]
+    },
+    "caption": "IGNOU January 2027 admission shuru, apply karne ki last date 15 February. Source: The Times of India.\nKisi form mein photo ki KB limit ho to yeh reel save kar lo. Aapko kis tool ki zaroorat padti hai? Comment karein.\nilovedocuments.ai\n\n#IGNOU #IGNOUAdmission #IGNOU2027 #PhotoResize #iLoveDocuments",
+    "video": "20261223-095915-hinglish.mp4",
+    "media_id": "18423965647093869",
+    "permalink": "https://www.instagram.com/reel/DhSXXqpP1NF/",
+    "posted_at": "2026-12-23T11:00:13+00:00",
+    "checked": [],
+    "slot": "16:30"
   }
 ]

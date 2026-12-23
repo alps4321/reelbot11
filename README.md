@@ -1,10 +1,10 @@
 # Live reel stats
 
-Updated 23 Dec 2026, 03:26 PM India time (refreshed about every 5 minutes)
+Updated 23 Dec 2026, 03:39 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-23 | e-PAN PDF password = date of birth, DDMMYYYY. PDF  | 215 | +0 | 6.6 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRum70gscb/) |
+| 2026-12-23 | e-PAN PDF password = date of birth, DDMMYYYY. PDF  | 215 | +0 | 6.5 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRum70gscb/) |
 | 2026-12-23 | PVC card nahi hai? UIDAI ke hisaab se e-Aadhaar bh | 313 | +48 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRaHAvByME/) |
 | 2026-12-22 | CUET PG 2027 registration open hai, 11 January tak | 40 | +1 | 1.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhPy0ORRcUQ/) |
 | 2026-12-22 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 165 | +0 | 7.2 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhPKEKYgFsW/) |

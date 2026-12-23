@@ -1,18 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.22,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 0.0
-    },
-    {
-      "wps": 4.02,
-      "pause_s": 0.3,
-      "lang": "en",
-      "per_k": 11.3
-    },
-    {
       "wps": 3.6,
       "pause_s": 0.38,
       "lang": "hi",
@@ -239,10 +227,22 @@
       "pause_s": 0.4,
       "lang": "en",
       "per_k": 0.7
+    },
+    {
+      "wps": 3.37,
+      "pause_s": 0.36,
+      "lang": "en",
+      "per_k": 0.6
+    },
+    {
+      "wps": 3.43,
+      "pause_s": 0.32,
+      "lang": "en",
+      "per_k": 0.6
     }
   ],
-  "notes": "Only one reel (by @smart_tech_site) had speech, and it starts at 0.0 s, holds a brisk 3.4 words per second with short 0.4 s pauses, and uses matching 'first, second, third' sentences before a one-word sign-off. No tone or emphasis data was supplied, so for our reels try stressing the problem and the result, with a brief pause just before the reveal.",
-  "updated": "2026-12-22T10:43:48+00:00",
+  "notes": "The only two reels with speech data (both from smart_tech_site, about 2k views each) start at 0.0 s, run at about 3.4 words per second with short pauses of 0.32 to 0.36 s between steps, and close on the single word 'Simple'. Vocal emphasis cannot be judged from transcripts and frames; visually, they stress one hook word in green and caption the demo one word at a time.",
+  "updated": "2026-12-23T00:57:33+00:00",
   "words_per_second": 3.08,
   "pause_s": 0.38
 }

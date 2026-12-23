@@ -1,75 +1,5 @@
 [
   {
-    "tool": "passport_photo",
-    "format": "explainer",
-    "hook_en": "Make a passport photo at home in three easy steps.",
-    "hook_hinglish": "Ghar par passport photo banao, sirf teen aasan steps mein.",
-    "angle": "A character needs a photo for a form. The narrator walks through upload, crop to size and download, with a panel at each step.",
-    "from": "https://www.instagram.com/reel/Dfz6n1WD3GC/",
-    "added": "2026-12-15T23:45:54+00:00",
-    "used": 0
-  },
-  {
-    "tool": "bank_statement_excel",
-    "format": "automatic_in_one_step",
-    "hook_en": "Stop retyping your bank statement into Excel by hand.",
-    "hook_hinglish": "Bank statement ko Excel mein haath se type karna band karo.",
-    "angle": "A character spends hours copying rows from a PDF statement. The converter turns it into a spreadsheet in one step.",
-    "from": "https://www.instagram.com/reel/Dg6WxFgMd9E/",
-    "added": "2026-12-15T23:45:54+00:00",
-    "used": 0
-  },
-  {
-    "tool": "jpg_to_pdf",
-    "format": "cost_rise_alert",
-    "hook_en": "Alert: many portals now accept only PDF, not photos.",
-    "hook_hinglish": "Alert: ab kai portal sirf PDF lete hain, photo nahi.",
-    "angle": "A news-style alert tells students that photo uploads are rejected. A character converts their JPG scans to one PDF in seconds.",
-    "from": "https://www.instagram.com/reel/Dg8s6q9R_VD/",
-    "added": "2026-12-15T23:45:54+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "good_news_bad_news",
-    "hook_en": "Good news: your form is filled. Bad news: the PDF is 4 MB and the limit is 200 KB.",
-    "hook_hinglish": "Good news: form bhar gaya. Bad news: PDF 4 MB ki hai aur limit sirf 200 KB hai.",
-    "angle": "A student finishes a long exam form, and the upload fails on size. The tool shrinks the PDF to 180 KB and the form goes through.",
-    "from": "https://www.instagram.com/reel/DgfOGsAxqo2/",
-    "added": "2026-12-16T14:49:59+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "not_your_fault_fix",
-    "hook_en": "You took a perfect photo, and the portal still says 'invalid size'. It's not your fault.",
-    "hook_hinglish": "Photo ekdum sahi li, phir bhi portal bolta hai 'invalid size'. Galti aapki nahi hai.",
-    "angle": "A job seeker keeps getting a rejection from the portal, which wants 20-50 KB. The narrator explains the fix and the size drops to 40 KB.",
-    "from": "https://www.instagram.com/reel/DgXZRkmOPIR/",
-    "added": "2026-12-16T14:49:59+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "hard_way_vs_easy_way",
-    "hook_en": "Your Aadhaar PDF won't open and you don't know the password? There's an easy way.",
-    "hook_hinglish": "Aadhaar PDF khul nahi rahi aur password yaad nahi? Ek aasaan tareeka hai.",
-    "angle": "One friend wastes an hour guessing passwords, while the other opens the file in seconds with the tool.",
-    "from": "https://www.instagram.com/reel/DhASdlWJ6qC/",
-    "added": "2026-12-16T14:49:59+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "automatic_in_one_step",
-    "hook_en": "Five documents, five uploads? Make it one file in one step.",
-    "hook_hinglish": "Paanch documents, paanch uploads? Ek step mein ek file bana lo.",
-    "angle": "A student needs one PDF for an application. Five loose scans merge into a single tidy file, and the panel shows the page count.",
-    "from": "https://www.instagram.com/reel/Dg3hVxyp6YW/",
-    "added": "2026-12-16T14:49:59+00:00",
-    "used": 0
-  },
-  {
     "tool": "bank_statement_excel",
     "format": "explainer",
     "hook_en": "Turn your bank statement into Excel, even if you're a beginner. Three steps.",
@@ -797,6 +727,76 @@
     "angle": "The narrator reveals the pattern (first four letters of your name in capitals plus birth year), then shows the character unlocking their own file.",
     "from": "https://www.instagram.com/reel/DhOyDjnsYgV/",
     "added": "2026-12-22T10:43:48+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "buyer_beware",
+    "hook_en": "Filling a government job form tonight? Check your signature file before you hit submit.",
+    "hook_hinglish": "Aaj raat sarkari form bhar rahe ho? Submit se pehle signature file check kar lo.",
+    "angle": "An aspirant is one click from submitting when the signature is rejected as too big; they check the form's size limit, resize to fit and get the green tick.",
+    "from": "https://www.instagram.com/reel/DhP8HchOaL5/",
+    "added": "2026-12-23T00:57:33+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "comment_from_character",
+    "hook_en": "Rahul commented: 'My photo got rejected again, and the studio is shut.'",
+    "hook_hinglish": "Rahul ka comment: 'Photo phir reject ho gayi, aur studio bhi band hai.'",
+    "angle": "The comment pops up on screen and the narrator follows Rahul as they turn a phone picture into a passport-size photo at home.",
+    "from": "https://www.instagram.com/reel/Dgz52jaPL9z/",
+    "added": "2026-12-23T00:57:33+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "quiet_secret_demo",
+    "hook_en": "Hardly anyone tells freshers this about the 'file too large' error.",
+    "hook_hinglish": "'File too large' error ke baare mein freshers ko koi nahi batata.",
+    "angle": "A fresher's marksheet PDF bounces off a job portal, then goes through three visible steps: upload, set the target size, download.",
+    "from": "https://www.instagram.com/reel/DgXu9apB621/",
+    "added": "2026-12-23T00:57:33+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "buyer_beware",
+    "hook_en": "Sending your e-Aadhaar for verification? That password can stall you at the counter.",
+    "hook_hinglish": "Verification ke liye e-Aadhaar bhej rahe ho? Password wala PDF atka sakta hai.",
+    "angle": "A student's locked Aadhaar PDF will not open for the verifier, so the student uses their own password to make an unlocked copy and shares it only with that verifier.",
+    "from": "https://www.instagram.com/reel/DhP8HchOaL5/",
+    "added": "2026-12-23T00:57:33+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "explainer",
+    "hook_en": "Six certificates, one upload button. Here's how that works.",
+    "hook_hinglish": "Chhe certificates, upload button sirf ek. Aise hoga kaam.",
+    "angle": "A character juggling separate certificates puts them in order, merges them and watches a single file upload successfully.",
+    "from": "https://www.instagram.com/reel/DgFuOjESaf8/",
+    "added": "2026-12-23T00:57:33+00:00",
+    "used": 0
+  },
+  {
+    "tool": "remove_background",
+    "format": "result_first_showcase",
+    "hook_en": "This clean white-background photo started in a messy hostel room.",
+    "hook_hinglish": "Yeh saaf white background wali photo ek messy hostel room se aayi hai.",
+    "angle": "Show the finished photo first, then rewind to the cluttered room and the background being removed.",
+    "from": "https://www.instagram.com/reel/DgdhsM0COjB/",
+    "added": "2026-12-23T00:57:33+00:00",
+    "used": 0
+  },
+  {
+    "tool": "ocr_pdf",
+    "format": "quiet_secret_demo",
+    "hook_en": "Still retyping scanned notes by hand? Your classmates need to hear about this.",
+    "hook_hinglish": "Scanned notes abhi bhi haath se type kar rahe ho? Yeh jaan lo.",
+    "angle": "One friend is typing a scanned page late at night while the other runs OCR and searches the text in the file.",
+    "from": "https://www.instagram.com/reel/DgXu9apB621/",
+    "added": "2026-12-23T00:57:33+00:00",
     "used": 0
   }
 ]

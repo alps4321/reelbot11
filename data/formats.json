@@ -1,23 +1,5 @@
 {
   "learned": {
-    "pain_prevented_feature": {
-      "description": "Open with a character already in trouble over a small slip, such as a missed form or a wrong file size. Then have the narrator reveal the one tool step that would have prevented it, and end on the relief.",
-      "from": "https://www.instagram.com/reel/DhHZ-3fRBG-/",
-      "hook_pattern": "New [popular thing] feature just dropped, and it saves you from [familiar social/consequence pain]",
-      "added": "2026-12-21T00:58:16+00:00"
-    },
-    "just_dropped_full_breakdown": {
-      "description": "Start the story with a character hearing about a new rule, deadline or form change. The narrator then goes through the 3 things that matter, each shown on its own panel, and the character ends up ready.",
-      "from": "https://www.instagram.com/reel/DgwFegZhVw6/",
-      "hook_pattern": "[Fresh thing] just arrived. Here is everything you need to know in one reel",
-      "added": "2026-12-21T00:58:16+00:00"
-    },
-    "catchphrase_roundup": {
-      "description": "Have the narrator run a short list of 3 quick tool wins, each ending with the same catchphrase, while the 3D character reacts to each one with a bigger expression. Put one number on screen per beat.",
-      "from": "https://www.instagram.com/reel/DhF-MddBjMC/",
-      "hook_pattern": "POV: when you think [a boring topic] has nothing new, then [catchphrase] and a stack of surprising numbers",
-      "added": "2026-12-21T00:58:16+00:00"
-    },
     "one_site_many_tools": {
       "description": "Tell a short story where a character needs 3 different jobs done (shrink, merge, convert) and the narrator shows that one free site handled all three, with a size or page count on each panel.",
       "from": "https://www.instagram.com/reel/DgAhBbxhT5l/",
@@ -59,6 +41,24 @@
       "from": "https://www.instagram.com/reel/DhO-H53MUTt/",
       "hook_pattern": "New year, [N] skills to get ahead if you work as [role]",
       "added": "2026-12-22T10:43:48+00:00"
+    },
+    "buyer_beware": {
+      "description": "Open with the narrator warning one specific group just before a high-stakes step, then show a character about to make the mistake, the check that catches it, and the fix.",
+      "from": "https://www.instagram.com/reel/DhP8HchOaL5/",
+      "hook_pattern": "People who are about to [do a high-stakes thing], be careful!",
+      "added": "2026-12-23T00:57:33+00:00"
+    },
+    "quiet_secret_demo": {
+      "description": "Have the narrator present the site as something too few people know about, while a character goes from a stuck file to a finished one in three visible steps, ending on a one-word verdict.",
+      "from": "https://www.instagram.com/reel/DgXu9apB621/",
+      "hook_pattern": "Not enough people are talking about this [website or tool]",
+      "added": "2026-12-23T00:57:33+00:00"
+    },
+    "comment_from_character": {
+      "description": "Open on an on-screen comment from one of our characters complaining about a file problem, then have the narrator tell how it gets solved, with each new comment marking the next beat.",
+      "from": "https://www.instagram.com/reel/Dgz52jaPL9z/",
+      "hook_pattern": "[Character] left a comment",
+      "added": "2026-12-23T00:57:33+00:00"
     }
   }
 }

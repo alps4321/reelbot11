@@ -1,91 +1,5 @@
 [
   {
-    "at": "2026-12-17T00:57:22+00:00",
-    "permalink": "https://www.instagram.com/reel/DgtoH7OMoe5/",
-    "why": "A seasonal pun hook ('sleigh your spreadsheets') ties a work skill to the festive moment and promises that you'll impress your boss. It reached a smaller audience because it had a vague payoff.",
-    "hook_pattern": "Seasonal pun plus 'impress your boss' benefit",
-    "structure": [
-      "Pun hook",
-      "Benefit promise",
-      "Follow call to action"
-    ],
-    "visual": "Festive emoji and a presenter on screen.",
-    "speaking": "Playful and upbeat."
-  },
-  {
-    "at": "2026-12-18T00:58:34+00:00",
-    "permalink": "https://www.instagram.com/reel/DhDFegCRFD2/",
-    "why": "It opens on a big, emotional statement from a foreign voice about a historic day, so it carries pride and shareability from the first second. The reel is short and the caption on screen frames it, so people watch to the end and share it.",
-    "hook_pattern": "A bold claim headline stays on screen above a face that confirms it: 'Generations will talk about this ...'",
-    "structure": [
-      "Big headline claim on top from frame one",
-      "Speaker line confirms the claim within 1 second",
-      "Quick cuts of crowd, handshakes and smiles as proof",
-      "Second caption punches the emotion at the bottom",
-      "Ends on a warm human moment"
-    ],
-    "visual": "A black bar on top holds a yellow headline and a second yellow caption sits mid-screen. Below them are cropped news footage with some frames turned black and white. The headline never changes.",
-    "speaking": "Fast, 3.4 words per second, almost no pauses, confident and proud. First word at 0.0 s."
-  },
-  {
-    "at": "2026-12-18T00:58:34+00:00",
-    "permalink": "https://www.instagram.com/reel/DhCRTtgJDIa/",
-    "why": "It answers one exact question people search for, and each step has one short caption and one screen to look at. The viewer can follow along and save it for later.",
-    "hook_pattern": "How to [fix a specific problem] in [official thing], in N steps from home",
-    "structure": [
-      "Question as title card",
-      "Who this is for",
-      "Step by step taps, one caption per step",
-      "Fee and payment step",
-      "Save the reference number",
-      "Where to go if it does not work"
-    ],
-    "visual": "A friendly mascot on a yellow and red background, then a hand holding a phone with a big caption box over it. A download QR sits at the bottom in every frame.",
-    "speaking": "Slow, even and instructional at 2.8 words per second. Short pauses between steps. It is a flat official tone with no jokes, and it runs 90 seconds, which is too long for us."
-  },
-  {
-    "at": "2026-12-18T00:58:34+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg899zozcyE/",
-    "why": "It speaks in rhymes and states a contrast, easy start against the same result for everyone, which is a feeling many people share. The rhythm makes the lines easy to remember.",
-    "hook_pattern": "It has never been easier to [do X]. But when everyone does it the same way, everything ends the same.",
-    "structure": [
-      "Easy-now statement",
-      "Problem: everything looks the same",
-      "Your own touch is the fix",
-      "Rhyming call to action to make it yours",
-      "Closing line"
-    ],
-    "visual": "A dark background with a person on a couch typing, a prompt box, then pixel shapes forming a grid of different posters.",
-    "speaking": "Slow poetic rhyme at 2.4 words per second, with long pauses on the key lines. Warm and calm."
-  },
-  {
-    "at": "2026-12-18T00:58:34+00:00",
-    "permalink": "https://www.instagram.com/reel/DhDm4NxsQ39/",
-    "why": "The hook promises a small win over the boss in a playful voice, and it fits office life. The comment-word offer drove the reaction, but we cannot use that part.",
-    "hook_pattern": "Give your boss's [thing] the VIP treatment",
-    "structure": [
-      "Playful promise about the boss",
-      "Quick workplace trick shown on screen",
-      "Result: time saved"
-    ],
-    "visual": "Screen recordings of office software, as far as the caption shows. There is no speech and the video was not available.",
-    "speaking": "No speech available. The caption is playful and uses emojis."
-  },
-  {
-    "at": "2026-12-18T10:02:06+00:00",
-    "permalink": "https://www.instagram.com/reel/DhCw704xHwp/",
-    "why": "A proud national-win headline with a big number ($54 trillion, 10 FTAs) gives a quick, shareable 'we are winning' feeling. Its views were modest (about 41K) and its engagement was low, so the number-led pride hook is the useful part, not the execution.",
-    "hook_pattern": "[Big proud number] + [what it unlocks for you]",
-    "structure": [
-      "Bold claim with a huge number",
-      "List of named partners or places",
-      "Proof stat (10 deals in under 5 years)",
-      "Pride close"
-    ],
-    "visual": "Government-style graphic card with a headline and a flag emoji. No spoken content, so it relies on text.",
-    "speaking": "No narration; text-led and formal."
-  },
-  {
     "at": "2026-12-18T10:02:06+00:00",
     "permalink": "https://www.instagram.com/reel/DhC_N_1xncU/",
     "why": "A fixed yellow headline stays on screen the whole time, so a viewer who joins late knows the topic at once. The speakers are named on screen, and big word-by-word captions keep the eye moving over talking-head footage. The 'historic day' framing and the big numbers (2 billion people, 25% of world GD",
@@ -843,5 +757,90 @@
     ],
     "visual": "Not available: no frames were provided for this reel.",
     "speaking": "Not available: no transcript was provided."
+  },
+  {
+    "at": "2026-12-23T10:49:30+00:00",
+    "permalink": "https://www.instagram.com/reel/DhRhGcIsQF7/",
+    "why": "Judged from the caption only: it gives four copy-ready prompts for everyday spreadsheet jobs, so there is a clear reason to keep it. The 'part I never skip' line opens a gap, though engagement is modest at 1.7 per 1,000 followers.",
+    "hook_pattern": "The N exact things I type to get [boring task] done",
+    "structure": [
+      "Promise a small numbered set",
+      "Give each item as a ready-to-use line tied to one job",
+      "Tease the one check never to skip",
+      "Reveal that check"
+    ],
+    "visual": "Not available: no video or frames for this reel.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-23T10:49:30+00:00",
+    "permalink": "https://www.instagram.com/reel/DhPydItzZfR/",
+    "why": "Judged from the caption only: turning next year's plans into a game is timely and invites people to picture their own list. It has the highest engagement here (6.4 per 1,000 followers).",
+    "hook_pattern": "Turn your [new year] [dull list] into a game",
+    "structure": [
+      "Name the season or new year",
+      "Reframe chores as quests",
+      "Show the quests as a visual tracker",
+      "Invite the viewer to see their own goals in it"
+    ],
+    "visual": "Not available: no video or frames; the caption points to a calendar-style gamified planner.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-23T10:49:30+00:00",
+    "permalink": "https://www.instagram.com/reel/DhQcQOPMNEz/",
+    "why": "Judged from the caption only: a pun on the function name makes a dry feature memorable and 'underrated' suggests hidden knowledge. Reach and engagement were weak (0.4 per 1,000 followers), so treat it as a minor signal.",
+    "hook_pattern": "The underrated [feature] that pulls out exactly the [thing] you need",
+    "structure": [
+      "Playful pun",
+      "State the retrieval problem",
+      "Name the underrated feature",
+      "Ask for a follow"
+    ],
+    "visual": "Not available: no video or frames for this reel.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-23T10:49:30+00:00",
+    "permalink": "https://www.instagram.com/reel/DhPfapxRzUU/",
+    "why": "Judged from the caption only: a public figure, a named city and a concrete facility make it newsworthy and a point of pride. That pull comes from the news itself and transfers little to a tools page.",
+    "hook_pattern": "Big new [facility or benefit] for [named place]",
+    "structure": [
+      "Headline the good news",
+      "Give who and where",
+      "Give one concrete number",
+      "Say who benefits"
+    ],
+    "visual": "Not available: no video or frames for this reel.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-23T10:49:30+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg7MHEBhpOa/",
+    "why": "Judged from the caption only: one ordinary photo turning into a useful answer is an instantly understood before and after around a daily problem.",
+    "hook_pattern": "One [ordinary photo] and suddenly [daily problem] looks solved",
+    "structure": [
+      "Show the everyday mess",
+      "Feed in one photo",
+      "Show the transformed result",
+      "Land on relief"
+    ],
+    "visual": "Not available: no video or frames for this reel.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-23T10:49:30+00:00",
+    "permalink": "https://www.instagram.com/reel/DhGEVu2Bpv3/",
+    "why": "The hook states the payoff in the first second and the script runs problem, three steps, no-signup reassurance in under 16 seconds. It is weak evidence, with 0 likes and 1,845 views.",
+    "hook_pattern": "This website makes [painful thing] disappear",
+    "structure": [
+      "Payoff claim at 0.0 s",
+      "'Did you know' restatement of what you get",
+      "Three actions: enter, choose, start",
+      "Remove friction: no account or subscription",
+      "One-word sign-off"
+    ],
+    "visual": "A title card with large stacked words in white, green and red on off-white paper, then browser screen recordings of a dark site with orange diagrams, with a single-word caption under each and one zoom",
+    "speaking": "Brisk English at about 3.4 words per second with short pauses of about 0.3 s, a confident demo tone and a clipped one-word ending."
   }
 ]

@@ -1,17 +1,5 @@
 {
   "learned": {
-    "one_site_many_tools": {
-      "description": "Tell a short story where a character needs 3 different jobs done (shrink, merge, convert) and the narrator shows that one free site handled all three, with a size or page count on each panel.",
-      "from": "https://www.instagram.com/reel/DgAhBbxhT5l/",
-      "hook_pattern": "This one free website replaces [a list of tools you pay for or juggle]",
-      "added": "2026-12-21T00:58:16+00:00"
-    },
-    "rejected_then_workaround": {
-      "description": "Show a character getting a clear rejection (a form bounced, a file refused) with the big caption naming what they lack. Have the narrator say there is still a way, then show the fix step by step on the panels.",
-      "from": "https://www.instagram.com/reel/DhA2KT7xB8M/",
-      "hook_pattern": "Bank/system says NO to you? Here's the workaround when you have no [job/score/proof].",
-      "added": "2026-12-21T11:08:29+00:00"
-    },
     "good_news_for_owners": {
       "description": "Open with a narrator calling out a group by what they already have (a scanned PDF, a heavy photo), with a bold headline panel. Then show the small change that makes their life easier, ending on a success panel.",
       "from": "https://www.instagram.com/reel/DhLFzPHuj-5/",
@@ -59,6 +47,18 @@
       "from": "https://www.instagram.com/reel/Dgz52jaPL9z/",
       "hook_pattern": "[Character] left a comment",
       "added": "2026-12-23T00:57:33+00:00"
+    },
+    "numbered_recipe_with_final_che": {
+      "description": "Have a character face a messy file and clear it in three or four numbered moves shown on panels, while the narrator holds back one final check and reveals it just before the success panel.",
+      "from": "https://www.instagram.com/reel/DhRhGcIsQF7/",
+      "hook_pattern": "The N exact things I type to get [boring task] done",
+      "added": "2026-12-23T10:49:30+00:00"
+    },
+    "side_quest_levels": {
+      "description": "Tell a character's application prep as game levels, with each file problem as a locked level that one tool unlocks, and the narrator calling out every level cleared.",
+      "from": "https://www.instagram.com/reel/DhPydItzZfR/",
+      "hook_pattern": "Turn your [new year] [dull list] into a game",
+      "added": "2026-12-23T10:49:30+00:00"
     }
   }
 }

@@ -1,12 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.6,
-      "pause_s": 0.38,
-      "lang": "hi",
-      "per_k": 1.3
-    },
-    {
       "wps": 3.09,
       "pause_s": 0.38,
       "lang": "en",
@@ -239,10 +233,16 @@
       "pause_s": 0.32,
       "lang": "en",
       "per_k": 0.6
+    },
+    {
+      "wps": 3.39,
+      "pause_s": 0.32,
+      "lang": "en",
+      "per_k": 0.5
     }
   ],
-  "notes": "The only two reels with speech data (both from smart_tech_site, about 2k views each) start at 0.0 s, run at about 3.4 words per second with short pauses of 0.32 to 0.36 s between steps, and close on the single word 'Simple'. Vocal emphasis cannot be judged from transcripts and frames; visually, they stress one hook word in green and caption the demo one word at a time.",
-  "updated": "2026-12-23T00:57:33+00:00",
+  "notes": "Only one reel had speech: it starts instantly, holds about 3.4 words per second with short pauses of about 0.3 s roughly every 3 seconds, and ends on a single clipped word. No emphasis data was captured, so for our narrator we suggest, as our own judgement, stressing the error and the size limit and pausing just before the success panel.",
+  "updated": "2026-12-23T10:49:30+00:00",
   "words_per_second": 3.08,
   "pause_s": 0.38
 }

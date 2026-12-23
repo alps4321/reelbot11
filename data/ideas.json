@@ -1,66 +1,6 @@
 [
   {
     "tool": "bank_statement_excel",
-    "format": "explainer",
-    "hook_en": "Turn your bank statement into Excel, even if you're a beginner. Three steps.",
-    "hook_hinglish": "Bank statement ko Excel mein badlo, beginner ho tab bhi. Sirf teen steps.",
-    "angle": "A job seeker has a long PDF statement. The narrator walks through three steps and a clean table appears.",
-    "from": "https://www.instagram.com/reel/DgvoqnMsk-f/",
-    "added": "2026-12-16T14:49:59+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "cost_rise_alert",
-    "hook_en": "Heads up: your signature photo is probably too big for the exam portal.",
-    "hook_hinglish": "Dhyan do: aapki signature wali photo exam portal ke liye shayad badi hai.",
-    "angle": "The narrator warns that portals reject signatures above 20 KB. The character's file shows as 300 KB, and the tool fixes it before the deadline.",
-    "from": "https://www.instagram.com/reel/DgfOGsAxqo2/",
-    "added": "2026-12-16T14:49:59+00:00",
-    "used": 0
-  },
-  {
-    "tool": "jpg_to_pdf",
-    "format": "headline_stays_on_screen",
-    "hook_en": "One PDF, not ten photos. That's what the portal wants.",
-    "hook_hinglish": "Das photos nahi, ek PDF. Portal yahi maangta hai.",
-    "angle": "The line 'Upload ONE PDF' stays on screen while a character fumbles with ten photos and then combines them into one.",
-    "from": "https://www.instagram.com/reel/Dg-yOKny9U9/",
-    "added": "2026-12-16T14:49:59+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "tiny_cost_huge_gain",
-    "hook_en": "Can one tiny step shrink a 5 MB PDF under 200 KB before the form deadline?",
-    "hook_hinglish": "Kya sirf ek chhota step 5 MB ki PDF ko 200 KB se neeche la sakta hai?",
-    "angle": "A student's PDF keeps getting rejected for size; one step on the site shrinks it and the upload goes through.",
-    "from": "https://www.instagram.com/reel/DgzGm39xlM5/",
-    "added": "2026-12-17T00:57:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "bad_news_for_group",
-    "hook_en": "Bad news for everyone uploading a photo to a job form this week.",
-    "hook_hinglish": "Bad news un sabke liye jo is hafte job form mein photo upload kar rahe hain.",
-    "angle": "A character's photo is rejected for being over the 50 KB limit, then it is resized to 20-50 KB and accepted.",
-    "from": "https://www.instagram.com/reel/DgR5WhYxpFO/",
-    "added": "2026-12-17T00:57:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "numbered_checklist_save",
-    "hook_en": "3 steps to open your locked Aadhaar PDF without panic.",
-    "hook_hinglish": "Apna locked Aadhaar PDF kholne ke 3 steps, bina ghabraye.",
-    "angle": "A character is locked out of the Aadhaar PDF; three on-screen steps open it. Save it for your next form.",
-    "from": "https://www.instagram.com/reel/Dg_eDYxszEz/",
-    "added": "2026-12-17T00:57:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "bank_statement_excel",
     "format": "boss_junior",
     "hook_en": "The intern turned a 40-page bank statement into Excel before the boss finished his tea.",
     "hook_hinglish": "Intern ne 40 page ka bank statement Excel mein badal diya, boss ki chai khatam hone se pehle.",
@@ -798,5 +738,65 @@
     "from": "https://www.instagram.com/reel/DgXu9apB621/",
     "added": "2026-12-23T00:57:33+00:00",
     "used": 1
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "side_quest_levels",
+    "hook_en": "2027 job hunt, level one: get your photo past the upload box.",
+    "hook_hinglish": "2027 job hunt ka level one: photo ko upload box se paar karao.",
+    "angle": "A job seeker is stuck at a locked level by a 'photo must be 20-50 KB' error, resizes it and unlocks the next level of the application.",
+    "from": "https://www.instagram.com/reel/DhPydItzZfR/",
+    "added": "2026-12-23T10:49:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "quiet_secret_demo",
+    "hook_en": "That 'signature file too large' error can vanish in three moves.",
+    "hook_hinglish": "'Signature file too large' wala error, teen step mein gayab.",
+    "angle": "A student with a deadline uploads the signature, picks the 10-20 KB size and downloads the accepted file.",
+    "from": "https://www.instagram.com/reel/DhGEVu2Bpv3/",
+    "added": "2026-12-23T10:49:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "numbered_recipe_with_final_check",
+    "hook_en": "Four moves before you send your documents, and most people skip the last one.",
+    "hook_hinglish": "Documents bhejne se pehle chaar kaam, aur last wala sab skip karte hain.",
+    "angle": "A fresher collects marksheets, puts them in order, merges them and then does the final check of opening the PDF to verify every page.",
+    "from": "https://www.instagram.com/reel/DhRhGcIsQF7/",
+    "added": "2026-12-23T10:49:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "result_first_showcase",
+    "hook_en": "This neat PDF was five messy phone photos a moment ago.",
+    "hook_hinglish": "Yeh saaf PDF abhi thodi der pehle paanch tedhi-medhi phone photos thi.",
+    "angle": "Show the finished file first, then rewind to the photos scattered on a student's phone and the single conversion step.",
+    "from": "https://www.instagram.com/reel/Dg7MHEBhpOa/",
+    "added": "2026-12-23T10:49:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "extract_pages",
+    "format": "boring_but_make_it_fun",
+    "hook_en": "They asked for one page, and you're about to send all forty?",
+    "hook_hinglish": "Unhone ek page maanga, aur tum poore chalis bhejne wale ho?",
+    "angle": "A junior drags a giant PDF like a heavy sack until the narrator has them pull out only the page that was asked for.",
+    "from": "https://www.instagram.com/reel/DhQcQOPMNEz/",
+    "added": "2026-12-23T10:49:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "good_news_for_owners",
+    "hook_en": "Good news if your own Aadhaar PDF keeps asking you for a password.",
+    "hook_hinglish": "Apna hi Aadhaar PDF baar baar password maangta hai? Good news hai.",
+    "angle": "A character who knows their password is tired of typing it for every upload and saves an unlocked copy, with a reminder to keep that copy private.",
+    "from": "https://www.instagram.com/reel/DhPfapxRzUU/",
+    "added": "2026-12-23T10:49:30+00:00",
+    "used": 0
   }
 ]

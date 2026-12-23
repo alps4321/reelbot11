@@ -31923,18 +31923,19 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 1613,
-      "reach": 1269,
+      "views": 1615,
+      "reach": 1271,
       "likes": 7,
       "comments": 0,
       "shares": 0,
       "saved": 8,
-      "total_interactions": 15,
-      "avg_watch_s": 9.3
+      "avg_watch_s": 9.4,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -31996,6 +31997,17 @@
         "saved": 8,
         "total_interactions": 15,
         "avg_watch_s": 9.3
+      },
+      {
+        "at": "2026-12-22T22:57:44+00:00",
+        "hours": 168,
+        "views": 1615,
+        "reach": 1271,
+        "likes": 7,
+        "comments": 0,
+        "shares": 0,
+        "saved": 8,
+        "avg_watch_s": 9.4
       }
     ]
   },
@@ -32271,8 +32283,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 3,
-      "avg_watch_s": 7.3
+      "avg_watch_s": 7.3,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -32619,8 +32631,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 3,
-      "avg_watch_s": 5.4
+      "avg_watch_s": 5.4,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -33226,8 +33238,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 2,
-      "avg_watch_s": 5.4
+      "avg_watch_s": 5.4,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -33547,8 +33559,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 6,
-      "avg_watch_s": 5.5
+      "avg_watch_s": 5.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -33771,8 +33783,8 @@
       "comments": 0,
       "shares": 2,
       "saved": 1,
-      "total_interactions": 5,
-      "avg_watch_s": 3.5
+      "avg_watch_s": 3.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -34022,7 +34034,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "07:30",
     "metrics": {
@@ -34032,8 +34045,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 2,
-      "avg_watch_s": 7.0
+      "avg_watch_s": 7.0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -34082,6 +34095,17 @@
         "shares": 0,
         "saved": 1,
         "total_interactions": 2,
+        "avg_watch_s": 7.0
+      },
+      {
+        "at": "2026-12-23T03:12:27+00:00",
+        "hours": 120,
+        "views": 115,
+        "reach": 197,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
         "avg_watch_s": 7.0
       }
     ]
@@ -34329,8 +34353,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 3,
-      "avg_watch_s": 6.9
+      "avg_watch_s": 6.9,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -34526,8 +34550,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 0.4
+      "avg_watch_s": 0.4,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -34782,8 +34806,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 2,
-      "total_interactions": 5,
-      "avg_watch_s": 5.0
+      "avg_watch_s": 5.0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -35038,8 +35062,8 @@
       "comments": 0,
       "shares": 1,
       "saved": 0,
-      "total_interactions": 8,
-      "avg_watch_s": 7.0
+      "avg_watch_s": 7.0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -35230,8 +35254,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 3,
-      "avg_watch_s": 3.7
+      "avg_watch_s": 3.7,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -35489,7 +35513,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "07:30",
     "metrics": {
@@ -35499,8 +35524,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 5.0
+      "avg_watch_s": 5.0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -35537,6 +35562,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 0,
+        "avg_watch_s": 5.0
+      },
+      {
+        "at": "2026-12-23T03:12:24+00:00",
+        "hours": 72,
+        "views": 154,
+        "reach": 139,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 5.0
       }
     ]
@@ -35737,8 +35773,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 5.5
+      "avg_watch_s": 5.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -35909,8 +35945,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 2,
-      "avg_watch_s": 4.2
+      "avg_watch_s": 4.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -36134,18 +36170,19 @@
     "posted_at": "2026-12-21T02:00:11+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 1546,
-      "reach": 1266,
+      "views": 1599,
+      "reach": 1313,
       "likes": 15,
       "comments": 0,
       "shares": 1,
       "saved": 11,
-      "total_interactions": 27,
-      "avg_watch_s": 7.9
+      "avg_watch_s": 8.0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -36171,6 +36208,17 @@
         "saved": 11,
         "total_interactions": 27,
         "avg_watch_s": 7.9
+      },
+      {
+        "at": "2026-12-23T03:12:22+00:00",
+        "hours": 48,
+        "views": 1599,
+        "reach": 1313,
+        "likes": 15,
+        "comments": 0,
+        "shares": 1,
+        "saved": 11,
+        "avg_watch_s": 8.0
       }
     ]
   },
@@ -36375,8 +36423,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 2,
-      "avg_watch_s": 5.9
+      "avg_watch_s": 5.9,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -36546,8 +36594,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 3.1
+      "avg_watch_s": 3.1,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -36798,18 +36846,19 @@
     "permalink": "https://www.instagram.com/reel/DhO1GqsM1I-/",
     "posted_at": "2026-12-22T02:00:16+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 323,
-      "reach": 252,
+      "views": 358,
+      "reach": 271,
       "likes": 4,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 5,
-      "avg_watch_s": 5.8
+      "avg_watch_s": 5.9,
+      "views_last_hour": 6
     },
     "history": [
       {
@@ -36823,6 +36872,17 @@
         "saved": 1,
         "total_interactions": 5,
         "avg_watch_s": 5.8
+      },
+      {
+        "at": "2026-12-23T03:12:20+00:00",
+        "hours": 24,
+        "views": 358,
+        "reach": 271,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "avg_watch_s": 5.9
       }
     ]
   },
@@ -37020,14 +37080,14 @@
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 160,
-      "reach": 132,
+      "views": 165,
+      "reach": 136,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 3,
-      "avg_watch_s": 7.4
+      "avg_watch_s": 7.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -37193,8 +37253,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 1.4
+      "avg_watch_s": 1.4,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -37431,6 +37491,264 @@
     "permalink": "https://www.instagram.com/reel/DhRaHAvByME/",
     "posted_at": "2026-12-23T02:00:10+00:00",
     "checked": [],
-    "slot": "07:30"
+    "slot": "07:30",
+    "metrics": {
+      "views": 265,
+      "reach": 208,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "avg_watch_s": 5.1,
+      "views_last_hour": 0
+    }
+  },
+  {
+    "id": "20261223-035852-hinglish",
+    "created_at": "2026-12-23T04:05:01+00:00",
+    "language": "hinglish",
+    "topic": "unlock_pdf",
+    "hook_style": "question",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "style": "story3d",
+    "answer": "epan_password",
+    "idea": "Still retyping scanned notes by hand? Your classmates need to hear about this.",
+    "plan_reason": "testing a less-tried tool; proven formula slot; hook style: best so far; format: new test; pace: explore; idea from the niche scout",
+    "title": "Pappu ka e-PAN Password Drama",
+    "hook": "PAN number NAHI! e-PAN password: DDMMYYYY",
+    "seconds": 10.9,
+    "script": {
+      "title": "Pappu ka e-PAN Password Drama",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "PAN number NAHI! e-PAN password: DDMMYYYY",
+          "emphasis": [
+            "NAHI",
+            "DDMMYYYY"
+          ],
+          "voice": "ई-पैन में पैन नंबर नहीं, डी ओ बी!",
+          "say": "e-PAN mein PAN number nahi, DOB!",
+          "label": "11:58 PM",
+          "set": "night",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.7,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "DOB: DDMMYYYY"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "15 Aug 1990 = 15081990",
+          "emphasis": [
+            "15081990"
+          ],
+          "voice": "दिन, महीना, साल।",
+          "say": "Din, mahina, saal.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": -0.6,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "15 Aug 1990 → 15081990"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Slash mat lagao!",
+          "emphasis": [
+            "Slash",
+            "mat"
+          ],
+          "voice": "पप्पू ने स्लैश लगाए!",
+          "say": "Pappu ne slash lagaye!",
+          "label": "3RD TRY",
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.5,
+              "look": "camera",
+              "float": {
+                "text": "15/08/1990",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "e-PAN.pdf",
+              "size": "",
+              "message": "Wrong password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Har baar password?!",
+          "emphasis": [
+            "Har baar"
+          ],
+          "voice": "हर बार पासवर्ड?!",
+          "say": "Har baar password?!",
+          "label": "NEXT MORNING",
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": -0.6,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "Unlock PDF: password hatao",
+          "emphasis": [
+            "Unlock PDF"
+          ],
+          "voice": "आई लव डॉक्यूमेंट्स डॉट ए आई पे अनलॉक पी डी एफ!",
+          "say": "ilovedocuments.ai pe Unlock PDF!",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "stand",
+              "x": 1.05,
+              "look": "left",
+              "tie": true,
+              "float": {
+                "text": "Kaise kiya",
+                "color": "#ffffff"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "e-PAN.pdf",
+              "size": "",
+              "message": "Password removed"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव करो, वरना पप्पू बनोगे।",
+          "say": "Save karo, warna Pappu banoge.",
+          "label": null,
+          "set": "park",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "phone",
+              "x": 0.9,
+              "look": "camera",
+              "tie": true,
+              "float": {
+                "text": "Saved ✔",
+                "color": "#35c46a"
+              }
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "e-PAN PDF password = date of birth, DDMMYYYY. PDF khul jaaye toh Unlock PDF se password hata sakte ho, file upload nahi hoti.\nPappu jaisi galti kisne ki hai? 'Main' ya 'Dost' likho 😄\nilovedocuments.ai",
+      "hashtags": [
+        "#ePAN",
+        "#PANCard",
+        "#PDFTools",
+        "#OnlineForm",
+        "#iLoveDocuments"
+      ]
+    },
+    "caption": "e-PAN PDF password = date of birth, DDMMYYYY. PDF khul jaaye toh Unlock PDF se password hata sakte ho, file upload nahi hoti.\nPappu jaisi galti kisne ki hai? 'Main' ya 'Dost' likho 😄\nilovedocuments.ai\n\n#ePAN #PANCard #PDFTools #OnlineForm #iLoveDocuments",
+    "video": "20261223-035852-hinglish.mp4",
+    "media_id": "18120231275139251",
+    "permalink": "https://www.instagram.com/reel/DhRum70gscb/",
+    "posted_at": "2026-12-23T05:00:10+00:00",
+    "checked": [],
+    "slot": "10:30"
   }
 ]

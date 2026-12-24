@@ -34880,8 +34880,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 2,
-      "total_interactions": 5,
-      "avg_watch_s": 5.0
+      "avg_watch_s": 5.0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -35149,8 +35149,8 @@
       "comments": 0,
       "shares": 1,
       "saved": 0,
-      "total_interactions": 8,
-      "avg_watch_s": 7.0
+      "avg_watch_s": 7.0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -36052,8 +36052,8 @@
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 222,
-      "reach": 170,
+      "views": 223,
+      "reach": 171,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -36306,8 +36306,8 @@
       "comments": 0,
       "shares": 1,
       "saved": 11,
-      "total_interactions": 27,
-      "avg_watch_s": 8.0
+      "avg_watch_s": 8.0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -36562,8 +36562,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 2,
-      "avg_watch_s": 5.9
+      "avg_watch_s": 5.9,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -37033,8 +37033,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 5,
-      "avg_watch_s": 5.9
+      "avg_watch_s": 5.9,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -37276,8 +37276,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 3,
-      "avg_watch_s": 7.2
+      "avg_watch_s": 7.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -37469,7 +37469,7 @@
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 1.4,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -37722,14 +37722,14 @@
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 338,
-      "reach": 281,
+      "views": 339,
+      "reach": 282,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 5.4
+      "avg_watch_s": 5.4,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -38014,8 +38014,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 6.5
+      "avg_watch_s": 6.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -38174,13 +38174,13 @@
     "slot": "16:30",
     "metrics": {
       "views": 145,
-      "reach": 128,
+      "reach": 129,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 1,
-      "avg_watch_s": 2.2
+      "avg_watch_s": 2.2,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -38409,8 +38409,33 @@
     "media_id": "18226093603343768",
     "permalink": "https://www.instagram.com/reel/DhT-2X6B8T8/",
     "posted_at": "2026-12-24T02:00:13+00:00",
-    "checked": [],
-    "slot": "07:30"
+    "checked": [
+      6
+    ],
+    "slot": "07:30",
+    "metrics": {
+      "views": 130,
+      "reach": 117,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "avg_watch_s": 4.1,
+      "views_last_hour": 52
+    },
+    "history": [
+      {
+        "at": "2026-12-24T09:05:30+00:00",
+        "hours": 6,
+        "views": 130,
+        "reach": 117,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 4.1
+      }
+    ]
   },
   {
     "id": "20261224-035845-hinglish",
@@ -38664,6 +38689,144 @@
     "permalink": "https://www.instagram.com/reel/DhUTUG3uCoG/",
     "posted_at": "2026-12-24T05:00:10+00:00",
     "checked": [],
-    "slot": "10:30"
+    "slot": "10:30",
+    "metrics": {
+      "views": 508,
+      "reach": 425,
+      "likes": 4,
+      "comments": 0,
+      "shares": 4,
+      "saved": 0,
+      "avg_watch_s": 4.8,
+      "views_last_hour": 0
+    }
+  },
+  {
+    "id": "20261224-095922-hinglish",
+    "created_at": "2026-12-24T10:02:18+00:00",
+    "language": "hinglish",
+    "topic": "resize_image_kb",
+    "hook_style": "problem",
+    "format": "news",
+    "pace": "natural",
+    "distance": null,
+    "style": "phone",
+    "answer": null,
+    "idea": "Registration has started for IGNOU's January 2027 admission.",
+    "plan_reason": "testing a less-tried tool; hook style: best so far; format: new test; pace: best so far; news from The Daily Jagran: IGNOU January Admission 2027: Open And Distance Learning Registration Begins For UG, PG And Diploma Courses; Direct Link Here",
+    "title": "IGNOU January 2027 registration shuru",
+    "hook": "IGNOU JAN 2027: REGISTRATION SHURU",
+    "seconds": 11.5,
+    "script": {
+      "title": "IGNOU January 2027 registration shuru",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "IGNOU JAN 2027: REGISTRATION SHURU",
+          "emphasis": [
+            "REGISTRATION SHURU"
+          ],
+          "voice": "इग्नू जनवरी 2027 रजिस्ट्रेशन शुरू!",
+          "say": "IGNOU January 2027 registration shuru!",
+          "phone": {
+            "app": "news",
+            "source": "The Daily Jagran",
+            "headline": "IGNOU January Admission 2027: Open And Distance Learning Registration Begins For UG, PG And Diploma Courses; Direct Link",
+            "when": "2 h ago"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "ऑफिशियल पेज पे लास्ट डेट देखो।",
+          "say": "Official page pe last date dekho.",
+          "phone": {
+            "app": "notes",
+            "title": "UG, PG, Diploma",
+            "lines": [
+              "Official IGNOU admission page kholo",
+              "Eligibility, last date, upload rules che"
+            ],
+            "example": "Course: UG / PG / Diploma"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "और किसी फॉर्म में फोटो बड़ी?",
+          "say": "Aur kisi form mein photo badi?",
+          "phone": {
+            "app": "form",
+            "title": "Application Form",
+            "field": "Upload photo",
+            "file": "photo.jpg",
+            "size": "2.4 MB",
+            "message": "File too large",
+            "result": "error"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "आई लव डॉक्यूमेंट्स डॉट ए आई पे KB सेट करो।",
+          "say": "ilovedocuments.ai pe KB set karo.",
+          "phone": {
+            "app": "site",
+            "tool": "Resize Image in KB",
+            "action": "Resize Image",
+            "file": "photo.jpg",
+            "from": "2.4 MB",
+            "to": "48 KB",
+            "out_file": "photo-small.jpg"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "बाद के लिए सेव कर लो।",
+          "say": "Baad ke liye save kar lo.",
+          "phone": {
+            "app": "files",
+            "files": [
+              {
+                "name": "photo-small.jpg",
+                "size": "48 KB"
+              },
+              {
+                "name": "photo.jpg",
+                "size": "2.4 MB"
+              }
+            ],
+            "pick": 0
+          },
+          "visual": null
+        }
+      ],
+      "caption": "IGNOU January 2027 ke UG, PG aur diploma courses ka ODL registration shuru (Source: The Daily Jagran).\nComment karo: UG, PG ya diploma? 👇\nKisi form ki KB limit ke liye: ilovedocuments.ai",
+      "hashtags": [
+        "#IGNOU",
+        "#IGNOUAdmission",
+        "#DistanceLearning",
+        "#OnlineForm",
+        "#ResizeImage"
+      ]
+    },
+    "caption": "IGNOU January 2027 ke UG, PG aur diploma courses ka ODL registration shuru (Source: The Daily Jagran).\nComment karo: UG, PG ya diploma? 👇\nKisi form ki KB limit ke liye: ilovedocuments.ai\n\n#IGNOU #IGNOUAdmission #DistanceLearning #OnlineForm #ResizeImage",
+    "video": "20261224-095922-hinglish.mp4",
+    "media_id": "18122636417284990",
+    "permalink": "https://www.instagram.com/reel/DhU8Suui7RC/",
+    "posted_at": "2026-12-24T11:00:10+00:00",
+    "checked": [],
+    "slot": "16:30"
   }
 ]

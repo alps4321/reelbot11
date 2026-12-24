@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-24T11:02:43+00:00
+Updated 2026-12-24T16:55:19+00:00
 
-Reels made: 132. Posted: 120. Measured: 119.
+Reels made: 133. Posted: 121. Measured: 120.
 
 ## english: results by topic
 
@@ -201,8 +201,9 @@ Reels made: 132. Posted: 120. Measured: 119.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-24 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = SIRF LAST 4 DIGITS | 514 | 4.8 | 5 | 0 | 4 | 0 |  | [open](https://www.instagram.com/reel/DhUTUG3uCoG/) |
-| 2026-12-24 | hinglish | bank_statement_excel | secret_answer | DOB NAHI! HDFC PASSWORD = CUSTOMER ID | 131 | 4.1 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhT-2X6B8T8/) |
+| 2026-12-24 | hinglish | resize_image_kb | news | IGNOU JAN 2027: REGISTRATION SHURU | 74 | 2.4 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhU8Suui7RC/) |
+| 2026-12-24 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = SIRF LAST 4 DIGITS | 520 | 4.8 | 5 | 0 | 4 | 0 |  | [open](https://www.instagram.com/reel/DhUTUG3uCoG/) |
+| 2026-12-24 | hinglish | bank_statement_excel | secret_answer | DOB NAHI! HDFC PASSWORD = CUSTOMER ID | 132 | 4.1 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhT-2X6B8T8/) |
 | 2026-12-23 | hinglish | resize_photo_kb | news | IGNOU ADMISSION: 15 FEB TAK APPLY KARO | 145 | 2.2 | 0 | 0 | 0 | 1 | 106 | [open](https://www.instagram.com/reel/DhSXXqpP1NF/) |
 | 2026-12-23 | hinglish | unlock_pdf | secret_answer | PAN number NAHI! e-PAN password: DDMMYYYY | 219 | 6.5 | 1 | 0 | 0 | 0 | 242 | [open](https://www.instagram.com/reel/DhRum70gscb/) |
 | 2026-12-23 | hinglish | id_card_print | secret_answer | PVC ZAROORI NAHI! E-AADHAAR PRINT VALID | 339 | 5.4 | 1 | 0 | 0 | 0 | 305 | [open](https://www.instagram.com/reel/DhRaHAvByME/) |

@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-24T11:00:10+00:00
+Updated 2026-12-24T11:02:43+00:00
 
-Reels made: 133. Posted: 121. Measured: 119.
+Reels made: 132. Posted: 120. Measured: 119.
 
 ## english: results by topic
 
@@ -125,7 +125,7 @@ Reels made: 133. Posted: 121. Measured: 119.
 | unlock_aadhaar | 16 | 536.3 |
 | resize_image_kb | 1 | 348.0 |
 | bank_statement_excel | 13 | 270.5 |
-| resize_photo_kb | 5 | 174.0 |
+| resize_photo_kb | 6 | 162.7 |
 | pdf_to_jpg | 1 | 157.0 |
 | general | 1 | 119.0 |
 | image_to_pdf | 2 | 96.5 |
@@ -139,7 +139,7 @@ Reels made: 133. Posted: 121. Measured: 119.
 | contrarian | 28 | 817.6 |
 | manual | 2 | 648.0 |
 | question | 35 | 522.8 |
-| problem | 14 | 229.4 |
+| problem | 15 | 221.1 |
 | story_open | 1 | 200.0 |
 | bold_claim | 1 | 157.0 |
 | how_to | 2 | 151.0 |
@@ -156,14 +156,14 @@ Reels made: 133. Posted: 121. Measured: 119.
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
-| news | 8 | 126.4 |
+| news | 9 | 124.1 |
 | magic_trick | 1 | 119.0 |
 
 ## hinglish: results by pace
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 61 | 567.7 |
+| natural | 62 | 560.3 |
 | calm | 7 | 417.6 |
 | brisk | 13 | 412.7 |
 
@@ -201,10 +201,9 @@ Reels made: 133. Posted: 121. Measured: 119.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-24 | hinglish | resize_image_kb | news | IGNOU JAN 2027: REGISTRATION SHURU |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhU8Suui7RC/) |
-| 2026-12-24 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = SIRF LAST 4 DIGITS | 508 | 4.8 | 4 | 0 | 4 | 0 |  | [open](https://www.instagram.com/reel/DhUTUG3uCoG/) |
-| 2026-12-24 | hinglish | bank_statement_excel | secret_answer | DOB NAHI! HDFC PASSWORD = CUSTOMER ID | 130 | 4.1 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhT-2X6B8T8/) |
-| 2026-12-23 | hinglish | resize_photo_kb | news | IGNOU ADMISSION: 15 FEB TAK APPLY KARO | 145 | 2.2 | 0 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DhSXXqpP1NF/) |
+| 2026-12-24 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = SIRF LAST 4 DIGITS | 514 | 4.8 | 5 | 0 | 4 | 0 |  | [open](https://www.instagram.com/reel/DhUTUG3uCoG/) |
+| 2026-12-24 | hinglish | bank_statement_excel | secret_answer | DOB NAHI! HDFC PASSWORD = CUSTOMER ID | 131 | 4.1 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhT-2X6B8T8/) |
+| 2026-12-23 | hinglish | resize_photo_kb | news | IGNOU ADMISSION: 15 FEB TAK APPLY KARO | 145 | 2.2 | 0 | 0 | 0 | 1 | 106 | [open](https://www.instagram.com/reel/DhSXXqpP1NF/) |
 | 2026-12-23 | hinglish | unlock_pdf | secret_answer | PAN number NAHI! e-PAN password: DDMMYYYY | 219 | 6.5 | 1 | 0 | 0 | 0 | 242 | [open](https://www.instagram.com/reel/DhRum70gscb/) |
 | 2026-12-23 | hinglish | id_card_print | secret_answer | PVC ZAROORI NAHI! E-AADHAAR PRINT VALID | 339 | 5.4 | 1 | 0 | 0 | 0 | 305 | [open](https://www.instagram.com/reel/DhRaHAvByME/) |
 | 2026-12-22 | hinglish | resize_photo_kb | news | CUET PG 2027: 11 JAN TAK APPLY | 40 | 1.4 | 0 | 0 | 0 | 0 | 25 | [open](https://www.instagram.com/reel/DhPy0ORRcUQ/) |

@@ -1,12 +1,12 @@
 # Live reel stats
 
-Updated 24 Dec 2026, 09:55 PM India time (refreshed about every 5 minutes)
+Updated 25 Dec 2026, 02:53 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-24 | IGNOU January 2027 ke UG, PG aur diploma courses k | 74 | +0 | 2.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhU8Suui7RC/) |
-| 2026-12-24 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 520 | +12 | 4.8 | 5 | 0 | 4 | 0 | [open](https://www.instagram.com/reel/DhUTUG3uCoG/) |
-| 2026-12-24 | HDFC NetBanking/app wale statement ka password: nu | 132 | +2 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhT-2X6B8T8/) |
+| 2026-12-24 | IGNOU January 2027 ke UG, PG aur diploma courses k | 103 | +29 | 2.3 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhU8Suui7RC/) |
+| 2026-12-24 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 522 | +2 | 4.8 | 5 | 0 | 4 | 0 | [open](https://www.instagram.com/reel/DhUTUG3uCoG/) |
+| 2026-12-24 | HDFC NetBanking/app wale statement ka password: nu | 133 | +1 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhT-2X6B8T8/) |
 | 2026-12-23 | IGNOU January 2027 admission shuru, apply karne ki | 145 | +0 | 2.2 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhSXXqpP1NF/) |
 | 2026-12-23 | e-PAN PDF password = date of birth, DDMMYYYY. PDF  | 219 | +0 | 6.5 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRum70gscb/) |
 | 2026-12-23 | PVC card nahi hai? UIDAI ke hisaab se e-Aadhaar bh | 339 | +0 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRaHAvByME/) |
@@ -30,7 +30,7 @@ Updated 24 Dec 2026, 09:55 PM India time (refreshed about every 5 minutes)
 | 2026-12-17 | Poora Aadhaar bhejna zaroori nahi. Masked Aadhaar  | 322 | +0 | 5.4 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhB9JoOMZ4f/) |
 | 2026-12-16 | GUJCET 2027 registration shuru, 30 December tak gu | 179 | +0 | 5.4 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhAWgKNp9G1/) |
 | 2026-12-16 | HDFC NetBanking/app statement ka password = numeri | 188 | +1 | 7.2 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg_tuUuAVDZ/) |
-| 2026-12-16 | e-PAN ka password = DOB in DDMMYYYY. 15 Aug 1990 - | 1618 | +3 | 9.4 | 7 | 0 | 0 | 8 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
+| 2026-12-16 | e-PAN ka password = DOB in DDMMYYYY. 15 Aug 1990 - | 1618 | +0 | 9.4 | 7 | 0 | 0 | 8 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
 | 2026-12-15 | NTA ne CUET PG 2027 candidates ke liye advisory ni | 165 | +0 | 5.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg9yCeFJ7Hu/) |
 | 2026-12-15 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 326 | +0 | 5.5 | 3 | 0 | 1 | 2 | [open](https://www.instagram.com/reel/Dg9Ip8hBIu9/) |
 | 2026-12-15 | Printout wala Aadhaar bhi utna hi valid hai. UIDAI | 286 | +0 | 7.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg8zonFKwX-/) |

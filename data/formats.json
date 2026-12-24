@@ -1,29 +1,5 @@
 {
   "learned": {
-    "good_news_for_owners": {
-      "description": "Open with a narrator calling out a group by what they already have (a scanned PDF, a heavy photo), with a bold headline panel. Then show the small change that makes their life easier, ending on a success panel.",
-      "from": "https://www.instagram.com/reel/DhLFzPHuj-5/",
-      "hook_pattern": "Good news for everyone who has [thing they already use]!",
-      "added": "2026-12-21T11:08:29+00:00"
-    },
-    "boring_but_make_it_fun": {
-      "description": "Narrator names a dull document with a playful twist ('your marksheet, but make it light as a feather'). Show the heavy, clumsy file shrinking or changing into the neat one in our 3D scene.",
-      "from": "https://www.instagram.com/reel/DhKo29CQsq6/",
-      "hook_pattern": "Your [boring thing], but make it [playful unexpected thing].",
-      "added": "2026-12-21T11:08:29+00:00"
-    },
-    "result_first_showcase": {
-      "description": "Start on the finished success panel (a clean passport photo, a 20 KB file accepted), then have the narrator rewind to show how the character got there in three beats.",
-      "from": "https://www.instagram.com/reel/DgxUeeABZ4C/",
-      "hook_pattern": "See how [named real result] was made with [tool].",
-      "added": "2026-12-21T11:08:29+00:00"
-    },
-    "paid_swap_search": {
-      "description": "Open on a character about to pay for a small file job, then have them type the need into our site, watch the free tool do it on a panel, and end with the money still in their pocket.",
-      "from": "https://www.instagram.com/reel/DhN3TpRBW5o/",
-      "hook_pattern": "A website that can help you replace [expensive thing]",
-      "added": "2026-12-22T00:57:28+00:00"
-    },
     "role_roll_call": {
       "description": "Have the narrator call out three characters by role, such as student, job seeker and office fresher, and give each one a single file problem and its fix.",
       "from": "https://www.instagram.com/reel/DhO-H53MUTt/",
@@ -59,6 +35,30 @@
       "from": "https://www.instagram.com/reel/DhPydItzZfR/",
       "hook_pattern": "Turn your [new year] [dull list] into a game",
       "added": "2026-12-23T10:49:30+00:00"
+    },
+    "mocked_then_proven": {
+      "description": "Have a character get teased for fussing over a small boring thing such as file size, then let the narrator show the moment that small thing saves them.",
+      "from": "https://www.instagram.com/reel/DhQHfe_xi1e/",
+      "hook_pattern": "They criticised me for talking about [unglamorous thing]. Here is why I still did.",
+      "added": "2026-12-24T00:57:22+00:00"
+    },
+    "two_kinds_of_people": {
+      "description": "Show two characters facing the same form, with the narrator contrasting how one struggles and how the other finishes cleanly.",
+      "from": "https://www.instagram.com/reel/DhNNq-RxnJa/",
+      "hook_pattern": "Some people [do the ordinary thing]. Others [do the upgraded version].",
+      "added": "2026-12-24T00:57:22+00:00"
+    },
+    "shelf_tour": {
+      "description": "Walk a character past shelves or doors that each hold one tool, with the narrator naming the job each does, and end on the one the character needed.",
+      "from": "https://www.instagram.com/reel/DhTIsGIhcUz/",
+      "hook_pattern": "This overlooked site is packed with [things you want]",
+      "added": "2026-12-24T00:57:22+00:00"
+    },
+    "one_step_question": {
+      "description": "Open with a character doubting that one small step can fix their form problem, then let the narrator answer by showing that step on screen.",
+      "from": "https://www.instagram.com/reel/Dgy6SBTR2YS/",
+      "hook_pattern": "Can one [tiny action] really fix [everyday headache]?",
+      "added": "2026-12-24T00:57:22+00:00"
     }
   }
 }

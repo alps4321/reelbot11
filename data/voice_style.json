@@ -1,24 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.09,
-      "pause_s": 0.38,
-      "lang": "en",
-      "per_k": 0.0
-    },
-    {
-      "wps": 3.08,
-      "pause_s": 0.4,
-      "lang": "en",
-      "per_k": 0.0
-    },
-    {
-      "wps": 3.59,
-      "pause_s": 0.32,
-      "lang": "en",
-      "per_k": 1.4
-    },
-    {
       "wps": 3.73,
       "pause_s": 0.26,
       "lang": "en",
@@ -239,10 +221,28 @@
       "pause_s": 0.32,
       "lang": "en",
       "per_k": 0.5
+    },
+    {
+      "wps": 1.81,
+      "pause_s": 0.88,
+      "lang": "ur",
+      "per_k": 1.9
+    },
+    {
+      "wps": 3.44,
+      "pause_s": 0.43,
+      "lang": "en",
+      "per_k": 0.5
+    },
+    {
+      "wps": 3.24,
+      "pause_s": 0.38,
+      "lang": "en",
+      "per_k": 0.5
     }
   ],
-  "notes": "Only one reel had speech: it starts instantly, holds about 3.4 words per second with short pauses of about 0.3 s roughly every 3 seconds, and ends on a single clipped word. No emphasis data was captured, so for our narrator we suggest, as our own judgement, stressing the error and the size limit and pausing just before the success panel.",
-  "updated": "2026-12-23T10:49:30+00:00",
+  "notes": "The one strong speech sample goes slowly (about 1.8 words per second), with long pauses and a rhetorical question to carry the weight, while the tool reels rush at 3.2 to 3.4 words per second with short pauses and little emphasis, and draw very little engagement, though that does not show pace is the cause. For our narration, try a brisk middle pace, pause just before the error and before the succ",
+  "updated": "2026-12-24T00:57:22+00:00",
   "words_per_second": 3.08,
   "pause_s": 0.38
 }

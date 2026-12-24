@@ -1,23 +1,5 @@
 {
   "learned": {
-    "role_roll_call": {
-      "description": "Have the narrator call out three characters by role, such as student, job seeker and office fresher, and give each one a single file problem and its fix.",
-      "from": "https://www.instagram.com/reel/DhO-H53MUTt/",
-      "hook_pattern": "New year, [N] skills to get ahead if you work as [role]",
-      "added": "2026-12-22T10:43:48+00:00"
-    },
-    "buyer_beware": {
-      "description": "Open with the narrator warning one specific group just before a high-stakes step, then show a character about to make the mistake, the check that catches it, and the fix.",
-      "from": "https://www.instagram.com/reel/DhP8HchOaL5/",
-      "hook_pattern": "People who are about to [do a high-stakes thing], be careful!",
-      "added": "2026-12-23T00:57:33+00:00"
-    },
-    "quiet_secret_demo": {
-      "description": "Have the narrator present the site as something too few people know about, while a character goes from a stuck file to a finished one in three visible steps, ending on a one-word verdict.",
-      "from": "https://www.instagram.com/reel/DgXu9apB621/",
-      "hook_pattern": "Not enough people are talking about this [website or tool]",
-      "added": "2026-12-23T00:57:33+00:00"
-    },
     "comment_from_character": {
       "description": "Open on an on-screen comment from one of our characters complaining about a file problem, then have the narrator tell how it gets solved, with each new comment marking the next beat.",
       "from": "https://www.instagram.com/reel/Dgz52jaPL9z/",
@@ -59,6 +41,24 @@
       "from": "https://www.instagram.com/reel/Dgy6SBTR2YS/",
       "hook_pattern": "Can one [tiny action] really fix [everyday headache]?",
       "added": "2026-12-24T00:57:22+00:00"
+    },
+    "check_it_yourself": {
+      "description": "Open with a character who believes they need someone else to find out or fix something about their own file, then have the narrator walk them through checking and fixing it on their phone, ending on the answer shown in a big panel.",
+      "from": "https://www.instagram.com/reel/DhU3j_5utTA/",
+      "hook_pattern": "You can now see [hidden thing that affects you] on your own phone",
+      "added": "2026-12-24T10:54:17+00:00"
+    },
+    "year_scoreboard": {
+      "description": "Have the narrator recap one student's or job seeker's year as a quick scoreboard, one file problem beaten per scene with a big number on screen, and save the biggest win for last.",
+      "from": "https://www.instagram.com/reel/DhUJU-ctpcO/",
+      "hook_pattern": "[Year]: the year [group you belong to] [big achievement]",
+      "added": "2026-12-24T10:54:17+00:00"
+    },
+    "season_meets_task": {
+      "description": "Set one of our tiny stories inside a current season or occasion, such as a foggy winter morning or New Year's Eve, and have the narrator tie the scenery to the file task the character must finish.",
+      "from": "https://www.instagram.com/reel/DhSAEnEFWyi/",
+      "hook_pattern": "[Familiar favourite] meets [seasonal setting]",
+      "added": "2026-12-24T10:54:17+00:00"
     }
   }
 }

@@ -1,65 +1,5 @@
 [
   {
-    "tool": "passport_photo",
-    "format": "hard_way_vs_easy_way",
-    "hook_en": "Photo studio: 150 rupees and a queue. Your phone: free in a minute.",
-    "hook_hinglish": "Studio mein 150 rupaye aur line. Phone mein free, ek minute mein.",
-    "angle": "One character waits in a studio queue while the other makes a passport photo at home with the tool. The panel shows the finished photo at the right size.",
-    "from": "https://www.instagram.com/reel/DhCRTtgJDIa/",
-    "added": "2026-12-18T00:58:34+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "rhyme_contrast_story",
-    "hook_en": "Ten files, one upload slot. Make them one.",
-    "hook_hinglish": "Das files, upload ka slot ek. Sabko ek bana do.",
-    "angle": "A character faces a form that accepts only one PDF. The narrator rhymes through the mess of files, then Merge PDF combines them into one and the file name shows on screen.",
-    "from": "https://www.instagram.com/reel/Dg899zozcyE/",
-    "added": "2026-12-18T00:58:34+00:00",
-    "used": 0
-  },
-  {
-    "tool": "bank_statement_excel",
-    "format": "boss_junior",
-    "hook_en": "Boss wants the bank statement in Excel by tonight. Don't type it.",
-    "hook_hinglish": "Boss ko raat tak bank statement Excel mein chahiye. Type mat karo.",
-    "angle": "A junior character stares at a 40-page PDF statement. One tool turns it into a clean Excel sheet, and the boss is surprised how fast it was.",
-    "from": "https://www.instagram.com/reel/DhDm4NxsQ39/",
-    "added": "2026-12-18T00:58:34+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "headline_stays_on_screen",
-    "hook_en": "Photo must be 20-50 KB. Yours is 3 MB. Do this.",
-    "hook_hinglish": "Photo 20-50 KB chahiye. Teri 3 MB ki hai. Yeh kar.",
-    "angle": "The size requirement stays on screen. A character's form is rejected, the photo is resized, and the success panel shows the KB.",
-    "from": "https://www.instagram.com/reel/DhDFegCRFD2/",
-    "added": "2026-12-18T00:58:34+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "good_news_bad_news",
-    "hook_en": "Bad news: your form just rejected your PDF. Good news: it takes 10 seconds to fix.",
-    "hook_hinglish": "Bad news: form ne aapka PDF reject kar diya. Good news: 10 second mein fix ho jayega.",
-    "angle": "A 3D student sees a red 'file too large, 4 MB' error on a deadline night, then shrinks the PDF under the limit and gets a green tick.",
-    "from": "https://www.instagram.com/reel/DgmvGbVxLkF/",
-    "added": "2026-12-18T10:02:06+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "not_your_fault_fix",
-    "hook_en": "Your photo isn't wrong. The form just wants 20 to 50 KB.",
-    "hook_hinglish": "Aapki photo galat nahi hai. Form ko bas 20 se 50 KB chahiye.",
-    "angle": "A character keeps getting 'photo size invalid'. The narrator explains that the rule is the problem, and a quick resize gives the green tick.",
-    "from": "https://www.instagram.com/reel/DghZnEWRFWa/",
-    "added": "2026-12-18T10:02:06+00:00",
-    "used": 0
-  },
-  {
     "tool": "bank_statement_excel",
     "format": "numbered_checklist_save",
     "hook_en": "5 things your bank statement can become in Excel, with no typing.",
@@ -797,6 +737,66 @@
     "angle": "A student walks past doors for photos to PDF, compressing and resizing, opening each as the form throws the next demand.",
     "from": "https://www.instagram.com/reel/DhTIsGIhcUz/",
     "added": "2026-12-24T00:57:22+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "check_it_yourself",
+    "hook_en": "Your own Aadhaar PDF is locked, and the key is something you already know.",
+    "hook_hinglish": "Apna hi Aadhaar PDF locked hai, aur chaabi tumhe pehle se pata hai.",
+    "angle": "A student is about to run to a cyber cafe, then learns the password is the first four letters of their name in capitals plus birth year, and unlocks the file on their phone.",
+    "from": "https://www.instagram.com/reel/DhU3j_5utTA/",
+    "added": "2026-12-24T10:54:17+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "year_scoreboard",
+    "hook_en": "2026 threw a lot of forms at you. One tiny signature nearly won.",
+    "hook_hinglish": "2026 mein kitne forms bhare, par ek chhota sa signature almost jeet gaya tha.",
+    "angle": "A year-end scoreboard of an aspirant's wins, where the last boss is a signature the form rejects until it is resized to 10-20 KB.",
+    "from": "https://www.instagram.com/reel/DhUJU-ctpcO/",
+    "added": "2026-12-24T10:54:17+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "season_meets_task",
+    "hook_en": "Foggy morning, studio shutter down, and your form needs a photo today.",
+    "hook_hinglish": "Bahar kohra, studio band, aur form ko photo aaj hi chahiye.",
+    "angle": "Wrapped in a blanket, a job seeker finds the photo studio shut and makes a passport photo at home from a phone picture against a plain wall.",
+    "from": "https://www.instagram.com/reel/DhSAEnEFWyi/",
+    "added": "2026-12-24T10:54:17+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "check_it_yourself",
+    "hook_en": "Before you blame the website for your failed upload, check this one number.",
+    "hook_hinglish": "Upload fail hua? Website ko kosne se pehle ye ek number check karo.",
+    "angle": "A character keeps retrying an upload until the narrator points out the file size against the form's limit, then compresses the PDF to fit.",
+    "from": "https://www.instagram.com/reel/DhU3j_5utTA/",
+    "added": "2026-12-24T10:54:17+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "boss_junior",
+    "hook_en": "Day one at work, and your boss wants seven files as one.",
+    "hook_hinglish": "Office ka pehla din, aur boss ko saat files ek mein chahiye.",
+    "angle": "A new joiner starts copy-pasting pages by hand until a senior shows how to merge the PDFs in the right order.",
+    "from": "https://www.instagram.com/reel/DhTe417M92A/",
+    "added": "2026-12-24T10:54:17+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "shelf_tour",
+    "hook_en": "Your marksheets are sitting in your gallery, and the form only takes PDF.",
+    "hook_hinglish": "Marksheet gallery mein padi hai, aur form bolta hai sirf PDF.",
+    "angle": "A character walks past a shelf of tools, each named with the problem it solves, and picks JPG to PDF to turn marksheet photos into one file.",
+    "from": "https://www.instagram.com/reel/Dg2oINOIh-k/",
+    "added": "2026-12-24T10:54:17+00:00",
     "used": 0
   }
 ]

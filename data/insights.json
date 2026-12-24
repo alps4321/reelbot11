@@ -1,85 +1,5 @@
 [
   {
-    "at": "2026-12-19T00:57:32+00:00",
-    "permalink": "https://www.instagram.com/reel/DhF2rQ5Rwbl/",
-    "why": "It leads with a money-saving deal (buy 1 get 1 free) aimed at an audience that cares about value. The question hook lets the viewer see themselves in it ('Do you watch many movies?'). Only the caption could be checked.",
-    "hook_pattern": "Do you do X a lot? Here's how to get Y for free",
-    "structure": [
-      "Ask a question the viewer says yes to",
-      "Reveal the free or cheaper deal",
-      "Explain the steps to get it",
-      "State the catch or limit"
-    ],
-    "visual": "Not visible. The frames weren't available.",
-    "speaking": "Unknown. Probably conversational, explaining how the offer works."
-  },
-  {
-    "at": "2026-12-19T00:57:32+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgqhho5M3Jv/",
-    "why": "It uses the same promise as Reel 1: learn a skill fast and save 5+ hours a week. Its numbers are weaker (1.2 per 1,000 followers), which suggests that repeating the promise with no new angle gets less engagement. Only the caption could be checked.",
-    "hook_pattern": "Learn these skills fast and save N hours every week",
-    "structure": [
-      "Promise the skill",
-      "Show the skill in action",
-      "Show the time saved"
-    ],
-    "visual": "Not visible. The frames weren't available.",
-    "speaking": "Unknown."
-  },
-  {
-    "at": "2026-12-19T00:57:32+00:00",
-    "permalink": "https://www.instagram.com/reel/DhE5U9hxn15/",
-    "why": "It is breaking news about a national figure, and the viewer reads it at once from the large caption (the headline) at the top of the frame. The headline stays on screen for the whole reel while the footage changes under it, so it gives context immediately. An official source and a high-stakes event ",
-    "hook_pattern": "Right after [event], [authority figure] does [urgent action]",
-    "structure": [
-      "A big headline sits at the top of the frame",
-      "Footage plays under it: wide shot, close-up, then a video-call view",
-      "An end card shows the follow links and site name"
-    ],
-    "visual": "Black background with a two-line serif headline (white, then yellow for the key phrase). Official photo and video footage sits below it. The logo is in the top-right corner, and the last frame is a wh",
-    "speaking": "Unknown, because there was no speech in the data. The headline is serious and formal."
-  },
-  {
-    "at": "2026-12-19T00:57:32+00:00",
-    "permalink": "https://www.instagram.com/reel/DgxRrgDB0_w/",
-    "why": "It has the highest engagement rate of the set (34.3 per 1,000 followers) on a small account, which suggests the content itself carried it, because there is no caption. Neither the frames nor the speech were available, so I can't say why.",
-    "hook_pattern": "Unknown (no caption or speech)",
-    "structure": [
-      "Unknown"
-    ],
-    "visual": "Not visible.",
-    "speaking": "Unknown."
-  },
-  {
-    "at": "2026-12-19T00:57:32+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgj6xNERs70/",
-    "why": "It names a hidden cost most people ignore (making charges) and promises a way to avoid it. That gave 1M views and 30.6 per 1,000 followers. Only the caption could be checked.",
-    "hook_pattern": "How to buy X without paying the hidden Y",
-    "structure": [
-      "Name the hidden charge",
-      "Say that you can avoid it",
-      "Show the way",
-      "Give the disclaimer"
-    ],
-    "visual": "Not visible. The frames weren't available.",
-    "speaking": "Unknown. Likely explanatory."
-  },
-  {
-    "at": "2026-12-19T09:37:17+00:00",
-    "permalink": "https://www.instagram.com/reel/DhHCgtjsGKa/",
-    "why": "It opens on a relatable pain (37 tabs open, still lost) that every desk worker feels, then promises a single small 'hack' that fixes it. The relatable POV makes viewers self-identify before any tip is given.",
-    "hook_pattern": "POV: You have [painful relatable number] of [things] and still can't [simple goal]. Here's the one hack that fixes it.",
-    "structure": [
-      "POV line naming a relatable mess with an exact number",
-      "Show the cluttered problem",
-      "Reveal one simple hack as the fix",
-      "Show the calmer result",
-      "Invite viewer to follow for more shortcuts"
-    ],
-    "visual": "Screen recording of a cluttered workspace turning into a tidy one, with a big text overlay of the POV line.",
-    "speaking": "Quick, conversational, a beat of exasperation on the problem and a lighter, relieved tone on the fix."
-  },
-  {
     "at": "2026-12-19T09:37:17+00:00",
     "permalink": "https://www.instagram.com/reel/Dg8eF7hM5YW/",
     "why": "A fixed-size list ('16 functions') with a fear-of-falling-behind promise ('stay competitive') gives a clear payoff and a reason to save. The numbered list is easy to skim and bookmark.",
@@ -843,5 +763,83 @@
     ],
     "visual": "Not available, no frames for this reel.",
     "speaking": "Not available, no speech or video."
+  },
+  {
+    "at": "2026-12-24T10:54:17+00:00",
+    "permalink": "https://www.instagram.com/reel/DhU3j_5utTA/",
+    "why": "Judging by the caption alone (no frames or speech), it offers to show people something that affects them and feels hidden, where village funds are spent, and says they can check it on their own phone. It has the highest engagement rate in this set at 14.7 per 1,000 followers.",
+    "hook_pattern": "You can now see [hidden thing that affects you] on your own phone",
+    "structure": [
+      "Name something people care about but assume they cannot check",
+      "Promise it can be checked on the phone",
+      "Likely a walkthrough of where to look (inferred, video not available)",
+      "Ask viewers to follow for more useful information"
+    ],
+    "visual": "Not available: no frames for this reel.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-24T10:54:17+00:00",
+    "permalink": "https://www.instagram.com/reel/DhUJU-ctpcO/",
+    "why": "It turns a year into a fast scoreboard of big numbers tied to national pride, one achievement per picture, so each cut is a new reward. The caption then asks viewers to pick their proudest moment, which invites comments.",
+    "hook_pattern": "[Year]: the year [group you belong to] [big achievement]",
+    "structure": [
+      "A short teaser line over medal ceremony footage",
+      "Title card naming the year and the claim",
+      "One achievement per shot with a large number",
+      "A 'first ever' moment as a high point",
+      "Caption asks which moment made you proudest"
+    ],
+    "visual": "Black background with real event photos and footage, large white numbers with italic subtitles, a gold title card and a small logo in the top corner.",
+    "speaking": "No speech captured; the on-screen text carries the story, one short line per shot."
+  },
+  {
+    "at": "2026-12-24T10:54:17+00:00",
+    "permalink": "https://www.instagram.com/reel/DhTe417M92A/",
+    "why": "The caption frames a list as help the creator wishes they had received on day one, which suits anyone starting something new. The response was weak (0.5 per 1,000 followers), so treat it as a hook to test and not as proof.",
+    "hook_pattern": "The [N] [things] I wish someone had given me on day one",
+    "structure": [
+      "Day-one regret hook",
+      "A numbered list of shortcuts (inferred from the caption)",
+      "Comment keyword offer, which we cannot use"
+    ],
+    "visual": "Not available: no frames for this reel.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-24T10:54:17+00:00",
+    "permalink": "https://www.instagram.com/reel/DhTLo8-vnZX/",
+    "why": "This cannot be judged: there is no caption, speech or frames, and engagement was modest at 3.4 per 1,000 followers.",
+    "hook_pattern": "Unknown",
+    "structure": [],
+    "visual": "Not available: no frames for this reel.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-24T10:54:17+00:00",
+    "permalink": "https://www.instagram.com/reel/DhSAEnEFWyi/",
+    "why": "Judging by the caption alone, it pairs two things people already love, the Vande Bharat train and Kashmir snow, into one seasonal scene that is pleasant to watch and easy to share.",
+    "hook_pattern": "[Familiar favourite] meets [seasonal setting]",
+    "structure": [
+      "Name the pairing",
+      "Let the seasonal scenery play (inferred)",
+      "Close on the journey as the payoff"
+    ],
+    "visual": "Not available: no frames; the caption describes a train in a snowy Kashmir landscape.",
+    "speaking": "No speech captured."
+  },
+  {
+    "at": "2026-12-24T10:54:17+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg2oINOIh-k/",
+    "why": "The hook promises hidden websites and the screen recording shows many options at once, but the narration stays generic and never solves one concrete problem, which is a likely reason for its very low response.",
+    "hook_pattern": "Underrated [websites] you need to know",
+    "structure": [
+      "Curiosity hook about underrated websites",
+      "'Did you know' line with the money-saving promise",
+      "List of categories to browse",
+      "One-word sign-off"
+    ],
+    "visual": "Off-white paper background, a cartoon fox and bold black and green hook text at the start, then a zooming screen recording of a website directory with one-word captions.",
+    "speaking": "Brisk at about 3 words per second with short pauses of 0.36 s, starting instantly, in an even promotional tone."
   }
 ]

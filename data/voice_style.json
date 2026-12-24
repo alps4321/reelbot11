@@ -1,12 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.73,
-      "pause_s": 0.26,
-      "lang": "en",
-      "per_k": 9.6
-    },
-    {
       "wps": 2.9,
       "pause_s": 0.36,
       "lang": "en",
@@ -239,10 +233,16 @@
       "pause_s": 0.38,
       "lang": "en",
       "per_k": 0.5
+    },
+    {
+      "wps": 2.97,
+      "pause_s": 0.36,
+      "lang": "en",
+      "per_k": 0.5
     }
   ],
-  "notes": "The one strong speech sample goes slowly (about 1.8 words per second), with long pauses and a rhetorical question to carry the weight, while the tool reels rush at 3.2 to 3.4 words per second with short pauses and little emphasis, and draw very little engagement, though that does not show pace is the cause. For our narration, try a brisk middle pace, pause just before the error and before the succ",
-  "updated": "2026-12-24T00:57:22+00:00",
+  "notes": "Only one of these reels had captured speech: it starts at once and runs at about 3 words per second with short 0.36 s pauses, and it performed poorly, so it is not evidence of what the best speakers do. For our narrator, I suggest (as a judgement, not a finding from this data) a similar brisk pace, with a short pause after the hook and emphasis on the file limit and the moment of success.",
+  "updated": "2026-12-24T10:54:17+00:00",
   "words_per_second": 3.08,
   "pause_s": 0.38
 }

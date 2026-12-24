@@ -33585,7 +33585,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "10:30",
     "metrics": {
@@ -33657,6 +33658,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 6,
+        "avg_watch_s": 5.5
+      },
+      {
+        "at": "2026-12-24T02:22:50+00:00",
+        "hours": 168,
+        "views": 454,
+        "reach": 398,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 5.5
       }
     ]
@@ -35126,7 +35138,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "10:30",
     "metrics": {
@@ -35136,8 +35149,8 @@
       "comments": 0,
       "shares": 1,
       "saved": 0,
-      "avg_watch_s": 7.0,
-      "views_last_hour": 0
+      "total_interactions": 8,
+      "avg_watch_s": 7.0
     },
     "history": [
       {
@@ -35179,6 +35192,18 @@
       {
         "at": "2026-12-22T07:08:25+00:00",
         "hours": 72,
+        "views": 1108,
+        "reach": 890,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saved": 0,
+        "total_interactions": 8,
+        "avg_watch_s": 7.0
+      },
+      {
+        "at": "2026-12-24T06:51:23+00:00",
+        "hours": 120,
         "views": 1108,
         "reach": 890,
         "likes": 7,
@@ -36526,7 +36551,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "10:30",
     "metrics": {
@@ -36536,8 +36562,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 5.9,
-      "views_last_hour": 0
+      "total_interactions": 2,
+      "avg_watch_s": 5.9
     },
     "history": [
       {
@@ -36567,6 +36593,18 @@
       {
         "at": "2026-12-23T06:40:32+00:00",
         "hours": 48,
+        "views": 275,
+        "reach": 216,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "avg_watch_s": 5.9
+      },
+      {
+        "at": "2026-12-24T06:51:23+00:00",
+        "hours": 72,
         "views": 275,
         "reach": 216,
         "likes": 2,
@@ -37227,18 +37265,19 @@
     "posted_at": "2026-12-22T05:00:15+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 165,
-      "reach": 136,
+      "views": 166,
+      "reach": 137,
       "likes": 3,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 7.2,
-      "views_last_hour": 0
+      "total_interactions": 3,
+      "avg_watch_s": 7.2
     },
     "history": [
       {
@@ -37258,6 +37297,18 @@
         "hours": 24,
         "views": 165,
         "reach": 136,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 3,
+        "avg_watch_s": 7.2
+      },
+      {
+        "at": "2026-12-24T06:51:24+00:00",
+        "hours": 48,
+        "views": 166,
+        "reach": 137,
         "likes": 3,
         "comments": 0,
         "shares": 0,
@@ -37952,18 +38003,19 @@
     "permalink": "https://www.instagram.com/reel/DhRum70gscb/",
     "posted_at": "2026-12-23T05:00:10+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 215,
-      "reach": 159,
+      "views": 219,
+      "reach": 163,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 6.5,
-      "views_last_hour": 0
+      "total_interactions": 1,
+      "avg_watch_s": 6.5
     },
     "history": [
       {
@@ -37975,6 +38027,18 @@
         "comments": 0,
         "shares": 0,
         "saved": 0,
+        "avg_watch_s": 6.5
+      },
+      {
+        "at": "2026-12-24T06:51:24+00:00",
+        "hours": 24,
+        "views": 219,
+        "reach": 163,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
         "avg_watch_s": 6.5
       }
     ]

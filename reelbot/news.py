@@ -60,7 +60,9 @@ def pick(cfg, items=None):
     """At most one news item an ordinary Indian must act on, with the tool that helps. None if nothing fits."""
     if not claude.available(cfg):
         return None
-    used = set(store.read("news_used", []))
+    used_list = store.read("news_used", [])
+    used = set(used_list)
+    recent = "\n".join(f"- {t}" for t in used_list[-6:]) or "- (none)"
     items = [i for i in (items if items is not None else fetch()) if i["title"] not in used]
     if not items:
         print("news: no fresh headlines from trusted outlets")
@@ -81,6 +83,8 @@ Pick at most ONE headline that:
    (a new rule, a deadline, a new way to download or update, an exam form opening), and
 2. one of our tools genuinely helps with (making a PDF, compressing, resizing a photo, unlocking, converting...).
 Skip politics, crime, scams without an action, stock or market news, opinion pieces and anything unclear.
+Also skip any headline about the same story as one of our recent news reels, even from another outlet:
+{recent}
 
 Rules for what you write:
 - "fact": one plain sentence saying ONLY what the headline says. No dates, amounts or rules that are not in it.

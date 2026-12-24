@@ -1,14 +1,15 @@
 # Live reel stats
 
-Updated 24 Dec 2026, 02:35 PM India time (refreshed about every 5 minutes)
+Updated 24 Dec 2026, 09:55 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-24 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 508 | +0 | 4.8 | 4 | 0 | 4 | 0 | [open](https://www.instagram.com/reel/DhUTUG3uCoG/) |
-| 2026-12-24 | HDFC NetBanking/app wale statement ka password: nu | 130 | +52 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhT-2X6B8T8/) |
+| 2026-12-24 | IGNOU January 2027 ke UG, PG aur diploma courses k | 74 | +0 | 2.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhU8Suui7RC/) |
+| 2026-12-24 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 520 | +12 | 4.8 | 5 | 0 | 4 | 0 | [open](https://www.instagram.com/reel/DhUTUG3uCoG/) |
+| 2026-12-24 | HDFC NetBanking/app wale statement ka password: nu | 132 | +2 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhT-2X6B8T8/) |
 | 2026-12-23 | IGNOU January 2027 admission shuru, apply karne ki | 145 | +0 | 2.2 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhSXXqpP1NF/) |
 | 2026-12-23 | e-PAN PDF password = date of birth, DDMMYYYY. PDF  | 219 | +0 | 6.5 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRum70gscb/) |
-| 2026-12-23 | PVC card nahi hai? UIDAI ke hisaab se e-Aadhaar bh | 339 | +1 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRaHAvByME/) |
+| 2026-12-23 | PVC card nahi hai? UIDAI ke hisaab se e-Aadhaar bh | 339 | +0 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRaHAvByME/) |
 | 2026-12-22 | CUET PG 2027 registration open hai, 11 January tak | 40 | +0 | 1.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhPy0ORRcUQ/) |
 | 2026-12-22 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 166 | +0 | 7.2 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhPKEKYgFsW/) |
 | 2026-12-22 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 359 | +0 | 5.9 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhO1GqsM1I-/) |
@@ -44,7 +45,7 @@ Updated 24 Dec 2026, 02:35 PM India time (refreshed about every 5 minutes)
 | 2026-12-11 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 625 | +0 | 9.2 | 19 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DgzvmA3hW7T/) |
 | 2026-12-11 | Front and back on one A4 page. Easy. Who needs thi | 165 | +0 | 6.9 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgzHWVkAZn9/) |
 | 2026-12-11 | HDFC NetBanking ya app se download ki statement ka | 304 | +0 | 5.9 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgy48c_TXA4/) |
-| 2026-12-10 | e-PAN ka password = DOB as DDMMYYYY. Save kar lo!  | 1979 | +1 | 9.3 | 20 | 0 | 3 | 17 | [open](https://www.instagram.com/reel/DgxLhXUiIHk/) |
+| 2026-12-10 | e-PAN ka password = DOB as DDMMYYYY. Save kar lo!  | 1979 | +0 | 9.3 | 20 | 0 | 3 | 17 | [open](https://www.instagram.com/reel/DgxLhXUiIHk/) |
 | 2026-12-10 | Excel sheet to clean PDF, free and instantly. Papp | 166 | +0 | 5.1 | 6 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgwiLCzJzIc/) |
 | 2026-12-10 | Printout wala Aadhaar nakli nahi hota. UIDAI ke hi | 1792 | +0 | 9.8 | 19 | 0 | 9 | 11 | [open](https://www.instagram.com/reel/DgwUHoDy_-S/) |
 | 2026-12-09 | Aadhaar PDF ka password: naam ke pehle 4 CAPITAL l | 231 | +0 | 7.0 | 1 | 0 | 1 | 2 | [open](https://www.instagram.com/reel/DgumBkWo5yK/) |
@@ -53,4 +54,3 @@ Updated 24 Dec 2026, 02:35 PM India time (refreshed about every 5 minutes)
 | 2026-12-08 | HDFC NetBanking ya app se download ki statement ka | 302 | +0 | 7.3 | 3 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgsBfjgKPE9/) |
 | 2026-12-08 | Pappu ka Aadhaar PDF khula 1 minute pehle! Passwor | 179 | +0 | 5.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgrYG7CseSv/) |
 | 2026-12-08 | e-PAN PDF ka password PAN number nahi, apni date o | 261 | +0 | 7.2 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgrKPTRq8Z7/) |
-| 2026-12-07 | Aadhaar PDF ka password: pehle 4 letters CAPITAL + | 316 | +0 | 8.0 | 0 | 0 | 0 | 4 | [open](https://www.instagram.com/reel/DgpdEgGtMTV/) |

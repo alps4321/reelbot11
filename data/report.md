@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-25T11:00:15+00:00
+Updated 2026-12-25T11:09:39+00:00
 
-Reels made: 136. Posted: 124. Measured: 121.
+Reels made: 136. Posted: 124. Measured: 122.
 
 ## english: results by topic
 
@@ -123,9 +123,9 @@ Reels made: 136. Posted: 124. Measured: 121.
 | unlock_pdf | 15 | 806.5 |
 | id_card_print | 27 | 653.8 |
 | unlock_aadhaar | 16 | 536.3 |
-| resize_image_kb | 1 | 348.0 |
 | bank_statement_excel | 14 | 259.4 |
-| resize_photo_kb | 6 | 162.7 |
+| resize_image_kb | 2 | 213.0 |
+| resize_photo_kb | 6 | 162.5 |
 | pdf_to_jpg | 1 | 157.0 |
 | general | 1 | 119.0 |
 | image_to_pdf | 2 | 96.5 |
@@ -139,7 +139,7 @@ Reels made: 136. Posted: 124. Measured: 121.
 | contrarian | 29 | 793.3 |
 | manual | 2 | 648.0 |
 | question | 36 | 522.3 |
-| problem | 15 | 221.1 |
+| problem | 16 | 212.1 |
 | story_open | 1 | 200.0 |
 | bold_claim | 1 | 157.0 |
 | how_to | 2 | 151.0 |
@@ -156,14 +156,14 @@ Reels made: 136. Posted: 124. Measured: 121.
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
-| news | 9 | 124.1 |
+| news | 10 | 119.4 |
 | magic_trick | 1 | 119.0 |
 
 ## hinglish: results by pace
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 64 | 552.4 |
+| natural | 65 | 545.1 |
 | calm | 7 | 417.6 |
 | brisk | 13 | 412.7 |
 
@@ -203,12 +203,12 @@ Reels made: 136. Posted: 124. Measured: 121.
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-25 | hinglish | resize_photo_kb | news | MPPSC: 361 POSTS, REGISTRATION 26 DEC SE |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhXhNKwoO8E/) |
-| 2026-12-25 | hinglish | unlock_aadhaar | secret_answer | AADHAAR PASSWORD = NAAM KE 4 + YYYY |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhW4FkAAysH/) |
+| 2026-12-25 | hinglish | unlock_aadhaar | secret_answer | AADHAAR PASSWORD = NAAM KE 4 + YYYY | 678 | 5.3 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhW4FkAAysH/) |
 | 2026-12-25 | hinglish | id_card_print | secret_answer | PRINT NAKLI NAHI! E-AADHAAR VALID HAI | 249 | 6.9 | 0 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DhWjXFZR4jt/) |
-| 2026-12-24 | hinglish | resize_image_kb | news | IGNOU JAN 2027: REGISTRATION SHURU | 103 | 2.3 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhU8Suui7RC/) |
+| 2026-12-24 | hinglish | resize_image_kb | news | IGNOU JAN 2027: REGISTRATION SHURU | 112 | 2.2 | 0 | 0 | 0 | 0 | 78 | [open](https://www.instagram.com/reel/DhU8Suui7RC/) |
 | 2026-12-24 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = SIRF LAST 4 DIGITS | 524 | 4.8 | 5 | 0 | 4 | 0 | 505 | [open](https://www.instagram.com/reel/DhUTUG3uCoG/) |
 | 2026-12-24 | hinglish | bank_statement_excel | secret_answer | DOB NAHI! HDFC PASSWORD = CUSTOMER ID | 134 | 4.0 | 0 | 0 | 0 | 0 | 115 | [open](https://www.instagram.com/reel/DhT-2X6B8T8/) |
-| 2026-12-23 | hinglish | resize_photo_kb | news | IGNOU ADMISSION: 15 FEB TAK APPLY KARO | 145 | 2.2 | 0 | 0 | 0 | 1 | 106 | [open](https://www.instagram.com/reel/DhSXXqpP1NF/) |
+| 2026-12-23 | hinglish | resize_photo_kb | news | IGNOU ADMISSION: 15 FEB TAK APPLY KARO | 145 | 2.2 | 0 | 0 | 0 | 1 | 105 | [open](https://www.instagram.com/reel/DhSXXqpP1NF/) |
 | 2026-12-23 | hinglish | unlock_pdf | secret_answer | PAN number NAHI! e-PAN password: DDMMYYYY | 219 | 6.5 | 1 | 0 | 0 | 0 | 241 | [open](https://www.instagram.com/reel/DhRum70gscb/) |
 | 2026-12-23 | hinglish | id_card_print | secret_answer | PVC ZAROORI NAHI! E-AADHAAR PRINT VALID | 339 | 5.4 | 1 | 0 | 0 | 0 | 305 | [open](https://www.instagram.com/reel/DhRaHAvByME/) |
 | 2026-12-22 | hinglish | resize_photo_kb | news | CUET PG 2027: 11 JAN TAK APPLY | 40 | 1.4 | 0 | 0 | 0 | 0 | 25 | [open](https://www.instagram.com/reel/DhPy0ORRcUQ/) |

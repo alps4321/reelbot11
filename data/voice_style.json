@@ -1,24 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.52,
-      "pause_s": 0.38,
-      "lang": "hi",
-      "per_k": 4.5
-    },
-    {
-      "wps": 3.63,
-      "pause_s": 0.27,
-      "lang": "en",
-      "per_k": 3.7
-    },
-    {
-      "wps": 3.11,
-      "pause_s": 0.26,
-      "lang": "hi",
-      "per_k": 0.4
-    },
-    {
       "wps": 2.43,
       "pause_s": 0.0,
       "lang": "hi",
@@ -239,10 +221,28 @@
       "pause_s": 0.46,
       "lang": "en",
       "per_k": 0.5
+    },
+    {
+      "wps": 2.84,
+      "pause_s": 11.02,
+      "lang": "hi",
+      "per_k": 11.7
+    },
+    {
+      "wps": 3.4,
+      "pause_s": 0.46,
+      "lang": "en",
+      "per_k": 0.5
+    },
+    {
+      "wps": 3.41,
+      "pause_s": 0.3,
+      "lang": "en",
+      "per_k": 0.5
     }
   ],
-  "notes": "Only two reels had speech, both from one account with weak response: they start talking at 0.0 s, run at about 3.1 to 3.4 words/s with short pauses of roughly 0.4 to 0.5 s, and end on a clipped one-word sign-off. For our narrator, keep that immediate start and brisk pace, and as our own suggestion, pause just before the result appears and stress the number that matters, such as the KB limit.",
-  "updated": "2026-12-25T00:57:42+00:00",
-  "words_per_second": 3.11,
-  "pause_s": 0.38
+  "notes": "The two English demo reels run at about 3.4 words per second with pauses under half a second and end on one clipped word, while the Hindi greeting is slower at 2.84 and warmer, though these numbers alone don't show which pace performs better. For ours, try a brisk Hinglish pace, a short beat right after the hook and before the success moment, and stress on the problem word and the size limit.",
+  "updated": "2026-12-25T11:02:22+00:00",
+  "words_per_second": 3.01,
+  "pause_s": 0.41
 }

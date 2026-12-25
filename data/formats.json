@@ -1,17 +1,5 @@
 {
   "learned": {
-    "two_kinds_of_people": {
-      "description": "Show two characters facing the same form, with the narrator contrasting how one struggles and how the other finishes cleanly.",
-      "from": "https://www.instagram.com/reel/DhNNq-RxnJa/",
-      "hook_pattern": "Some people [do the ordinary thing]. Others [do the upgraded version].",
-      "added": "2026-12-24T00:57:22+00:00"
-    },
-    "shelf_tour": {
-      "description": "Walk a character past shelves or doors that each hold one tool, with the narrator naming the job each does, and end on the one the character needed.",
-      "from": "https://www.instagram.com/reel/DhTIsGIhcUz/",
-      "hook_pattern": "This overlooked site is packed with [things you want]",
-      "added": "2026-12-24T00:57:22+00:00"
-    },
     "one_step_question": {
       "description": "Open with a character doubting that one small step can fix their form problem, then let the narrator answer by showing that step on screen.",
       "from": "https://www.instagram.com/reel/Dgy6SBTR2YS/",
@@ -59,6 +47,18 @@
       "from": "https://www.instagram.com/reel/DgskwUeBmt8/",
       "hook_pattern": "Did you know this website lets you turn [input] into [better output] in seconds?",
       "added": "2026-12-25T00:57:42+00:00"
+    },
+    "festive_wish_lesson": {
+      "description": "Have the narrator open with a seasonal wish, state one simple idea about helping someone, then show one character using a tool to sort out another character's file as that idea in action, narrating all the way through.",
+      "from": "https://www.instagram.com/reel/DhW09jKu7p6/",
+      "hook_pattern": "Warm [occasion] wish, then 'there's a line that says [one idea worth passing on]'",
+      "added": "2026-12-25T11:02:22+00:00"
+    },
+    "pinned_headline_story": {
+      "description": "Keep one plain headline naming the task and the moment on screen for the whole reel, and let the narrator walk through a single continuous 3D scene underneath it from problem to finished file.",
+      "from": "https://www.instagram.com/reel/DhXDdrvxMCS/",
+      "hook_pattern": "[Who] does [what] on [today's occasion], pinned on screen throughout",
+      "added": "2026-12-25T11:02:22+00:00"
     }
   }
 }

@@ -1,75 +1,5 @@
 [
   {
-    "tool": "merge_pdf",
-    "format": "headline_stays_on_screen",
-    "hook_en": "Last date tonight: one PDF, five documents.",
-    "hook_hinglish": "Aaj last date hai: ek PDF, paanch documents.",
-    "angle": "A big headline stays on screen while the character merges five scattered documents into one file before the deadline.",
-    "from": "https://www.instagram.com/reel/DhE5U9hxn15/",
-    "added": "2026-12-19T00:57:32+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "do_you_often_freebie",
-    "hook_en": "Do you keep opening your Aadhaar PDF? Here's the password trick.",
-    "hook_hinglish": "Aadhaar PDF baar baar kholte ho? Password ka trick yeh hai.",
-    "angle": "A character is locked out of the Aadhaar PDF before a form, and the free tool opens it.",
-    "from": "https://www.instagram.com/reel/DhF2rQ5Rwbl/",
-    "added": "2026-12-19T00:57:32+00:00",
-    "used": 0
-  },
-  {
-    "tool": "bank_statement_excel",
-    "format": "hours_saved_promise",
-    "hook_en": "Five hours of typing your bank statement into Excel. Or one step.",
-    "hook_hinglish": "Bank statement Excel mein type karne mein paanch ghante. Ya sirf ek step.",
-    "angle": "A character retypes a statement row by row, while a friend converts the PDF to Excel instantly.",
-    "from": "https://www.instagram.com/reel/DhFKViIJmsc/",
-    "added": "2026-12-19T00:57:32+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "hidden_cost_avoided",
-    "hook_en": "One signature, rejected three times. The size was the problem.",
-    "hook_hinglish": "Ek signature, teen baar reject hua. Problem size ki thi.",
-    "angle": "A student's signature keeps being rejected on a form portal until it is resized to 10-20 KB.",
-    "from": "https://www.instagram.com/reel/Dgj6xNERs70/",
-    "added": "2026-12-19T00:57:32+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "pov_clutter_fix",
-    "hook_en": "POV: Your PDF is 8 MB, the portal says 200 KB max, and the deadline is tonight.",
-    "hook_hinglish": "POV: Aapka PDF 8 MB ka hai, portal bol raha hai 200 KB max, aur deadline aaj raat hai.",
-    "angle": "A student's giant PDF bounces off an upload page again and again until one compress step shrinks it to size and the green tick appears.",
-    "from": "https://www.instagram.com/reel/DhHCgtjsGKa/",
-    "added": "2026-12-19T09:37:17+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "numbered_checklist_save",
-    "hook_en": "5 documents every job application form asks for, in one single PDF.",
-    "hook_hinglish": "Job form ke 5 documents jo ek hi PDF mein chahiye, bas itna karo.",
-    "angle": "A job seeker has resume, marksheet, Aadhaar, photo and certificate as five files. Narrator counts them off, then merges them into one, and tells viewers to save it for their next form.",
-    "from": "https://www.instagram.com/reel/Dg8eF7hM5YW/",
-    "added": "2026-12-19T09:37:17+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "dream_made_real",
-    "hook_en": "Always wished you could skip the photo studio queue? Make your passport photo at home.",
-    "hook_hinglish": "Photo studio ki line se bachna tha? Ghar baithe apni passport photo banao.",
-    "angle": "A character is about to leave for a studio in the heat, then makes a clean, correctly sized passport photo from a selfie in seconds.",
-    "from": "https://www.instagram.com/reel/Dg9w5ALBYGz/",
-    "added": "2026-12-19T09:37:17+00:00",
-    "used": 0
-  },
-  {
     "tool": "unlock_aadhaar",
     "format": "warning_then_protection",
     "hook_en": "Careful! Your Aadhaar PDF will not open on the form site until you do this.",
@@ -797,6 +727,76 @@
     "angle": "A student with scattered marksheet photos picks, arranges and converts them into a single file for an application.",
     "from": "https://www.instagram.com/reel/DgskwUeBmt8/",
     "added": "2026-12-25T00:57:42+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "pinned_headline_story",
+    "hook_en": "Your photo is fine. Its size is what the form hates.",
+    "hook_hinglish": "Photo bilkul theek hai, form ko bas uska size pasand nahi.",
+    "angle": "Under a pinned 'Photo must be 20-50 KB' headline, a student's upload keeps bouncing until the photo is resized and goes green.",
+    "from": "https://www.instagram.com/reel/DhXDdrvxMCS/",
+    "added": "2026-12-25T11:02:22+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "hidden_site_reveal",
+    "hook_en": "One tiny signature can stall your whole form.",
+    "hook_hinglish": "Ek chhota sa signature poora form atka sakta hai.",
+    "angle": "A job seeker has filled every field, but the signature file is too big, and the site brings it into the 10-20 KB range.",
+    "from": "https://www.instagram.com/reel/DgnLRXOBtcJ/",
+    "added": "2026-12-25T11:02:22+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "festive_wish_lesson",
+    "hook_en": "Merry Christmas! Gift your stuck friend a smaller PDF.",
+    "hook_hinglish": "Merry Christmas! Atke hue dost ko ek chhoti PDF gift karo.",
+    "angle": "One friend is missing the party over a 'file too large' error, and the other compresses the PDF as a Christmas gift.",
+    "from": "https://www.instagram.com/reel/DhW09jKu7p6/",
+    "added": "2026-12-25T11:02:22+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "secret_answer",
+    "hook_en": "Your Aadhaar PDF is asking for a password you already know.",
+    "hook_hinglish": "Aadhaar PDF jo password maang rahi hai, woh tumhe pehle se pata hai.",
+    "angle": "A character guesses wrong, learns it is the first four letters of the name in capitals plus birth year, then saves an unlocked copy of their own Aadhaar.",
+    "from": "https://www.instagram.com/reel/DhWw4wZlv2W/",
+    "added": "2026-12-25T11:02:22+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "three_verb_demo",
+    "hook_en": "Five marksheets, one upload box. Now what?",
+    "hook_hinglish": "Paanch marksheet, upload box sirf ek. Ab kya?",
+    "angle": "A student adds the files, arranges them in order and downloads one combined PDF.",
+    "from": "https://www.instagram.com/reel/Dgc0Hu7hzI-/",
+    "added": "2026-12-25T11:02:22+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "season_meets_task",
+    "hook_en": "Holiday mode on, and the form suddenly wants a PDF.",
+    "hook_hinglish": "Chhutti ka mood on tha, aur form ne PDF maang li.",
+    "angle": "A student at a Christmas gathering has only phone photos of certificates, turns them into one PDF and gets back to the cake.",
+    "from": "https://www.instagram.com/reel/DhWw4wZlv2W/",
+    "added": "2026-12-25T11:02:22+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "deadline_story",
+    "hook_en": "Studio shut for the holiday, form still open. Photo?",
+    "hook_hinglish": "Holiday pe studio band, form khula hai. Photo kahan se?",
+    "angle": "A job seeker finds the photo studio closed and makes a passport-size photo from a phone picture before submitting.",
+    "from": "https://www.instagram.com/reel/DhVbcOUPxy4/",
+    "added": "2026-12-25T11:02:22+00:00",
     "used": 0
   }
 ]

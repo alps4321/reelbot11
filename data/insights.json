@@ -1,90 +1,5 @@
 [
   {
-    "at": "2026-12-20T00:57:57+00:00",
-    "permalink": "https://www.instagram.com/reel/DhJDigzMMJm/",
-    "why": "It names a single, visual end result (a speedometer gauge) that people want to copy. The racing emojis add energy. It did only about half as well as her other reel, probably because the result is decorative and doesn't solve a pressing problem.",
-    "hook_pattern": "Build a [impressive-looking thing] in [tool]",
-    "structure": [
-      "Name the finished object in the hook",
-      "Show the end result first",
-      "Walk through the build step by step",
-      "Reveal the finished thing working"
-    ],
-    "visual": "Screen recording of the build, with the finished gauge as the payoff. (Inferred from the caption.)",
-    "speaking": "Unknown, because there was no speech. Caption is short and playful."
-  },
-  {
-    "at": "2026-12-20T00:57:57+00:00",
-    "permalink": "https://www.instagram.com/reel/DhGOLj_R-_j/",
-    "why": "A big number (360 kg, 5.4 billion rupees) and national pride make the news feel important. A two-line headline stays on screen the whole time, so a viewer who joins late still knows what the reel is about. A dramatic, official speaker adds authority.",
-    "hook_pattern": "[Big number] + [authority figure] thanks [our side] for [achievement]",
-    "structure": [
-      "Headline with the key number and the outcome, shown for the whole reel",
-      "The request for help, then the action taken",
-      "The result, with figures",
-      "The thanks and closing statement"
-    ],
-    "visual": "A black background with a gold and white two-line headline on top. The speaker footage sits in the middle, with a word-by-word caption underneath. The channel logo is in the corner.",
-    "speaking": "Slow and formal at about 2.5 words per second, with short pauses between sentences. The tone is serious and it is not rushed."
-  },
-  {
-    "at": "2026-12-20T00:57:57+00:00",
-    "permalink": "https://www.instagram.com/reel/DgxSYEGR4LF/",
-    "why": "A curiosity question (\"Did you know this?\") plus a money topic (P2P lending) draws people in with a vague promise of useful knowledge. It had the highest engagement per follower of the six reels. The disclaimer shows the creator is careful about risk.",
-    "hook_pattern": "Did you know this? [Vague teaser about money or risk]",
-    "structure": [
-      "Curiosity question as the hook",
-      "Explain a surprising fact",
-      "Show how it works or what can go wrong",
-      "Short disclaimer and a prompt to follow"
-    ],
-    "visual": "Not visible. The caption suggests an informative explainer. (Inferred.)",
-    "speaking": "Unknown, because there was no speech. Caption uses a Telugu question with emojis."
-  },
-  {
-    "at": "2026-12-20T00:57:57+00:00",
-    "permalink": "https://www.instagram.com/reel/DgxUeMOh0CT/",
-    "why": "It is a behind-the-scenes story of how a real campaign was made. Seeing a tool used on a real project makes it feel useful and gives it credibility. The audience and follower count are large, but I can't tell which part of the reel did the work.",
-    "hook_pattern": "See how [tool] was used to make [real project]",
-    "structure": [
-      "Name the project and the creator",
-      "Show the idea turning into the finished piece",
-      "Show the tool in use at each step",
-      "Show the finished campaign"
-    ],
-    "visual": "Not visible. Likely polished behind-the-scenes clips. (Inferred, and it is a paid partnership.)",
-    "speaking": "Unknown, because there was no speech."
-  },
-  {
-    "at": "2026-12-20T00:57:57+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg8YXKaAcvP/",
-    "why": "The series framing (\"new series, who dis\") and a famous guest make people curious about future episodes. A single question (\"what's stopping you?\") is easy to relate to. It had low engagement, probably because there is no practical takeaway.",
-    "hook_pattern": "New series: asking [experts] one question, [relatable question]",
-    "structure": [
-      "Announce the series",
-      "Introduce the guest",
-      "Ask the single question",
-      "Share the answer"
-    ],
-    "visual": "Not visible. Likely interview clips. (Inferred.)",
-    "speaking": "Unknown, because there was no speech. Caption is playful and uses emojis."
-  },
-  {
-    "at": "2026-12-20T09:43:48+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg4BpJqxs9D/",
-    "why": "It opens with a bad-news warning aimed at a specific group (ICICI card holders) and a hard date, so viewers feel personal money risk and watch to see if they are affected. A short list of concrete changes makes it very easy to save and share.",
-    "hook_pattern": "Bad news for [specific group]: from [date], [thing they own] is going to cost you more",
-    "structure": [
-      "Warning aimed at one group plus a date",
-      "Name the first change with a rupee or percent figure",
-      "Run through the remaining changes quickly, one per line",
-      "Say who is affected and what to do",
-      "Prompt to save or follow"
-    ],
-    "visual": "Bold on-screen text with a bullet list of changes, icons and numbers, a Telugu headline and emoji markers.",
-    "speaking": "Fast, urgent news-anchor delivery. Short sentences, a beat after the date, and emphasis on the numbers."
-  },
-  {
     "at": "2026-12-20T09:43:48+00:00",
     "permalink": "https://www.instagram.com/reel/Dg0Ckr1xuRj/",
     "why": "It takes a trending headline (an IPO) and promises a short verdict on one yes/no question, 'is this company profitable?'. The answer is built from numbers, which makes it feel credible and quick.",
@@ -844,5 +759,90 @@
     ],
     "visual": "Unknown: no video or frames were available.",
     "speaking": "Unknown: no speech was available."
+  },
+  {
+    "at": "2026-12-25T11:02:22+00:00",
+    "permalink": "https://www.instagram.com/reel/DhWw4wZlv2W/",
+    "why": "It's a timely festival greeting from an official account, but 2.3 engagements per 1,000 followers is modest, so it offers little to copy. There was no usable video or speech, so this reading comes from the caption and numbers only.",
+    "hook_pattern": "On this [festival], celebrate how [technology] makes [everyday task] easier",
+    "structure": [
+      "Festival occasion",
+      "Link to everyday convenience",
+      "Brand wish"
+    ],
+    "visual": "Not available: no frames were provided.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-25T11:02:22+00:00",
+    "permalink": "https://www.instagram.com/reel/DhW09jKu7p6/",
+    "why": "A same-day greeting from a very recognisable speaker lands in the first second, then turns into one shareable idea: use your gifts to serve others. The very large account and famous face drive much of the reach, so the format alone won't reproduce it.",
+    "hook_pattern": "Warm [occasion] wish, then 'there's a line that says [one idea worth passing on]'",
+    "structure": [
+      "Greeting from the first second, with large title text",
+      "Quote a source to set up one idea",
+      "The idea: use what you have to help others",
+      "Long stretch without speech over event footage",
+      "Closing seasonal image"
+    ],
+    "visual": "Solid red festive background, cut-outs and rounded-card clips of the speaker, church and nativity footage, large mixed Hindi and English titles that appear with the key phrases.",
+    "speaking": "Hindi, formal and warm, about 2.8 words per second, with one very long 11-second pause that leaves room for the visuals."
+  },
+  {
+    "at": "2026-12-25T11:02:22+00:00",
+    "permalink": "https://www.instagram.com/reel/DhXDdrvxMCS/",
+    "why": "A fixed headline says who, what and why today before any sound is needed, and the date makes it timely. The calm single-event footage asks little of the viewer, and the account's size helps a lot.",
+    "hook_pattern": "[Who] does [what] on [today's occasion], pinned on screen throughout",
+    "structure": [
+      "Headline visible from frame one",
+      "Wide establishing shot",
+      "Close shots of the single action",
+      "Return to the wide shot"
+    ],
+    "visual": "Black vertical frame with a permanent yellow and white headline above a horizontal news clip of flowers and a tribute; the layout never changes.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-25T11:02:22+00:00",
+    "permalink": "https://www.instagram.com/reel/DhVbcOUPxy4/",
+    "why": "It drew many comments relative to likes (35 to 121), most likely because the caption asks for a keyword comment and claims limited spots. That relies on a follow-up we cannot offer, so don't copy it.",
+    "hook_pattern": "Limited spots in [programme], comment a keyword",
+    "structure": [
+      "Offer",
+      "Scarcity",
+      "Comment request"
+    ],
+    "visual": "Not available: no frames were provided.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-25T11:02:22+00:00",
+    "permalink": "https://www.instagram.com/reel/DgnLRXOBtcJ/",
+    "why": "The hook promises an easy fix for a very common annoyance and the screen shows the real site at once. Engagement was almost nil (0.5 per 1,000 followers, no likes or comments), so treat it as a clear demo structure, not a proven winner.",
+    "hook_pattern": "This website makes [annoying task] surprisingly easy",
+    "structure": [
+      "Surprise-ease claim",
+      "Name the task and the 'without [hassle]' benefit",
+      "Two-option walkthrough",
+      "Trust point",
+      "One-word sign-off"
+    ],
+    "visual": "Cream background with a small illustration and large word-by-word hook text, then a browser screen recording with one-word captions and highlighted text.",
+    "speaking": "English, brisk at 3.4 words per second, very short pauses, upbeat and matter-of-fact, ending on a single clipped word."
+  },
+  {
+    "at": "2026-12-25T11:02:22+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgc0Hu7hzI-/",
+    "why": "'Secret' plus 'really useful' opens a curiosity gap, and the swipe-and-save demo gives something to watch. Engagement was almost nil, so the evidence for this hook is weak.",
+    "hook_pattern": "Secret website hiding some really useful [things]",
+    "structure": [
+      "Secrecy claim",
+      "What you find there",
+      "Three quick actions",
+      "Benefit of discovering something new",
+      "One-word sign-off"
+    ],
+    "visual": "Cream background with a mascot and red, green and white hook text, then a dark-theme screen recording of scrolling cards and a star animation, with one-word captions.",
+    "speaking": "English, brisk at 3.4 words per second, many tiny pauses between actions, friendly and even."
   }
 ]

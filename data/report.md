@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-25T11:09:39+00:00
+Updated 2026-12-25T16:55:43+00:00
 
-Reels made: 136. Posted: 124. Measured: 122.
+Reels made: 136. Posted: 124. Measured: 123.
 
 ## english: results by topic
 
@@ -202,9 +202,9 @@ Reels made: 136. Posted: 124. Measured: 122.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-25 | hinglish | resize_photo_kb | news | MPPSC: 361 POSTS, REGISTRATION 26 DEC SE |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhXhNKwoO8E/) |
-| 2026-12-25 | hinglish | unlock_aadhaar | secret_answer | AADHAAR PASSWORD = NAAM KE 4 + YYYY | 678 | 5.3 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhW4FkAAysH/) |
-| 2026-12-25 | hinglish | id_card_print | secret_answer | PRINT NAKLI NAHI! E-AADHAAR VALID HAI | 249 | 6.9 | 0 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DhWjXFZR4jt/) |
+| 2026-12-25 | hinglish | resize_photo_kb | news | MPPSC: 361 POSTS, REGISTRATION 26 DEC SE | 69 | 1.2 | 0 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DhXhNKwoO8E/) |
+| 2026-12-25 | hinglish | unlock_aadhaar | secret_answer | AADHAAR PASSWORD = NAAM KE 4 + YYYY | 684 | 5.3 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhW4FkAAysH/) |
+| 2026-12-25 | hinglish | id_card_print | secret_answer | PRINT NAKLI NAHI! E-AADHAAR VALID HAI | 257 | 6.8 | 0 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DhWjXFZR4jt/) |
 | 2026-12-24 | hinglish | resize_image_kb | news | IGNOU JAN 2027: REGISTRATION SHURU | 112 | 2.2 | 0 | 0 | 0 | 0 | 78 | [open](https://www.instagram.com/reel/DhU8Suui7RC/) |
 | 2026-12-24 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = SIRF LAST 4 DIGITS | 524 | 4.8 | 5 | 0 | 4 | 0 | 505 | [open](https://www.instagram.com/reel/DhUTUG3uCoG/) |
 | 2026-12-24 | hinglish | bank_statement_excel | secret_answer | DOB NAHI! HDFC PASSWORD = CUSTOMER ID | 134 | 4.0 | 0 | 0 | 0 | 0 | 115 | [open](https://www.instagram.com/reel/DhT-2X6B8T8/) |

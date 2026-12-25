@@ -31935,7 +31935,7 @@
       "shares": 0,
       "saved": 8,
       "avg_watch_s": 9.4,
-      "views_last_hour": 3
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -38907,17 +38907,248 @@
     "media_id": "18122636417284990",
     "permalink": "https://www.instagram.com/reel/DhU8Suui7RC/",
     "posted_at": "2026-12-24T11:00:10+00:00",
-    "checked": [],
+    "checked": [
+      6
+    ],
     "slot": "16:30",
     "metrics": {
-      "views": 74,
-      "reach": 60,
+      "views": 103,
+      "reach": 87,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 2.4,
-      "views_last_hour": 0
-    }
+      "total_interactions": 0,
+      "avg_watch_s": 2.3
+    },
+    "history": [
+      {
+        "at": "2026-12-25T00:58:05+00:00",
+        "hours": 6,
+        "views": 103,
+        "reach": 87,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 2.3
+      }
+    ]
+  },
+  {
+    "id": "20261225-005834-hinglish",
+    "created_at": "2026-12-25T01:02:54+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "style": "story3d",
+    "answer": "aadhaar_all_forms_valid",
+    "idea": "",
+    "plan_reason": "winner day: unlock_pdf has the best average score; proven formula slot; hook style: best so far; format: new test; pace: best so far",
+    "title": "Print Wala Aadhaar Nakli Nahi",
+    "hook": "PRINT NAKLI NAHI! E-AADHAAR VALID HAI",
+    "seconds": 10.3,
+    "script": {
+      "title": "Print Wala Aadhaar Nakli Nahi",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "PRINT NAKLI NAHI! E-AADHAAR VALID HAI",
+          "emphasis": [
+            "NAKLI NAHI",
+            "VALID"
+          ],
+          "voice": "आधार प्रिंट नकली नहीं, वैलिड है।",
+          "say": "Aadhaar print nakli nahi, valid hai.",
+          "label": "FORM DAY, 10:55 AM",
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.7,
+              "look": "camera",
+              "float": {
+                "text": "NAKLI?!",
+                "color": "#ff5a66"
+              }
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "E-AADHAAR = VALID"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "UIDAI: CHARON BARABAR VALID",
+          "emphasis": [
+            "CHARON",
+            "VALID"
+          ],
+          "voice": "लेटर, पी वी सी, ई-आधार, एम-आधार, सब बराबर।",
+          "say": "Letter, PVC, e-Aadhaar, mAadhaar, sab barabar.",
+          "label": "UIDAI RULE",
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.0,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Letter = PVC = e-Aadhaar"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "2 SIDE, 2 PAGE?",
+          "emphasis": [
+            "2 PAGE"
+          ],
+          "voice": "पप्पू के दो पेज बर्बाद।",
+          "say": "Pappu ke 2 page barbaad.",
+          "label": "11:02 AM",
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": -0.5,
+              "look": "camera",
+              "float": {
+                "text": "2 PAGE!",
+                "color": "#ff5a66"
+              }
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "id_back.jpg",
+              "size": "",
+              "message": "Back side alag page pe"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "ID CARD PRINT: EK A4",
+          "emphasis": [
+            "EK A4"
+          ],
+          "voice": "फ्रंट-बैक, एक ए फोर पे।",
+          "say": "Front-back, ek A4 pe.",
+          "label": "CHINKI KI TRICK",
+          "set": "bedroom",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "phone",
+              "x": 0.2,
+              "look": "right"
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "id_front_back.pdf",
+              "size": "",
+              "message": "ID Card Print: front + back"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव करो: आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save karo: ilovedocuments.ai",
+          "label": "NEXT FORM KE LIYE",
+          "set": "park",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "phone",
+              "x": 1.05,
+              "look": "left",
+              "tie": true,
+              "float": {
+                "text": "Kaise kiya",
+                "color": "#ffffff"
+              }
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Print wala e-Aadhaar bhi valid hai. Front-back ek A4 pe chahiye? Agle form ke liye save karo.\nAapke ghar ka Pappu kaun hai? Comment mein tag karo 😄\nilovedocuments.ai",
+      "hashtags": [
+        "#Aadhaar",
+        "#eAadhaar",
+        "#IDCardPrint",
+        "#FormTips",
+        "#iLoveDocuments"
+      ]
+    },
+    "caption": "Print wala e-Aadhaar bhi valid hai. Front-back ek A4 pe chahiye? Agle form ke liye save karo.\nAapke ghar ka Pappu kaun hai? Comment mein tag karo 😄\nilovedocuments.ai\n\n#Aadhaar #eAadhaar #IDCardPrint #FormTips #iLoveDocuments",
+    "video": "20261225-005834-hinglish.mp4",
+    "media_id": "18101495870671405",
+    "permalink": "https://www.instagram.com/reel/DhWjXFZR4jt/",
+    "posted_at": "2026-12-25T02:00:10+00:00",
+    "checked": [],
+    "slot": "07:30"
   }
 ]

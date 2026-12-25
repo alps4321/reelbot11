@@ -39276,8 +39276,34 @@
     "media_id": "18101495870671405",
     "permalink": "https://www.instagram.com/reel/DhWjXFZR4jt/",
     "posted_at": "2026-12-25T02:00:10+00:00",
-    "checked": [],
-    "slot": "07:30"
+    "checked": [
+      6
+    ],
+    "slot": "07:30",
+    "metrics": {
+      "views": 249,
+      "reach": 187,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 1,
+      "avg_watch_s": 6.9
+    },
+    "history": [
+      {
+        "at": "2026-12-25T09:58:34+00:00",
+        "hours": 6,
+        "views": 249,
+        "reach": 187,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 1,
+        "avg_watch_s": 6.9
+      }
+    ]
   },
   {
     "id": "20261225-035827-hinglish",
@@ -39488,5 +39514,129 @@
     "posted_at": "2026-12-25T05:00:10+00:00",
     "checked": [],
     "slot": "10:30"
+  },
+  {
+    "id": "20261225-095922-hinglish",
+    "created_at": "2026-12-25T10:03:19+00:00",
+    "language": "hinglish",
+    "topic": "resize_photo_kb",
+    "hook_style": "problem",
+    "format": "news",
+    "pace": "natural",
+    "distance": null,
+    "style": "phone",
+    "answer": null,
+    "idea": "361 MPPSC posts, with registration starting from 26 December.",
+    "plan_reason": "winner day: unlock_pdf has the best average score; hook style: best so far; format: new test; pace: best so far; news from The Daily Jagran: MPPSC Notification 2027 OUT: State Service Examination Prelims Registration To Begin For 361 Posts From Dec 26; Details",
+    "title": "MPPSC 2027: 361 posts, registration 26 December se",
+    "hook": "MPPSC: 361 POSTS, REGISTRATION 26 DEC SE",
+    "seconds": 11.6,
+    "script": {
+      "title": "MPPSC 2027: 361 posts, registration 26 December se",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "MPPSC: 361 POSTS, REGISTRATION 26 DEC SE",
+          "emphasis": [
+            "26 DEC"
+          ],
+          "voice": "एम पी पी एस सी: तीन सौ इकसठ पोस्ट, रजिस्ट्रेशन छब्बीस दिसंबर से।",
+          "say": "MPPSC: 361 posts, registration 26 December se.",
+          "phone": {
+            "app": "news",
+            "source": "The Daily Jagran",
+            "headline": "MPPSC Notification 2027 OUT: State Service Examination Prelims Registration To Begin For 361 Posts From Dec 26; Details",
+            "when": "8 h ago"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "पहले ऑफ़िशियल नोटिफ़िकेशन पढ़ो।",
+          "say": "Pehle official notification padho.",
+          "phone": {
+            "app": "notes",
+            "title": "Apply se pehle padho",
+            "lines": [
+              "Eligibility check karo",
+              "Photo requirements check karo"
+            ],
+            "example": "mppsc.mp.gov.in"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "किसी और फ़ॉर्म में फ़ोटो बड़ी है?",
+          "say": "Kisi aur form mein photo badi hai?",
+          "phone": {
+            "app": "form",
+            "title": "Application Form",
+            "field": "Upload photo",
+            "file": "photo.jpg",
+            "size": "2.4 MB",
+            "message": "File too large",
+            "result": "error"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "बीस से पचास के बी चाहिए? यहाँ रीसाइज़ करो।",
+          "say": "20-50 KB chahiye? Yahan resize karo.",
+          "phone": {
+            "app": "site",
+            "tool": "Resize Photo to 20-50 KB",
+            "action": "Resize Photo",
+            "file": "photo.jpg",
+            "from": "2.4 MB",
+            "to": "48 KB",
+            "out_file": "photo-small.jpg"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो।",
+          "say": "Save kar lo.",
+          "phone": {
+            "app": "files",
+            "files": [
+              {
+                "name": "photo-small.jpg",
+                "size": "48 KB"
+              }
+            ],
+            "pick": 0
+          },
+          "visual": null
+        }
+      ],
+      "caption": "MPPSC State Service Exam 2027 notification out: 361 posts, prelims registration 26 December se. Source: The Daily Jagran. Apply se pehle mppsc.mp.gov.in par official notification padho.\nAur kisi form mein photo ki KB limit ho, toh pehle limit check karke resize karo. Aap MPPSC ki taiyari kar rahe ho? Comment mein HAAN ya NAHI likho.\nilovedocuments.ai",
+      "hashtags": [
+        "#MPPSC",
+        "#MPPSC2027",
+        "#SarkariNaukri",
+        "#PhotoResize",
+        "#iLoveDocuments"
+      ]
+    },
+    "caption": "MPPSC State Service Exam 2027 notification out: 361 posts, prelims registration 26 December se. Source: The Daily Jagran. Apply se pehle mppsc.mp.gov.in par official notification padho.\nAur kisi form mein photo ki KB limit ho, toh pehle limit check karke resize karo. Aap MPPSC ki taiyari kar rahe ho? Comment mein HAAN ya NAHI likho.\nilovedocuments.ai\n\n#MPPSC #MPPSC2027 #SarkariNaukri #PhotoResize #iLoveDocuments",
+    "video": "20261225-095922-hinglish.mp4",
+    "media_id": "18020786861988317",
+    "permalink": "https://www.instagram.com/reel/DhXhNKwoO8E/",
+    "posted_at": "2026-12-25T11:00:13+00:00",
+    "checked": [],
+    "slot": "16:30"
   }
 ]

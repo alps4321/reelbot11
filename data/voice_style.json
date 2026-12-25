@@ -1,18 +1,6 @@
 {
   "samples": [
     {
-      "wps": 2.9,
-      "pause_s": 0.36,
-      "lang": "en",
-      "per_k": 16.2
-    },
-    {
-      "wps": 3.55,
-      "pause_s": 0.27,
-      "lang": "hi",
-      "per_k": 0.3
-    },
-    {
       "wps": 3.52,
       "pause_s": 0.38,
       "lang": "hi",
@@ -239,10 +227,22 @@
       "pause_s": 0.36,
       "lang": "en",
       "per_k": 0.5
+    },
+    {
+      "wps": 3.14,
+      "pause_s": 0.36,
+      "lang": "en",
+      "per_k": 0.5
+    },
+    {
+      "wps": 3.35,
+      "pause_s": 0.46,
+      "lang": "en",
+      "per_k": 0.5
     }
   ],
-  "notes": "Only one of these reels had captured speech: it starts at once and runs at about 3 words per second with short 0.36 s pauses, and it performed poorly, so it is not evidence of what the best speakers do. For our narrator, I suggest (as a judgement, not a finding from this data) a similar brisk pace, with a short pause after the hook and emphasis on the file limit and the moment of success.",
-  "updated": "2026-12-24T10:54:17+00:00",
-  "words_per_second": 3.08,
+  "notes": "Only two reels had speech, both from one account with weak response: they start talking at 0.0 s, run at about 3.1 to 3.4 words/s with short pauses of roughly 0.4 to 0.5 s, and end on a clipped one-word sign-off. For our narrator, keep that immediate start and brisk pace, and as our own suggestion, pause just before the result appears and stress the number that matters, such as the KB limit.",
+  "updated": "2026-12-25T00:57:42+00:00",
+  "words_per_second": 3.11,
   "pause_s": 0.38
 }

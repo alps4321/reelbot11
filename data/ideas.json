@@ -1,65 +1,5 @@
 [
   {
-    "tool": "bank_statement_excel",
-    "format": "numbered_checklist_save",
-    "hook_en": "5 things your bank statement can become in Excel, with no typing.",
-    "hook_hinglish": "Bank statement se Excel mein 5 cheezein, bina type kiye.",
-    "angle": "A 3D character ticks off budget, expenses, tax proof, loan papers and monthly tracking as the statement turns into a sheet. The call to action is to save it for your next form.",
-    "from": "https://www.instagram.com/reel/Dgq1_josCN8/",
-    "added": "2026-12-18T10:02:06+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "headline_stays_on_screen",
-    "hook_en": "Aadhaar PDF won't open? Here's the password pattern.",
-    "hook_hinglish": "Aadhaar PDF khul nahi raha? Ye hai password ka pattern.",
-    "angle": "The headline 'Aadhaar PDF locked' stays pinned on screen while a character tries the wrong passwords, then the tool unlocks it. The narrator keeps to pattern and process, not anyone's personal data.",
-    "from": "https://www.instagram.com/reel/DhC_N_1xncU/",
-    "added": "2026-12-18T10:02:06+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "explainer",
-    "hook_en": "One job application, 4 PDFs, one file: step by step.",
-    "hook_hinglish": "Ek job application, 4 PDF, ek file: step by step.",
-    "angle": "A job seeker has an Aadhaar PDF, a marksheet, a resume and a photo as four files. She merges them step by step into one upload-ready file.",
-    "from": "https://www.instagram.com/reel/Dg_n3hssZ9_/",
-    "added": "2026-12-18T10:02:06+00:00",
-    "used": 0
-  },
-  {
-    "tool": "signature_bg_remover",
-    "format": "hard_way_vs_easy_way",
-    "hook_en": "Signing with a white box around it? Fix it in one step.",
-    "hook_hinglish": "Signature ke around white box aa raha hai? Ek step mein fix karo.",
-    "angle": "One character retakes the signature photo many times, and the other uses the tool once. Both end up with a clean signature on the form.",
-    "from": "https://www.instagram.com/reel/DhCw704xHwp/",
-    "added": "2026-12-18T10:02:06+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "hidden_cost_avoided",
-    "hook_en": "Your PDF was rejected for 40 KB. Don't pay a cyber cafe 50 rupees to fix it.",
-    "hook_hinglish": "Aapka PDF 40 KB ki wajah se reject hua? Cyber cafe ko 50 rupaye mat do.",
-    "angle": "A student pays a cyber cafe to shrink a PDF, then learns the free tool does it in seconds.",
-    "from": "https://www.instagram.com/reel/Dgj6xNERs70/",
-    "added": "2026-12-19T00:57:32+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "hours_saved_promise",
-    "hook_en": "Stop losing hours on one photo upload. Do it in under a minute.",
-    "hook_hinglish": "Ek photo upload mein ghante mat gawao. Ek minute mein ho jayega.",
-    "angle": "A job seeker tries five apps to get a photo between 20 and 50 KB, then does it in one step.",
-    "from": "https://www.instagram.com/reel/DhFKViIJmsc/",
-    "added": "2026-12-19T00:57:32+00:00",
-    "used": 0
-  },
-  {
     "tool": "merge_pdf",
     "format": "headline_stays_on_screen",
     "hook_en": "Last date tonight: one PDF, five documents.",
@@ -797,6 +737,66 @@
     "angle": "A character walks past a shelf of tools, each named with the problem it solves, and picks JPG to PDF to turn marksheet photos into one file.",
     "from": "https://www.instagram.com/reel/Dg2oINOIh-k/",
     "added": "2026-12-24T10:54:17+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "year_scoreboard",
+    "hook_en": "2026 final score: Upload Errors 7, Me 0.",
+    "hook_hinglish": "2026 ka final score: Upload Error 7, main 0.",
+    "angle": "A student replays the year's rejected form uploads as a scoreboard, then wins the first one of 2027 by resizing the photo to the 20-50 KB the form asks for.",
+    "from": "https://www.instagram.com/reel/DhVN1F6BmhP/",
+    "added": "2026-12-25T00:57:42+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "new_year_switch",
+    "hook_en": "Going into 2027? Stop paying someone just to make your PDF smaller.",
+    "hook_hinglish": "2027 aa raha hai, PDF chhota karwane ke paise dena band karo.",
+    "angle": "A job seeker heading to a paid counter with an oversized certificate is stopped by a friend, who compresses it free on the phone.",
+    "from": "https://www.instagram.com/reel/DhVb0y_uzQp/",
+    "added": "2026-12-25T00:57:42+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "raise_hand_rollcall",
+    "hook_en": "Hands up if HR wants \"one single PDF\" and you have six files.",
+    "hook_hinglish": "Haath uthao agar HR ko \"ek hi PDF\" chahiye aur tumhare paas chhe files hain.",
+    "angle": "A fresher juggles six floating documents before a joining deadline, then merges them in order into one file.",
+    "from": "https://www.instagram.com/reel/DhVwg48sAhF/",
+    "added": "2026-12-25T00:57:42+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "hidden_site_reveal",
+    "hook_en": "How did your hostel senior fix that signature before the chai even arrived?",
+    "hook_hinglish": "Hostel wale senior ne chai aane se pehle signature kaise fix kar diya?",
+    "angle": "A junior struggles with a signature upload while the senior calmly shows the site that resizes it to 10-20 KB.",
+    "from": "https://www.instagram.com/reel/Dgxf6lvIUPE/",
+    "added": "2026-12-25T00:57:42+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "three_verb_demo",
+    "hook_en": "Your bank statement is a PDF, but your boss wants rows. Three moves.",
+    "hook_hinglish": "Bank statement PDF mein hai, boss ko Excel chahiye. Bas teen step.",
+    "angle": "A junior about to type every transaction by hand uploads, converts and downloads a spreadsheet, then checks the totals before sending it.",
+    "from": "https://www.instagram.com/reel/DgskwUeBmt8/",
+    "added": "2026-12-25T00:57:42+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "three_verb_demo",
+    "hook_en": "Five marksheet photos in, one neat PDF out.",
+    "hook_hinglish": "Marksheet ki paanch photo daalo, ek saaf PDF nikalo.",
+    "angle": "A student with scattered marksheet photos picks, arranges and converts them into a single file for an application.",
+    "from": "https://www.instagram.com/reel/DgskwUeBmt8/",
+    "added": "2026-12-25T00:57:42+00:00",
     "used": 0
   }
 ]

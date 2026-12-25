@@ -1,86 +1,5 @@
 [
   {
-    "at": "2026-12-19T09:37:17+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg8eF7hM5YW/",
-    "why": "A fixed-size list ('16 functions') with a fear-of-falling-behind promise ('stay competitive') gives a clear payoff and a reason to save. The numbered list is easy to skim and bookmark.",
-    "hook_pattern": "These [N] basic [things] you NEED to know to stay [ahead/competitive] at [work/exam/application].",
-    "structure": [
-      "Hook with a number and a stakes line",
-      "Rapid-fire items, one per beat",
-      "Each item shown with a tiny example",
-      "Closing nudge to save or follow"
-    ],
-    "visual": "Numbered list on screen, each item appearing with a short demo.",
-    "speaking": "Fast, brisk, one line per item with a small emphasis on each item's name."
-  },
-  {
-    "at": "2026-12-19T09:37:17+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg9w5ALBYGz/",
-    "why": "It ties a tool to a beloved cultural reference (Cher's wardrobe from Clueless), so a nostalgic daydream becomes 'you can do this yourself'. Reach likely comes from the pop-culture pull, not the tool.",
-    "hook_pattern": "Been dreaming of [beloved thing from childhood]? Make your own [version] with [tool].",
-    "structure": [
-      "Nostalgic dream line",
-      "Show the finished fun result",
-      "Show the tool making it possible"
-    ],
-    "visual": "Glossy, colourful fashion visuals with the tool interface.",
-    "speaking": "Warm, playful, light and aspirational."
-  },
-  {
-    "at": "2026-12-19T09:37:17+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg7xX5KO0Du/",
-    "why": "A scary, urgent health topic with a direct question ('what should you do to avoid it?') creates worry plus a promised protective answer. Fear and usefulness together drive views and likes.",
-    "hook_pattern": "Be careful with [threat]! What should you do so it doesn't happen to you?",
-    "structure": [
-      "Warning headline",
-      "Explain what the threat is",
-      "Give simple protective steps",
-      "Follow prompt"
-    ],
-    "visual": "Informational explainer visuals with bold headline text.",
-    "speaking": "Serious, clear, measured with emphasis on the warning words."
-  },
-  {
-    "at": "2026-12-19T09:37:17+00:00",
-    "permalink": "https://www.instagram.com/reel/DgwaQlopMTc/",
-    "why": "It frames the product as a comforting place ('safe space') for an emotion viewers recognise, curiosity, which is a soft and shareable hook rather than a feature pitch.",
-    "hook_pattern": "Consider [tool] your safe space for [relatable feeling or struggle].",
-    "structure": [
-      "Emotional framing line",
-      "Quick glimpse of the tool in use",
-      "Soft close"
-    ],
-    "visual": "Calm, creative visuals with the tool interface.",
-    "speaking": "Soft, unhurried, reassuring."
-  },
-  {
-    "at": "2026-12-19T09:37:17+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgz8QqFOXEg/",
-    "why": "There is no caption or transcript, so the cause cannot be known. The numbers show a small account getting solid engagement, probably from the visual itself.",
-    "hook_pattern": "Unknown: lead with a strong visual and let it carry the first seconds.",
-    "structure": [
-      "Strong visual first",
-      "Short payoff"
-    ],
-    "visual": "Not available.",
-    "speaking": "Not available."
-  },
-  {
-    "at": "2026-12-20T00:57:57+00:00",
-    "permalink": "https://www.instagram.com/reel/DhG-tkPMn3v/",
-    "why": "It promises a hack that saves time, so the viewer expects a quick payoff. The caption also names the audience, which is office workers who want Excel shortcuts. Its views were about 40 times its comment count, so most viewers watched without engaging. I couldn't see the video or hear speech, so this",
-    "hook_pattern": "Have you tried this [tool] [task] hack yet?",
-    "structure": [
-      "Question hook that implies the viewer is missing a shortcut",
-      "Show the messy starting data",
-      "Do the hack in a few quick steps",
-      "Show the clean result",
-      "Prompt to follow for more shortcuts"
-    ],
-    "visual": "Screen recording of a spreadsheet with a before and after result. (Inferred from the caption, since the video wasn't available.)",
-    "speaking": "Unknown, because there was no speech. Caption tone is upbeat and brisk."
-  },
-  {
     "at": "2026-12-20T00:57:57+00:00",
     "permalink": "https://www.instagram.com/reel/DhJDigzMMJm/",
     "why": "It names a single, visual end result (a speedometer gauge) that people want to copy. The racing emojis add energy. It did only about half as well as her other reel, probably because the result is decorative and doesn't solve a pressing problem.",
@@ -841,5 +760,89 @@
     ],
     "visual": "Off-white paper background, a cartoon fox and bold black and green hook text at the start, then a zooming screen recording of a website directory with one-word captions.",
     "speaking": "Brisk at about 3 words per second with short pauses of 0.36 s, starting instantly, in an even promotional tone."
+  },
+  {
+    "at": "2026-12-25T00:57:42+00:00",
+    "permalink": "https://www.instagram.com/reel/DhVwg48sAhF/",
+    "why": "Judged from the caption only, as no video or speech was available. It opens on a weekly annoyance office workers recognise and invites them to identify with it, though 105 likes and 3 comments on 16,456 views is a weak response.",
+    "hook_pattern": "Raise your hand if [someone] keeps making you do [repetitive task] every [time period]",
+    "structure": [
+      "Call out a shared, recurring annoyance",
+      "Name who causes it",
+      "Promise shortcuts that make the viewer look good",
+      "Ask for a comment to receive them (we do not copy this)"
+    ],
+    "visual": "Unknown: no video or frames were available.",
+    "speaking": "Unknown: no speech was available."
+  },
+  {
+    "at": "2026-12-25T00:57:42+00:00",
+    "permalink": "https://www.instagram.com/reel/DhVb0y_uzQp/",
+    "why": "Judged from the caption only, as no video or speech was available. It ties a money benefit to a near date (2027) in the viewer's own language, and it has the strongest engagement in this set at 6.3 per 1,000 followers.",
+    "hook_pattern": "Do this if you want your [costs] to drop sharply from [upcoming year]",
+    "structure": [
+      "Name the upcoming date",
+      "Promise a large saving",
+      "Tell the viewer to do one specific thing",
+      "Ask for a follow for more"
+    ],
+    "visual": "Unknown: no video or frames were available.",
+    "speaking": "Unknown: no speech was available. The caption is in Telugu."
+  },
+  {
+    "at": "2026-12-25T00:57:42+00:00",
+    "permalink": "https://www.instagram.com/reel/DhVN1F6BmhP/",
+    "why": "A year-end recap arrives when people are already looking back, and it stacks proud national moments so each cut gives a new reason to keep watching. The large official account and familiar faces likely help, so the format alone may not explain the response.",
+    "hook_pattern": "[Year]: a year [group] won't forget",
+    "structure": [
+      "Open on a big crowd moment",
+      "State a short collective line",
+      "Flash through achievements by theme with fast blur transitions",
+      "Show people being honoured",
+      "Land on a celebration shot"
+    ],
+    "visual": "Real footage in a square band with torn edges on a black frame, a logo fixed at the top, small serif captions, motion-blur transitions, and crowds, a speech, medal winners and a cricketer.",
+    "speaking": "Unknown: no speech was available. The on-screen lines are short and declarative."
+  },
+  {
+    "at": "2026-12-25T00:57:42+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgxf6lvIUPE/",
+    "why": "The first word lands at 0.0 s with a secrecy claim, and the live screen recording proves each feature as it is named. Response was weak (0 likes on 2,195 views), so borrow the clarity and not the claim of secrecy.",
+    "hook_pattern": "Secret websites [experts] don't want you to know",
+    "structure": [
+      "Secrecy hook with a title card",
+      "'Did you know' line naming the payoff",
+      "Walk through categories on screen",
+      "Show the filters and time ranges",
+      "Remove friction: free, no signup",
+      "One-word sign-off"
+    ],
+    "visual": "Cream background, a bold red, green and white title card with a magnifying-glass icon, then a zooming dark-mode browser recording with one-word captions underneath.",
+    "speaking": "Brisk at 3.14 words/s with short 0.36 s pauses, about 3.8 per 10 s; matter-of-fact, closing on a single clipped word."
+  },
+  {
+    "at": "2026-12-25T00:57:42+00:00",
+    "permalink": "https://www.instagram.com/reel/DgskwUeBmt8/",
+    "why": "In 11 seconds it states the outcome, shows three actions and stops, with the screen matching each verb. Response was weak (0 likes on 1,976 views), so treat it as a tidy demo structure rather than a proven winner.",
+    "hook_pattern": "Did you know this website lets you turn [input] into [better output] in seconds?",
+    "structure": [
+      "State input and output in the first sentence",
+      "Show the site address",
+      "Three short actions: build, press, export",
+      "One-word sign-off"
+    ],
+    "visual": "Browser recording on a cream background with the address bar visible, zooms onto the diagram and export menu, and a single-word caption under each shot.",
+    "speaking": "Fast at 3.35 words/s with 0.46 s pauses, about 3.5 per 10 s; flat, instructional and without filler."
+  },
+  {
+    "at": "2026-12-25T00:57:42+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg7p2ymhV2m/",
+    "why": "It cannot be assessed: there is no caption, speech or video. The only evidence is 97 likes and 5 comments on 8,086 views.",
+    "hook_pattern": "Unknown",
+    "structure": [
+      "Unknown: no content available"
+    ],
+    "visual": "Unknown: no video or frames were available.",
+    "speaking": "Unknown: no speech was available."
   }
 ]

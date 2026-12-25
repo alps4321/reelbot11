@@ -1,29 +1,5 @@
 {
   "learned": {
-    "comment_from_character": {
-      "description": "Open on an on-screen comment from one of our characters complaining about a file problem, then have the narrator tell how it gets solved, with each new comment marking the next beat.",
-      "from": "https://www.instagram.com/reel/Dgz52jaPL9z/",
-      "hook_pattern": "[Character] left a comment",
-      "added": "2026-12-23T00:57:33+00:00"
-    },
-    "numbered_recipe_with_final_che": {
-      "description": "Have a character face a messy file and clear it in three or four numbered moves shown on panels, while the narrator holds back one final check and reveals it just before the success panel.",
-      "from": "https://www.instagram.com/reel/DhRhGcIsQF7/",
-      "hook_pattern": "The N exact things I type to get [boring task] done",
-      "added": "2026-12-23T10:49:30+00:00"
-    },
-    "side_quest_levels": {
-      "description": "Tell a character's application prep as game levels, with each file problem as a locked level that one tool unlocks, and the narrator calling out every level cleared.",
-      "from": "https://www.instagram.com/reel/DhPydItzZfR/",
-      "hook_pattern": "Turn your [new year] [dull list] into a game",
-      "added": "2026-12-23T10:49:30+00:00"
-    },
-    "mocked_then_proven": {
-      "description": "Have a character get teased for fussing over a small boring thing such as file size, then let the narrator show the moment that small thing saves them.",
-      "from": "https://www.instagram.com/reel/DhQHfe_xi1e/",
-      "hook_pattern": "They criticised me for talking about [unglamorous thing]. Here is why I still did.",
-      "added": "2026-12-24T00:57:22+00:00"
-    },
     "two_kinds_of_people": {
       "description": "Show two characters facing the same form, with the narrator contrasting how one struggles and how the other finishes cleanly.",
       "from": "https://www.instagram.com/reel/DhNNq-RxnJa/",
@@ -59,6 +35,30 @@
       "from": "https://www.instagram.com/reel/DhSAEnEFWyi/",
       "hook_pattern": "[Familiar favourite] meets [seasonal setting]",
       "added": "2026-12-24T10:54:17+00:00"
+    },
+    "raise_hand_rollcall": {
+      "description": "Have the narrator open by asking who is stuck with a specific repeat chore while a 3D character slumps as the same request lands again, then show the character finishing it with our tool and relaxing.",
+      "from": "https://www.instagram.com/reel/DhVwg48sAhF/",
+      "hook_pattern": "Raise your hand if [someone] keeps making you do [repetitive task] every [time period]",
+      "added": "2026-12-25T00:57:42+00:00"
+    },
+    "new_year_switch": {
+      "description": "Tell the story of a character entering the new year who drops one costly or slow habit, showing the old way and the free way side by side as the narrator counts what is saved.",
+      "from": "https://www.instagram.com/reel/DhVb0y_uzQp/",
+      "hook_pattern": "Do this if you want your [costs] to drop sharply from [upcoming year]",
+      "added": "2026-12-25T00:57:42+00:00"
+    },
+    "hidden_site_reveal": {
+      "description": "Let a 3D character discover that a senior has been finishing a file chore in seconds, then have the narrator reveal the free site and prove each step on a panel.",
+      "from": "https://www.instagram.com/reel/Dgxf6lvIUPE/",
+      "hook_pattern": "Secret websites [experts] don't want you to know",
+      "added": "2026-12-25T00:57:42+00:00"
+    },
+    "three_verb_demo": {
+      "description": "Have the narrator state what goes in and what comes out, then let the character do exactly three actions, one verb and one panel each, ending on the finished file.",
+      "from": "https://www.instagram.com/reel/DgskwUeBmt8/",
+      "hook_pattern": "Did you know this website lets you turn [input] into [better output] in seconds?",
+      "added": "2026-12-25T00:57:42+00:00"
     }
   }
 }

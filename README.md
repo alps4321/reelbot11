@@ -1,12 +1,14 @@
 # Live reel stats
 
-Updated 25 Dec 2026, 07:00 AM India time (refreshed about every 5 minutes)
+Updated 25 Dec 2026, 01:31 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-24 | IGNOU January 2027 ke UG, PG aur diploma courses k | 103 | +0 | 2.3 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhU8Suui7RC/) |
-| 2026-12-24 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 523 | +1 | 4.8 | 5 | 0 | 4 | 0 | [open](https://www.instagram.com/reel/DhUTUG3uCoG/) |
-| 2026-12-24 | HDFC NetBanking/app wale statement ka password: nu | 133 | +0 | 4.1 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhT-2X6B8T8/) |
+| 2026-12-25 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 655 | +0 | 5.3 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhW4FkAAysH/) |
+| 2026-12-25 | Print wala e-Aadhaar bhi valid hai. Front-back ek  | 240 | +0 | 7.0 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhWjXFZR4jt/) |
+| 2026-12-24 | IGNOU January 2027 ke UG, PG aur diploma courses k | 110 | +7 | 2.3 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhU8Suui7RC/) |
+| 2026-12-24 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 524 | +1 | 4.8 | 5 | 0 | 4 | 0 | [open](https://www.instagram.com/reel/DhUTUG3uCoG/) |
+| 2026-12-24 | HDFC NetBanking/app wale statement ka password: nu | 134 | +1 | 4.0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhT-2X6B8T8/) |
 | 2026-12-23 | IGNOU January 2027 admission shuru, apply karne ki | 145 | +0 | 2.2 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhSXXqpP1NF/) |
 | 2026-12-23 | e-PAN PDF password = date of birth, DDMMYYYY. PDF  | 219 | +0 | 6.5 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRum70gscb/) |
 | 2026-12-23 | PVC card nahi hai? UIDAI ke hisaab se e-Aadhaar bh | 339 | +0 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRaHAvByME/) |
@@ -52,5 +54,3 @@ Updated 25 Dec 2026, 07:00 AM India time (refreshed about every 5 minutes)
 | 2026-12-09 | Pappu stretched his photo and got halwa. Resize Im | 120 | +0 | 3.8 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgt87O7Poba/) |
 | 2026-12-09 | Masked Aadhaar = pehle 8 digit xxxx-xxxx, sirf aak | 438 | +0 | 6.4 | 0 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/DgtvhoYouuC/) |
 | 2026-12-08 | HDFC NetBanking ya app se download ki statement ka | 302 | +0 | 7.3 | 3 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgsBfjgKPE9/) |
-| 2026-12-08 | Pappu ka Aadhaar PDF khula 1 minute pehle! Passwor | 179 | +0 | 5.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgrYG7CseSv/) |
-| 2026-12-08 | e-PAN PDF ka password PAN number nahi, apni date o | 261 | +0 | 7.2 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgrKPTRq8Z7/) |

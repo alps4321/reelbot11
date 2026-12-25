@@ -1,18 +1,18 @@
 # Live reel stats
 
-Updated 25 Dec 2026, 09:08 PM India time (refreshed about every 5 minutes)
+Updated 26 Dec 2026, 02:22 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-25 | MPPSC State Service Exam 2027 notification out: 36 | 69 | +0 | 1.2 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhXhNKwoO8E/) |
-| 2026-12-25 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 684 | +29 | 5.3 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhW4FkAAysH/) |
-| 2026-12-25 | Print wala e-Aadhaar bhi valid hai. Front-back ek  | 257 | +17 | 6.8 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhWjXFZR4jt/) |
-| 2026-12-24 | IGNOU January 2027 ke UG, PG aur diploma courses k | 112 | +2 | 2.2 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhU8Suui7RC/) |
+| 2026-12-25 | MPPSC State Service Exam 2027 notification out: 36 | 78 | +9 | 1.3 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhXhNKwoO8E/) |
+| 2026-12-25 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 694 | +10 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhW4FkAAysH/) |
+| 2026-12-25 | Print wala e-Aadhaar bhi valid hai. Front-back ek  | 282 | +25 | 6.6 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhWjXFZR4jt/) |
+| 2026-12-24 | IGNOU January 2027 ke UG, PG aur diploma courses k | 112 | +0 | 2.2 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhU8Suui7RC/) |
 | 2026-12-24 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 524 | +0 | 4.8 | 5 | 0 | 4 | 0 | [open](https://www.instagram.com/reel/DhUTUG3uCoG/) |
 | 2026-12-24 | HDFC NetBanking/app wale statement ka password: nu | 134 | +0 | 4.0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhT-2X6B8T8/) |
 | 2026-12-23 | IGNOU January 2027 admission shuru, apply karne ki | 145 | +0 | 2.2 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhSXXqpP1NF/) |
 | 2026-12-23 | e-PAN PDF password = date of birth, DDMMYYYY. PDF  | 219 | +0 | 6.5 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRum70gscb/) |
-| 2026-12-23 | PVC card nahi hai? UIDAI ke hisaab se e-Aadhaar bh | 339 | +0 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRaHAvByME/) |
+| 2026-12-23 | PVC card nahi hai? UIDAI ke hisaab se e-Aadhaar bh | 340 | +1 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRaHAvByME/) |
 | 2026-12-22 | CUET PG 2027 registration open hai, 11 January tak | 40 | +0 | 1.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhPy0ORRcUQ/) |
 | 2026-12-22 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 166 | +0 | 7.2 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhPKEKYgFsW/) |
 | 2026-12-22 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 359 | +0 | 5.9 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhO1GqsM1I-/) |
@@ -33,7 +33,7 @@ Updated 25 Dec 2026, 09:08 PM India time (refreshed about every 5 minutes)
 | 2026-12-17 | Poora Aadhaar bhejna zaroori nahi. Masked Aadhaar  | 322 | +0 | 5.4 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhB9JoOMZ4f/) |
 | 2026-12-16 | GUJCET 2027 registration shuru, 30 December tak gu | 179 | +0 | 5.4 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhAWgKNp9G1/) |
 | 2026-12-16 | HDFC NetBanking/app statement ka password = numeri | 188 | +0 | 7.2 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg_tuUuAVDZ/) |
-| 2026-12-16 | e-PAN ka password = DOB in DDMMYYYY. 15 Aug 1990 - | 1618 | +0 | 9.4 | 7 | 0 | 0 | 8 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
+| 2026-12-16 | e-PAN ka password = DOB in DDMMYYYY. 15 Aug 1990 - | 1619 | +1 | 9.4 | 7 | 0 | 0 | 8 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
 | 2026-12-15 | NTA ne CUET PG 2027 candidates ke liye advisory ni | 165 | +0 | 5.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg9yCeFJ7Hu/) |
 | 2026-12-15 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 326 | +0 | 5.5 | 3 | 0 | 1 | 2 | [open](https://www.instagram.com/reel/Dg9Ip8hBIu9/) |
 | 2026-12-15 | Printout wala Aadhaar bhi utna hi valid hai. UIDAI | 286 | +0 | 7.5 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg8zonFKwX-/) |

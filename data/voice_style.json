@@ -1,24 +1,6 @@
 {
   "samples": [
     {
-      "wps": 2.94,
-      "pause_s": 0.3,
-      "lang": "en",
-      "per_k": 4.6
-    },
-    {
-      "wps": 2.72,
-      "pause_s": 3.85,
-      "lang": "hi",
-      "per_k": 36.1
-    },
-    {
-      "wps": 2.84,
-      "pause_s": 0.42,
-      "lang": "hi",
-      "per_k": 31.6
-    },
-    {
       "wps": 3.0,
       "pause_s": 0.3,
       "lang": "en",
@@ -239,10 +221,28 @@
       "pause_s": 0.3,
       "lang": "en",
       "per_k": 0.4
+    },
+    {
+      "wps": 2.82,
+      "pause_s": 1.5,
+      "lang": "hi",
+      "per_k": 0.4
+    },
+    {
+      "wps": 3.22,
+      "pause_s": 0.4,
+      "lang": "en",
+      "per_k": 0.4
+    },
+    {
+      "wps": 3.55,
+      "pause_s": 0.52,
+      "lang": "en",
+      "per_k": 0.3
     }
   ],
-  "notes": "Only two reels had speech: MyGov keeps a steady 2.7 words per second and uses seasonal puns to signal each new item, while the science-site reel is quicker at 3.3 words per second with frequent 0.3 s pauses and a one-word close. For our reels, start speaking at 0.0 s, pause briefly after the hook and before the fix, and stress the problem word and the result; the stress advice is our recommendatio",
-  "updated": "2026-12-26T00:58:23+00:00",
+  "notes": "The two website narrators talk fast (about 3.2 to 3.6 words per second) with short pauses and a clipped one-word ending, while the interview reel is slower at 2.8 with few pauses and an earnest tone; none of these showed strong engagement, and we only have transcripts and timing, so emphasis can't be judged. For our narration, try a brisk pace, a brief pause right after the hook and before the suc",
+  "updated": "2026-12-26T10:35:20+00:00",
   "words_per_second": 3.01,
-  "pause_s": 0.41
+  "pause_s": 0.45
 }

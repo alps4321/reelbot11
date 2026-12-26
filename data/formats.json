@@ -1,11 +1,5 @@
 {
   "learned": {
-    "year_scoreboard": {
-      "description": "Have the narrator recap one student's or job seeker's year as a quick scoreboard, one file problem beaten per scene with a big number on screen, and save the biggest win for last.",
-      "from": "https://www.instagram.com/reel/DhUJU-ctpcO/",
-      "hook_pattern": "[Year]: the year [group you belong to] [big achievement]",
-      "added": "2026-12-24T10:54:17+00:00"
-    },
     "season_meets_task": {
       "description": "Set one of our tiny stories inside a current season or occasion, such as a foggy winter morning or New Year's Eve, and have the narrator tie the scenery to the file task the character must finish.",
       "from": "https://www.instagram.com/reel/DhSAEnEFWyi/",
@@ -59,6 +53,12 @@
       "from": "https://www.instagram.com/reel/DhYRAUmMWRE/",
       "hook_pattern": "Plot twist: your [thing] is now [its flipped form]",
       "added": "2026-12-26T00:58:23+00:00"
+    },
+    "dramatic_habit_callout": {
+      "description": "Have the narrator describe a character who treats a tiny file task like a film climax, act out the drama in 3D, then end it calmly with one tool and a success panel.",
+      "from": "https://www.instagram.com/reel/DhC6e4QxmKn/",
+      "hook_pattern": "For those of us who treat every [ordinary task] like [dramatic event]",
+      "added": "2026-12-26T10:35:20+00:00"
     }
   }
 }

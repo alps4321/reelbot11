@@ -1,77 +1,5 @@
 [
   {
-    "at": "2026-12-21T00:58:16+00:00",
-    "permalink": "https://www.instagram.com/reel/DhF-MddBjMC/",
-    "why": "A POV hook with a character (a smug devil cat) makes a news roundup feel like entertainment. The same catchphrase ('Well, well, well...') comes back after every item. The viewer learns the rhythm and keeps watching for the next one. Each item is one big number on screen, so it's easy to follow even ",
-    "hook_pattern": "POV: when you think [a boring topic] has nothing new, then [catchphrase] and a stack of surprising numbers",
-    "structure": [
-      "POV caption over a mascot character that sets up a doubt",
-      "Glitchy, punchy transition into the title",
-      "Item 1 with one big stat as a caption",
-      "Repeat the catchphrase, then item 2, 3 and 4",
-      "A final catchphrase and a teaser for the next episode"
-    ],
-    "visual": "A cartoon or 3D mascot on a bold sunburst background, high-contrast big white captions with a number highlighted, logo icons, and glitch transitions.",
-    "speaking": "Fast, at about 2.6 words per second, with short pauses and a theatrical, sarcastic catchphrase at the end of each item."
-  },
-  {
-    "at": "2026-12-21T00:58:16+00:00",
-    "permalink": "https://www.instagram.com/reel/DgAhBbxhT5l/",
-    "why": "It names a familiar paid rival (iLovePDF, PDF24) and offers a free alternative in one place, which is a clear value proposition. The list of tools (shrink, split, merge, convert) lets the viewer find the one they need. However, it got very few likes and comments, which suggests a flat, caption-only ",
-    "hook_pattern": "This one free website replaces [a list of tools you pay for or juggle]",
-    "structure": [
-      "Say that one site does many tasks",
-      "List 4 tools quickly",
-      "Name the paid alternative it beats",
-      "Ask whether it's useful"
-    ],
-    "visual": "Screen recording of a website with simple text overlays.",
-    "speaking": "No narration at all, which is probably why it earned so few likes and comments. This is a reason for us to keep a narrator speaking throughout."
-  },
-  {
-    "at": "2026-12-21T11:08:29+00:00",
-    "permalink": "https://www.instagram.com/reel/DhA2KT7xB8M/",
-    "why": "It opens on a fear that many young Indians share (the bank said no to a credit card) and promises a fix in the same breath. The 'no job, no score, still want X' list makes a wide audience see themselves in it, and the answer feels like a loophole.",
-    "hook_pattern": "Bank/system says NO to you? Here's the workaround when you have no [job/score/proof].",
-    "structure": [
-      "Name the rejection in the viewer's own words",
-      "List the missing things (no job, no score, no proof)",
-      "Say there is still a way",
-      "Walk through the fix in 3 short steps",
-      "Close with a reminder to save it"
-    ],
-    "visual": "Talking-head explainer with big text overlays listing the missing items, then a step-by-step list on screen.",
-    "speaking": "Fast, confident and conversational, with a short pause after the problem and more energy on the fix."
-  },
-  {
-    "at": "2026-12-21T11:08:29+00:00",
-    "permalink": "https://www.instagram.com/reel/DhLFzPHuj-5/",
-    "why": "'Good news for people who have X' targets a defined group and promises a benefit, so those viewers stop scrolling and others share it with someone who qualifies. The news framing adds urgency without needing a long explanation.",
-    "hook_pattern": "Good news for everyone who has [thing they already use]!",
-    "structure": [
-      "Address the group that holds the item",
-      "Announce the good news in one line",
-      "Say what changed and what it means for them",
-      "Say what to do now"
-    ],
-    "visual": "Short news-style clip with a bold headline overlay naming the product and the change.",
-    "speaking": "Upbeat and quick, with an emphasised 'good news' and a beat before the details."
-  },
-  {
-    "at": "2026-12-21T11:08:29+00:00",
-    "permalink": "https://www.instagram.com/reel/DhKo29CQsq6/",
-    "why": "'Your website, but make it a fidget toy' is a surprising twist on something boring, so curiosity makes people watch to see how. Offering a prompt to copy makes the result feel doable.",
-    "hook_pattern": "Your [boring thing], but make it [playful unexpected thing].",
-    "structure": [
-      "State the odd mashup in one line",
-      "Show the plain version",
-      "Show the playful transformation",
-      "Show how little it took"
-    ],
-    "visual": "Before and after screen visuals with a satisfying, tactile transformation.",
-    "speaking": "Playful and light, with a smile in the voice and a short beat before the reveal."
-  },
-  {
     "at": "2026-12-21T11:08:29+00:00",
     "permalink": "https://www.instagram.com/reel/DgxUeeABZ4C/",
     "why": "A real before-and-after of finished work shows the result before any explanation, so the viewer already wants it. Tying it to a named project adds credibility.",
@@ -838,5 +766,76 @@
     ],
     "visual": "A cream background with a cat reading a paper beside large animated captions, then browser screen recordings of a 3D lab library and an interactive experiment, with one-word captions below.",
     "speaking": "Quick, about 3.3 words per second, with frequent short pauses and a friendly tutorial tone that ends on a clipped 'Simple'."
+  },
+  {
+    "at": "2026-12-26T10:35:20+00:00",
+    "permalink": "https://www.instagram.com/reel/DhZ7GiHxGCL/",
+    "why": "The caption offers good news to everyone who uses UPI, so a huge audience feels it affects their money, and it has the highest engagement rate in this set. This reading is from the caption and numbers only, as no speech or frames were available, and the creator's large following also helps reach.",
+    "hook_pattern": "Good news for everyone who uses [daily thing]",
+    "structure": [
+      "Name the affected group",
+      "Label it as good news",
+      "Ask viewers to follow for more updates"
+    ],
+    "visual": "Not available: no frames were provided.",
+    "speaking": "Not available: no speech was captured."
+  },
+  {
+    "at": "2026-12-26T10:35:20+00:00",
+    "permalink": "https://www.instagram.com/reel/DhYITB6RmXp/",
+    "why": "Real women speaking to a mic give first-hand proof, and two-line captions turn their answers into a simple 'dream to result' promise. Engagement is weak (0.4 per 1,000 followers), so borrow the structure with caution.",
+    "hook_pattern": "Before, [group] couldn't [big thing]; now they can",
+    "structure": [
+      "Contrast how things were before",
+      "A person states a big goal",
+      "Say support is now available",
+      "More people confirm the change",
+      "Captions sum up each point"
+    ],
+    "visual": "Handheld vox-pop interviews at an expo, a press mic in frame, thin white framing lines, a logo in the top corner, and large yellow and white two-line captions.",
+    "speaking": "Hindi mixed with English at 2.8 words per second, with few pauses (0.7 per 10 s, up to 1.5 s); earnest, conversational interview tone."
+  },
+  {
+    "at": "2026-12-26T10:35:20+00:00",
+    "permalink": "https://www.instagram.com/reel/DgSjnlMhzf3/",
+    "why": "It opens on a 'secret website' curiosity gap from the first second and then shows the real site while naming three concrete actions. Engagement is very low (0 likes on 1,540 views), so this is a pattern to test, not a proven winner.",
+    "hook_pattern": "Secret website you need to know for [task]",
+    "structure": [
+      "Secret-website hook",
+      "Say what you can find there",
+      "Show browsing by category",
+      "List the actions to take",
+      "One-word closer"
+    ],
+    "visual": "Cream background, a shushing emoji above a bold headline with one green word, then dark-mode screen recordings with one-word captions underneath.",
+    "speaking": "Brisk at 3.2 words per second with short, frequent pauses (4.4 per 10 s); flat explainer tone ending on a clipped one-word sign-off."
+  },
+  {
+    "at": "2026-12-26T10:35:20+00:00",
+    "permalink": "https://www.instagram.com/reel/DhBCZQGIwIa/",
+    "why": "The hook challenges the viewer to underrate the site, then answers with a relatable pain: hopping between many sites for small file tasks. Engagement is very low (8 likes on 1,006 views).",
+    "hook_pattern": "This [thing] is way more useful than you think",
+    "structure": [
+      "Underrated-site hook",
+      "Pain of visiting many sites",
+      "Choose a tool",
+      "Use it in the browser with no login",
+      "One-word closer"
+    ],
+    "visual": "Cream background, a skull-in-a-hat mascot above a bold headline with a green keyword, zooming screen recordings of a tool list and upload box, and one-word captions.",
+    "speaking": "Fast at 3.55 words per second with half-second pauses (3.7 per 10 s); plain, even delivery and a one-word finish."
+  },
+  {
+    "at": "2026-12-26T10:35:20+00:00",
+    "permalink": "https://www.instagram.com/reel/DhC6e4QxmKn/",
+    "why": "The caption calls out a specific self-image (people who over-direct every presentation), so those viewers feel seen and join in, with 49 comments. Only the caption and numbers were available.",
+    "hook_pattern": "For those of us who treat every [ordinary task] like [dramatic event]",
+    "structure": [
+      "Call out a relatable habit",
+      "Exaggerate it",
+      "Introduce the product as made for that person"
+    ],
+    "visual": "Not available: no frames were provided.",
+    "speaking": "Not available: no speech was captured."
   }
 ]

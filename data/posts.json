@@ -40126,18 +40126,34 @@
     "media_id": "18227180959344981",
     "permalink": "https://www.instagram.com/reel/DhZIwuCPS1q/",
     "posted_at": "2026-12-26T02:00:12+00:00",
-    "checked": [],
+    "checked": [
+      6
+    ],
     "slot": "07:30",
     "metrics": {
-      "views": 1860,
-      "reach": 1480,
+      "views": 1863,
+      "reach": 1485,
       "likes": 8,
       "comments": 0,
       "shares": 2,
       "saved": 21,
-      "avg_watch_s": 7.0,
-      "views_last_hour": 0
-    }
+      "total_interactions": 31,
+      "avg_watch_s": 7.0
+    },
+    "history": [
+      {
+        "at": "2026-12-26T09:58:15+00:00",
+        "hours": 6,
+        "views": 1863,
+        "reach": 1485,
+        "likes": 8,
+        "comments": 0,
+        "shares": 2,
+        "saved": 21,
+        "total_interactions": 31,
+        "avg_watch_s": 7.0
+      }
+    ]
   },
   {
     "id": "20261226-035851-hinglish",
@@ -40397,5 +40413,146 @@
       "avg_watch_s": 5.2,
       "views_last_hour": 0
     }
+  },
+  {
+    "id": "20261226-095900-hinglish",
+    "created_at": "2026-12-26T10:01:21+00:00",
+    "language": "hinglish",
+    "topic": "resize_photo_kb",
+    "hook_style": "problem",
+    "format": "news",
+    "pace": "calm",
+    "distance": null,
+    "style": "phone",
+    "answer": null,
+    "idea": "Online applications are open for 400 UIIC Assistant posts!",
+    "plan_reason": "testing a less-tried tool; hook style: best so far; format: new test; pace: explore; news from Jagran Josh: UIIC Assistant Recruitment 2026: Apply Online Begins for 400 Posts, Check Eligibility and More Details Here",
+    "title": "UIIC Assistant: 400 posts ke liye online apply shuru",
+    "hook": "UIIC ASSISTANT: 400 POSTS, ONLINE APPLY SHURU",
+    "seconds": 12.3,
+    "script": {
+      "title": "UIIC Assistant: 400 posts ke liye online apply shuru",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "UIIC ASSISTANT: 400 POSTS, ONLINE APPLY SHURU",
+          "emphasis": [
+            "400 POSTS"
+          ],
+          "voice": "यू आई आई सी असिस्टेंट: चार सौ पोस्ट्स, अप्लाई शुरू!",
+          "say": "UIIC Assistant: 400 posts, apply shuru!",
+          "phone": {
+            "app": "news",
+            "source": "Jagran Josh",
+            "headline": "UIIC Assistant Recruitment 2026: Apply Online Begins for 400 Posts, Check Eligibility and More Details Here",
+            "when": "3.5 h ago"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "नोटिफिकेशन में एलिजिबिलिटी देखो।",
+          "say": "Notification mein eligibility dekho.",
+          "phone": {
+            "app": "notes",
+            "title": "Apply se pehle",
+            "lines": [
+              "Official UIIC notification kholo",
+              "Apni eligibility check karo"
+            ],
+            "example": "Eligibility: check karni h"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "फोटो रूल्स भी पढ़ो।",
+          "say": "Photo rules bhi padho.",
+          "phone": {
+            "app": "notes",
+            "title": "Photo upload rules",
+            "lines": [
+              "Official notification mein dekho",
+              "Size aur format dhyan se padho"
+            ],
+            "example": "Photo rules: check karne h"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "दूसरे फॉर्म में फोटो बड़ी?",
+          "say": "Dusre form mein photo badi?",
+          "phone": {
+            "app": "form",
+            "title": "Application Form",
+            "field": "Upload photo (20-50 KB)",
+            "file": "photo.jpg",
+            "size": "2.4 MB",
+            "message": "File too large",
+            "result": "error"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "बीस से पचास के बी करो।",
+          "say": "20 se 50 KB karo.",
+          "phone": {
+            "app": "site",
+            "tool": "Resize Photo to 20-50 KB",
+            "action": "Resize Photo",
+            "file": "photo.jpg",
+            "from": "2.4 MB",
+            "to": "48 KB",
+            "out_file": "photo-small.jpg"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो।",
+          "say": "Save kar lo.",
+          "phone": {
+            "app": "files",
+            "files": [
+              {
+                "name": "photo-small.jpg",
+                "size": "48 KB"
+              }
+            ],
+            "pick": 0
+          },
+          "visual": null
+        }
+      ],
+      "caption": "UIIC Assistant 2026: 400 posts ke liye online apply shuru (Source: Jagran Josh). Eligibility aur photo rules official notification mein check karo.\nKisi dost ko bhejna hai? Comment mein 'BHEJ DIYA' likho.\nPhoto resize tip: ilovedocuments.ai",
+      "hashtags": [
+        "#UIIC",
+        "#UIICAssistant",
+        "#SarkariNaukri",
+        "#PhotoResize",
+        "#iLoveDocuments"
+      ]
+    },
+    "caption": "UIIC Assistant 2026: 400 posts ke liye online apply shuru (Source: Jagran Josh). Eligibility aur photo rules official notification mein check karo.\nKisi dost ko bhejna hai? Comment mein 'BHEJ DIYA' likho.\nPhoto resize tip: ilovedocuments.ai\n\n#UIIC #UIICAssistant #SarkariNaukri #PhotoResize #iLoveDocuments",
+    "video": "20261226-095900-hinglish.mp4",
+    "media_id": "18119595317128249",
+    "permalink": "https://www.instagram.com/reel/DhaFxgJzaJV/",
+    "posted_at": "2026-12-26T11:00:12+00:00",
+    "checked": [],
+    "slot": "16:30"
   }
 ]

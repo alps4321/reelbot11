@@ -1,6 +1,6 @@
 # ReelBot report
 
-Updated 2026-12-26T11:02:47+00:00
+Updated 2026-12-26T15:58:44+00:00
 
 Reels made: 139. Posted: 127. Measured: 125.
 
@@ -202,6 +202,7 @@ Reels made: 139. Posted: 127. Measured: 125.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-26 | hinglish | resize_photo_kb | news | UIIC ASSISTANT: 400 POSTS, ONLINE APPLY SHURU |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhaFxgJzaJV/) |
 | 2026-12-26 | hinglish | bank_statement_excel | secret_answer | HDFC statement locked? Customer ID daalo | 205 | 5.4 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhZdKTzPhbl/) |
 | 2026-12-26 | hinglish | unlock_pdf | secret_answer | NAAM NAHI! e-PAN PASSWORD = DOB | 1864 | 7.0 | 8 | 0 | 2 | 21 |  | [open](https://www.instagram.com/reel/DhZIwuCPS1q/) |
 | 2026-12-25 | hinglish | resize_photo_kb | news | MPPSC: 361 POSTS, REGISTRATION 26 DEC SE | 90 | 1.5 | 0 | 0 | 0 | 1 | 61 | [open](https://www.instagram.com/reel/DhXhNKwoO8E/) |

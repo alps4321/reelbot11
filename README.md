@@ -1,18 +1,18 @@
 # Live reel stats
 
-Updated 26 Dec 2026, 02:22 AM India time (refreshed about every 5 minutes)
+Updated 26 Dec 2026, 06:16 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-25 | MPPSC State Service Exam 2027 notification out: 36 | 78 | +9 | 1.3 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhXhNKwoO8E/) |
-| 2026-12-25 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 694 | +10 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhW4FkAAysH/) |
-| 2026-12-25 | Print wala e-Aadhaar bhi valid hai. Front-back ek  | 282 | +25 | 6.6 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhWjXFZR4jt/) |
+| 2026-12-25 | MPPSC State Service Exam 2027 notification out: 36 | 80 | +2 | 1.3 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhXhNKwoO8E/) |
+| 2026-12-25 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 694 | +0 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhW4FkAAysH/) |
+| 2026-12-25 | Print wala e-Aadhaar bhi valid hai. Front-back ek  | 282 | +0 | 6.6 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhWjXFZR4jt/) |
 | 2026-12-24 | IGNOU January 2027 ke UG, PG aur diploma courses k | 112 | +0 | 2.2 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhU8Suui7RC/) |
-| 2026-12-24 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 524 | +0 | 4.8 | 5 | 0 | 4 | 0 | [open](https://www.instagram.com/reel/DhUTUG3uCoG/) |
+| 2026-12-24 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 525 | +1 | 4.8 | 5 | 0 | 4 | 0 | [open](https://www.instagram.com/reel/DhUTUG3uCoG/) |
 | 2026-12-24 | HDFC NetBanking/app wale statement ka password: nu | 134 | +0 | 4.0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhT-2X6B8T8/) |
 | 2026-12-23 | IGNOU January 2027 admission shuru, apply karne ki | 145 | +0 | 2.2 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhSXXqpP1NF/) |
 | 2026-12-23 | e-PAN PDF password = date of birth, DDMMYYYY. PDF  | 219 | +0 | 6.5 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRum70gscb/) |
-| 2026-12-23 | PVC card nahi hai? UIDAI ke hisaab se e-Aadhaar bh | 340 | +1 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRaHAvByME/) |
+| 2026-12-23 | PVC card nahi hai? UIDAI ke hisaab se e-Aadhaar bh | 340 | +0 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhRaHAvByME/) |
 | 2026-12-22 | CUET PG 2027 registration open hai, 11 January tak | 40 | +0 | 1.4 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhPy0ORRcUQ/) |
 | 2026-12-22 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 166 | +0 | 7.2 | 3 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhPKEKYgFsW/) |
 | 2026-12-22 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 359 | +0 | 5.9 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhO1GqsM1I-/) |

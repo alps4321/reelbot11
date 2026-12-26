@@ -1,18 +1,6 @@
 {
   "samples": [
     {
-      "wps": 2.43,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 8.7
-    },
-    {
-      "wps": 3.37,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 7.1
-    },
-    {
       "wps": 2.94,
       "pause_s": 0.3,
       "lang": "en",
@@ -239,10 +227,22 @@
       "pause_s": 0.3,
       "lang": "en",
       "per_k": 0.5
+    },
+    {
+      "wps": 2.71,
+      "pause_s": 0.3,
+      "lang": "en",
+      "per_k": 1.0
+    },
+    {
+      "wps": 3.29,
+      "pause_s": 0.3,
+      "lang": "en",
+      "per_k": 0.4
     }
   ],
-  "notes": "The two English demo reels run at about 3.4 words per second with pauses under half a second and end on one clipped word, while the Hindi greeting is slower at 2.84 and warmer, though these numbers alone don't show which pace performs better. For ours, try a brisk Hinglish pace, a short beat right after the hook and before the success moment, and stress on the problem word and the size limit.",
-  "updated": "2026-12-25T11:02:22+00:00",
+  "notes": "Only two reels had speech: MyGov keeps a steady 2.7 words per second and uses seasonal puns to signal each new item, while the science-site reel is quicker at 3.3 words per second with frequent 0.3 s pauses and a one-word close. For our reels, start speaking at 0.0 s, pause briefly after the hook and before the fix, and stress the problem word and the result; the stress advice is our recommendatio",
+  "updated": "2026-12-26T00:58:23+00:00",
   "words_per_second": 3.01,
   "pause_s": 0.41
 }

@@ -1,17 +1,5 @@
 {
   "learned": {
-    "one_step_question": {
-      "description": "Open with a character doubting that one small step can fix their form problem, then let the narrator answer by showing that step on screen.",
-      "from": "https://www.instagram.com/reel/Dgy6SBTR2YS/",
-      "hook_pattern": "Can one [tiny action] really fix [everyday headache]?",
-      "added": "2026-12-24T00:57:22+00:00"
-    },
-    "check_it_yourself": {
-      "description": "Open with a character who believes they need someone else to find out or fix something about their own file, then have the narrator walk them through checking and fixing it on their phone, ending on the answer shown in a big panel.",
-      "from": "https://www.instagram.com/reel/DhU3j_5utTA/",
-      "hook_pattern": "You can now see [hidden thing that affects you] on your own phone",
-      "added": "2026-12-24T10:54:17+00:00"
-    },
     "year_scoreboard": {
       "description": "Have the narrator recap one student's or job seeker's year as a quick scoreboard, one file problem beaten per scene with a big number on screen, and save the biggest win for last.",
       "from": "https://www.instagram.com/reel/DhUJU-ctpcO/",
@@ -59,6 +47,18 @@
       "from": "https://www.instagram.com/reel/DhXDdrvxMCS/",
       "hook_pattern": "[Who] does [what] on [today's occasion], pinned on screen throughout",
       "added": "2026-12-25T11:02:22+00:00"
+    },
+    "bad_news_good_news": {
+      "description": "Tell the story as two turns: first the character hits the bad news (a rejected or locked file), then the narrator delivers the good news and shows the fix working.",
+      "from": "https://www.instagram.com/reel/DhXujKHOAH4/",
+      "hook_pattern": "One bad news and one good news for [people who use X]",
+      "added": "2026-12-26T00:58:23+00:00"
+    },
+    "plot_twist_flip": {
+      "description": "Open on the finished, transformed file as a surprise, then rewind to the character's messy starting point and narrate the one change that got there.",
+      "from": "https://www.instagram.com/reel/DhYRAUmMWRE/",
+      "hook_pattern": "Plot twist: your [thing] is now [its flipped form]",
+      "added": "2026-12-26T00:58:23+00:00"
     }
   }
 }

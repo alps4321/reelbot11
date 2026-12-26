@@ -1,94 +1,5 @@
 [
   {
-    "at": "2026-12-20T09:43:48+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg0Ckr1xuRj/",
-    "why": "It takes a trending headline (an IPO) and promises a short verdict on one yes/no question, 'is this company profitable?'. The answer is built from numbers, which makes it feel credible and quick.",
-    "hook_pattern": "[Trending thing] short review: is it actually [making money / worth it]?",
-    "structure": [
-      "Name the trending thing and ask the one question",
-      "Give the key number first",
-      "Add two or three supporting figures",
-      "State the verdict in plain words",
-      "Add a disclaimer and prompt to follow"
-    ],
-    "visual": "Charts, number cards and bold headline text over stock-style footage.",
-    "speaking": "Confident explainer pace. Numbers are stressed and followed by a short pause, and the tone stays neutral."
-  },
-  {
-    "at": "2026-12-20T09:43:48+00:00",
-    "permalink": "https://www.instagram.com/reel/DhJSDF6sTsW/",
-    "why": "It is a '101' on one function, with a clear promise that the viewer will use it at work. The low-effort ✅ prompt invites a response, and the topic suits a quick save.",
-    "hook_pattern": "[Tool] 101: the one trick you will use at work this week",
-    "structure": [
-      "Name the tip as a 101",
-      "Show the messy before state",
-      "Apply the one trick",
-      "Show the clean result",
-      "Prompt to try it"
-    ],
-    "visual": "Screen recording of a spreadsheet with a clear before and after.",
-    "speaking": "Calm and friendly, step by step, with a pause while each action shows on screen."
-  },
-  {
-    "at": "2026-12-20T09:43:48+00:00",
-    "permalink": "https://www.instagram.com/reel/DhCO7vssoq5/",
-    "why": "It leads with a large, specific time promise (5+ hours every week) and ties it to a task the viewer already repeats. The personal 'I used to feel overwhelmed' line makes the promise believable.",
-    "hook_pattern": "I can help you save [N] hours every week if you do [repeated task]",
-    "structure": [
-      "Time-saving promise",
-      "Relatable repeated chore",
-      "Personal overwhelmed-to-calm line",
-      "The simple fix",
-      "Prompt to try it"
-    ],
-    "visual": "Presenter to camera with text overlays, possibly a workflow demo.",
-    "speaking": "Warm, direct and reassuring. Mid pace, with a pause after the number of hours."
-  },
-  {
-    "at": "2026-12-20T09:43:48+00:00",
-    "permalink": "https://www.instagram.com/reel/DgXZUaRJ9aL/",
-    "why": "It names a benefit the viewer may not know they qualify for (a tax deduction on an education loan) and then lists the rules with ticks, so it reads like a checklist. Its low views show that a bare caption with no strong visual hook does not spread.",
-    "hook_pattern": "Taking a [loan / form]? You may be eligible for [benefit] you did not know about",
-    "structure": [
-      "Question to the target viewer",
-      "Name the hidden benefit and its rule",
-      "Tick-list of conditions",
-      "Short caveat",
-      "Prompt to save"
-    ],
-    "visual": "Static text cards with ticks and the Section 80E reference.",
-    "speaking": "Informative and even, a little flat. It needs more emphasis to hold attention."
-  },
-  {
-    "at": "2026-12-21T00:58:16+00:00",
-    "permalink": "https://www.instagram.com/reel/DhHZ-3fRBG-/",
-    "why": "It announces a new feature that solves a small, relatable embarrassment: forgetting to wish someone and getting scolded. The viewer thinks of a specific person and shares the reel with them. The caption's share prompt ('friends who wish late') gives the viewer an easy reason to send it on.",
-    "hook_pattern": "New [popular thing] feature just dropped, and it saves you from [familiar social/consequence pain]",
-    "structure": [
-      "Name the new feature with a fire/urgency cue",
-      "Show the pain it prevents (the scolding, the missed moment)",
-      "Demo the feature in a few quick steps",
-      "Land the payoff: no more trouble",
-      "Tell the viewer to share it with the friend who always forgets"
-    ],
-    "visual": "Screen-style demo of the app with a big bold title and a light, joking tone. The text is in Telugu, and emoji carry the mood.",
-    "speaking": "Quick, upbeat and conversational, with a teasing tone and a pause before the payoff."
-  },
-  {
-    "at": "2026-12-21T00:58:16+00:00",
-    "permalink": "https://www.instagram.com/reel/DgwFegZhVw6/",
-    "why": "The hook is a fresh, time-limited event ('new IPO is here') with a question and surprise emoji. It promises a complete summary in one reel, so the viewer doesn't have to research it. People watch to avoid missing out on something current.",
-    "hook_pattern": "[Fresh thing] just arrived. Here is everything you need to know in one reel",
-    "structure": [
-      "Announce that something new just arrived, with a surprised tone",
-      "Say who or what it is in one line",
-      "Walk through the key details in a numbered, scannable order",
-      "Close with a recap and a follow/save prompt"
-    ],
-    "visual": "Bold headline text over simple graphics and data cards, with clear numbers on screen. The creator's branding appears in a corner.",
-    "speaking": "Steady, informative and confident, with each fact on its own beat and no filler."
-  },
-  {
     "at": "2026-12-21T00:58:16+00:00",
     "permalink": "https://www.instagram.com/reel/DhF-MddBjMC/",
     "why": "A POV hook with a character (a smug devil cat) makes a news roundup feel like entertainment. The same catchphrase ('Well, well, well...') comes back after every item. The viewer learns the rhythm and keeps watching for the next one. Each item is one big number on screen, so it's easy to follow even ",
@@ -844,5 +755,88 @@
     ],
     "visual": "Cream background with a mascot and red, green and white hook text, then a dark-theme screen recording of scrolling cards and a star animation, with one-word captions.",
     "speaking": "English, brisk at 3.4 words per second, many tiny pauses between actions, friendly and even."
+  },
+  {
+    "at": "2026-12-26T00:58:23+00:00",
+    "permalink": "https://www.instagram.com/reel/DhXvPO_DSgd/",
+    "why": "Likely reasons, judged from the caption and numbers only: it asks parents a direct yes/no question about their own child, then gives a clear age range, a free window and a deadline, from an official account with a familiar actor. No video or speech was available.",
+    "hook_pattern": "Has your [person you care about]'s [important document] been updated yet?",
+    "structure": [
+      "Direct yes/no question to the viewer",
+      "If not, act without delay",
+      "Who it applies to and where to go",
+      "A familiar face makes the appeal",
+      "Free until a stated date"
+    ],
+    "visual": "Not available: no frames for this reel. The caption indicates an appeal by actor Gajendra Chauhan.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-26T00:58:23+00:00",
+    "permalink": "https://www.instagram.com/reel/DhX4s1kuL3o/",
+    "why": "It opens on a seasonal sound and a trend already in the viewer's feed, then promises exactly four updates and links each to the Christmas theme. Its engagement is low for the account's size (1.0 per 1,000 followers), so borrow the opening and transitions rather than the 100-second length.",
+    "hook_pattern": "If your feed is full of [seasonal trend], here are [N] things to catch before you scroll on",
+    "structure": [
+      "Jingle and a nod to what is in the viewer's feed",
+      "Promise of four updates",
+      "Each update opens with a Christmas-themed bridge, then the facts",
+      "A line aimed directly at students",
+      "Callback to Santa to introduce the last item"
+    ],
+    "visual": "An AI-style kitten in a Christmas sweater opens, followed by a red marquee-light frame with pine, fairy lights, photo cards, short serif captions and a large countdown number.",
+    "speaking": "Steady newsreader delivery at about 2.7 words per second with short 0.3 s pauses and few of them; playful puns mark each change of topic."
+  },
+  {
+    "at": "2026-12-26T00:58:23+00:00",
+    "permalink": "https://www.instagram.com/reel/DhXujKHOAH4/",
+    "why": "Likely reasons, judged from the caption only: pairing bad news with good news opens two curiosity gaps at once on a household item nearly everyone uses. No video or speech was available.",
+    "hook_pattern": "One bad news and one good news for [people who use X]",
+    "structure": [
+      "Name the audience",
+      "Promise a bad news and a good news",
+      "Deliver the change to new connections",
+      "Ask viewers to follow for more"
+    ],
+    "visual": "Not available: no frames for this reel.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-26T00:58:23+00:00",
+    "permalink": "https://www.instagram.com/reel/DhYRAUmMWRE/",
+    "why": "The caption frames a dull spreadsheet function as a surprise transformation that is easy to picture. Engagement is weak (0.8 per 1,000 followers) and no video was available, so treat the pattern as untested.",
+    "hook_pattern": "Plot twist: your [thing] is now [its flipped form]",
+    "structure": [
+      "Surprise statement of the before and after",
+      "Name the function that does it",
+      "Invite a follow for more tips"
+    ],
+    "visual": "Not available: no frames for this reel.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-26T00:58:23+00:00",
+    "permalink": "https://www.instagram.com/reel/DhNq4_dBmUH/",
+    "why": "There is no evidence to explain it: the caption is empty, no video or speech was available, and engagement is low (94 likes on 6,814 views).",
+    "hook_pattern": "Unknown: no caption, speech or frames",
+    "structure": [
+      "Not available"
+    ],
+    "visual": "Not available: no frames for this reel.",
+    "speaking": "Not available: no speech captured."
+  },
+  {
+    "at": "2026-12-26T00:58:23+00:00",
+    "permalink": "https://www.instagram.com/reel/DhYG10FhnRg/",
+    "why": "It names a useful site in the first second and shows it working on screen in about 13 seconds. It had 0 likes on 1,626 views when captured, so it is a model for clarity and brevity, not proven performance.",
+    "hook_pattern": "A website that lets you [do familiar thing] differently",
+    "structure": [
+      "Name the website's promise at once",
+      "Tell the viewer what they can do there",
+      "Choose or search",
+      "Interact and see the result",
+      "One-word close"
+    ],
+    "visual": "A cream background with a cat reading a paper beside large animated captions, then browser screen recordings of a 3D lab library and an interactive experiment, with one-word captions below.",
+    "speaking": "Quick, about 3.3 words per second, with frequent short pauses and a friendly tutorial tone that ends on a clipped 'Simple'."
   }
 ]

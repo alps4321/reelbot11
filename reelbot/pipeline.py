@@ -3,7 +3,7 @@ import shutil
 import traceback
 from datetime import timedelta
 
-from . import analyze, broll, learn, news, notify, render, render2d, render3d, renderphone, research, script, store, voice
+from . import aiclip, analyze, broll, learn, news, notify, render, render2d, render3d, renderphone, research, script, store, voice
 from .config import OUT, ROOT
 from .instagram import Instagram
 
@@ -179,8 +179,23 @@ def run(cfg):
         test = cfg["posting"].get("style_test") or {}
         if test.get("style") and at and at == test.get("slot"):
             plan = {**plan, "style": test["style"]}       #    owner, 16 Dec 2026: one reel a day in the phone-screen style
-        print("plan:", plan)
-        post = make(cfg, plan, playbook)                  # 5-7. script, voice, video
+        clip = aiclip.find(cfg, at, target.astimezone(store.IST)) if target else None
+        post = None
+        if clip:                                          #    owner, 27 Dec 2026: AI opening + phone tool screen
+            try:
+                ai_plan = aiclip.plan_for(plan, clip[1])
+                print("plan:", ai_plan)
+                post = make(cfg, ai_plan, playbook)
+                aiclip.prepend(clip[0], OUT / post["video"])
+                post.update(ai_clip=clip[0].name, seconds=round(post["seconds"] + 4.0, 1))
+                plan = ai_plan
+            except Exception as e:
+                print(f"ai clip reel failed ({type(e).__name__}: {e}); making the usual reel")
+                traceback.print_exc()
+                post = None
+        if post is None:
+            print("plan:", plan)
+            post = make(cfg, plan, playbook)              # 5-7. script, voice, video
         print(f"[{lang}] made {post['video']} ({post['seconds']}s): {post['hook']}")
         src = (plan.get("idea") or {}).get("source") if (plan.get("idea") or {}).get("news") else None
         if src and src.lower() not in post["caption"].lower():

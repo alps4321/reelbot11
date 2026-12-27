@@ -1,11 +1,11 @@
 # Live reel stats
 
-Updated 28 Dec 2026, 12:51 AM India time (refreshed about every 5 minutes)
+Updated 28 Dec 2026, 04:33 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-12-27 | KVS admission 2027: Class 1 aur Balvatika ke liye  | 199 | +0 | 3.5 | 1 | 0 | 2 | 0 | [open](https://www.instagram.com/reel/DhcqogSocKF/) |
-| 2026-12-27 | Pappu OTP daalta raha, password toh naam + birth y | 1024 | +7 | 5.5 | 9 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
+| 2026-12-27 | Pappu OTP daalta raha, password toh naam + birth y | 1024 | +0 | 5.5 | 9 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
 | 2026-12-27 | Marker se Aadhaar number chhupane wale dost ko tag | 270 | +0 | 5.0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhbtNF_MFKH/) |
 | 2026-12-26 | UIIC Assistant 2026: 400 posts ke liye online appl | 135 | +0 | 1.6 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhaFxgJzaJV/) |
 | 2026-12-26 | HDFC NetBanking/app se download ki statement ka pa | 210 | +0 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhZdKTzPhbl/) |

@@ -1,90 +1,5 @@
 [
   {
-    "at": "2026-12-22T00:57:28+00:00",
-    "permalink": "https://www.instagram.com/reel/DgP7KTjBQ4j/",
-    "why": "The surprising free experience is visible from the first frame and each new line adds one more control, giving a reason to keep watching. Engagement is weak (0.8 per 1,000 followers), so copy the layering rather than the topic.",
-    "hook_pattern": "Did you know this website lets you [surprising thing] for free",
-    "structure": [
-      "Curiosity opener with the free payoff",
-      "Show the main experience",
-      "Add a second option",
-      "Add one more delightful extra",
-      "Two-word invitation to try"
-    ],
-    "visual": "Full screen recording of the website on a dark background, zooming slightly between frames, with a dropdown and toggles clicked and one caption word at a time in the lower middle.",
-    "speaking": "Fast (3.7 words/s) with more breathing room than reel 1 (0.58 s pauses, 3.3 per 10 s), friendly, ending on a short command."
-  },
-  {
-    "at": "2026-12-22T10:43:48+00:00",
-    "permalink": "https://www.instagram.com/reel/DhOyDjnsYgV/",
-    "why": "Inferred from caption and numbers only, as no video or speech was available: a 'secret your boss wishes they knew' framing promises a workplace edge. Engagement is modest at 1.2 per 1,000 followers, so treat it as a weak signal.",
-    "hook_pattern": "Secret: a [tool] trick your [authority figure] wishes they knew",
-    "structure": [
-      "Frame the tip as a secret (from caption)",
-      "Tie it to a boss or office status (from caption)",
-      "Video beats not observed"
-    ],
-    "visual": "Not available; no frames supplied.",
-    "speaking": "Not available; no speech supplied."
-  },
-  {
-    "at": "2026-12-22T10:43:48+00:00",
-    "permalink": "https://www.instagram.com/reel/DhFfYR2AwYY/",
-    "why": "Inferred from caption and numbers only: it turns a dull habit into something charming with a playful 'unfortunately' twist. It has the highest engagement relative to followers here (10.5 per 1,000), though brand reach may also explain part of that.",
-    "hook_pattern": "Unfortunately, we found another way to make [boring habit] fun",
-    "structure": [
-      "Mock-reluctant opening (from caption)",
-      "Name an everyday habit (from caption)",
-      "Show a feature that makes it feel special (from caption)",
-      "Video beats not observed"
-    ],
-    "visual": "Not available; no frames supplied.",
-    "speaking": "Not available; no speech supplied."
-  },
-  {
-    "at": "2026-12-22T10:43:48+00:00",
-    "permalink": "https://www.instagram.com/reel/DhO-H53MUTt/",
-    "why": "Inferred from caption only: a numbered list, a new-year payoff and named job roles let viewers see themselves in it. Its engagement is low (0.5 per 1,000 followers), so it is not strong proof the pattern works.",
-    "hook_pattern": "New year, [N] skills to get ahead if you work as [role]",
-    "structure": [
-      "New-year promise",
-      "Numbered list of skills",
-      "Benefits: save time, impress the boss, get ahead",
-      "Call out specific job roles"
-    ],
-    "visual": "Not available; no frames supplied.",
-    "speaking": "Not available; no speech supplied."
-  },
-  {
-    "at": "2026-12-22T10:43:48+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgh_ttghVjG/",
-    "why": "The number and curiosity are clear from the first second, and each site gets one plain benefit with a matching screen demo. With 0 likes on 2,853 views, copy its clarity but do not treat it as a proven winner.",
-    "hook_pattern": "[N] surprisingly useful websites you should know",
-    "structure": [
-      "Title card with the number and promise",
-      "Website 1: one benefit plus screen demo",
-      "Website 2: one benefit plus screen demo",
-      "Website 3: one benefit plus screen demo",
-      "One-word sign-off"
-    ],
-    "visual": "Off-white background, a mascot and bold red, green and white title, then cropped browser screen recordings with a single large caption word underneath.",
-    "speaking": "Brisk and even at 3.4 words per second, starts instantly, short 0.4 s pauses, parallel 'first, second, third' sentences and a clipped final word."
-  },
-  {
-    "at": "2026-12-22T10:43:48+00:00",
-    "permalink": "https://www.instagram.com/reel/DhM1X81lRbu/",
-    "why": "Inferred from caption and numbers only: big-number national news from a very large official account. Much of its performance likely comes from the subject and account, so it transfers poorly to our niche.",
-    "hook_pattern": "[N] big changes open up [huge opportunity] for you",
-    "structure": [
-      "Headline claim (from caption)",
-      "Number of developments and their scale",
-      "What it means for growth",
-      "Video beats not observed"
-    ],
-    "visual": "Not available; no frames supplied.",
-    "speaking": "Not available; no speech supplied."
-  },
-  {
     "at": "2026-12-22T10:43:48+00:00",
     "permalink": "https://www.instagram.com/reel/DhIjGQauZRf/",
     "why": "Cannot be determined: there is no caption, speech or video, only its numbers (4.2 engagement per 1,000 followers).",
@@ -831,5 +746,83 @@
     ],
     "visual": "Not available (no video or frames).",
     "speaking": "Not available (no speech)."
+  },
+  {
+    "at": "2026-12-27T10:42:49+00:00",
+    "permalink": "https://www.instagram.com/reel/DhcYb5luEa5/",
+    "why": "A fixed date plus a small, countable list creates loss fear that is easy to act on and worth saving or sharing; it has by far the highest engagement here (17.3 per 1,000 followers). No video or speech was available, so this is read from the caption and numbers only.",
+    "hook_pattern": "Don't forget to do these N things before [date]",
+    "structure": [
+      "Name the deadline",
+      "Say there are exactly 3 tasks",
+      "Likely one beat per task (the hashtags suggest Aadhaar, Gmail and banks)",
+      "Ask viewers to follow for more useful reels (from the caption)"
+    ],
+    "visual": "Not available: no video or frames for this reel.",
+    "speaking": "Not available: no speech captured. The caption is in Telugu, direct and urgent."
+  },
+  {
+    "at": "2026-12-27T10:42:49+00:00",
+    "permalink": "https://www.instagram.com/reel/DhXfYJrRRzf/",
+    "why": "The relatable 'me trying to explain' opener leads into a question that stays on screen while the pictures change, so viewers keep watching to see the next moment. Engagement is modest (1.0 per 1,000 followers).",
+    "hook_pattern": "Me trying to explain how [period] went... where do I even begin?",
+    "structure": [
+      "Meme-style opener: 'me trying to explain how the year went'",
+      "A question splits apart on a black screen",
+      "Year highlights flash by behind the pinned question",
+      "The question stays up throughout, with no verbal answer"
+    ],
+    "visual": "Black vertical canvas with a small logo on top, a serif caption over a meme clip, then news photos of a train, a summit and sports wins in a middle band, with 'Where do we / even begin?' split across ",
+    "speaking": "No speech captured; the visuals and on-screen text carry it."
+  },
+  {
+    "at": "2026-12-27T10:42:49+00:00",
+    "permalink": "https://www.instagram.com/reel/Dhcjongs_Jz/",
+    "why": "There is no evidence of a strong mechanic: the caption is just a year, and engagement is low (1.0 per 1,000 followers).",
+    "hook_pattern": "[Upcoming year] (bare topic label)",
+    "structure": [
+      "Unknown: no video or speech available"
+    ],
+    "visual": "Not available.",
+    "speaking": "Not available."
+  },
+  {
+    "at": "2026-12-27T10:42:49+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg1y5KsOpms/",
+    "why": "Nothing can be concluded: there is no caption, video or speech, and engagement is low (0.9 per 1,000 followers).",
+    "hook_pattern": "Unknown",
+    "structure": [
+      "Unknown: no caption, video or speech available"
+    ],
+    "visual": "Not available.",
+    "speaking": "Not available."
+  },
+  {
+    "at": "2026-12-27T10:42:49+00:00",
+    "permalink": "https://www.instagram.com/reel/DhajiRmOab3/",
+    "why": "It opens on a voice at 0.0 s with one huge word on screen, then keeps changing faces and layouts. Engagement is still weak (0.6 per 1,000 followers), so borrow the opening and not the whole shape.",
+    "hook_pattern": "One giant keyword on screen while a voice starts mid-thought",
+    "structure": [
+      "A big 'POWER' title over an interview",
+      "A cutaway to an athlete holding the flag",
+      "Short soundbites from different women with keyword captions",
+      "Advice on handling problems: look, listen, and the way appears"
+    ],
+    "visual": "Handheld interview clips with a mic in shot, picture-in-picture and split layouts, large yellow and white keyword captions and a logo in the corner.",
+    "speaking": "Conversational Hindi soundbites at about 2.4 words per second, with few but long pauses (about 2.5 s) and a warm, advisory tone. The transcript is garbled, so wording is uncertain."
+  },
+  {
+    "at": "2026-12-27T10:42:49+00:00",
+    "permalink": "https://www.instagram.com/reel/DhP-8-VpnJk/",
+    "why": "It names a common worry (a mistake in the ITR) and ties it to a date and a fee, which is a sound mechanic even though reach was tiny (60 views).",
+    "hook_pattern": "Made a mistake in your [form]? Fix it before [date] or pay extra",
+    "structure": [
+      "Ask whether you made a mistake",
+      "List the kinds of mistake",
+      "Give the deadline and the cost of missing it",
+      "Urge viewers not to wait"
+    ],
+    "visual": "Not available: no video or frames.",
+    "speaking": "No speech captured; the caption is urgent and transactional."
   }
 ]

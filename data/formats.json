@@ -1,17 +1,5 @@
 {
   "learned": {
-    "hidden_site_reveal": {
-      "description": "Let a 3D character discover that a senior has been finishing a file chore in seconds, then have the narrator reveal the free site and prove each step on a panel.",
-      "from": "https://www.instagram.com/reel/Dgxf6lvIUPE/",
-      "hook_pattern": "Secret websites [experts] don't want you to know",
-      "added": "2026-12-25T00:57:42+00:00"
-    },
-    "three_verb_demo": {
-      "description": "Have the narrator state what goes in and what comes out, then let the character do exactly three actions, one verb and one panel each, ending on the finished file.",
-      "from": "https://www.instagram.com/reel/DgskwUeBmt8/",
-      "hook_pattern": "Did you know this website lets you turn [input] into [better output] in seconds?",
-      "added": "2026-12-25T00:57:42+00:00"
-    },
     "festive_wish_lesson": {
       "description": "Have the narrator open with a seasonal wish, state one simple idea about helping someone, then show one character using a tool to sort out another character's file as that idea in action, narrating all the way through.",
       "from": "https://www.instagram.com/reel/DhW09jKu7p6/",
@@ -59,6 +47,18 @@
       "from": "https://www.instagram.com/reel/DharNOuu8KK/",
       "hook_pattern": "'Everyone promises [X]. Here is what actually got done.'",
       "added": "2026-12-27T01:00:18+00:00"
+    },
+    "deadline_checklist": {
+      "description": "Open on a character staring at a calendar near a real date, then have the narrator count down exactly three small tasks, each acted out with its own panel that flips to a tick, ending on all three ticked.",
+      "from": "https://www.instagram.com/reel/DhcYb5luEa5/",
+      "hook_pattern": "Don't forget to do these N things before [date]",
+      "added": "2026-12-27T10:42:49+00:00"
+    },
+    "chorus_of_voices": {
+      "description": "Have the narrator introduce three characters who each give one short line about the same file problem, with one giant keyword per character, then show the single fix that answers all three.",
+      "from": "https://www.instagram.com/reel/DhajiRmOab3/",
+      "hook_pattern": "One giant keyword on screen while a voice starts mid-thought",
+      "added": "2026-12-27T10:42:49+00:00"
     }
   }
 }

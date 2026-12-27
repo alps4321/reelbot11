@@ -1,65 +1,5 @@
 [
   {
-    "tool": "merge_pdf",
-    "format": "one_site_many_tools",
-    "hook_en": "One site merged my 5 documents into a single PDF, and it didn't cost a rupee.",
-    "hook_hinglish": "Ek hi site ne mere 5 documents ek PDF mein jod diye, aur ek rupaya nahi laga.",
-    "angle": "A job seeker has five loose scans. They are merged, then compressed, then renamed. The finished page count shows on screen.",
-    "from": "https://www.instagram.com/reel/DgAhBbxhT5l/",
-    "added": "2026-12-21T00:58:16+00:00",
-    "used": 0
-  },
-  {
-    "tool": "signature_bg_remover",
-    "format": "pain_prevented_feature",
-    "hook_en": "Your signature has a grey box around it on the form. Here is how to get rid of it.",
-    "hook_hinglish": "Form par aapke signature ke around grey box aa raha hai? Isse hatane ka tarika ye hai.",
-    "angle": "A character signs on paper, scans it, and sees an ugly grey background. One tool step leaves a clean signature on a white form.",
-    "from": "https://www.instagram.com/reel/DhHZ-3fRBG-/",
-    "added": "2026-12-21T00:58:16+00:00",
-    "used": 0
-  },
-  {
-    "tool": "bank_statement_excel",
-    "format": "headline_number_story",
-    "hook_en": "383% more people are starting up, but nobody tells you how to read 12 months of statements.",
-    "hook_hinglish": "383% zyada log startup shuru kar rahe hain, par 12 mahine ka statement padhna koi nahi sikhata.",
-    "angle": "A young founder needs a loan and has 12 months of bank statements as PDFs. They are converted to Excel and the totals show on screen.",
-    "from": "https://www.instagram.com/reel/DhF-MddBjMC/",
-    "added": "2026-12-21T00:58:16+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "rejected_then_workaround",
-    "hook_en": "The portal said your signature is too big. You don't need a new pen, just 10 to 20 KB.",
-    "hook_hinglish": "Portal ne bola signature bahut bada hai. Naya pen nahi chahiye, bas 10 se 20 KB chahiye.",
-    "angle": "A student sees a red error on the upload box. The narrator shows the signature shrinking until the green tick appears.",
-    "from": "https://www.instagram.com/reel/DhA2KT7xB8M/",
-    "added": "2026-12-21T11:08:29+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "rejected_then_workaround",
-    "hook_en": "No idea what your Aadhaar PDF password is? Here's the pattern, and you can open it in seconds.",
-    "hook_hinglish": "Aadhaar PDF ka password nahi pata? Pattern yeh hai, aur ek minute mein khul jayegi.",
-    "angle": "A job seeker is stuck at a locked PDF before a form deadline. The narrator explains the password pattern, then the file opens.",
-    "from": "https://www.instagram.com/reel/DhA2KT7xB8M/",
-    "added": "2026-12-21T11:08:29+00:00",
-    "used": 0
-  },
-  {
-    "tool": "bank_statement_excel",
-    "format": "good_news_for_owners",
-    "hook_en": "Good news for everyone who downloads bank statements as PDFs: you can turn them into Excel.",
-    "hook_hinglish": "Good news un sabke liye jo bank statement PDF mein download karte hain: ab woh Excel ban sakti hai.",
-    "angle": "A character is stuck with a long PDF statement. A headline panel announces the change, and the rows land neatly in a sheet.",
-    "from": "https://www.instagram.com/reel/DhLFzPHuj-5/",
-    "added": "2026-12-21T11:08:29+00:00",
-    "used": 0
-  },
-  {
     "tool": "compress_pdf_kb",
     "format": "boring_but_make_it_fun",
     "hook_en": "Your 5 MB marksheet PDF, but make it feather light.",
@@ -797,6 +737,66 @@
     "angle": "A job seeker starts retyping the whole resume at midnight, then converts it to Word, fixes the phone number and checks the layout before sending.",
     "from": "https://www.instagram.com/reel/DhavgBTMOxG/",
     "added": "2026-12-27T01:00:18+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "deadline_checklist",
+    "hook_en": "Three file chores to finish before 2026 runs out",
+    "hook_hinglish": "2026 khatam hone se pehle ye teen file wale kaam nipta lo",
+    "angle": "A student clears a locked Aadhaar PDF (using their own password), an oversized marksheet and a scattered document folder, ticking off one per beat, with the unlock as task one.",
+    "from": "https://www.instagram.com/reel/DhcYb5luEa5/",
+    "added": "2026-12-27T10:42:49+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "deadline_story",
+    "hook_en": "Filed your return? One line in your bank statement might be missing from it",
+    "hook_hinglish": "ITR bhar diya? Bank statement ki ek line shayad usme chhoot gayi hai",
+    "angle": "Days before 31 December, a first-job employee turns a bank statement into Excel, spots interest income they had missed and gets ready to revise the return.",
+    "from": "https://www.instagram.com/reel/DhP-8-VpnJk/",
+    "added": "2026-12-27T10:42:49+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "pinned_headline_story",
+    "hook_en": "Where are all your documents from this year? Be honest",
+    "hook_hinglish": "Is saal ke saare documents kahan pade hain? Sach batao",
+    "angle": "Under the pinned question, a job seeker hunts through chats, downloads and the gallery, then merges everything into one labelled PDF for the new year.",
+    "from": "https://www.instagram.com/reel/DhXfYJrRRzf/",
+    "added": "2026-12-27T10:42:49+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "chorus_of_voices",
+    "hook_en": "Three students, one upload box, and it rejected all of them",
+    "hook_hinglish": "Teen students, ek upload box, aur teeno reject",
+    "angle": "Each character complains about a photo that is too big, too small or stuck outside the allowed range, and the narrator shows resizing it to the size the form asks for.",
+    "from": "https://www.instagram.com/reel/DhajiRmOab3/",
+    "added": "2026-12-27T10:42:49+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "deadline_checklist",
+    "hook_en": "Before your first form of 2027, fix these three things in your files",
+    "hook_hinglish": "2027 ka pehla form bharne se pehle apni files mein ye teen cheezein theek karo",
+    "angle": "The narrator checks PDF size, file name and page order one by one, with compression bringing the heavy PDF under the form's limit.",
+    "from": "https://www.instagram.com/reel/DhcYb5luEa5/",
+    "added": "2026-12-27T10:42:49+00:00",
+    "used": 0
+  },
+  {
+    "tool": "organize_pdf",
+    "format": "pinned_headline_story",
+    "hook_en": "My 2026 in one folder... where do I even start?",
+    "hook_hinglish": "Mera 2026 ek folder mein... shuru kahan se karun?",
+    "angle": "A character opens a chaotic year-end PDF full of jumbled pages and puts them in order as the narrator recalls which exam or application each one came from.",
+    "from": "https://www.instagram.com/reel/DhXfYJrRRzf/",
+    "added": "2026-12-27T10:42:49+00:00",
     "used": 0
   }
 ]

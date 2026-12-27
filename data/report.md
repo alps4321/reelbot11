@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-27T11:03:24+00:00
+Updated 2026-12-27T16:43:33+00:00
 
-Reels made: 141. Posted: 129. Measured: 128.
+Reels made: 142. Posted: 130. Measured: 128.
 
 ## english: results by topic
 
@@ -202,6 +202,7 @@ Reels made: 141. Posted: 129. Measured: 128.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-27 | hinglish | jpg_to_pdf | news | 4 JAN SE PEHLE KVS DOCUMENTS CHECK KARO |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhcqogSocKF/) |
 | 2026-12-27 | hinglish | unlock_aadhaar | secret_answer | Aadhaar Password? SURESH, 1990 = SURE1990 | 1005 | 5.5 | 9 | 0 | 0 | 3 |  | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
 | 2026-12-27 | hinglish | id_card_print | secret_answer | MARKER NAHI! MASKED AADHAAR: XXXX-XXXX-1234 | 268 | 5.0 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhbtNF_MFKH/) |
 | 2026-12-26 | hinglish | resize_photo_kb | news | UIIC ASSISTANT: 400 POSTS, ONLINE APPLY SHURU | 135 | 1.6 | 0 | 0 | 0 | 0 | 85 | [open](https://www.instagram.com/reel/DhaFxgJzaJV/) |

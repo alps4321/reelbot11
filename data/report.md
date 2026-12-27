@@ -1,6 +1,6 @@
 # ReelBot report
 
-Updated 2026-12-27T05:00:12+00:00
+Updated 2026-12-27T06:42:21+00:00
 
 Reels made: 141. Posted: 129. Measured: 126.
 
@@ -123,7 +123,7 @@ Reels made: 141. Posted: 129. Measured: 126.
 | unlock_pdf | 16 | 887.7 |
 | id_card_print | 28 | 642.2 |
 | unlock_aadhaar | 17 | 544.2 |
-| bank_statement_excel | 14 | 259.4 |
+| bank_statement_excel | 15 | 254.9 |
 | resize_image_kb | 2 | 212.5 |
 | pdf_to_jpg | 1 | 157.0 |
 | resize_photo_kb | 7 | 148.0 |
@@ -138,7 +138,7 @@ Reels made: 141. Posted: 129. Measured: 126.
 |---|---|---|
 | contrarian | 31 | 820.7 |
 | manual | 2 | 648.0 |
-| question | 37 | 526.3 |
+| question | 38 | 517.4 |
 | problem | 17 | 203.2 |
 | story_open | 1 | 200.0 |
 | bold_claim | 1 | 157.0 |
@@ -152,7 +152,7 @@ Reels made: 141. Posted: 129. Measured: 126.
 |---|---|---|
 | what_if | 1 | 1293.0 |
 | manual | 2 | 648.0 |
-| secret_answer | 75 | 612.3 |
+| secret_answer | 76 | 606.7 |
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
@@ -163,7 +163,7 @@ Reels made: 141. Posted: 129. Measured: 126.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 69 | 559.4 |
+| natural | 70 | 554.1 |
 | calm | 7 | 417.6 |
 | brisk | 13 | 412.7 |
 
@@ -171,7 +171,7 @@ Reels made: 141. Posted: 129. Measured: 126.
 
 | distance | reels | avg score |
 |---|---|---|
-| near | 74 | 575.0 |
+| near | 75 | 569.9 |
 | far | 2 | 274.0 |
 
 ## hinglish: what the bot has learned
@@ -205,10 +205,10 @@ Reels made: 141. Posted: 129. Measured: 126.
 | 2026-12-27 | hinglish | unlock_aadhaar | secret_answer | Aadhaar Password? SURESH, 1990 = SURE1990 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
 | 2026-12-27 | hinglish | id_card_print | secret_answer | MARKER NAHI! MASKED AADHAAR: XXXX-XXXX-1234 |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhbtNF_MFKH/) |
 | 2026-12-26 | hinglish | resize_photo_kb | news | UIIC ASSISTANT: 400 POSTS, ONLINE APPLY SHURU | 134 | 1.6 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhaFxgJzaJV/) |
-| 2026-12-26 | hinglish | bank_statement_excel | secret_answer | HDFC statement locked? Customer ID daalo | 205 | 5.4 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhZdKTzPhbl/) |
+| 2026-12-26 | hinglish | bank_statement_excel | secret_answer | HDFC statement locked? Customer ID daalo | 210 | 5.4 | 1 | 0 | 0 | 0 | 192 | [open](https://www.instagram.com/reel/DhZdKTzPhbl/) |
 | 2026-12-26 | hinglish | unlock_pdf | secret_answer | NAAM NAHI! e-PAN PASSWORD = DOB | 1876 | 7.0 | 8 | 0 | 2 | 20 | 2105 | [open](https://www.instagram.com/reel/DhZIwuCPS1q/) |
 | 2026-12-25 | hinglish | resize_photo_kb | news | MPPSC: 361 POSTS, REGISTRATION 26 DEC SE | 90 | 1.5 | 0 | 0 | 0 | 1 | 61 | [open](https://www.instagram.com/reel/DhXhNKwoO8E/) |
-| 2026-12-25 | hinglish | unlock_aadhaar | secret_answer | AADHAAR PASSWORD = NAAM KE 4 + YYYY | 713 | 5.4 | 1 | 0 | 0 | 1 | 671 | [open](https://www.instagram.com/reel/DhW4FkAAysH/) |
+| 2026-12-25 | hinglish | unlock_aadhaar | secret_answer | AADHAAR PASSWORD = NAAM KE 4 + YYYY | 715 | 5.4 | 1 | 0 | 0 | 1 | 670 | [open](https://www.instagram.com/reel/DhW4FkAAysH/) |
 | 2026-12-25 | hinglish | id_card_print | secret_answer | PRINT NAKLI NAHI! E-AADHAAR VALID HAI | 283 | 6.6 | 0 | 0 | 0 | 1 | 330 | [open](https://www.instagram.com/reel/DhWjXFZR4jt/) |
 | 2026-12-24 | hinglish | resize_image_kb | news | IGNOU JAN 2027: REGISTRATION SHURU | 112 | 2.2 | 0 | 0 | 0 | 0 | 77 | [open](https://www.instagram.com/reel/DhU8Suui7RC/) |
 | 2026-12-24 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = SIRF LAST 4 DIGITS | 525 | 4.8 | 5 | 0 | 4 | 0 | 504 | [open](https://www.instagram.com/reel/DhUTUG3uCoG/) |

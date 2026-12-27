@@ -1,18 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.0,
-      "pause_s": 0.3,
-      "lang": "en",
-      "per_k": 14.7
-    },
-    {
-      "wps": 3.82,
-      "pause_s": 0.52,
-      "lang": "hi",
-      "per_k": 39.9
-    },
-    {
       "wps": 3.87,
       "pause_s": 0.0,
       "lang": "hi",
@@ -239,10 +227,22 @@
       "pause_s": 0.52,
       "lang": "en",
       "per_k": 0.3
+    },
+    {
+      "wps": 1.83,
+      "pause_s": 0.38,
+      "lang": "hi",
+      "per_k": 14.1
+    },
+    {
+      "wps": 1.87,
+      "pause_s": 1.84,
+      "lang": "hi",
+      "per_k": 1.4
     }
   ],
-  "notes": "The two website narrators talk fast (about 3.2 to 3.6 words per second) with short pauses and a clipped one-word ending, while the interview reel is slower at 2.8 with few pauses and an earnest tone; none of these showed strong engagement, and we only have transcripts and timing, so emphasis can't be judged. For our narration, try a brisk pace, a brief pause right after the hook and before the suc",
-  "updated": "2026-12-26T10:35:20+00:00",
-  "words_per_second": 3.01,
+  "notes": "Only two reels had speech, both speech clips at a measured 1.8 to 1.9 words per second with garbled transcripts: one uses short, rare pauses for a solemn flow, the other long pauses of about 1.8 s to let each claim land. For our narrator, borrow the deliberate pause before a payoff but start speaking immediately, since the 7 to 12 s waits before the first word are a risk for a small account.",
+  "updated": "2026-12-27T01:00:18+00:00",
+  "words_per_second": 2.85,
   "pause_s": 0.45
 }

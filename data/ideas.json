@@ -1,75 +1,5 @@
 [
   {
-    "tool": "bank_statement_excel",
-    "format": "explainer",
-    "hook_en": "Bank Statement Converter 101: turn a locked PDF statement into Excel in one go.",
-    "hook_hinglish": "Bank Statement Converter 101: PDF statement ko ek step mein Excel bana lo.",
-    "angle": "A character is stuck copying rows by hand from a 40-page statement, and the tool turns it into a clean sheet ready for the loan form.",
-    "from": "https://www.instagram.com/reel/DhJSDF6sTsW/",
-    "added": "2026-12-20T09:43:48+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "headline_number_story",
-    "hook_en": "7 documents, 1 PDF, 1 upload: here is the number that decides your application.",
-    "hook_hinglish": "7 documents, 1 PDF, 1 upload: yehi number decide karta hai aapki application.",
-    "angle": "A portal accepts only one file, a student has 7 scattered scans, and merging them into one 1.2 MB PDF gets the application submitted.",
-    "from": "https://www.instagram.com/reel/Dg0Ckr1xuRj/",
-    "added": "2026-12-20T09:43:48+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "hidden_cost_avoided",
-    "hook_en": "Taking an exam form? A signature that is 5 KB too big can cost you the whole form fee.",
-    "hook_hinglish": "Exam form bhar rahe ho? 5 KB zyada ki signature poori form fee barbaad kar sakti hai.",
-    "angle": "A student pays the fee but the signature upload fails at 28 KB, and resizing it to 15 KB saves the form.",
-    "from": "https://www.instagram.com/reel/DgXZUaRJ9aL/",
-    "added": "2026-12-20T09:43:48+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "safe_space_reassurance",
-    "hook_en": "Cannot open your Aadhaar PDF? Here is the password pattern nobody explains.",
-    "hook_hinglish": "Aadhaar PDF nahi khul rahi? Yeh password pattern koi nahi samjhata.",
-    "angle": "A worried applicant sees a password prompt the night before a verification, and the tool opens the file calmly so the form can be finished.",
-    "from": "https://www.instagram.com/reel/Dg4BpJqxs9D/",
-    "added": "2026-12-20T09:43:48+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "pain_prevented_feature",
-    "hook_en": "Your form got rejected for one photo that was 3 KB too big. This takes 10 seconds to fix.",
-    "hook_hinglish": "Sirf 3 KB zyada hone ki wajah se aapka form reject ho gaya? Isse 10 second mein fix karo.",
-    "angle": "A student's exam form is rejected over photo size. The narrator shows the fix: resize to 20-50 KB, and he submits it with relief.",
-    "from": "https://www.instagram.com/reel/DhHZ-3fRBG-/",
-    "added": "2026-12-21T00:58:16+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "catchphrase_roundup",
-    "hook_en": "POV: you think your PDF will never fit the 200 KB limit. Well, well, well.",
-    "hook_hinglish": "POV: aapko lagta hai PDF kabhi 200 KB mein nahi aayega. Well, well, well...",
-    "angle": "Three heavy files (a marksheet, a resume and a certificate) get squeezed below the limit. After each one the narrator says the same catchphrase.",
-    "from": "https://www.instagram.com/reel/DhF-MddBjMC/",
-    "added": "2026-12-21T00:58:16+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "just_dropped_full_breakdown",
-    "hook_en": "Your Aadhaar PDF won't open and you don't know the password. Here's the 2-part rule.",
-    "hook_hinglish": "Aadhaar PDF khul nahi raha aur password nahi pata? Ye hai 2 part ka rule.",
-    "angle": "A job seeker is stuck at a portal upload. The narrator walks through the password pattern on two panels, and the file opens.",
-    "from": "https://www.instagram.com/reel/DgwFegZhVw6/",
-    "added": "2026-12-21T00:58:16+00:00",
-    "used": 0
-  },
-  {
     "tool": "merge_pdf",
     "format": "one_site_many_tools",
     "hook_en": "One site merged my 5 documents into a single PDF, and it didn't cost a rupee.",
@@ -797,6 +727,76 @@
     "angle": "A junior treats data entry like an epic battle until the statement is converted to Excel, then checks the totals and goes home.",
     "from": "https://www.instagram.com/reel/DhC6e4QxmKn/",
     "added": "2026-12-26T10:35:20+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "promise_vs_delivered",
+    "hook_en": "New year promise: no form of mine gets rejected for file size.",
+    "hook_hinglish": "New year ka promise: is baar koi form file size pe reject nahi hoga.",
+    "angle": "A student writes resolutions on a wall; a too-heavy marksheet PDF threatens the first one on day one, until it is compressed under the limit and stamped DONE.",
+    "from": "https://www.instagram.com/reel/DharNOuu8KK/",
+    "added": "2026-12-27T01:00:18+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "quote_cold_open",
+    "hook_en": "\"My own signature just rejected me.\"",
+    "hook_hinglish": "\"Mere apne signature ne mujhe reject kar diya.\"",
+    "angle": "Cold open on a shocked job seeker, then rewind to the portal refusing a signature image that is over 20 KB, and fix it to the 10-20 KB range.",
+    "from": "https://www.instagram.com/reel/DhaIZJcxBtx/",
+    "added": "2026-12-27T01:00:18+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "plot_twist_flip",
+    "hook_en": "Same face, same form. Only one number changed.",
+    "hook_hinglish": "Wahi chehra, wahi form. Bas ek number badla.",
+    "angle": "A photo upload fails again and again while the character blames the camera and the haircut; the real problem is the KB size, and resizing to 20-50 KB flips the result.",
+    "from": "https://www.instagram.com/reel/DhavgBTMOxG/",
+    "added": "2026-12-27T01:00:18+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "numbered_powers_countdown",
+    "hook_en": "Three file disasters waiting for you in 2027. Number one is five marksheets and one upload box.",
+    "hook_hinglish": "2027 mein teen file wali musibat aane wali hain. Number one: paanch marksheet, upload box sirf ek.",
+    "angle": "A countdown where merging five marksheets solves the first disaster, with the file order checked on screen before upload.",
+    "from": "https://www.instagram.com/reel/Dhakz1Qsl_r/",
+    "added": "2026-12-27T01:00:18+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "quote_cold_open",
+    "hook_en": "\"It's my Aadhaar. Why is it asking me for a password?\"",
+    "hook_hinglish": "\"Aadhaar mera hai, toh password kyun maang raha hai?\"",
+    "angle": "A character panics at the locked PDF, the narrator explains the password pattern from their own details, and they save an unlocked copy for the form, keeping it private.",
+    "from": "https://www.instagram.com/reel/DhaIZJcxBtx/",
+    "added": "2026-12-27T01:00:18+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "numbered_powers_countdown",
+    "hook_en": "Still typing your bank statement into Excel line by line?",
+    "hook_hinglish": "Abhi bhi bank statement Excel mein ek-ek line type kar rahe ho?",
+    "angle": "A junior at year-end faces pages of transactions; converting the statement gives rows they can sort, total and check against the original.",
+    "from": "https://www.instagram.com/reel/Dhakz1Qsl_r/",
+    "added": "2026-12-27T01:00:18+00:00",
+    "used": 0
+  },
+  {
+    "tool": "pdf_to_word",
+    "format": "plot_twist_flip",
+    "hook_en": "One wrong digit in your resume, and only the PDF survived.",
+    "hook_hinglish": "Resume mein ek digit galat, aur bacha hai sirf PDF.",
+    "angle": "A job seeker starts retyping the whole resume at midnight, then converts it to Word, fixes the phone number and checks the layout before sending.",
+    "from": "https://www.instagram.com/reel/DhavgBTMOxG/",
+    "added": "2026-12-27T01:00:18+00:00",
     "used": 0
   }
 ]

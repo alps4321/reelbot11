@@ -1,23 +1,5 @@
 {
   "learned": {
-    "season_meets_task": {
-      "description": "Set one of our tiny stories inside a current season or occasion, such as a foggy winter morning or New Year's Eve, and have the narrator tie the scenery to the file task the character must finish.",
-      "from": "https://www.instagram.com/reel/DhSAEnEFWyi/",
-      "hook_pattern": "[Familiar favourite] meets [seasonal setting]",
-      "added": "2026-12-24T10:54:17+00:00"
-    },
-    "raise_hand_rollcall": {
-      "description": "Have the narrator open by asking who is stuck with a specific repeat chore while a 3D character slumps as the same request lands again, then show the character finishing it with our tool and relaxing.",
-      "from": "https://www.instagram.com/reel/DhVwg48sAhF/",
-      "hook_pattern": "Raise your hand if [someone] keeps making you do [repetitive task] every [time period]",
-      "added": "2026-12-25T00:57:42+00:00"
-    },
-    "new_year_switch": {
-      "description": "Tell the story of a character entering the new year who drops one costly or slow habit, showing the old way and the free way side by side as the narrator counts what is saved.",
-      "from": "https://www.instagram.com/reel/DhVb0y_uzQp/",
-      "hook_pattern": "Do this if you want your [costs] to drop sharply from [upcoming year]",
-      "added": "2026-12-25T00:57:42+00:00"
-    },
     "hidden_site_reveal": {
       "description": "Let a 3D character discover that a senior has been finishing a file chore in seconds, then have the narrator reveal the free site and prove each step on a panel.",
       "from": "https://www.instagram.com/reel/Dgxf6lvIUPE/",
@@ -59,6 +41,24 @@
       "from": "https://www.instagram.com/reel/DhC6e4QxmKn/",
       "hook_pattern": "For those of us who treat every [ordinary task] like [dramatic event]",
       "added": "2026-12-26T10:35:20+00:00"
+    },
+    "numbered_powers_countdown": {
+      "description": "Have the narrator count down three jobs one tool or site handles, with a character stuck on each job and a panel flipping from error to success before the next number.",
+      "from": "https://www.instagram.com/reel/Dhakz1Qsl_r/",
+      "hook_pattern": "'N things [tool] can do for you that you still do by hand'",
+      "added": "2026-12-27T01:00:18+00:00"
+    },
+    "quote_cold_open": {
+      "description": "Start on a tight close-up of a character saying one sharp line with no context, then have the narrator rewind and tell how they got to that line.",
+      "from": "https://www.instagram.com/reel/DhaIZJcxBtx/",
+      "hook_pattern": "Open cold on a defiant quoted line, then reveal who said it and why it matters today",
+      "added": "2026-12-27T01:00:18+00:00"
+    },
+    "promise_vs_delivered": {
+      "description": "Have the narrator state what a character was promised or hoped for, then show the real result on a panel with a big DONE or FAILED stamp, repeating for two or three tasks.",
+      "from": "https://www.instagram.com/reel/DharNOuu8KK/",
+      "hook_pattern": "'Everyone promises [X]. Here is what actually got done.'",
+      "added": "2026-12-27T01:00:18+00:00"
     }
   }
 }

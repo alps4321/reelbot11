@@ -1,90 +1,5 @@
 [
   {
-    "at": "2026-12-21T11:08:29+00:00",
-    "permalink": "https://www.instagram.com/reel/DgxUeeABZ4C/",
-    "why": "A real before-and-after of finished work shows the result before any explanation, so the viewer already wants it. Tying it to a named project adds credibility.",
-    "hook_pattern": "See how [named real result] was made with [tool].",
-    "structure": [
-      "Show the finished result first",
-      "Name who or what it was for",
-      "Reveal the tool and the quick process",
-      "End on the result again"
-    ],
-    "visual": "Polished showcase footage of the finished work with a short caption.",
-    "speaking": "Calm and proud, with few words and long pauses so the visuals carry the story."
-  },
-  {
-    "at": "2026-12-22T00:57:28+00:00",
-    "permalink": "https://www.instagram.com/reel/DhN3TpRBW5o/",
-    "why": "It opens on a money-saving promise in the first second and then shows the search actually returning a free alternative, so the claim is proved on screen. At 2.9 engagement per 1,000 followers it is the stronger of the two reels with speech, though that is modest evidence.",
-    "hook_pattern": "A website that can help you replace [expensive thing]",
-    "structure": [
-      "Promise the saving in the first line",
-      "'Did you know' reveal of the site and what it finds",
-      "Show searching for a familiar paid product",
-      "Result appears with a free alternative",
-      "Remove friction (no login) and end on one word"
-    ],
-    "visual": "Screen recording of the site on a plain textured background, zooming in step by step, with one large caption word at a time and a big stacked headline with a green highlight in the opening frame.",
-    "speaking": "Fast (3.5 words/s), very few short pauses (0.29 s), starts at 0.0 s, plain and matter-of-fact with a clipped one-word close."
-  },
-  {
-    "at": "2026-12-22T00:57:28+00:00",
-    "permalink": "https://www.instagram.com/reel/DhM7YcmMx_g/",
-    "why": "Judging from the caption only, it ties a dull office skill to the festive season and offers a visible upgrade to something viewers already make. Its engagement is low (0.9 per 1,000 followers), so treat it as a weak signal.",
-    "hook_pattern": "Make your boring [work file] look [seasonal or impressive] with this one trick",
-    "structure": [
-      "Seasonal or visual teaser",
-      "Name the boring file",
-      "Show the trick",
-      "Reveal the finished result"
-    ],
-    "visual": "Not available: no frames or video for this reel.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
-    "at": "2026-12-22T00:57:28+00:00",
-    "permalink": "https://www.instagram.com/reel/DhNX9qHpUpk/",
-    "why": "Judging from the caption only, it tells people who already own something that a routine chore just became easier, naming the exact three things they can change. Engagement is low (0.7 per 1,000 followers).",
-    "hook_pattern": "Your [document they own] updates are now just a few taps away",
-    "structure": [
-      "Good news addressed to owners",
-      "List the specific things now possible",
-      "Stress ease and access",
-      "Tell them where to get it"
-    ],
-    "visual": "Not available: no frames or video for this reel.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
-    "at": "2026-12-22T00:57:28+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg-Mf_Bgho1/",
-    "why": "Judging from the caption only, it frames a launch as one place holding many capabilities and shows the range from a simple input. The 982 likes likely owe a lot to the brand's large following, as engagement per follower is only 1.2.",
-    "hook_pattern": "Meet [new place]: [big number] of [powerful things] in one spot",
-    "structure": [
-      "Announce what is new",
-      "Give the number gathered in one place",
-      "Show input turning into output",
-      "Show extra options"
-    ],
-    "visual": "Not available: no frames or video for this reel.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
-    "at": "2026-12-22T00:57:28+00:00",
-    "permalink": "https://www.instagram.com/reel/DhNt8WvO2kg/",
-    "why": "The caption opens with a warning that you will get stuck like this, which makes viewers check whether they are exposed to the same costly surprise. It has the best engagement here (6.1 per 1,000 followers), though it is a paid partnership and only the caption was available.",
-    "hook_pattern": "Careful, or you will get stuck like this at [high-stakes moment]",
-    "structure": [
-      "Warning about a painful surprise",
-      "Show the person caught by it",
-      "Explain the hidden detail that caused it",
-      "Give the protective fix"
-    ],
-    "visual": "Not available: no frames or video for this reel.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
     "at": "2026-12-22T00:57:28+00:00",
     "permalink": "https://www.instagram.com/reel/DgP7KTjBQ4j/",
     "why": "The surprising free experience is visible from the first frame and each new line adds one more control, giving a reason to keep watching. Engagement is weak (0.8 per 1,000 followers), so copy the layering rather than the topic.",
@@ -837,5 +752,84 @@
     ],
     "visual": "Not available: no frames were provided.",
     "speaking": "Not available: no speech was captured."
+  },
+  {
+    "at": "2026-12-27T01:00:18+00:00",
+    "permalink": "https://www.instagram.com/reel/Dhakz1Qsl_r/",
+    "why": "The caption packs many concrete jobs into one numbered list, each a pain an office worker recognises. This is judged from the caption only, since no video or speech was available, and the 99 comments may reflect a comment prompt that the cut-off caption does not show.",
+    "hook_pattern": "'N things [tool] can do for you that you still do by hand'",
+    "structure": [
+      "Numbered list of jobs",
+      "Each item is a verb plus a pain",
+      "Items move from simple fixes to bigger analysis"
+    ],
+    "visual": "Not available (no video or frames).",
+    "speaking": "Not available (no speech)."
+  },
+  {
+    "at": "2026-12-27T01:00:18+00:00",
+    "permalink": "https://www.instagram.com/reel/DhavgBTMOxG/",
+    "why": "The caption teases that one small change makes a big difference, which invites viewers to watch for what changes. Its engagement is modest and no video was available, so this is a weak signal.",
+    "hook_pattern": "'One small [change] makes all the difference'",
+    "structure": [
+      "Tease a small change",
+      "Show the difference it makes",
+      "Follow prompt"
+    ],
+    "visual": "Not available (no video or frames).",
+    "speaking": "Not available (no speech)."
+  },
+  {
+    "at": "2026-12-27T01:00:18+00:00",
+    "permalink": "https://www.instagram.com/reel/DhaIZJcxBtx/",
+    "why": "It opens on a close-up mid-speech with a punchy quoted line in large captions, timed to Veer Baal Diwas, so emotion and relevance arrive together. The very large account and the national occasion probably account for much of the reach.",
+    "hook_pattern": "Open cold on a defiant quoted line, then reveal who said it and why it matters today",
+    "structure": [
+      "Quoted line as cold open",
+      "Tight close-up with word-by-word captions",
+      "Cut to a respectful gesture",
+      "Illustrated reveal of the people in the story",
+      "Call for every child to know the story"
+    ],
+    "visual": "Tight speaker close-ups on a pale background, large white and yellow Hindi captions in the lower third, then ceremony footage and a painted illustration.",
+    "speaking": "Slow and solemn at about 1.8 words per second, with short, infrequent pauses; the first words come at 7.3 s."
+  },
+  {
+    "at": "2026-12-27T01:00:18+00:00",
+    "permalink": "https://www.instagram.com/reel/DharNOuu8KK/",
+    "why": "A cinematic opening about broken promises sets up a contradiction, then each promise is shown with a clear 'DELIVERED' stamp. The repeated card layout makes proof easy to scan and builds anticipation for the next item.",
+    "hook_pattern": "'Everyone promises [X]. Here is what actually got done.'",
+    "structure": [
+      "Cinematic line about empty promises",
+      "Text card that flips the expectation",
+      "Title card naming the payoff",
+      "The promise, shown as a quote",
+      "'DELIVERED' stamp with supporting proof",
+      "Repeat for the next promise"
+    ],
+    "visual": "Dark film-like clip, then bold yellow and white text on a grid, then a split card with the promise on top, a stamp in the middle and a written summary below.",
+    "speaking": "Measured, speech-style delivery at about 1.9 words per second with long pauses of about 1.8 s; speech starts at 12 s, after the visual setup."
+  },
+  {
+    "at": "2026-12-27T01:00:18+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgw2jwKxkX2/",
+    "why": "There is not enough to tell: there is no caption, speech or video, and engagement is low.",
+    "hook_pattern": "Not available",
+    "structure": [],
+    "visual": "Not available.",
+    "speaking": "Not available."
+  },
+  {
+    "at": "2026-12-27T01:00:18+00:00",
+    "permalink": "https://www.instagram.com/reel/DgcfQiApQug/",
+    "why": "The caption links a good deed to a money benefit, a useful surprise, but the reel got only 100 views, so it is not proof the pattern works.",
+    "hook_pattern": "'[Something you already do] can also save you [money or time]'",
+    "structure": [
+      "Surprising benefit",
+      "Rule that grants it",
+      "Checklist of conditions"
+    ],
+    "visual": "Not available (no video or frames).",
+    "speaking": "Not available (no speech)."
   }
 ]

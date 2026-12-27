@@ -41026,8 +41026,34 @@
     "media_id": "18099536837306778",
     "permalink": "https://www.instagram.com/reel/DhbtNF_MFKH/",
     "posted_at": "2026-12-27T02:00:10+00:00",
-    "checked": [],
-    "slot": "07:30"
+    "checked": [
+      6
+    ],
+    "slot": "07:30",
+    "metrics": {
+      "views": 266,
+      "reach": 234,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "avg_watch_s": 5.0
+    },
+    "history": [
+      {
+        "at": "2026-12-27T09:57:57+00:00",
+        "hours": 6,
+        "views": 266,
+        "reach": 234,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 5.0
+      }
+    ]
   },
   {
     "id": "20261227-035916-hinglish",
@@ -41275,5 +41301,130 @@
     "posted_at": "2026-12-27T05:00:10+00:00",
     "checked": [],
     "slot": "10:30"
+  },
+  {
+    "id": "20261227-095843-hinglish",
+    "created_at": "2026-12-27T10:01:55+00:00",
+    "language": "hinglish",
+    "topic": "jpg_to_pdf",
+    "hook_style": "problem",
+    "format": "news",
+    "pace": "natural",
+    "distance": null,
+    "style": "phone",
+    "answer": null,
+    "idea": "KVS Class 1 admission from January 4: checked your documents?",
+    "plan_reason": "testing a less-tried tool; hook style: best so far; format: best so far; pace: best so far; news from The Indian Express: KVS admission 2027: Apply for Class 1, Balvatika from January 4; check documents required",
+    "title": "KVS Class 1 admission: documents check karo",
+    "hook": "4 JAN SE PEHLE KVS DOCUMENTS CHECK KARO",
+    "seconds": 11.1,
+    "script": {
+      "title": "KVS Class 1 admission: documents check karo",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "4 JAN SE PEHLE KVS DOCUMENTS CHECK KARO",
+          "emphasis": [
+            "4 JAN",
+            "DOCUMENTS"
+          ],
+          "voice": "के वी एस क्लास वन, चार जनवरी से अप्लाई।",
+          "say": "KVS Class 1, 4 January se apply.",
+          "phone": {
+            "app": "news",
+            "source": "The Indian Express",
+            "headline": "KVS admission 2027: Apply for Class 1, Balvatika from January 4; check documents required",
+            "when": "5 h ago"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "ऑफिशियल डॉक्यूमेंट लिस्ट देखो, रेडी रखो।",
+          "say": "Official document list dekho, ready rakho.",
+          "phone": {
+            "app": "notes",
+            "title": "4 January se pehle",
+            "lines": [
+              "KVS ki official documents list check kar",
+              "List wale documents ready rakho"
+            ],
+            "example": "Class 1 / Balvatika"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "और किसी फ़ॉर्म में पी डी एफ चाहिए?",
+          "say": "Aur kisi form mein PDF chahiye?",
+          "phone": {
+            "app": "form",
+            "title": "Application Form",
+            "field": "Upload PDF",
+            "file": "photo.jpg",
+            "size": "2.4 MB",
+            "message": "Only PDF allowed",
+            "result": "error"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "जे पी जी टू पी डी एफ से बनाओ।",
+          "say": "JPG to PDF se banao.",
+          "phone": {
+            "app": "site",
+            "tool": "JPG to PDF",
+            "action": "Convert to PDF",
+            "file": "photo.jpg",
+            "from": "3 photos",
+            "to": "1 PDF",
+            "out_file": "documents.pdf"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो।",
+          "say": "Save kar lo.",
+          "phone": {
+            "app": "files",
+            "files": [
+              {
+                "name": "documents.pdf",
+                "size": "1.8 MB"
+              }
+            ],
+            "pick": 0
+          },
+          "visual": null
+        }
+      ],
+      "caption": "KVS admission 2027: Class 1 aur Balvatika ke liye 4 January se apply kar sakte hain. Documents check kar lo. (Source: The Indian Express)\nAlag tip: kisi form ko PDF chahiye toh JPG to PDF use karo. Save kar lo.\nDocuments ki list check ki? Comment mein HAAN ya NAHI likho.\nilovedocuments.ai",
+      "hashtags": [
+        "#KVSAdmission",
+        "#KVS",
+        "#Class1Admission",
+        "#Balvatika",
+        "#JPGtoPDF"
+      ]
+    },
+    "caption": "KVS admission 2027: Class 1 aur Balvatika ke liye 4 January se apply kar sakte hain. Documents check kar lo. (Source: The Indian Express)\nAlag tip: kisi form ko PDF chahiye toh JPG to PDF use karo. Save kar lo.\nDocuments ki list check ki? Comment mein HAAN ya NAHI likho.\nilovedocuments.ai\n\n#KVSAdmission #KVS #Class1Admission #Balvatika #JPGtoPDF",
+    "video": "20261227-095843-hinglish.mp4",
+    "media_id": "18141354808798583",
+    "permalink": "https://www.instagram.com/reel/DhcqogSocKF/",
+    "posted_at": "2026-12-27T11:00:10+00:00",
+    "checked": [],
+    "slot": "16:30"
   }
 ]

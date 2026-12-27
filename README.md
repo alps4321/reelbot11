@@ -1,10 +1,10 @@
 # Live reel stats
 
-Updated 27 Dec 2026, 03:50 AM India time (refreshed about every 5 minutes)
+Updated 27 Dec 2026, 07:13 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-26 | UIIC Assistant 2026: 400 posts ke liye online appl | 134 | +1 | 1.6 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhaFxgJzaJV/) |
+| 2026-12-26 | UIIC Assistant 2026: 400 posts ke liye online appl | 134 | +0 | 1.6 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhaFxgJzaJV/) |
 | 2026-12-26 | HDFC NetBanking/app se download ki statement ka pa | 208 | +0 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhZdKTzPhbl/) |
 | 2026-12-26 | e-PAN PDF password = DOB, DDMMYYYY format mein. Na | 1872 | +0 | 7.0 | 8 | 0 | 2 | 20 | [open](https://www.instagram.com/reel/DhZIwuCPS1q/) |
 | 2026-12-25 | MPPSC State Service Exam 2027 notification out: 36 | 90 | +0 | 1.5 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhXhNKwoO8E/) |

@@ -1,12 +1,14 @@
 # Live reel stats
 
-Updated 27 Dec 2026, 07:13 AM India time (refreshed about every 5 minutes)
+Updated 27 Dec 2026, 01:19 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-26 | UIIC Assistant 2026: 400 posts ke liye online appl | 134 | +0 | 1.6 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhaFxgJzaJV/) |
-| 2026-12-26 | HDFC NetBanking/app se download ki statement ka pa | 208 | +0 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhZdKTzPhbl/) |
-| 2026-12-26 | e-PAN PDF password = DOB, DDMMYYYY format mein. Na | 1872 | +0 | 7.0 | 8 | 0 | 2 | 20 | [open](https://www.instagram.com/reel/DhZIwuCPS1q/) |
+| 2026-12-27 | Pappu OTP daalta raha, password toh naam + birth y | 988 | +0 | 5.6 | 9 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
+| 2026-12-27 | Marker se Aadhaar number chhupane wale dost ko tag | 261 | +0 | 4.9 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhbtNF_MFKH/) |
+| 2026-12-26 | UIIC Assistant 2026: 400 posts ke liye online appl | 135 | +1 | 1.6 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhaFxgJzaJV/) |
+| 2026-12-26 | HDFC NetBanking/app se download ki statement ka pa | 210 | +2 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhZdKTzPhbl/) |
+| 2026-12-26 | e-PAN PDF password = DOB, DDMMYYYY format mein. Na | 1877 | +5 | 7.0 | 8 | 0 | 2 | 20 | [open](https://www.instagram.com/reel/DhZIwuCPS1q/) |
 | 2026-12-25 | MPPSC State Service Exam 2027 notification out: 36 | 90 | +0 | 1.5 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhXhNKwoO8E/) |
 | 2026-12-25 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 715 | +0 | 5.4 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhW4FkAAysH/) |
 | 2026-12-25 | Print wala e-Aadhaar bhi valid hai. Front-back ek  | 283 | +0 | 6.6 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhWjXFZR4jt/) |
@@ -52,5 +54,3 @@ Updated 27 Dec 2026, 07:13 AM India time (refreshed about every 5 minutes)
 | 2026-12-11 | Front and back on one A4 page. Easy. Who needs thi | 165 | +0 | 6.9 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgzHWVkAZn9/) |
 | 2026-12-11 | HDFC NetBanking ya app se download ki statement ka | 304 | +0 | 5.9 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dgy48c_TXA4/) |
 | 2026-12-10 | e-PAN ka password = DOB as DDMMYYYY. Save kar lo!  | 1979 | +0 | 9.3 | 20 | 0 | 3 | 17 | [open](https://www.instagram.com/reel/DgxLhXUiIHk/) |
-| 2026-12-10 | Excel sheet to clean PDF, free and instantly. Papp | 166 | +0 | 5.1 | 6 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DgwiLCzJzIc/) |
-| 2026-12-10 | Printout wala Aadhaar nakli nahi hota. UIDAI ke hi | 1792 | +0 | 9.8 | 19 | 0 | 9 | 11 | [open](https://www.instagram.com/reel/DgwUHoDy_-S/) |

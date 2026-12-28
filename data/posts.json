@@ -38393,8 +38393,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 6.5
+      "avg_watch_s": 6.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -39941,8 +39941,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 2,
-      "avg_watch_s": 5.4
+      "avg_watch_s": 5.4,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -40424,14 +40424,14 @@
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 1879,
-      "reach": 1497,
+      "views": 1880,
+      "reach": 1498,
       "likes": 8,
       "comments": 0,
       "shares": 2,
       "saved": 20,
       "avg_watch_s": 7.0,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -40730,8 +40730,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 5.4
+      "avg_watch_s": 5.4,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -41480,14 +41480,14 @@
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 1031,
-      "reach": 835,
+      "views": 1032,
+      "reach": 837,
       "likes": 9,
       "comments": 0,
       "shares": 0,
       "saved": 3,
-      "total_interactions": 12,
-      "avg_watch_s": 5.5
+      "avg_watch_s": 5.5,
+      "views_last_hour": 7
     },
     "history": [
       {
@@ -41643,14 +41643,14 @@
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 199,
-      "reach": 163,
+      "views": 200,
+      "reach": 164,
       "likes": 1,
       "comments": 0,
       "shares": 2,
       "saved": 0,
       "avg_watch_s": 3.5,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -41902,18 +41902,33 @@
     "media_id": "18119821021860277",
     "permalink": "https://www.instagram.com/reel/DheSJCQJtSZ/",
     "posted_at": "2026-12-28T02:00:11+00:00",
-    "checked": [],
+    "checked": [
+      6
+    ],
     "slot": "07:30",
     "metrics": {
-      "views": 175,
-      "reach": 144,
-      "likes": 1,
+      "views": 238,
+      "reach": 201,
+      "likes": 4,
       "comments": 0,
-      "shares": 0,
+      "shares": 1,
       "saved": 1,
-      "avg_watch_s": 4.9,
-      "views_last_hour": 0
-    }
+      "avg_watch_s": 5.2,
+      "views_last_hour": 63
+    },
+    "history": [
+      {
+        "at": "2026-12-28T09:55:50+00:00",
+        "hours": 6,
+        "views": 238,
+        "reach": 201,
+        "likes": 4,
+        "comments": 0,
+        "shares": 1,
+        "saved": 1,
+        "avg_watch_s": 5.2
+      }
+    ]
   },
   {
     "id": "20261228-035850-hinglish",
@@ -42127,6 +42142,140 @@
     "permalink": "https://www.instagram.com/reel/Dheme_4s_fp/",
     "posted_at": "2026-12-28T05:00:12+00:00",
     "checked": [],
-    "slot": "10:30"
+    "slot": "10:30",
+    "metrics": {
+      "views": 266,
+      "reach": 200,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "avg_watch_s": 8.7,
+      "views_last_hour": 0
+    }
+  },
+  {
+    "id": "20261228-095857-hinglish",
+    "created_at": "2026-12-28T10:02:05+00:00",
+    "language": "hinglish",
+    "topic": "resize_photo_kb",
+    "hook_style": "story_open",
+    "format": "news",
+    "pace": "natural",
+    "distance": null,
+    "style": "phone",
+    "answer": null,
+    "idea": "Still to fill the Bihar DElEd 2027 form? The deadline is extended!",
+    "plan_reason": "testing a less-tried tool; hook style: best so far; format: best so far; pace: best so far; news from NDTV: Bihar Board Extends Bihar DElEd 2027 Application Deadline; Check New Date",
+    "title": "Bihar DElEd 2027: Deadline Badh Gayi",
+    "hook": "BIHAR DElEd 2027: DEADLINE BADHI, FORM BHARO",
+    "seconds": 10.9,
+    "script": {
+      "title": "Bihar DElEd 2027: Deadline Badh Gayi",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "BIHAR DElEd 2027: DEADLINE BADHI, FORM BHARO",
+          "emphasis": [
+            "DEADLINE BADHI"
+          ],
+          "voice": "बिहार डी एल एड की डेडलाइन बढ़ गई!",
+          "say": "Bihar DElEd ki deadline badh gayi!",
+          "phone": {
+            "app": "news",
+            "source": "NDTV",
+            "headline": "Bihar Board Extends Bihar DElEd 2027 Application Deadline; Check New Date",
+            "when": "23 h ago"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "नई डेट देखो, जल्दी भरो।",
+          "say": "Nayi date dekho, jaldi bharo.",
+          "phone": {
+            "app": "notes",
+            "title": "Abhi ye karo",
+            "lines": [
+              "Official notice mein nayi date check kar",
+              "Last day ka wait mat karo"
+            ],
+            "example": "Form: aaj hi poora karo"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "और किसी फॉर्म में फोटो बड़ी?",
+          "say": "Aur kisi form mein photo badi?",
+          "phone": {
+            "app": "form",
+            "title": "Application Form",
+            "field": "Upload photo",
+            "file": "photo.jpg",
+            "size": "2.4 MB",
+            "message": "File too large",
+            "result": "error"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "बीस से पचास के बी लिमिट? रिसाइज़ करो।",
+          "say": "20-50 KB limit? Resize karo.",
+          "phone": {
+            "app": "site",
+            "tool": "Resize Photo to 20-50 KB",
+            "action": "Resize Photo",
+            "file": "photo.jpg",
+            "from": "2.4 MB",
+            "to": "48 KB",
+            "out_file": "photo-small.jpg"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो।",
+          "say": "Save kar lo.",
+          "phone": {
+            "app": "files",
+            "files": [
+              {
+                "name": "photo-small.jpg",
+                "size": "48 KB"
+              }
+            ],
+            "pick": 0
+          },
+          "visual": null
+        }
+      ],
+      "caption": "Bihar Board ne Bihar DElEd 2027 ki application deadline badha di hai (Source: NDTV). Nayi date official notice mein check karo.\nAur kisi form mein photo ki KB limit ho toh pehle limit dekho. Aapka form baaki hai? Comment mein HAAN ya NAHI likho.\nilovedocuments.ai",
+      "hashtags": [
+        "#BiharDElEd",
+        "#BiharBoard",
+        "#DElEd2027",
+        "#PhotoResize",
+        "#OnlineForm"
+      ]
+    },
+    "caption": "Bihar Board ne Bihar DElEd 2027 ki application deadline badha di hai (Source: NDTV). Nayi date official notice mein check karo.\nAur kisi form mein photo ki KB limit ho toh pehle limit dekho. Aapka form baaki hai? Comment mein HAAN ya NAHI likho.\nilovedocuments.ai\n\n#BiharDElEd #BiharBoard #DElEd2027 #PhotoResize #OnlineForm",
+    "video": "20261228-095857-hinglish.mp4",
+    "media_id": "18143552710644991",
+    "permalink": "https://www.instagram.com/reel/DhfPcpCoMTu/",
+    "posted_at": "2026-12-28T11:00:11+00:00",
+    "checked": [],
+    "slot": "16:30"
   }
 ]

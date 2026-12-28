@@ -28820,7 +28820,7 @@
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 7.1,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -41514,7 +41514,271 @@
     "media_id": "18141354808798583",
     "permalink": "https://www.instagram.com/reel/DhcqogSocKF/",
     "posted_at": "2026-12-27T11:00:10+00:00",
+    "checked": [
+      6
+    ],
+    "slot": "16:30",
+    "metrics": {
+      "views": 199,
+      "reach": 163,
+      "likes": 1,
+      "comments": 0,
+      "shares": 2,
+      "saved": 0,
+      "total_interactions": 3,
+      "avg_watch_s": 3.5
+    },
+    "history": [
+      {
+        "at": "2026-12-28T00:58:18+00:00",
+        "hours": 6,
+        "views": 199,
+        "reach": 163,
+        "likes": 1,
+        "comments": 0,
+        "shares": 2,
+        "saved": 0,
+        "total_interactions": 3,
+        "avg_watch_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "20261228-005850-hinglish",
+    "created_at": "2026-12-28T01:06:23+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "style": "story3d",
+    "answer": "aadhaar_all_forms_valid",
+    "idea": "One wrong digit in your resume, and only the PDF survived.",
+    "plan_reason": "proven tool (top 5, rotating); proven formula slot; hook style: best so far; format: new test; pace: best so far; idea from the niche scout",
+    "title": "PVC Zaroori Nahi: Pappu Ke Do Page",
+    "hook": "PVC ZAROORI NAHI! e-AADHAAR VALID",
+    "seconds": 12.4,
+    "script": {
+      "title": "PVC Zaroori Nahi: Pappu Ke Do Page",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "PVC ZAROORI NAHI! e-AADHAAR VALID",
+          "emphasis": [
+            "e-AADHAAR",
+            "VALID"
+          ],
+          "voice": "पी वी सी ज़रूरी नहीं, ई-आधार वैलिड है।",
+          "say": "PVC zaroori nahi, e-Aadhaar valid hai.",
+          "label": "11:58 PM",
+          "set": "bedroom",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.6,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "e-AADHAAR = VALID ✓"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "FRONT ALAG, BACK ALAG? 2 PAGE!",
+          "emphasis": [
+            "2 PAGE"
+          ],
+          "voice": "पप्पू के दो पेज बर्बाद।",
+          "say": "Pappu ke 2 page barbaad.",
+          "label": "PAPPU KA JUGAAD",
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": 0.0,
+              "look": "camera",
+              "float": {
+                "text": "2 PAGE!",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "UIDAI: CHAARON BARABAR VALID",
+          "emphasis": [
+            "BARABAR VALID"
+          ],
+          "voice": "यू आई डी ए आई: चारों बराबर वैलिड।",
+          "say": "UIDAI: chaaron barabar valid.",
+          "label": "CHINKI KA GYAAN",
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.35,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "Letter = PVC = e-Aadhaar"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "ID CARD PRINT: 1 A4",
+          "emphasis": [
+            "1 A4"
+          ],
+          "voice": "दोनों साइड एक ए फ़ोर पे।",
+          "say": "Dono side ek A4 pe.",
+          "label": "SHORTCUT",
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.6,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "phone",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "aadhaar_front_back.pdf",
+              "size": "",
+              "message": "Front + Back ready"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "SHARMA UNCLE: \"MERA BHI?\"",
+          "emphasis": [
+            "MERA BHI"
+          ],
+          "voice": "अंकल धीरे से: मेरा भी?",
+          "say": "Uncle dheere se: mera bhi?",
+          "label": "NEXT MORNING",
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "phone",
+              "x": -0.5,
+              "look": "right",
+              "tie": true,
+              "float": {
+                "text": "psst...",
+                "color": "#5a8cff"
+              }
+            },
+            {
+              "color": "orange",
+              "pose": "stand",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव करो, आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save karo, ilovedocuments.ai.",
+          "label": "AGLE FORM KE LIYE",
+          "set": "park",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "stand",
+              "x": 0.9,
+              "look": "camera",
+              "tie": true
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "e-Aadhaar bhi utna hi valid hai. Front aur back ek A4 pe print karo, 2 page kyun udaane? 😅\nComment mein batao: aapke ghar ka \"Pappu\" kaun hai?\nSave kar lo 👉 ilovedocuments.ai",
+      "hashtags": [
+        "#Aadhaar",
+        "#eAadhaar",
+        "#IDCardPrint",
+        "#FormFilling",
+        "#ilovedocuments"
+      ]
+    },
+    "caption": "e-Aadhaar bhi utna hi valid hai. Front aur back ek A4 pe print karo, 2 page kyun udaane? 😅\nComment mein batao: aapke ghar ka \"Pappu\" kaun hai?\nSave kar lo 👉 ilovedocuments.ai\n\n#Aadhaar #eAadhaar #IDCardPrint #FormFilling #ilovedocuments",
+    "video": "20261228-005850-hinglish.mp4",
+    "media_id": "18119821021860277",
+    "permalink": "https://www.instagram.com/reel/DheSJCQJtSZ/",
+    "posted_at": "2026-12-28T02:00:11+00:00",
     "checked": [],
-    "slot": "16:30"
+    "slot": "07:30"
   }
 ]

@@ -1,6 +1,6 @@
 # ReelBot report
 
-Updated 2026-12-28T11:00:12+00:00
+Updated 2026-12-28T12:33:13+00:00
 
 Reels made: 145. Posted: 133. Measured: 131.
 
@@ -129,8 +129,8 @@ Reels made: 145. Posted: 133. Measured: 131.
 | resize_photo_kb | 8 | 140.0 |
 | general | 1 | 119.0 |
 | image_to_pdf | 2 | 96.5 |
+| jpg_to_pdf | 2 | 90.0 |
 | pdf_to_excel | 1 | 85.0 |
-| jpg_to_pdf | 1 | 3.0 |
 
 ## hinglish: results by hook style
 
@@ -140,7 +140,7 @@ Reels made: 145. Posted: 133. Measured: 131.
 | manual | 2 | 648.0 |
 | question | 39 | 530.7 |
 | story_open | 1 | 200.0 |
-| problem | 18 | 196.6 |
+| problem | 19 | 195.5 |
 | bold_claim | 1 | 157.0 |
 | how_to | 2 | 151.0 |
 | number | 1 | 144.0 |
@@ -157,13 +157,13 @@ Reels made: 145. Posted: 133. Measured: 131.
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
 | magic_trick | 1 | 119.0 |
-| news | 12 | 111.5 |
+| news | 13 | 116.5 |
 
 ## hinglish: results by pace
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 71 | 549.8 |
+| natural | 72 | 544.6 |
 | brisk | 14 | 457.1 |
 | calm | 8 | 376.0 |
 
@@ -204,7 +204,7 @@ Reels made: 145. Posted: 133. Measured: 131.
 | 2026-12-28 | hinglish | resize_photo_kb | news | BIHAR DElEd 2027: DEADLINE BADHI, FORM BHARO |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhfPcpCoMTu/) |
 | 2026-12-28 | hinglish | unlock_pdf | secret_answer | e-PAN PASSWORD? DOB: DDMMYYYY | 266 | 8.7 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dheme_4s_fp/) |
 | 2026-12-28 | hinglish | id_card_print | secret_answer | PVC ZAROORI NAHI! e-AADHAAR VALID | 238 | 5.2 | 4 | 0 | 1 | 1 |  | [open](https://www.instagram.com/reel/DheSJCQJtSZ/) |
-| 2026-12-27 | hinglish | jpg_to_pdf | news | 4 JAN SE PEHLE KVS DOCUMENTS CHECK KARO | 200 | 3.5 | 1 | 0 | 2 | 0 |  | [open](https://www.instagram.com/reel/DhcqogSocKF/) |
+| 2026-12-27 | hinglish | jpg_to_pdf | news | 4 JAN SE PEHLE KVS DOCUMENTS CHECK KARO | 200 | 3.5 | 1 | 0 | 2 | 0 | 177 | [open](https://www.instagram.com/reel/DhcqogSocKF/) |
 | 2026-12-27 | hinglish | unlock_aadhaar | secret_answer | Aadhaar Password? SURESH, 1990 = SURE1990 | 1032 | 5.5 | 9 | 0 | 0 | 3 | 1034 | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
 | 2026-12-27 | hinglish | id_card_print | secret_answer | MARKER NAHI! MASKED AADHAAR: XXXX-XXXX-1234 | 270 | 5.0 | 0 | 0 | 0 | 0 | 252 | [open](https://www.instagram.com/reel/DhbtNF_MFKH/) |
 | 2026-12-26 | hinglish | resize_photo_kb | news | UIIC ASSISTANT: 400 POSTS, ONLINE APPLY SHURU | 135 | 1.6 | 0 | 0 | 0 | 0 | 85 | [open](https://www.instagram.com/reel/DhaFxgJzaJV/) |

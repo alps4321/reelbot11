@@ -1,16 +1,17 @@
 # Live reel stats
 
-Updated 28 Dec 2026, 08:17 AM India time (refreshed about every 5 minutes)
+Updated 28 Dec 2026, 03:26 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-28 | e-Aadhaar bhi utna hi valid hai. Front aur back ek | 175 | +0 | 4.9 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DheSJCQJtSZ/) |
-| 2026-12-27 | KVS admission 2027: Class 1 aur Balvatika ke liye  | 199 | +0 | 3.5 | 1 | 0 | 2 | 0 | [open](https://www.instagram.com/reel/DhcqogSocKF/) |
-| 2026-12-27 | Pappu OTP daalta raha, password toh naam + birth y | 1025 | +1 | 5.5 | 9 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
+| 2026-12-28 | e-PAN PDF password = date of birth, DDMMYYYY forma | 266 | +0 | 8.7 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dheme_4s_fp/) |
+| 2026-12-28 | e-Aadhaar bhi utna hi valid hai. Front aur back ek | 238 | +63 | 5.2 | 4 | 0 | 1 | 1 | [open](https://www.instagram.com/reel/DheSJCQJtSZ/) |
+| 2026-12-27 | KVS admission 2027: Class 1 aur Balvatika ke liye  | 200 | +1 | 3.5 | 1 | 0 | 2 | 0 | [open](https://www.instagram.com/reel/DhcqogSocKF/) |
+| 2026-12-27 | Pappu OTP daalta raha, password toh naam + birth y | 1032 | +7 | 5.5 | 9 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
 | 2026-12-27 | Marker se Aadhaar number chhupane wale dost ko tag | 270 | +0 | 5.0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhbtNF_MFKH/) |
 | 2026-12-26 | UIIC Assistant 2026: 400 posts ke liye online appl | 135 | +0 | 1.6 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhaFxgJzaJV/) |
 | 2026-12-26 | HDFC NetBanking/app se download ki statement ka pa | 210 | +0 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhZdKTzPhbl/) |
-| 2026-12-26 | e-PAN PDF password = DOB, DDMMYYYY format mein. Na | 1879 | +0 | 7.0 | 8 | 0 | 2 | 20 | [open](https://www.instagram.com/reel/DhZIwuCPS1q/) |
+| 2026-12-26 | e-PAN PDF password = DOB, DDMMYYYY format mein. Na | 1880 | +1 | 7.0 | 8 | 0 | 2 | 20 | [open](https://www.instagram.com/reel/DhZIwuCPS1q/) |
 | 2026-12-25 | MPPSC State Service Exam 2027 notification out: 36 | 90 | +0 | 1.5 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhXhNKwoO8E/) |
 | 2026-12-25 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 715 | +0 | 5.4 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhW4FkAAysH/) |
 | 2026-12-25 | Print wala e-Aadhaar bhi valid hai. Front-back ek  | 283 | +0 | 6.6 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhWjXFZR4jt/) |
@@ -53,4 +54,3 @@ Updated 28 Dec 2026, 08:17 AM India time (refreshed about every 5 minutes)
 | 2026-12-12 | Pappu cut the screen. Chinki cut the margins. 😄 | 194 | +0 | 5.9 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg1ruOaM1n9/) |
 | 2026-12-12 | Aadhaar ki copy bhejne se pehle masked Aadhaar yaa | 1964 | +0 | 8.1 | 13 | 0 | 3 | 2 | [open](https://www.instagram.com/reel/Dg1druYvm1E/) |
 | 2026-12-11 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 625 | +0 | 9.2 | 19 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DgzvmA3hW7T/) |
-| 2026-12-11 | Front and back on one A4 page. Easy. Who needs thi | 165 | +0 | 6.9 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgzHWVkAZn9/) |

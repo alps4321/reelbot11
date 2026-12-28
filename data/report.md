@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-28T12:33:13+00:00
+Updated 2026-12-28T20:26:10+00:00
 
-Reels made: 145. Posted: 133. Measured: 131.
+Reels made: 145. Posted: 133. Measured: 132.
 
 ## english: results by topic
 
@@ -201,7 +201,7 @@ Reels made: 145. Posted: 133. Measured: 131.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-28 | hinglish | resize_photo_kb | news | BIHAR DElEd 2027: DEADLINE BADHI, FORM BHARO |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhfPcpCoMTu/) |
+| 2026-12-28 | hinglish | resize_photo_kb | news | BIHAR DElEd 2027: DEADLINE BADHI, FORM BHARO | 71 | 1.9 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhfPcpCoMTu/) |
 | 2026-12-28 | hinglish | unlock_pdf | secret_answer | e-PAN PASSWORD? DOB: DDMMYYYY | 266 | 8.7 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dheme_4s_fp/) |
 | 2026-12-28 | hinglish | id_card_print | secret_answer | PVC ZAROORI NAHI! e-AADHAAR VALID | 238 | 5.2 | 4 | 0 | 1 | 1 |  | [open](https://www.instagram.com/reel/DheSJCQJtSZ/) |
 | 2026-12-27 | hinglish | jpg_to_pdf | news | 4 JAN SE PEHLE KVS DOCUMENTS CHECK KARO | 200 | 3.5 | 1 | 0 | 2 | 0 | 177 | [open](https://www.instagram.com/reel/DhcqogSocKF/) |

@@ -42355,7 +42355,33 @@
     "media_id": "18143552710644991",
     "permalink": "https://www.instagram.com/reel/DhfPcpCoMTu/",
     "posted_at": "2026-12-28T11:00:11+00:00",
-    "checked": [],
-    "slot": "16:30"
+    "checked": [
+      6
+    ],
+    "slot": "16:30",
+    "metrics": {
+      "views": 71,
+      "reach": 63,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "avg_watch_s": 1.9
+    },
+    "history": [
+      {
+        "at": "2026-12-28T20:26:10+00:00",
+        "hours": 6,
+        "views": 71,
+        "reach": 63,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 1.9
+      }
+    ]
   }
 ]

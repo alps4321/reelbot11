@@ -1,11 +1,5 @@
 {
   "learned": {
-    "dramatic_habit_callout": {
-      "description": "Have the narrator describe a character who treats a tiny file task like a film climax, act out the drama in 3D, then end it calmly with one tool and a success panel.",
-      "from": "https://www.instagram.com/reel/DhC6e4QxmKn/",
-      "hook_pattern": "For those of us who treat every [ordinary task] like [dramatic event]",
-      "added": "2026-12-26T10:35:20+00:00"
-    },
     "numbered_powers_countdown": {
       "description": "Have the narrator count down three jobs one tool or site handles, with a character stuck on each job and a panel flipping from error to success before the next number.",
       "from": "https://www.instagram.com/reel/Dhakz1Qsl_r/",
@@ -59,6 +53,12 @@
       "from": "https://www.instagram.com/reel/DhbHUXxsP6T/",
       "hook_pattern": "For the [people] you wish you could [keep close]",
       "added": "2026-12-28T00:58:18+00:00"
+    },
+    "junior_surprises_senior": {
+      "description": "Open mid-conversation with a senior character admitting a small everyday problem, then let a junior character surprise them by knowing exactly what to do, and end on the senior's pleased reaction.",
+      "from": "https://www.instagram.com/reel/Dhe_wt3hy0L/",
+      "hook_pattern": "[Well-known person] recalls [surprising gesture involving another well-known person]",
+      "added": "2026-12-28T12:22:04+00:00"
     }
   }
 }

@@ -1,12 +1,6 @@
 {
   "samples": [
     {
-      "wps": 1.33,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 1.0
-    },
-    {
       "wps": 2.87,
       "pause_s": 0.3,
       "lang": "en",
@@ -239,10 +233,16 @@
       "pause_s": 0.48,
       "lang": "en",
       "per_k": 0.7
+    },
+    {
+      "wps": 1.92,
+      "pause_s": 1.0,
+      "lang": "hi",
+      "per_k": 9.3
     }
   ],
-  "notes": "The website demo talks fast (about 3.6 words per second), starts on the first frame with tiny pauses and ends on a clipped one-word verdict, which suits our hooks and payoffs. The podcast clip is slower (about 2.45 words per second) with half-second pauses and keyword emphasis, so slow down like that only for the turn or the lesson.",
-  "updated": "2026-12-28T00:58:18+00:00",
+  "notes": "Only one reel had usable speech, and its transcript is badly garbled: it runs at a relaxed 1.9 words per second, starts at 0.0 s and pauses rarely, about 1 s at a time. Emphasis could not be measured, so for our narrator try starting instantly, keeping an easy conversational pace and saving a one-second pause for just before the reveal.",
+  "updated": "2026-12-28T12:22:04+00:00",
   "words_per_second": 2.67,
-  "pause_s": 0.44
+  "pause_s": 0.45
 }

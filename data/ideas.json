@@ -1,65 +1,5 @@
 [
   {
-    "tool": "merge_pdf",
-    "format": "one_site_many_tools",
-    "hook_en": "Five documents, one upload button. Now what?",
-    "hook_hinglish": "Paanch documents, upload button ek. Ab kya karein?",
-    "angle": "A character juggles certificates, merges them into one PDF, then fixes the page order and file size on the same site.",
-    "from": "https://www.instagram.com/reel/Dg-Mf_Bgho1/",
-    "added": "2026-12-22T00:57:28+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "two_friends",
-    "hook_en": "That selfie is not going on your job form, my friend.",
-    "hook_hinglish": "Bhai, yeh selfie job form pe nahi chalegi.",
-    "angle": "One friend tries to submit a holiday selfie and the other turns a plain, front-facing shot into a passport-style photo.",
-    "from": "https://www.instagram.com/reel/DhN3TpRBW5o/",
-    "added": "2026-12-22T00:57:28+00:00",
-    "used": 0
-  },
-  {
-    "tool": "jpg_to_pdf",
-    "format": "boring_but_make_it_fun",
-    "hook_en": "Your certificates are having a messy year-end party in your gallery.",
-    "hook_hinglish": "Tumhari gallery mein certificates ki year-end party chal rahi hai, poori bikhri hui.",
-    "angle": "Certificate photos dance around as characters among selfies until they are lined up into one tidy PDF for the new year's applications.",
-    "from": "https://www.instagram.com/reel/DhM7YcmMx_g/",
-    "added": "2026-12-22T00:57:28+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "rejected_then_workaround",
-    "hook_en": "Your photo is fine. Its size is what the form hates.",
-    "hook_hinglish": "Photo mein koi problem nahi, form ko uska size pasand nahi.",
-    "angle": "A job seeker's upload keeps bouncing until the photo is brought into the 20-50 KB range the form asks for.",
-    "from": "https://www.instagram.com/reel/Dgh_ttghVjG/",
-    "added": "2026-12-22T10:43:48+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "boring_but_make_it_fun",
-    "hook_en": "Sadly, we've made shrinking your signature the most dramatic part of your day.",
-    "hook_hinglish": "Afsos, signature chhota karna ab din ka sabse filmy scene ban gaya hai.",
-    "angle": "A student treats a signature resize like a movie climax, and the 10-20 KB result appears almost at once.",
-    "from": "https://www.instagram.com/reel/DhFfYR2AwYY/",
-    "added": "2026-12-22T10:43:48+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "role_roll_call",
-    "hook_en": "Student, fresher or intern: who is still sending five separate files?",
-    "hook_hinglish": "Student, fresher ya intern, abhi bhi paanch alag files kaun bhej raha hai?",
-    "angle": "Three characters with scattered marksheets, certificates and reports each end up with one clean PDF.",
-    "from": "https://www.instagram.com/reel/DhO-H53MUTt/",
-    "added": "2026-12-22T10:43:48+00:00",
-    "used": 0
-  },
-  {
     "tool": "pdf_to_excel",
     "format": "boss_junior",
     "hook_en": "The boss thinks you typed all those rows. Let them wonder.",
@@ -797,6 +737,66 @@
     "angle": "A job seeker with only an old PDF resume and an interview coming converts it to Word and updates it.",
     "from": "https://www.instagram.com/reel/Dhdd0fJhnsA/",
     "added": "2026-12-28T00:58:18+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "junior_surprises_senior",
+    "hook_en": "Sir has signed five times, and the form still says no.",
+    "hook_hinglish": "Sir ne paanch baar sign kiya, form phir bhi mana kar raha hai.",
+    "angle": "A senior keeps re-signing on paper until a junior shows that the file size is the problem and resizes it to 10-20 KB.",
+    "from": "https://www.instagram.com/reel/Dhe_wt3hy0L/",
+    "added": "2026-12-28T12:22:04+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "deadline_checklist",
+    "hook_en": "Last date is close. Is your PDF small enough to get in?",
+    "hook_hinglish": "Last date paas hai. Tumhara PDF itna chhota hai ki upload ho jaye?",
+    "angle": "A student checks off marksheet, photo and signature, gets stuck on an oversized PDF, then compresses it to the form's limit.",
+    "from": "https://www.instagram.com/reel/DhfcskKtTrh/",
+    "added": "2026-12-28T12:22:04+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "junior_surprises_senior",
+    "hook_en": "Papa downloaded Aadhaar, then lost a fight with its password.",
+    "hook_hinglish": "Papa ne Aadhaar download kiya, aur password se haar gaye.",
+    "angle": "The child explains the password (first four letters of the name in capitals plus birth year) and uses it to save an unlocked copy.",
+    "from": "https://www.instagram.com/reel/Dhe_wt3hy0L/",
+    "added": "2026-12-28T12:22:04+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "explainer",
+    "hook_en": "Your selfie is nice. Your application form disagrees.",
+    "hook_hinglish": "Selfie toh mast hai, par form ko pasand nahi aayi.",
+    "angle": "A job seeker turns an ordinary photo into a passport-size one, with panels showing background, size and the finished file.",
+    "from": "https://www.instagram.com/reel/DheUA3fMzKo/",
+    "added": "2026-12-28T12:22:04+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "dedication_story",
+    "hook_en": "For everyone still arranging marksheets at midnight.",
+    "hook_hinglish": "Un sabke liye jo aadhi raat ko marksheets jod rahe hain.",
+    "angle": "A tired applicant has separate certificates and one upload box, merges them in order and finally closes the laptop.",
+    "from": "https://www.instagram.com/reel/Dhe0stIOGvu/",
+    "added": "2026-12-28T12:22:04+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "two_friends",
+    "hook_en": "You sent twelve photos. They asked for one file.",
+    "hook_hinglish": "Tune barah photos bhej di, maanga toh ek file tha.",
+    "angle": "One friend's assignment is a pile of phone photos, and the other shows how to turn them into a single PDF in order.",
+    "from": "https://www.instagram.com/reel/DheUA3fMzKo/",
+    "added": "2026-12-28T12:22:04+00:00",
     "used": 0
   }
 ]

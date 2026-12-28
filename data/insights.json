@@ -1,88 +1,5 @@
 [
   {
-    "at": "2026-12-23T00:57:33+00:00",
-    "permalink": "https://www.instagram.com/reel/DgdhsM0COjB/",
-    "why": "Judging from the caption only, it offers viewers a template to make their own version, and the comment request likely explains the high ratio of comments to likes (86 to 191). We cannot copy that DM promise.",
-    "hook_pattern": "Make your own [thing] with this ready template",
-    "structure": [
-      "Show the finished photo creation (inferred)",
-      "Invite viewers to make their own",
-      "Comment keyword to receive the template by DM"
-    ],
-    "visual": "Not available: no frames were provided for this reel.",
-    "speaking": "Not available: no transcript was provided."
-  },
-  {
-    "at": "2026-12-23T10:49:30+00:00",
-    "permalink": "https://www.instagram.com/reel/DhRhGcIsQF7/",
-    "why": "Judged from the caption only: it gives four copy-ready prompts for everyday spreadsheet jobs, so there is a clear reason to keep it. The 'part I never skip' line opens a gap, though engagement is modest at 1.7 per 1,000 followers.",
-    "hook_pattern": "The N exact things I type to get [boring task] done",
-    "structure": [
-      "Promise a small numbered set",
-      "Give each item as a ready-to-use line tied to one job",
-      "Tease the one check never to skip",
-      "Reveal that check"
-    ],
-    "visual": "Not available: no video or frames for this reel.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
-    "at": "2026-12-23T10:49:30+00:00",
-    "permalink": "https://www.instagram.com/reel/DhPydItzZfR/",
-    "why": "Judged from the caption only: turning next year's plans into a game is timely and invites people to picture their own list. It has the highest engagement here (6.4 per 1,000 followers).",
-    "hook_pattern": "Turn your [new year] [dull list] into a game",
-    "structure": [
-      "Name the season or new year",
-      "Reframe chores as quests",
-      "Show the quests as a visual tracker",
-      "Invite the viewer to see their own goals in it"
-    ],
-    "visual": "Not available: no video or frames; the caption points to a calendar-style gamified planner.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
-    "at": "2026-12-23T10:49:30+00:00",
-    "permalink": "https://www.instagram.com/reel/DhQcQOPMNEz/",
-    "why": "Judged from the caption only: a pun on the function name makes a dry feature memorable and 'underrated' suggests hidden knowledge. Reach and engagement were weak (0.4 per 1,000 followers), so treat it as a minor signal.",
-    "hook_pattern": "The underrated [feature] that pulls out exactly the [thing] you need",
-    "structure": [
-      "Playful pun",
-      "State the retrieval problem",
-      "Name the underrated feature",
-      "Ask for a follow"
-    ],
-    "visual": "Not available: no video or frames for this reel.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
-    "at": "2026-12-23T10:49:30+00:00",
-    "permalink": "https://www.instagram.com/reel/DhPfapxRzUU/",
-    "why": "Judged from the caption only: a public figure, a named city and a concrete facility make it newsworthy and a point of pride. That pull comes from the news itself and transfers little to a tools page.",
-    "hook_pattern": "Big new [facility or benefit] for [named place]",
-    "structure": [
-      "Headline the good news",
-      "Give who and where",
-      "Give one concrete number",
-      "Say who benefits"
-    ],
-    "visual": "Not available: no video or frames for this reel.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
-    "at": "2026-12-23T10:49:30+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg7MHEBhpOa/",
-    "why": "Judged from the caption only: one ordinary photo turning into a useful answer is an instantly understood before and after around a daily problem.",
-    "hook_pattern": "One [ordinary photo] and suddenly [daily problem] looks solved",
-    "structure": [
-      "Show the everyday mess",
-      "Feed in one photo",
-      "Show the transformed result",
-      "Land on relief"
-    ],
-    "visual": "Not available: no video or frames for this reel.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
     "at": "2026-12-23T10:49:30+00:00",
     "permalink": "https://www.instagram.com/reel/DhGEVu2Bpv3/",
     "why": "The hook states the payoff in the first second and the script runs problem, three steps, no-signup reassurance in under 16 seconds. It is weak evidence, with 0 likes and 1,845 views.",
@@ -818,5 +735,77 @@
     "structure": [],
     "visual": "Unknown: video not available.",
     "speaking": "Unknown: no speech available."
+  },
+  {
+    "at": "2026-12-28T12:22:04+00:00",
+    "permalink": "https://www.instagram.com/reel/DheUA3fMzKo/",
+    "why": "Judged from the caption and numbers only, as no video or speech was available. It frames a skill as an investment that saves time at work, but 135 likes on 28,083 views is weak evidence that the approach works.",
+    "hook_pattern": "Invest in your [skill] skills",
+    "structure": [
+      "Value claim about a work skill",
+      "Follow prompt promising more time-saving tips"
+    ],
+    "visual": "Not assessed: no frames available.",
+    "speaking": "Not assessed: no speech available."
+  },
+  {
+    "at": "2026-12-28T12:22:04+00:00",
+    "permalink": "https://www.instagram.com/reel/Dhe_wt3hy0L/",
+    "why": "A child reciting a shloka to the Prime Minister creates an unexpected, warm exchange, and the fixed headline tells viewers what the moment is before they hear it. The very large official account and famous people probably drive much of the reach.",
+    "hook_pattern": "[Well-known person] recalls [surprising gesture involving another well-known person]",
+    "structure": [
+      "Fixed headline states the story from the first frame",
+      "Speech starts at 0.0 s in the middle of a light exchange about forgetting things",
+      "The young awardee recites a shloka",
+      "Cuts to the listening children and audience",
+      "The child explains why they shared it and that they enjoyed it"
+    ],
+    "visual": "Black vertical frame with a yellow and white headline above, a landscape event clip in the middle with small Hindi captions, a two-line English summary below and a logo at top right. Shots switch betw",
+    "speaking": "Unhurried conversational Hindi at about 1.9 words per second with few pauses (about 0.4 per 10 s, around 1 s long), in a warm, informal tone with a formal recitation in the middle."
+  },
+  {
+    "at": "2026-12-28T12:22:04+00:00",
+    "permalink": "https://www.instagram.com/reel/Dhe0stIOGvu/",
+    "why": "Judged from the caption and numbers only, as no video or speech was available. It ties a specific date to young people's courage and sacrifice, an emotional and shareable subject, delivered by a very prominent speaker.",
+    "hook_pattern": "Why [date] is remembered for [act of courage]",
+    "structure": [
+      "Theme of courage at a young age",
+      "Prominent speaker explains why the day is observed",
+      "Tribute to the people it honours"
+    ],
+    "visual": "Not assessed: no frames available.",
+    "speaking": "Not assessed: no speech available."
+  },
+  {
+    "at": "2026-12-28T12:22:04+00:00",
+    "permalink": "https://www.instagram.com/reel/DhfcskKtTrh/",
+    "why": "Judged from the caption and numbers only. A direct yes-or-no question plus a free-until-31-December window gives a clear reason to act, although engagement was very low (75 likes on 3,010 views).",
+    "hook_pattern": "Have you updated your [detail] in [important document]?",
+    "structure": [
+      "Direct question to the viewer",
+      "Benefit and free-until date",
+      "How-to walkthrough",
+      "App download prompt"
+    ],
+    "visual": "Not assessed: no frames available.",
+    "speaking": "Not assessed: no speech available."
+  },
+  {
+    "at": "2026-12-28T12:22:04+00:00",
+    "permalink": "https://www.instagram.com/reel/DhSIOCkB0oy/",
+    "why": "Not enough to judge: there is no caption, video or speech, and 25 likes on 1,650 views does not mark it as a strong example.",
+    "hook_pattern": "Unknown",
+    "structure": [],
+    "visual": "Not assessed: no frames available.",
+    "speaking": "Not assessed: no speech available."
+  },
+  {
+    "at": "2026-12-28T12:22:04+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg__MqwPePH/",
+    "why": "Not enough to judge: there is no caption, video or speech, and 32 likes on 1,580 views does not mark it as a strong example.",
+    "hook_pattern": "Unknown",
+    "structure": [],
+    "visual": "Not assessed: no frames available.",
+    "speaking": "Not assessed: no speech available."
   }
 ]

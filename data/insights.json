@@ -1,90 +1,5 @@
 [
   {
-    "at": "2026-12-22T10:43:48+00:00",
-    "permalink": "https://www.instagram.com/reel/DhIjGQauZRf/",
-    "why": "Cannot be determined: there is no caption, speech or video, only its numbers (4.2 engagement per 1,000 followers).",
-    "hook_pattern": "Unknown",
-    "structure": [
-      "Not observed"
-    ],
-    "visual": "Not available; no frames supplied.",
-    "speaking": "Not available; no speech supplied."
-  },
-  {
-    "at": "2026-12-23T00:57:33+00:00",
-    "permalink": "https://www.instagram.com/reel/DhP8HchOaL5/",
-    "why": "Judging from the caption only (no video or speech was available), it warns people about to spend a lot on gold that they could be cheated, so the viewer watches to protect their money. Its 347k views are the highest in this set, though the large following accounts for part of that.",
-    "hook_pattern": "People who are about to [do a high-stakes thing], be careful!",
-    "structure": [
-      "Warning aimed at a specific group",
-      "Implied risk: purity and HUID checks, going by the hashtags",
-      "Follow request for more informative content"
-    ],
-    "visual": "Not available: no frames were provided for this reel.",
-    "speaking": "Not available: no transcript was provided."
-  },
-  {
-    "at": "2026-12-23T00:57:33+00:00",
-    "permalink": "https://www.instagram.com/reel/DhQLKJfO1QX/",
-    "why": "National pride and a named, newly inducted Indian aircraft give it an immediate reason to be noticed and shared. The headline stays on screen, so the point is clear with the sound off.",
-    "hook_pattern": "A new [milestone] for India's [big goal]",
-    "structure": [
-      "Fixed headline framing the news as a milestone",
-      "Real footage of the aircraft from several angles",
-      "Fixed subtitle stating who inducted what, and where",
-      "MyGov end card"
-    ],
-    "visual": "Black vertical frame with a white serif headline above the footage, a yellow serif explanation below it, a small MyGov logo at the top, and runway shots of a red and white trainer aircraft.",
-    "speaking": "No speech detected or available; the on-screen text carries the story."
-  },
-  {
-    "at": "2026-12-23T00:57:33+00:00",
-    "permalink": "https://www.instagram.com/reel/DgXu9apB621/",
-    "why": "It opens on an insider-secret claim and then proves it with a continuous screen demo from template to download. Reach was modest (2,351 views), so treat it as a clear demo structure more than a proven hit.",
-    "hook_pattern": "Not enough people are talking about this [website or tool]",
-    "structure": [
-      "Under-the-radar claim",
-      "What you can make with it",
-      "Pick a template",
-      "Customise it",
-      "Export the result",
-      "Name the pain it removes",
-      "One-word close"
-    ],
-    "visual": "Off-white background with a cartoon cat at a laptop and a large hook title with one word in green, then zoomed screen recordings of the website with one-word captions underneath.",
-    "speaking": "Fast, about 3.4 words per second, starting at 0.0 s, with short 0.36 s pauses about three times every 10 s and a clipped one-word ending."
-  },
-  {
-    "at": "2026-12-23T00:57:33+00:00",
-    "permalink": "https://www.instagram.com/reel/DgFuOjESaf8/",
-    "why": "It names a concrete student pain, solving algebra step by step, and shows the answer being worked out on screen. Reach was modest (2,245 views).",
-    "hook_pattern": "Genius [websites or tools] you should know",
-    "structure": [
-      "Value-promise title",
-      "The task it solves",
-      "Enter the input",
-      "See the step-by-step result",
-      "Bonus lessons and practice",
-      "Who it is perfect for",
-      "One-word close and save-and-share card"
-    ],
-    "visual": "Off-white background with a cat picture and a large title with one green word, zoomed browser recordings with one-word captions, and a closing 'save & share' card.",
-    "speaking": "Fast and even, about 3.4 words per second, starting at once, with frequent short pauses of about 0.32 s between steps."
-  },
-  {
-    "at": "2026-12-23T00:57:33+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgz52jaPL9z/",
-    "why": "Judging from the caption only, a named character 'leaving a comment' turns a design-tool feature into a small curiosity story. No video was available, so what happens in it is unknown.",
-    "hook_pattern": "[Character] left a comment",
-    "structure": [
-      "A comment from a character appears",
-      "Curiosity about what it says or wants (inferred)",
-      "Brand hashtag payoff"
-    ],
-    "visual": "Not available: no frames were provided for this reel.",
-    "speaking": "Not available: no transcript was provided."
-  },
-  {
     "at": "2026-12-23T00:57:33+00:00",
     "permalink": "https://www.instagram.com/reel/DgdhsM0COjB/",
     "why": "Judging from the caption only, it offers viewers a template to make their own version, and the comment request likely explains the high ratio of comments to likes (86 to 191). We cannot copy that DM promise.",
@@ -824,5 +739,84 @@
     ],
     "visual": "Not available: no video or frames.",
     "speaking": "No speech captured; the caption is urgent and transactional."
+  },
+  {
+    "at": "2026-12-28T00:58:18+00:00",
+    "permalink": "https://www.instagram.com/reel/DhdhKFqMMPT/",
+    "why": "Judging from the caption only (no video or speech available), it ties a small skill to a fear office workers know, missing the boss's email, and times it to the new year. Its 56k views are modest for a 1.28M-follower account, and its comment-for-shortcuts offer is one we should not use.",
+    "hook_pattern": "Never miss [high-stakes thing] again this [new period]",
+    "structure": [
+      "Name a costly slip involving someone who matters",
+      "Tie it to the new year",
+      "Promise a time-saving fix"
+    ],
+    "visual": "Unknown: video not available.",
+    "speaking": "Unknown: no speech available."
+  },
+  {
+    "at": "2026-12-28T00:58:18+00:00",
+    "permalink": "https://www.instagram.com/reel/Dhdd0fJhnsA/",
+    "why": "The first sentence promises a fascinating website with no warm-up, and real screen demos of moving 3D engines prove it within seconds. It has the highest engagement per follower after the Excel reel, though the absolute numbers are small (54 likes, 1,858 views).",
+    "hook_pattern": "Here is a website that does something [surprising]",
+    "structure": [
+      "Announce a website that does one intriguing thing",
+      "Say what you can explore on it",
+      "List concrete examples over matching demos",
+      "Show that you can play with the controls",
+      "End on a one-word verdict"
+    ],
+    "visual": "Screen recordings of rotating 3D cutaway models on a textured off-white background, a small cartoon mascot, a bold headline with a green keyword at the start, then one-word captions below the screen.",
+    "speaking": "Fast (3.6 words/s), starts instantly, very short pauses (0.27 s), plain and curious, closing on a clipped one-word line."
+  },
+  {
+    "at": "2026-12-28T00:58:18+00:00",
+    "permalink": "https://www.instagram.com/reel/Dhc7lm8BoEY/",
+    "why": "The POV camera-roll framing makes a year-end recap feel like snooping through a famous person's phone, and the wall of moving photos gives the eye something new every moment. The transcribed words appear to be background song lyrics, not narration.",
+    "hook_pattern": "POV: you are scrolling [someone's] camera roll",
+    "structure": [
+      "POV title naming whose gallery it is",
+      "Photo tiles fill the screen",
+      "Highlights of the year keep rotating past",
+      "Title stays fixed throughout"
+    ],
+    "visual": "A curved, rotating wall of photo tiles on black, with a fixed centre title in white serif and yellow script.",
+    "speaking": "No real narration detected; music carries it."
+  },
+  {
+    "at": "2026-12-28T00:58:18+00:00",
+    "permalink": "https://www.instagram.com/reel/DhVVAJux6hd/",
+    "why": "It opens straight on a bold claim about Gen Z and Gen Alpha, a group viewers have opinions about, and cutaways plus highlighted keywords keep a talking-head clip moving.",
+    "hook_pattern": "[This generation] does not suffer from [the old hang-up]",
+    "structure": [
+      "Bold claim about a new generation",
+      "Contrast with an older attitude",
+      "List what they now explore",
+      "Credit what gave them confidence",
+      "Land on ownership and pride"
+    ],
+    "visual": "Archival and cinematic cutaways, then a podcast setup with two speaker name cards and close-ups, with large emphasised keyword captions.",
+    "speaking": "Measured (2.45 words/s), longer pauses (0.48 s), calm and convinced, with lists that build toward the conclusion."
+  },
+  {
+    "at": "2026-12-28T00:58:18+00:00",
+    "permalink": "https://www.instagram.com/reel/DhbHUXxsP6T/",
+    "why": "Judging from the caption only (no video available), it frames a template as something for a person you miss, so the appeal is emotional and shareable rather than functional.",
+    "hook_pattern": "For the [people] you wish you could [keep close]",
+    "structure": [
+      "Dedicate it to a specific kind of person",
+      "Offer a template to make for them",
+      "Point to where to find it"
+    ],
+    "visual": "Unknown: video not available.",
+    "speaking": "Unknown: no speech available."
+  },
+  {
+    "at": "2026-12-28T00:58:18+00:00",
+    "permalink": "https://www.instagram.com/reel/DhSSXABPGEz/",
+    "why": "There is not enough to tell: no caption, speech or video, and only 10 likes on 2,135 views.",
+    "hook_pattern": "Unknown",
+    "structure": [],
+    "visual": "Unknown: video not available.",
+    "speaking": "Unknown: no speech available."
   }
 ]

@@ -1,29 +1,5 @@
 {
   "learned": {
-    "festive_wish_lesson": {
-      "description": "Have the narrator open with a seasonal wish, state one simple idea about helping someone, then show one character using a tool to sort out another character's file as that idea in action, narrating all the way through.",
-      "from": "https://www.instagram.com/reel/DhW09jKu7p6/",
-      "hook_pattern": "Warm [occasion] wish, then 'there's a line that says [one idea worth passing on]'",
-      "added": "2026-12-25T11:02:22+00:00"
-    },
-    "pinned_headline_story": {
-      "description": "Keep one plain headline naming the task and the moment on screen for the whole reel, and let the narrator walk through a single continuous 3D scene underneath it from problem to finished file.",
-      "from": "https://www.instagram.com/reel/DhXDdrvxMCS/",
-      "hook_pattern": "[Who] does [what] on [today's occasion], pinned on screen throughout",
-      "added": "2026-12-25T11:02:22+00:00"
-    },
-    "bad_news_good_news": {
-      "description": "Tell the story as two turns: first the character hits the bad news (a rejected or locked file), then the narrator delivers the good news and shows the fix working.",
-      "from": "https://www.instagram.com/reel/DhXujKHOAH4/",
-      "hook_pattern": "One bad news and one good news for [people who use X]",
-      "added": "2026-12-26T00:58:23+00:00"
-    },
-    "plot_twist_flip": {
-      "description": "Open on the finished, transformed file as a surprise, then rewind to the character's messy starting point and narrate the one change that got there.",
-      "from": "https://www.instagram.com/reel/DhYRAUmMWRE/",
-      "hook_pattern": "Plot twist: your [thing] is now [its flipped form]",
-      "added": "2026-12-26T00:58:23+00:00"
-    },
     "dramatic_habit_callout": {
       "description": "Have the narrator describe a character who treats a tiny file task like a film climax, act out the drama in 3D, then end it calmly with one tool and a success panel.",
       "from": "https://www.instagram.com/reel/DhC6e4QxmKn/",
@@ -59,6 +35,30 @@
       "from": "https://www.instagram.com/reel/DhajiRmOab3/",
       "hook_pattern": "One giant keyword on screen while a voice starts mid-thought",
       "added": "2026-12-27T10:42:49+00:00"
+    },
+    "one_site_reveal": {
+      "description": "Have the narrator reveal the site as a discovery: a character walks into a 3D room where each example file problem is a station, watch one get solved by a visible control, and finish on a very short verdict.",
+      "from": "https://www.instagram.com/reel/Dhdd0fJhnsA/",
+      "hook_pattern": "Here is a website that does something [surprising]",
+      "added": "2026-12-28T00:58:18+00:00"
+    },
+    "camera_roll_recap": {
+      "description": "Tell the story by scrolling a character's 3D phone gallery while the narrator explains what each picture reveals about their year of forms, errors and wins, stopping on the one file that nearly cost them.",
+      "from": "https://www.instagram.com/reel/Dhc7lm8BoEY/",
+      "hook_pattern": "POV: you are scrolling [someone's] camera roll",
+      "added": "2026-12-28T00:58:18+00:00"
+    },
+    "generation_shift": {
+      "description": "Have the narrator contrast how an older character handled a form task with how a student does it now, shown side by side in 3D, and end on the student's confidence.",
+      "from": "https://www.instagram.com/reel/DhVVAJux6hd/",
+      "hook_pattern": "[This generation] does not suffer from [the old hang-up]",
+      "added": "2026-12-28T00:58:18+00:00"
+    },
+    "dedication_story": {
+      "description": "Open with the narrator dedicating the reel to a specific person, such as the friend who fills everyone's forms, then act out the moment that earned it and show the tool helping them.",
+      "from": "https://www.instagram.com/reel/DhbHUXxsP6T/",
+      "hook_pattern": "For the [people] you wish you could [keep close]",
+      "added": "2026-12-28T00:58:18+00:00"
     }
   }
 }

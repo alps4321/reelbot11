@@ -1,75 +1,5 @@
 [
   {
-    "tool": "compress_pdf_kb",
-    "format": "boring_but_make_it_fun",
-    "hook_en": "Your 5 MB marksheet PDF, but make it feather light.",
-    "hook_hinglish": "Aapki 5 MB ki marksheet PDF, but isse feather jaisa halka bana do.",
-    "angle": "A chunky, heavy PDF block gets squeezed into a small light one that floats up and passes the size limit.",
-    "from": "https://www.instagram.com/reel/DhKo29CQsq6/",
-    "added": "2026-12-21T11:08:29+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "result_first_showcase",
-    "hook_en": "This clean passport photo started as a selfie on a messy bed.",
-    "hook_hinglish": "Yeh clean passport photo ek messy bed pe li hui selfie se bani thi.",
-    "angle": "Open on the finished photo with a tick, then rewind to the selfie and show the background and size being fixed.",
-    "from": "https://www.instagram.com/reel/DgxUeeABZ4C/",
-    "added": "2026-12-21T11:08:29+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "boring_but_make_it_fun",
-    "hook_en": "Your 6 scattered documents, but make them one neat file.",
-    "hook_hinglish": "Aapke 6 bikhre documents, but inhe ek neat file bana do.",
-    "angle": "Papers fly around a desk and snap together into one stack right before an application deadline.",
-    "from": "https://www.instagram.com/reel/DhKo29CQsq6/",
-    "added": "2026-12-21T11:08:29+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "pain_prevented_feature",
-    "hook_en": "Your form is filled, the fee is ready, and your photo is just too heavy.",
-    "hook_hinglish": "Form bhar diya, fees ready hai, bas photo zyada bhaari nikli.",
-    "angle": "A student hits a size error minutes before the deadline, then we rewind and resize the photo to 20-50 KB first so the upload goes through.",
-    "from": "https://www.instagram.com/reel/DhNt8WvO2kg/",
-    "added": "2026-12-22T00:57:28+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "paid_swap_search",
-    "hook_en": "Don't pay the cyber cafe just to shrink your signature.",
-    "hook_hinglish": "Sirf signature chhota karne ke liye cyber cafe ko paise mat do.",
-    "angle": "A job seeker heading out with cash is stopped by a friend, resizes the signature to 10-20 KB on the phone and stays home.",
-    "from": "https://www.instagram.com/reel/DhN3TpRBW5o/",
-    "added": "2026-12-22T00:57:28+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "good_news_for_owners",
-    "hook_en": "Downloaded your e-Aadhaar and now it wants a password?",
-    "hook_hinglish": "e-Aadhaar download kiya aur ab password maang raha hai?",
-    "angle": "A character is stuck at the lock screen, learns the password is the first four letters of the name in capitals plus birth year, then makes an unlocked copy to keep safely.",
-    "from": "https://www.instagram.com/reel/DhNX9qHpUpk/",
-    "added": "2026-12-22T00:57:28+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "result_first_showcase",
-    "hook_en": "Same marksheet, much smaller file, and you can still read every mark.",
-    "hook_hinglish": "Wahi marksheet, file kaafi chhoti, aur har number abhi bhi padh sakte ho.",
-    "angle": "Open on the green upload tick, then walk back through picking a target size, compressing and zooming in to check the text is readable.",
-    "from": "https://www.instagram.com/reel/DgP7KTjBQ4j/",
-    "added": "2026-12-22T00:57:28+00:00",
-    "used": 0
-  },
-  {
     "tool": "merge_pdf",
     "format": "one_site_many_tools",
     "hook_en": "Five documents, one upload button. Now what?",
@@ -797,6 +727,76 @@
     "angle": "A character opens a chaotic year-end PDF full of jumbled pages and puts them in order as the narrator recalls which exam or application each one came from.",
     "from": "https://www.instagram.com/reel/DhXfYJrRRzf/",
     "added": "2026-12-27T10:42:49+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "camera_roll_recap",
+    "hook_en": "POV: your gallery has 37 photos and the form rejects every one",
+    "hook_hinglish": "POV: gallery mein 37 photos, aur form ek bhi accept nahi kar raha",
+    "angle": "We scroll an aspirant's gallery of retaken selfies until the narrator shows the problem was file size, not their face, and one gets resized to 20-50 KB.",
+    "from": "https://www.instagram.com/reel/Dhc7lm8BoEY/",
+    "added": "2026-12-28T00:58:18+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "one_site_reveal",
+    "hook_en": "There's a website where a fat PDF goes on a diet",
+    "hook_hinglish": "Ek website hai jahan moti PDF diet pe jaati hai",
+    "angle": "A bloated marksheet PDF stuck at an upload gate steps into the site, the size panel drops under the form's limit, and the gate opens.",
+    "from": "https://www.instagram.com/reel/Dhdd0fJhnsA/",
+    "added": "2026-12-28T00:58:18+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "dramatic_habit_callout",
+    "hook_en": "Don't let your signature be the reason your form bounces in 2027",
+    "hook_hinglish": "2027 mein signature ki wajah se form reject mat karwana",
+    "angle": "A student keeps uploading a huge photo of a signed page until the narrator calls it out and the file is brought to 10-20 KB.",
+    "from": "https://www.instagram.com/reel/DhdhKFqMMPT/",
+    "added": "2026-12-28T00:58:18+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "generation_shift",
+    "hook_en": "Papa carried a file folder. You carry one PDF.",
+    "hook_hinglish": "Papa poora file folder le jaate the, tum bas ek PDF",
+    "angle": "A father's overflowing document folder and a student's scattered files are contrasted until the student merges them into one ordered PDF.",
+    "from": "https://www.instagram.com/reel/DhVVAJux6hd/",
+    "added": "2026-12-28T00:58:18+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "dedication_story",
+    "hook_en": "This one is for the friend who photographs notes at a tilt",
+    "hook_hinglish": "Yeh us dost ke liye jo notes ki tedhi photos bhejta hai",
+    "angle": "A friend floods the group with loose note photos the night before an exam, and they become a single PDF in order.",
+    "from": "https://www.instagram.com/reel/DhbHUXxsP6T/",
+    "added": "2026-12-28T00:58:18+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "camera_roll_recap",
+    "hook_en": "Every photo in your gallery is nice. None is passport-ready.",
+    "hook_hinglish": "Gallery ki har photo mast hai, par passport wali ek bhi nahi",
+    "angle": "Wedding, trip and filter selfies get rejected one by one before a plain selfie is turned into a passport photo.",
+    "from": "https://www.instagram.com/reel/Dhc7lm8BoEY/",
+    "added": "2026-12-28T00:58:18+00:00",
+    "used": 0
+  },
+  {
+    "tool": "pdf_to_word",
+    "format": "one_site_reveal",
+    "hook_en": "This website lets you edit the resume you thought you had lost",
+    "hook_hinglish": "Jo resume sirf PDF mein bacha hai, usse phir se edit karo",
+    "angle": "A job seeker with only an old PDF resume and an interview coming converts it to Word and updates it.",
+    "from": "https://www.instagram.com/reel/Dhdd0fJhnsA/",
+    "added": "2026-12-28T00:58:18+00:00",
     "used": 0
   }
 ]

@@ -1,24 +1,6 @@
 {
   "samples": [
     {
-      "wps": 4.52,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 5.6
-    },
-    {
-      "wps": 3.08,
-      "pause_s": 0.35,
-      "lang": "hi",
-      "per_k": 3.6
-    },
-    {
-      "wps": 3.46,
-      "pause_s": 0.0,
-      "lang": "hi",
-      "per_k": 0.4
-    },
-    {
       "wps": 1.33,
       "pause_s": 0.0,
       "lang": "hi",
@@ -239,10 +221,28 @@
       "pause_s": 2.51,
       "lang": "hi",
       "per_k": 0.6
+    },
+    {
+      "wps": 3.59,
+      "pause_s": 0.27,
+      "lang": "en",
+      "per_k": 0.7
+    },
+    {
+      "wps": 1.91,
+      "pause_s": 0.0,
+      "lang": "en",
+      "per_k": 0.7
+    },
+    {
+      "wps": 2.45,
+      "pause_s": 0.48,
+      "lang": "en",
+      "per_k": 0.7
     }
   ],
-  "notes": "Only one reel had usable speech, a Hindi interview montage with a garbled transcript: about 2.4 words per second, starting at 0.0 s, with sparse but long pauses (about 2.5 s, 0.9 per 10 s). Emphasis shows mainly through big on-screen keywords, so for our narrator start instantly, keep a relaxed pace and punch one word per beat, but treat this as weak evidence.",
-  "updated": "2026-12-27T10:42:49+00:00",
-  "words_per_second": 2.83,
+  "notes": "The website demo talks fast (about 3.6 words per second), starts on the first frame with tiny pauses and ends on a clipped one-word verdict, which suits our hooks and payoffs. The podcast clip is slower (about 2.45 words per second) with half-second pauses and keyword emphasis, so slow down like that only for the turn or the lesson.",
+  "updated": "2026-12-28T00:58:18+00:00",
+  "words_per_second": 2.67,
   "pause_s": 0.44
 }

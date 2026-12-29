@@ -1,6 +1,6 @@
 # ReelBot report
 
-Updated 2026-12-29T05:00:11+00:00
+Updated 2026-12-29T07:46:31+00:00
 
 Reels made: 147. Posted: 135. Measured: 133.
 
@@ -120,16 +120,16 @@ Reels made: 147. Posted: 135. Measured: 133.
 | compress_pdf_kb | 1 | 1293.0 |
 | pdf_to_word | 1 | 1237.0 |
 | passport_photo | 1 | 971.0 |
-| unlock_pdf | 16 | 887.4 |
+| unlock_pdf | 17 | 853.4 |
 | id_card_print | 30 | 618.0 |
-| unlock_aadhaar | 18 | 571.4 |
+| unlock_aadhaar | 18 | 571.5 |
 | bank_statement_excel | 15 | 254.8 |
 | resize_image_kb | 2 | 212.5 |
 | pdf_to_jpg | 1 | 157.0 |
 | resize_photo_kb | 8 | 140.0 |
 | general | 1 | 119.0 |
 | image_to_pdf | 2 | 96.5 |
-| jpg_to_pdf | 2 | 90.0 |
+| jpg_to_pdf | 2 | 90.5 |
 | pdf_to_excel | 1 | 85.0 |
 
 ## hinglish: results by hook style
@@ -138,9 +138,9 @@ Reels made: 147. Posted: 135. Measured: 133.
 |---|---|---|
 | contrarian | 33 | 787.8 |
 | manual | 2 | 648.0 |
-| question | 39 | 530.7 |
+| question | 40 | 525.1 |
 | story_open | 1 | 200.0 |
-| problem | 19 | 195.5 |
+| problem | 19 | 195.6 |
 | bold_claim | 1 | 157.0 |
 | how_to | 2 | 151.0 |
 | number | 1 | 144.0 |
@@ -152,26 +152,26 @@ Reels made: 147. Posted: 135. Measured: 133.
 |---|---|---|
 | what_if | 1 | 1293.0 |
 | manual | 2 | 648.0 |
-| secret_answer | 79 | 603.8 |
+| secret_answer | 80 | 600.1 |
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
 | magic_trick | 1 | 119.0 |
-| news | 13 | 116.5 |
+| news | 13 | 116.6 |
 
 ## hinglish: results by pace
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 73 | 541.3 |
-| brisk | 14 | 457.1 |
+| natural | 74 | 538.2 |
+| brisk | 14 | 457.2 |
 | calm | 8 | 376.0 |
 
 ## hinglish: results by distance
 
 | distance | reels | avg score |
 |---|---|---|
-| near | 78 | 568.3 |
+| near | 79 | 565.1 |
 | far | 2 | 274.0 |
 
 ## hinglish: what the bot has learned
@@ -204,10 +204,10 @@ Reels made: 147. Posted: 135. Measured: 133.
 | 2026-12-29 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = SIRF LAST 4 DIGITS |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhhPVUDBM_G/) |
 | 2026-12-29 | hinglish | bank_statement_excel | secret_answer | DOB NAHI! HDFC PASSWORD = CUSTOMER ID | 142 | 6.0 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dhg28B3xekP/) |
 | 2026-12-28 | hinglish | resize_photo_kb | news | BIHAR DElEd 2027: DEADLINE BADHI, FORM BHARO | 73 | 1.8 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhfPcpCoMTu/) |
-| 2026-12-28 | hinglish | unlock_pdf | secret_answer | e-PAN PASSWORD? DOB: DDMMYYYY | 270 | 8.5 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dheme_4s_fp/) |
+| 2026-12-28 | hinglish | unlock_pdf | secret_answer | e-PAN PASSWORD? DOB: DDMMYYYY | 270 | 8.5 | 2 | 0 | 0 | 0 | 308 | [open](https://www.instagram.com/reel/Dheme_4s_fp/) |
 | 2026-12-28 | hinglish | id_card_print | secret_answer | PVC ZAROORI NAHI! e-AADHAAR VALID | 300 | 5.4 | 5 | 0 | 1 | 2 | 305 | [open](https://www.instagram.com/reel/DheSJCQJtSZ/) |
-| 2026-12-27 | hinglish | jpg_to_pdf | news | 4 JAN SE PEHLE KVS DOCUMENTS CHECK KARO | 200 | 3.5 | 1 | 0 | 2 | 0 | 177 | [open](https://www.instagram.com/reel/DhcqogSocKF/) |
-| 2026-12-27 | hinglish | unlock_aadhaar | secret_answer | Aadhaar Password? SURESH, 1990 = SURE1990 | 1037 | 5.5 | 9 | 0 | 0 | 3 | 1034 | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
+| 2026-12-27 | hinglish | jpg_to_pdf | news | 4 JAN SE PEHLE KVS DOCUMENTS CHECK KARO | 200 | 3.5 | 1 | 0 | 2 | 0 | 178 | [open](https://www.instagram.com/reel/DhcqogSocKF/) |
+| 2026-12-27 | hinglish | unlock_aadhaar | secret_answer | Aadhaar Password? SURESH, 1990 = SURE1990 | 1037 | 5.5 | 9 | 0 | 0 | 3 | 1036 | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
 | 2026-12-27 | hinglish | id_card_print | secret_answer | MARKER NAHI! MASKED AADHAAR: XXXX-XXXX-1234 | 272 | 5.0 | 0 | 0 | 0 | 0 | 253 | [open](https://www.instagram.com/reel/DhbtNF_MFKH/) |
 | 2026-12-26 | hinglish | resize_photo_kb | news | UIIC ASSISTANT: 400 POSTS, ONLINE APPLY SHURU | 135 | 1.6 | 0 | 0 | 0 | 0 | 85 | [open](https://www.instagram.com/reel/DhaFxgJzaJV/) |
 | 2026-12-26 | hinglish | bank_statement_excel | secret_answer | HDFC statement locked? Customer ID daalo | 210 | 5.4 | 1 | 0 | 0 | 0 | 191 | [open](https://www.instagram.com/reel/DhZdKTzPhbl/) |

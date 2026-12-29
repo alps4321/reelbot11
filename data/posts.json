@@ -39257,8 +39257,8 @@
       "comments": 0,
       "shares": 4,
       "saved": 0,
-      "total_interactions": 9,
-      "avg_watch_s": 4.8
+      "avg_watch_s": 4.8,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -40197,14 +40197,14 @@
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 90,
+      "views": 91,
       "reach": 83,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "avg_watch_s": 1.5,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -40512,14 +40512,14 @@
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 1880,
-      "reach": 1498,
+      "views": 1881,
+      "reach": 1499,
       "likes": 8,
       "comments": 0,
       "shares": 2,
       "saved": 20,
       "avg_watch_s": 7.0,
-      "views_last_hour": 0
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -40830,8 +40830,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 5.4
+      "avg_watch_s": 5.4,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -41624,8 +41624,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 3,
-      "total_interactions": 12,
-      "avg_watch_s": 5.5
+      "avg_watch_s": 5.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -42071,14 +42071,14 @@
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 300,
-      "reach": 258,
+      "views": 302,
+      "reach": 259,
       "likes": 5,
       "comments": 0,
       "shares": 1,
-      "saved": 2,
-      "avg_watch_s": 5.4,
-      "views_last_hour": 6
+      "saved": 1,
+      "avg_watch_s": 5.3,
+      "views_last_hour": 2
     },
     "history": [
       {
@@ -42328,8 +42328,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 2,
-      "avg_watch_s": 8.5
+      "avg_watch_s": 8.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -42484,14 +42484,14 @@
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 73,
-      "reach": 64,
+      "views": 91,
+      "reach": 78,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 1.8,
-      "views_last_hour": 2
+      "avg_watch_s": 1.9,
+      "views_last_hour": 18
     },
     "history": [
       {
@@ -42720,18 +42720,33 @@
     "media_id": "18143246113654473",
     "permalink": "https://www.instagram.com/reel/Dhg28B3xekP/",
     "posted_at": "2026-12-29T02:00:11+00:00",
-    "checked": [],
+    "checked": [
+      6
+    ],
     "slot": "07:30",
     "metrics": {
-      "views": 142,
-      "reach": 119,
+      "views": 146,
+      "reach": 126,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 6.0,
-      "views_last_hour": 0
-    }
+      "avg_watch_s": 5.8,
+      "views_last_hour": 4
+    },
+    "history": [
+      {
+        "at": "2026-12-29T09:55:45+00:00",
+        "hours": 6,
+        "views": 146,
+        "reach": 126,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "avg_watch_s": 5.8
+      }
+    ]
   },
   {
     "id": "20261229-042626-hinglish",
@@ -42938,6 +42953,159 @@
     "permalink": "https://www.instagram.com/reel/DhhPVUDBM_G/",
     "posted_at": "2026-12-29T05:00:10+00:00",
     "checked": [],
-    "slot": "10:30"
+    "slot": "10:30",
+    "metrics": {
+      "views": 172,
+      "reach": 133,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "avg_watch_s": 6.4,
+      "views_last_hour": 0
+    }
+  },
+  {
+    "id": "20261229-095842-hinglish",
+    "created_at": "2026-12-29T10:00:50+00:00",
+    "language": "hinglish",
+    "topic": "compress_pdf_kb",
+    "hook_style": "how_to",
+    "format": "news",
+    "pace": "calm",
+    "distance": null,
+    "style": "phone",
+    "answer": null,
+    "idea": "Aadhaar free update dates are out, check them",
+    "plan_reason": "winner day: unlock_pdf has the best average score; hook style: explore; format: best so far; pace: explore; news from The Daily Jagran: Aadhaar Update Deadline 2027: UIDAI Announces Free Update Dates For Email, Documents And Children's Biometrics",
+    "title": "Aadhaar free update: apni date check karo",
+    "hook": "Aadhaar free update: official date check karo",
+    "seconds": 12.5,
+    "script": {
+      "title": "Aadhaar free update: apni date check karo",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "Aadhaar free update: official date check karo",
+          "emphasis": [
+            "free update",
+            "check karo"
+          ],
+          "voice": "आधार फ्री अपडेट डेट्स आ गई हैं!",
+          "say": "Aadhaar free update dates aa gayi hain!",
+          "phone": {
+            "app": "news",
+            "source": "The Daily Jagran",
+            "headline": "Aadhaar Update Deadline 2027: UIDAI Announces Free Update Dates For Email, Documents And Children's Biometrics",
+            "when": "2 h ago"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "ईमेल, डॉक्यूमेंट, बच्चों के बायोमेट्रिक अलग।",
+          "say": "Email, document, bachchon ke biometric alag.",
+          "phone": {
+            "app": "notes",
+            "title": "Teeno alag updates",
+            "lines": [
+              "Email",
+              "Documents",
+              "Bachchon ke biometrics"
+            ],
+            "example": "Apna wala update dekho"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "ऑफिशियल सोर्स पे चेक करो।",
+          "say": "Official source pe check karo.",
+          "phone": {
+            "app": "notes",
+            "title": "Date kahan dekhein",
+            "lines": [
+              "UIDAI ka official source",
+              "Apne update ki date"
+            ],
+            "example": "Document update ki date"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "डॉक्यूमेंट फ़ाइल बड़ी है?",
+          "say": "Document file badi hai?",
+          "phone": {
+            "app": "files",
+            "files": [
+              {
+                "name": "sample-document.pdf",
+                "size": "2.4 MB"
+              }
+            ],
+            "pick": 0
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "कंप्रेस पी डी एफ़ से छोटी करो।",
+          "say": "Compress PDF se chhoti karo.",
+          "phone": {
+            "app": "site",
+            "tool": "Compress PDF",
+            "action": "Compress PDF",
+            "file": "sample-document.pdf",
+            "from": "2.4 MB",
+            "to": "480 KB",
+            "out_file": "sample-document-small.pdf"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो।",
+          "say": "Save kar lo.",
+          "phone": {
+            "app": "notes",
+            "title": "Baad ke liye",
+            "lines": [
+              "Official source pe date check karo",
+              "Badi document file? Compress PDF"
+            ],
+            "example": "ilovedocuments.ai"
+          },
+          "visual": null
+        }
+      ],
+      "caption": "Aadhaar free update dates UIDAI ne announce ki hain (source: The Daily Jagran). Official source pe apne update ki date check karo.\nAap kaunsa update dekh rahe ho: email, document ya bachchon ka biometric? Comment karo.\nDocument file badi ho toh: ilovedocuments.ai",
+      "hashtags": [
+        "#Aadhaar",
+        "#AadhaarUpdate",
+        "#UIDAI",
+        "#CompressPDF",
+        "#iLoveDocuments"
+      ]
+    },
+    "caption": "Aadhaar free update dates UIDAI ne announce ki hain (source: The Daily Jagran). Official source pe apne update ki date check karo.\nAap kaunsa update dekh rahe ho: email, document ya bachchon ka biometric? Comment karo.\nDocument file badi ho toh: ilovedocuments.ai\n\n#Aadhaar #AadhaarUpdate #UIDAI #CompressPDF #iLoveDocuments",
+    "video": "20261229-095842-hinglish.mp4",
+    "media_id": "17961813486323136",
+    "permalink": "https://www.instagram.com/reel/Dhh0vnzSp1j/",
+    "posted_at": "2026-12-29T11:00:11+00:00",
+    "checked": [],
+    "slot": "16:30"
   }
 ]

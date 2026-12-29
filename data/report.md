@@ -1,6 +1,6 @@
 # ReelBot report
 
-Updated 2026-12-29T11:45:26+00:00
+Updated 2026-12-29T17:38:17+00:00
 
 Reels made: 148. Posted: 136. Measured: 135.
 
@@ -202,7 +202,7 @@ Reels made: 148. Posted: 136. Measured: 135.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-29 | hinglish | compress_pdf_kb | news | Aadhaar free update: official date check karo | 125 | 2.2 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dhh0vnzSp1j/) |
+| 2026-12-29 | hinglish | compress_pdf_kb | news | Aadhaar free update: official date check karo | 154 | 3.1 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dhh0vnzSp1j/) |
 | 2026-12-29 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = SIRF LAST 4 DIGITS | 176 | 6.3 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhhPVUDBM_G/) |
 | 2026-12-29 | hinglish | bank_statement_excel | secret_answer | DOB NAHI! HDFC PASSWORD = CUSTOMER ID | 146 | 5.8 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dhg28B3xekP/) |
 | 2026-12-28 | hinglish | resize_photo_kb | news | BIHAR DElEd 2027: DEADLINE BADHI, FORM BHARO | 93 | 1.8 | 0 | 0 | 0 | 0 | 62 | [open](https://www.instagram.com/reel/DhfPcpCoMTu/) |

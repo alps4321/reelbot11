@@ -43180,17 +43180,33 @@
     "media_id": "17961813486323136",
     "permalink": "https://www.instagram.com/reel/Dhh0vnzSp1j/",
     "posted_at": "2026-12-29T11:00:11+00:00",
-    "checked": [],
+    "checked": [
+      6
+    ],
     "slot": "16:30",
     "metrics": {
-      "views": 125,
-      "reach": 77,
+      "views": 154,
+      "reach": 139,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 2.2,
-      "views_last_hour": 0
-    }
+      "total_interactions": 1,
+      "avg_watch_s": 3.1
+    },
+    "history": [
+      {
+        "at": "2026-12-29T17:38:17+00:00",
+        "hours": 6,
+        "views": 154,
+        "reach": 139,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 3.1
+      }
+    ]
   }
 ]

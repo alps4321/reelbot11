@@ -1,65 +1,5 @@
 [
   {
-    "tool": "unlock_aadhaar",
-    "format": "buyer_beware",
-    "hook_en": "Sending your e-Aadhaar for verification? That password can stall you at the counter.",
-    "hook_hinglish": "Verification ke liye e-Aadhaar bhej rahe ho? Password wala PDF atka sakta hai.",
-    "angle": "A student's locked Aadhaar PDF will not open for the verifier, so the student uses their own password to make an unlocked copy and shares it only with that verifier.",
-    "from": "https://www.instagram.com/reel/DhP8HchOaL5/",
-    "added": "2026-12-23T00:57:33+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "explainer",
-    "hook_en": "Six certificates, one upload button. Here's how that works.",
-    "hook_hinglish": "Chhe certificates, upload button sirf ek. Aise hoga kaam.",
-    "angle": "A character juggling separate certificates puts them in order, merges them and watches a single file upload successfully.",
-    "from": "https://www.instagram.com/reel/DgFuOjESaf8/",
-    "added": "2026-12-23T00:57:33+00:00",
-    "used": 0
-  },
-  {
-    "tool": "remove_background",
-    "format": "result_first_showcase",
-    "hook_en": "This clean white-background photo started in a messy hostel room.",
-    "hook_hinglish": "Yeh saaf white background wali photo ek messy hostel room se aayi hai.",
-    "angle": "Show the finished photo first, then rewind to the cluttered room and the background being removed.",
-    "from": "https://www.instagram.com/reel/DgdhsM0COjB/",
-    "added": "2026-12-23T00:57:33+00:00",
-    "used": 0
-  },
-  {
-    "tool": "ocr_pdf",
-    "format": "quiet_secret_demo",
-    "hook_en": "Still retyping scanned notes by hand? Your classmates need to hear about this.",
-    "hook_hinglish": "Scanned notes abhi bhi haath se type kar rahe ho? Yeh jaan lo.",
-    "angle": "One friend is typing a scanned page late at night while the other runs OCR and searches the text in the file.",
-    "from": "https://www.instagram.com/reel/DgXu9apB621/",
-    "added": "2026-12-23T00:57:33+00:00",
-    "used": 1
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "side_quest_levels",
-    "hook_en": "2027 job hunt, level one: get your photo past the upload box.",
-    "hook_hinglish": "2027 job hunt ka level one: photo ko upload box se paar karao.",
-    "angle": "A job seeker is stuck at a locked level by a 'photo must be 20-50 KB' error, resizes it and unlocks the next level of the application.",
-    "from": "https://www.instagram.com/reel/DhPydItzZfR/",
-    "added": "2026-12-23T10:49:30+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "quiet_secret_demo",
-    "hook_en": "That 'signature file too large' error can vanish in three moves.",
-    "hook_hinglish": "'Signature file too large' wala error, teen step mein gayab.",
-    "angle": "A student with a deadline uploads the signature, picks the 10-20 KB size and downloads the accepted file.",
-    "from": "https://www.instagram.com/reel/DhGEVu2Bpv3/",
-    "added": "2026-12-23T10:49:30+00:00",
-    "used": 0
-  },
-  {
     "tool": "merge_pdf",
     "format": "numbered_recipe_with_final_check",
     "hook_en": "Four moves before you send your documents, and most people skip the last one.",
@@ -797,6 +737,66 @@
     "angle": "One friend sends six random photos while the other turns them into a single ordered PDF before applying.",
     "from": "https://www.instagram.com/reel/DhgUqkcsmxl/",
     "added": "2026-12-29T00:59:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "stop_doing_it_by_hand",
+    "hook_en": "Quit screenshotting your photo again and again to shrink it",
+    "hook_hinglish": "Photo chhota karne ke liye baar baar screenshot lena band karo",
+    "angle": "A job seeker keeps screenshotting a photo that the form still rejects, then sets the required KB range once and the upload goes through.",
+    "from": "https://www.instagram.com/reel/DhgxQ1is4Rm/",
+    "added": "2026-12-29T11:36:56+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "year_report_card",
+    "hook_en": "So, how did your paperwork survive 2026?",
+    "hook_hinglish": "Toh bhai, 2026 mein tere documents ka kya scene raha?",
+    "angle": "A friend reviews the year's scattered marksheets and certificates scene by scene, then merges them into one file ready for 2027 applications.",
+    "from": "https://www.instagram.com/reel/DhhtpFyuzA0/",
+    "added": "2026-12-29T11:36:56+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "proud_but_puzzling",
+    "hook_en": "You cracked the toughest questions, then your signature got rejected",
+    "hook_hinglish": "Mushkil se mushkil sawaal solve kar liye, aur signature pe atak gaye?",
+    "angle": "A topper breezes through mock tests but freezes at the signature size error, until it is resized to the range the form asks for.",
+    "from": "https://www.instagram.com/reel/DhdHGy9BR9H/",
+    "added": "2026-12-29T11:36:56+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "deadline_story",
+    "hook_en": "The form closes tonight and your PDF is too heavy to get in",
+    "hook_hinglish": "Form aaj raat band hoga, aur teri PDF itni bhaari ki andar hi nahi ja rahi",
+    "angle": "A student battles an upload limit as the clock runs down, compresses the PDF to the needed size and submits.",
+    "from": "https://www.instagram.com/reel/DhgxQ1is4Rm/",
+    "added": "2026-12-29T11:36:56+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "stop_doing_it_by_hand",
+    "hook_en": "Please don't send your marksheet as five crooked photos",
+    "hook_hinglish": "Please yaar, marksheet paanch tedhi photos mein mat bhejo",
+    "angle": "A recruiter's screen fills with loose photos, then the candidate turns them into one tidy PDF.",
+    "from": "https://www.instagram.com/reel/DhgxQ1is4Rm/",
+    "added": "2026-12-29T11:36:56+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_pdf",
+    "format": "proud_but_puzzling",
+    "hook_en": "You know your bank PDF's password, so why type it every single time?",
+    "hook_hinglish": "Bank PDF ka password pata hai, phir har baar type kyun kar rahe ho?",
+    "angle": "A young employee keeps retyping the password for their own statement, then enters it once to save an unlocked copy and keeps that copy somewhere safe.",
+    "from": "https://www.instagram.com/reel/DhdHGy9BR9H/",
+    "added": "2026-12-29T11:36:56+00:00",
     "used": 0
   }
 ]

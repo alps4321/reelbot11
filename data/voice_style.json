@@ -1,18 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.02,
-      "pause_s": 0.45,
-      "lang": "en",
-      "per_k": 67.4
-    },
-    {
-      "wps": 3.15,
-      "pause_s": 0.32,
-      "lang": "en",
-      "per_k": 25.0
-    },
-    {
       "wps": 3.58,
       "pause_s": 0.38,
       "lang": "en",
@@ -239,10 +227,22 @@
       "pause_s": 0.64,
       "lang": "hi",
       "per_k": 2.8
+    },
+    {
+      "wps": 3.0,
+      "pause_s": 0.0,
+      "lang": "it",
+      "per_k": 1.1
+    },
+    {
+      "wps": 2.28,
+      "pause_s": 0.38,
+      "lang": "hi",
+      "per_k": 0.9
     }
   ],
-  "notes": "Only one reel had usable speech, a real conversation rather than a narrated reel: it starts at 0.0 s, runs at about 3 words per second and pauses rarely (0.7 per 10 s, about 0.64 s each). Emphasis could not be judged from the transcript, so for our narration try an instant start, a steady brisk pace and one short pause before the fix, as an experiment rather than a proven pattern.",
-  "updated": "2026-12-29T00:59:03+00:00",
-  "words_per_second": 2.67,
-  "pause_s": 0.46
+  "notes": "Only one reel here has real narration: it speaks at a measured 2.3 words per second, with short pauses of about 0.4 s roughly once every 20 seconds, so this sample is too thin to name best speakers or judge emphasis from audio. For our reels, a sensible starting point to test is a slightly quicker pace, a brief pause right before the twist, and stress on the one word or number also highlighted on ",
+  "updated": "2026-12-29T11:36:56+00:00",
+  "words_per_second": 2.62,
+  "pause_s": 0.47
 }

@@ -1,48 +1,5 @@
 [
   {
-    "at": "2026-12-24T00:57:22+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgy6SBTR2YS/",
-    "why": "The caption asks a slightly disbelieving question linking a tiny action to a big everyday annoyance, which is locally relevant and useful. No video or speech was available.",
-    "hook_pattern": "Can one [tiny action] really fix [everyday headache]?",
-    "structure": [
-      "Ask the disbelieving question",
-      "Name the new facility",
-      "Say where it applies",
-      "Invite following for more"
-    ],
-    "visual": "Not available, no frames for this reel.",
-    "speaking": "Not available, no speech or video."
-  },
-  {
-    "at": "2026-12-24T10:54:17+00:00",
-    "permalink": "https://www.instagram.com/reel/DhU3j_5utTA/",
-    "why": "Judging by the caption alone (no frames or speech), it offers to show people something that affects them and feels hidden, where village funds are spent, and says they can check it on their own phone. It has the highest engagement rate in this set at 14.7 per 1,000 followers.",
-    "hook_pattern": "You can now see [hidden thing that affects you] on your own phone",
-    "structure": [
-      "Name something people care about but assume they cannot check",
-      "Promise it can be checked on the phone",
-      "Likely a walkthrough of where to look (inferred, video not available)",
-      "Ask viewers to follow for more useful information"
-    ],
-    "visual": "Not available: no frames for this reel.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
-    "at": "2026-12-24T10:54:17+00:00",
-    "permalink": "https://www.instagram.com/reel/DhUJU-ctpcO/",
-    "why": "It turns a year into a fast scoreboard of big numbers tied to national pride, one achievement per picture, so each cut is a new reward. The caption then asks viewers to pick their proudest moment, which invites comments.",
-    "hook_pattern": "[Year]: the year [group you belong to] [big achievement]",
-    "structure": [
-      "A short teaser line over medal ceremony footage",
-      "Title card naming the year and the claim",
-      "One achievement per shot with a large number",
-      "A 'first ever' moment as a high point",
-      "Caption asks which moment made you proudest"
-    ],
-    "visual": "Black background with real event photos and footage, large white numbers with italic subtitles, a gold title card and a small logo in the top corner.",
-    "speaking": "No speech captured; the on-screen text carries the story, one short line per shot."
-  },
-  {
     "at": "2026-12-24T10:54:17+00:00",
     "permalink": "https://www.instagram.com/reel/DhTe417M92A/",
     "why": "The caption frames a list as help the creator wishes they had received on day one, which suits anyone starting something new. The response was weak (0.5 per 1,000 followers), so treat it as a hook to test and not as proof.",
@@ -797,5 +754,50 @@
     "structure": [],
     "visual": "Not available: no frames were provided.",
     "speaking": "Not available: no speech or video was provided."
+  },
+  {
+    "at": "2026-12-29T11:36:56+00:00",
+    "permalink": "https://www.instagram.com/reel/DhgxQ1is4Rm/",
+    "why": "The caption names a small, repeated chore and promises a shortcut that takes seconds, which gives viewers a reason to keep it for later. This reading rests on the caption and numbers only, as neither video nor speech was available.",
+    "hook_pattern": "Stop doing [boring task] by hand",
+    "structure": [
+      "Call out the manual habit",
+      "Promise a faster way",
+      "Ask viewers to follow for more (caption)"
+    ],
+    "visual": "Not observed: no video or frames were available.",
+    "speaking": "Not observed: no speech was available."
+  },
+  {
+    "at": "2026-12-29T11:36:56+00:00",
+    "permalink": "https://www.instagram.com/reel/DhhtpFyuzA0/",
+    "why": "A casual question from a familiar game-style character turns dry year-end statistics into a tour, with one new setting and one highlighted number per scene. Its engagement is modest at 1.1 per 1,000 followers, so treat the pattern as promising rather than proven.",
+    "hook_pattern": "Bro, how has [big topic] been doing this year?",
+    "structure": [
+      "The character asks the year-in-review question straight to camera",
+      "GDP number shown on a giant screen",
+      "IPO record shown with a bell and stacks of cash",
+      "UPI volume shown at a street stall",
+      "Unemployment figure shown in an office",
+      "Ends on a high note with a signing ceremony"
+    ],
+    "visual": "One recurring video-game-style character in white vest and jeans, moved through a new realistic set for each fact, with centred serif captions and the key figure in yellow.",
+    "speaking": "No narrator: the detected audio appears to be song lyrics, so its pace says nothing about speaking. The captions carry the story."
+  },
+  {
+    "at": "2026-12-29T11:36:56+00:00",
+    "permalink": "https://www.instagram.com/reel/DhdHGy9BR9H/",
+    "why": "It starts with a sensory, relatable idea about chillies, then sets up a contradiction (India leads dried chilli exports, yet shoppers often buy sauces not made from local chillies) that the rest of the reel resolves. Engagement is low at 0.9 per 1,000 followers.",
+    "hook_pattern": "There are so many kinds of [familiar thing] that [physical reaction]",
+    "structure": [
+      "Playful sensory opener about chilli varieties",
+      "Proud fact about India's export position",
+      "Contradiction at the supermarket",
+      "Call to back local products",
+      "Examples of young entrepreneurs and regional chillies",
+      "Invitation to share experiences"
+    ],
+    "visual": "Cinematic close-ups of red chillies and powder on dark backgrounds, with large yellow and white Hindi captions that appear a few words at a time.",
+    "speaking": "Measured Hindi speech at about 2.3 words per second, with short pauses of about 0.4 s used sparingly, in a warm, address-to-the-nation tone."
   }
 ]

@@ -1,23 +1,5 @@
 {
   "learned": {
-    "promise_vs_delivered": {
-      "description": "Have the narrator state what a character was promised or hoped for, then show the real result on a panel with a big DONE or FAILED stamp, repeating for two or three tasks.",
-      "from": "https://www.instagram.com/reel/DharNOuu8KK/",
-      "hook_pattern": "'Everyone promises [X]. Here is what actually got done.'",
-      "added": "2026-12-27T01:00:18+00:00"
-    },
-    "deadline_checklist": {
-      "description": "Open on a character staring at a calendar near a real date, then have the narrator count down exactly three small tasks, each acted out with its own panel that flips to a tick, ending on all three ticked.",
-      "from": "https://www.instagram.com/reel/DhcYb5luEa5/",
-      "hook_pattern": "Don't forget to do these N things before [date]",
-      "added": "2026-12-27T10:42:49+00:00"
-    },
-    "chorus_of_voices": {
-      "description": "Have the narrator introduce three characters who each give one short line about the same file problem, with one giant keyword per character, then show the single fix that answers all three.",
-      "from": "https://www.instagram.com/reel/DhajiRmOab3/",
-      "hook_pattern": "One giant keyword on screen while a voice starts mid-thought",
-      "added": "2026-12-27T10:42:49+00:00"
-    },
     "one_site_reveal": {
       "description": "Have the narrator reveal the site as a discovery: a character walks into a 3D room where each example file problem is a station, watch one get solved by a visible control, and finish on a very short verdict.",
       "from": "https://www.instagram.com/reel/Dhdd0fJhnsA/",
@@ -59,6 +41,24 @@
       "from": "https://www.instagram.com/reel/DhfGOH2OxkB/",
       "hook_pattern": "A light-hearted chat between a big name and young achievers",
       "added": "2026-12-29T00:59:03+00:00"
+    },
+    "stop_doing_it_by_hand": {
+      "description": "Open on a character struggling through a slow manual chore while the narrator tells them to stop, then replay the same chore done in a few clear steps with the time saved on a panel.",
+      "from": "https://www.instagram.com/reel/DhgxQ1is4Rm/",
+      "hook_pattern": "Stop doing [boring task] by hand",
+      "added": "2026-12-29T11:36:56+00:00"
+    },
+    "year_report_card": {
+      "description": "Have one character ask how their year of paperwork went, then have the narrator walk them through a new scene for each task, each with one highlighted result on a panel, ending on the biggest win.",
+      "from": "https://www.instagram.com/reel/DhhtpFyuzA0/",
+      "hook_pattern": "Bro, how has [big topic] been doing this year?",
+      "added": "2026-12-29T11:36:56+00:00"
+    },
+    "proud_but_puzzling": {
+      "description": "Have the narrator open with something the character is good at, reveal the odd thing they still get stuck on, then act out the fix.",
+      "from": "https://www.instagram.com/reel/DhdHGy9BR9H/",
+      "hook_pattern": "There are so many kinds of [familiar thing] that [physical reaction]",
+      "added": "2026-12-29T11:36:56+00:00"
     }
   }
 }

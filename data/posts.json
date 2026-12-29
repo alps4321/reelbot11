@@ -42668,5 +42668,212 @@
       "avg_watch_s": 6.0,
       "views_last_hour": 0
     }
+  },
+  {
+    "id": "20261229-042626-hinglish",
+    "created_at": "2026-12-29T04:34:18+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "question",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "style": "story3d",
+    "answer": "masked_aadhaar",
+    "idea": "",
+    "plan_reason": "winner day: unlock_pdf has the best average score; proven formula slot; hook style: best so far; format: new test; pace: best so far",
+    "title": "Masked Aadhaar: Pappu Ka Full Number Wala Scene",
+    "hook": "MASKED AADHAAR = SIRF LAST 4 DIGITS",
+    "seconds": 12.5,
+    "script": {
+      "title": "Masked Aadhaar: Pappu Ka Full Number Wala Scene",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "MASKED AADHAAR = SIRF LAST 4 DIGITS",
+          "emphasis": [
+            "LAST 4"
+          ],
+          "voice": "मास्क्ड आधार: सिर्फ़ लास्ट फ़ोर डिजिट्स।",
+          "say": "Masked Aadhaar: sirf last 4 digits.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": -0.7,
+              "look": "camera"
+            },
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "xxxx-xxxx-1234"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "PAPPU: FULL NUMBER SEND!",
+          "emphasis": [
+            "FULL NUMBER"
+          ],
+          "voice": "पप्पू पूरा नंबर भेज रहा था!",
+          "say": "Pappu poora number bhej raha tha!",
+          "label": "11:58 PM",
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.0,
+              "look": "camera",
+              "float": {
+                "text": "SEND?!",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "clock",
+              "text": "11:58 PM"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "DOWNLOAD PE MASKED CHUNO",
+          "emphasis": [
+            "MASKED"
+          ],
+          "voice": "डाउनलोड पे मास्क्ड चुनो... सेफ़र!",
+          "say": "Download pe masked chuno safer!",
+          "label": null,
+          "set": "park",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 0.2,
+              "look": "right"
+            },
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": 1.05,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "e-Aadhaar Download: Mask"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "FRONT + BACK = EK A4",
+          "emphasis": [
+            "EK A4"
+          ],
+          "voice": "आई डी कार्ड प्रिंट: दोनों साइड, एक ए फ़ोर।",
+          "say": "ID Card Print: dono side, ek A4.",
+          "label": "PRINT TIME",
+          "set": "office",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.7,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "stand",
+              "x": 0.8,
+              "look": "left",
+              "tie": true,
+              "float": {
+                "text": "Kaise kiya",
+                "color": "#ffd23f"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव करो... आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save karo ilovedocuments.ai",
+          "label": null,
+          "set": "sunset",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "cheer",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "ID Card Print\nilovedocum"
+            }
+          ],
+          "visual": null
+        }
+      ],
+      "caption": "Masked Aadhaar mein sirf last 4 digits dikhte hain. Front-back ek A4 pe chahiye? ID Card Print try karo, save kar lo.\nAapke ghar ka Pappu kaun hai? Comment mein 'Pappu' ya 'Chinki' likho (koi personal detail nahi).\nilovedocuments.ai",
+      "hashtags": [
+        "#MaskedAadhaar",
+        "#eAadhaar",
+        "#IDCardPrint",
+        "#FormTips",
+        "#iLoveDocuments"
+      ]
+    },
+    "caption": "Masked Aadhaar mein sirf last 4 digits dikhte hain. Front-back ek A4 pe chahiye? ID Card Print try karo, save kar lo.\nAapke ghar ka Pappu kaun hai? Comment mein 'Pappu' ya 'Chinki' likho (koi personal detail nahi).\nilovedocuments.ai\n\n#MaskedAadhaar #eAadhaar #IDCardPrint #FormTips #iLoveDocuments",
+    "video": "20261229-042626-hinglish.mp4",
+    "media_id": "18515449285111392",
+    "permalink": "https://www.instagram.com/reel/DhhPVUDBM_G/",
+    "posted_at": "2026-12-29T05:00:10+00:00",
+    "checked": [],
+    "slot": "10:30"
   }
 ]

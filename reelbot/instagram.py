@@ -106,6 +106,26 @@ class Instagram:
         return d.get("followers_count", 0), d.get("media", {}).get("data", [])
 
     # ---- publishing ----------------------------------------------------
+    def _wait_processed(self, cid):
+        for _ in range(60):  # up to ~5 minutes of processing
+            st = self._call("GET", cid, fields="status_code,status")
+            if st.get("status_code") == "FINISHED":
+                return
+            if st.get("status_code") in ("ERROR", "EXPIRED"):
+                raise IGError(f"processing failed: {st.get('status')}")
+            time.sleep(5)
+        raise IGError("processing timed out")
+
+    def _received(self, cid):
+        for _ in range(4):
+            time.sleep(10)
+            try:
+                if self._call("GET", cid, fields="status_code").get("status_code") == "FINISHED":
+                    return True
+            except IGError:
+                return False
+        return False
+
     def publish_reel(self, video_path, caption, share_to_feed=True, ai_label=True, thumb_ms=1200, go_live_at=None):
         """Upload, wait for Instagram to process it, then publish (at go_live_at, if that is still ahead)."""
         args = dict(media_type="REELS", upload_type="resumable", caption=caption,
@@ -137,20 +157,30 @@ class Instagram:
             if up.status_code == 200 and up.json().get("success", True):
                 break
             err = f"upload failed {up.status_code}: {up.text[:200]}"
+            # Instagram sometimes refuses an upload it has in fact received: ask the container first
+            if self._received(cid):
+                break
             if attempt == 2:
-                raise IGError(err)
+                # direct upload is still refused: let Instagram fetch the same file from a public link
+                box_args = dict(args)
+                box_args.pop("upload_type")
+                if ai_label:
+                    box_args["is_ai_generated"] = "true"
+                hosted = _host(video_path)
+                if not hosted:
+                    raise IGError(err)
+                url, release_id, tag = hosted
+                print(f"{err}; giving Instagram a public link to the video instead")
+                try:
+                    cid = self._call("POST", f"{self.uid}/media", video_url=url, **box_args)["id"]
+                    self._wait_processed(cid)
+                finally:
+                    _unhost(release_id, tag)
+                break
             print(f"{err}; trying again with a new upload in {30 * (attempt + 1)} s")
             time.sleep(30 * (attempt + 1))
 
-        for _ in range(60):  # up to ~5 minutes of processing
-            st = self._call("GET", cid, fields="status_code,status")
-            if st.get("status_code") == "FINISHED":
-                break
-            if st.get("status_code") in ("ERROR", "EXPIRED"):
-                raise IGError(f"processing failed: {st.get('status')}")
-            time.sleep(5)
-        else:
-            raise IGError("processing timed out")
+        self._wait_processed(cid)
 
         if go_live_at:
             wait = (go_live_at - datetime.now(timezone.utc)).total_seconds()
@@ -181,6 +211,41 @@ class Instagram:
                 except IGError:
                     pass
             return out
+
+
+def _host(path):
+    """Put the reel on a temporary pre-release of this (public) repo; (url, release id, tag) or None."""
+    repo, token = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
+    if not repo or not token:
+        return None
+    head = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}
+    tag = f"ig-upload-{int(time.time())}"
+    try:
+        r = requests.post(f"https://api.github.com/repos/{repo}/releases", headers=head, timeout=60,
+                          json={"tag_name": tag, "name": tag, "prerelease": True})
+        r.raise_for_status()
+        release_id = r.json()["id"]
+        with open(path, "rb") as f:
+            a = requests.post(f"https://uploads.github.com/repos/{repo}/releases/{release_id}/assets",
+                              params={"name": "reel.mp4"}, data=f, timeout=300,
+                              headers={**head, "Content-Type": "video/mp4"})
+        if not a.ok:
+            _unhost(release_id, tag)
+            a.raise_for_status()
+        return a.json()["browser_download_url"], release_id, tag
+    except (requests.RequestException, KeyError, ValueError) as e:
+        print(f"could not host the video: {e}")
+        return None
+
+
+def _unhost(release_id, tag):
+    repo = os.environ["GITHUB_REPOSITORY"]
+    head = {"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}", "Accept": "application/vnd.github+json"}
+    for url in (f"releases/{release_id}", f"git/refs/tags/{tag}"):
+        try:
+            requests.delete(f"https://api.github.com/repos/{repo}/{url}", headers=head, timeout=60)
+        except requests.RequestException as e:
+            print(f"temporary release not removed: {e}")
 
 
 def _usage(headers):

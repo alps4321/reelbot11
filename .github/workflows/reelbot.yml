@@ -83,6 +83,7 @@ jobs:
           REELBOT_SCRIPT: ${{ inputs.script }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           PYTHONUNBUFFERED: "1"
+          GITHUB_TOKEN: ${{ github.token }}   # only used if Instagram refuses the direct upload
           # Posts only when the Instagram token is set and dry_run is not ticked
           DRY_RUN: ${{ inputs.dry_run || secrets.IG_ACCESS_TOKEN == '' }}
         run: python -m reelbot ${{ inputs.check_only && 'check' || inputs.script && 'script' || 'run' }}

@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-29T11:00:12+00:00
+Updated 2026-12-29T11:45:26+00:00
 
-Reels made: 148. Posted: 136. Measured: 134.
+Reels made: 148. Posted: 136. Measured: 135.
 
 ## english: results by topic
 
@@ -126,10 +126,10 @@ Reels made: 148. Posted: 136. Measured: 134.
 | bank_statement_excel | 15 | 254.8 |
 | resize_image_kb | 2 | 212.5 |
 | pdf_to_jpg | 1 | 157.0 |
-| resize_photo_kb | 8 | 140.0 |
+| resize_photo_kb | 9 | 131.3 |
 | general | 1 | 119.0 |
 | image_to_pdf | 2 | 96.5 |
-| jpg_to_pdf | 2 | 90.5 |
+| jpg_to_pdf | 2 | 90.0 |
 | pdf_to_excel | 1 | 85.0 |
 
 ## hinglish: results by hook style
@@ -139,11 +139,11 @@ Reels made: 148. Posted: 136. Measured: 134.
 | contrarian | 33 | 787.8 |
 | manual | 2 | 648.0 |
 | question | 40 | 525.1 |
-| story_open | 1 | 200.0 |
-| problem | 19 | 195.6 |
+| problem | 19 | 195.5 |
 | bold_claim | 1 | 157.0 |
 | how_to | 2 | 151.0 |
 | number | 1 | 144.0 |
+| story_open | 2 | 131.0 |
 | challenge | 1 | 119.0 |
 
 ## hinglish: results by format
@@ -157,13 +157,13 @@ Reels made: 148. Posted: 136. Measured: 134.
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
 | magic_trick | 1 | 119.0 |
-| news | 13 | 116.6 |
+| news | 14 | 112.6 |
 
 ## hinglish: results by pace
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 74 | 538.2 |
+| natural | 75 | 531.8 |
 | brisk | 14 | 457.2 |
 | calm | 8 | 376.0 |
 
@@ -202,13 +202,13 @@ Reels made: 148. Posted: 136. Measured: 134.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-29 | hinglish | compress_pdf_kb | news | Aadhaar free update: official date check karo |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dhh0vnzSp1j/) |
-| 2026-12-29 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = SIRF LAST 4 DIGITS | 172 | 6.4 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhhPVUDBM_G/) |
+| 2026-12-29 | hinglish | compress_pdf_kb | news | Aadhaar free update: official date check karo | 125 | 2.2 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dhh0vnzSp1j/) |
+| 2026-12-29 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = SIRF LAST 4 DIGITS | 176 | 6.3 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhhPVUDBM_G/) |
 | 2026-12-29 | hinglish | bank_statement_excel | secret_answer | DOB NAHI! HDFC PASSWORD = CUSTOMER ID | 146 | 5.8 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dhg28B3xekP/) |
-| 2026-12-28 | hinglish | resize_photo_kb | news | BIHAR DElEd 2027: DEADLINE BADHI, FORM BHARO | 91 | 1.9 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhfPcpCoMTu/) |
+| 2026-12-28 | hinglish | resize_photo_kb | news | BIHAR DElEd 2027: DEADLINE BADHI, FORM BHARO | 93 | 1.8 | 0 | 0 | 0 | 0 | 62 | [open](https://www.instagram.com/reel/DhfPcpCoMTu/) |
 | 2026-12-28 | hinglish | unlock_pdf | secret_answer | e-PAN PASSWORD? DOB: DDMMYYYY | 270 | 8.5 | 2 | 0 | 0 | 0 | 308 | [open](https://www.instagram.com/reel/Dheme_4s_fp/) |
 | 2026-12-28 | hinglish | id_card_print | secret_answer | PVC ZAROORI NAHI! e-AADHAAR VALID | 302 | 5.3 | 5 | 0 | 1 | 1 | 305 | [open](https://www.instagram.com/reel/DheSJCQJtSZ/) |
-| 2026-12-27 | hinglish | jpg_to_pdf | news | 4 JAN SE PEHLE KVS DOCUMENTS CHECK KARO | 200 | 3.5 | 1 | 0 | 2 | 0 | 178 | [open](https://www.instagram.com/reel/DhcqogSocKF/) |
+| 2026-12-27 | hinglish | jpg_to_pdf | news | 4 JAN SE PEHLE KVS DOCUMENTS CHECK KARO | 200 | 3.5 | 1 | 0 | 2 | 0 | 177 | [open](https://www.instagram.com/reel/DhcqogSocKF/) |
 | 2026-12-27 | hinglish | unlock_aadhaar | secret_answer | Aadhaar Password? SURESH, 1990 = SURE1990 | 1037 | 5.5 | 9 | 0 | 0 | 3 | 1036 | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
 | 2026-12-27 | hinglish | id_card_print | secret_answer | MARKER NAHI! MASKED AADHAAR: XXXX-XXXX-1234 | 272 | 5.0 | 0 | 0 | 0 | 0 | 253 | [open](https://www.instagram.com/reel/DhbtNF_MFKH/) |
 | 2026-12-26 | hinglish | resize_photo_kb | news | UIIC ASSISTANT: 400 POSTS, ONLINE APPLY SHURU | 135 | 1.6 | 0 | 0 | 0 | 0 | 85 | [open](https://www.instagram.com/reel/DhaFxgJzaJV/) |

@@ -1,91 +1,5 @@
 [
   {
-    "at": "2026-12-23T10:49:30+00:00",
-    "permalink": "https://www.instagram.com/reel/DhGEVu2Bpv3/",
-    "why": "The hook states the payoff in the first second and the script runs problem, three steps, no-signup reassurance in under 16 seconds. It is weak evidence, with 0 likes and 1,845 views.",
-    "hook_pattern": "This website makes [painful thing] disappear",
-    "structure": [
-      "Payoff claim at 0.0 s",
-      "'Did you know' restatement of what you get",
-      "Three actions: enter, choose, start",
-      "Remove friction: no account or subscription",
-      "One-word sign-off"
-    ],
-    "visual": "A title card with large stacked words in white, green and red on off-white paper, then browser screen recordings of a dark site with orange diagrams, with a single-word caption under each and one zoom",
-    "speaking": "Brisk English at about 3.4 words per second with short pauses of about 0.3 s, a confident demo tone and a clipped one-word ending."
-  },
-  {
-    "at": "2026-12-24T00:57:22+00:00",
-    "permalink": "https://www.instagram.com/reel/DhSSxicgSsw/",
-    "why": "Likely driven by a very large account, a famous public figure and a regional, emotional tribute to a respected farmer leader. This is inferred from the caption and numbers only, since no video or speech was available.",
-    "hook_pattern": "Honouring [respected name] on [their home ground]",
-    "structure": [
-      "Name the public figure and the act",
-      "Name the person being honoured",
-      "Tie it to a place the audience feels ownership of"
-    ],
-    "visual": "Not available, no frames for this reel.",
-    "speaking": "Not available, no speech or video."
-  },
-  {
-    "at": "2026-12-24T00:57:22+00:00",
-    "permalink": "https://www.instagram.com/reel/DhQHfe_xi1e/",
-    "why": "The fixed headline sets up a conflict (criticised for raising an awkward topic) that the speech then answers. A moral stake and a payoff of satisfaction give the clip a complete arc.",
-    "hook_pattern": "They criticised me for talking about [unglamorous thing]. Here is why I still did.",
-    "structure": [
-      "Persistent headline states the criticism and the resolve",
-      "Speaker recalls raising the topic on a big stage",
-      "Critics say it did not belong there",
-      "Speaker asks how long the real problem could be ignored",
-      "Ends on satisfaction that the effort is working"
-    ],
-    "visual": "Black background, a yellow and white headline held on top, speech footage in the middle cut with an older Red Fort clip and a crowd of women, and short Hindi captions below.",
-    "speaking": "Slow and deliberate at about 1.8 words per second, with long pauses of nearly a second and a rhetorical question carrying the emphasis."
-  },
-  {
-    "at": "2026-12-24T00:57:22+00:00",
-    "permalink": "https://www.instagram.com/reel/DhNNq-RxnJa/",
-    "why": "The caption splits people into two types and flatters the viewer who picks the more capable one, tied to the holiday season. Likes are very low for the view count and no video was available, so this is weak evidence.",
-    "hook_pattern": "Some people [do the ordinary thing]. Others [do the upgraded version].",
-    "structure": [
-      "Name the ordinary way",
-      "Contrast it with the upgraded way",
-      "Tie it to a current occasion"
-    ],
-    "visual": "Not available, no frames for this reel.",
-    "speaking": "Not available, no speech or video."
-  },
-  {
-    "at": "2026-12-24T00:57:22+00:00",
-    "permalink": "https://www.instagram.com/reel/DhTIsGIhcUz/",
-    "why": "It promises an underrated find, shows the variety by scrolling and removes friction with 'no login'. Engagement is very low (0.5 per 1,000 followers), so treat it as a weak model.",
-    "hook_pattern": "This overlooked site is packed with [things you want]",
-    "structure": [
-      "Claim an underrated site",
-      "Say what you can do there",
-      "Scroll through the categories",
-      "Remove the friction objection",
-      "One-word sign-off"
-    ],
-    "visual": "Off-white paper background with a pixel icon and big title with one green word, then zoomed screen recordings of the site with one-word captions.",
-    "speaking": "Fast and even at about 3.4 words per second, short pauses, upbeat and flat in emphasis, ending on a single clipped word."
-  },
-  {
-    "at": "2026-12-24T00:57:22+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg7zkSJBGUZ/",
-    "why": "The input-to-output change (typed text becomes handwriting) is visible and easy to grasp within seconds. Engagement was close to zero, so the demo idea is worth more than the execution.",
-    "hook_pattern": "Sites you will wish you had found earlier: turn [plain input] into [surprising output]",
-    "structure": [
-      "Series title hook",
-      "Paste the input",
-      "Show the transformed output",
-      "Cycle through customisation options",
-      "Download and one-word sign-off"
-    ],
-    "visual": "Off-white title card with a star icon, then screen recordings zooming from the settings panel to the handwritten page and the PDF button, with one-word captions.",
-    "speaking": "Fast at about 3.2 words per second with brief, regular pauses, a matter-of-fact list of options and a clipped final word."
-  },
-  {
     "at": "2026-12-24T00:57:22+00:00",
     "permalink": "https://www.instagram.com/reel/Dgy6SBTR2YS/",
     "why": "The caption asks a slightly disbelieving question linking a tiny action to a big everyday annoyance, which is locally relevant and useful. No video or speech was available.",
@@ -807,5 +721,81 @@
     "structure": [],
     "visual": "Not assessed: no frames available.",
     "speaking": "Not assessed: no speech available."
+  },
+  {
+    "at": "2026-12-29T00:59:03+00:00",
+    "permalink": "https://www.instagram.com/reel/DhgUqkcsmxl/",
+    "why": "Judged from the caption only (no video or frames): a year-end recap with one item per month promises a complete list worth saving before the new year. It shows 14,276 views but only 67 likes, so treat it as a weak-to-moderate signal.",
+    "hook_pattern": "N months of X this year that you need to take into next year",
+    "structure": [
+      "Year-end hook with a deadline: carry these into next year",
+      "One item per month, in order",
+      "Each item is a feature name plus a one-line use"
+    ],
+    "visual": "Not available: no frames were provided.",
+    "speaking": "Not available: no speech or video was provided."
+  },
+  {
+    "at": "2026-12-29T00:59:03+00:00",
+    "permalink": "https://www.instagram.com/reel/DhfGOH2OxkB/",
+    "why": "Judged from the caption only: a very recognisable public figure in playful, unscripted-sounding moments with child awardees gives warmth and surprise. Its 9.4 likes per 1,000 followers is the strongest here, though the account and subject probably drive much of that.",
+    "hook_pattern": "A light-hearted chat between a big name and young achievers",
+    "structure": [
+      "Promise of a cheerful conversation",
+      "Playful exchange about a hobby",
+      "Local pride topic such as food and trade",
+      "Personal inspiration story from a young participant"
+    ],
+    "visual": "Not available: no frames were provided.",
+    "speaking": "Not available: no speech or video was provided."
+  },
+  {
+    "at": "2026-12-29T00:59:03+00:00",
+    "permalink": "https://www.instagram.com/reel/Dhfs_elOAme/",
+    "why": "Judged from the caption only: it ties an action to the new year and warns viewers not to forget it, which makes a promotion feel like a timely reminder.",
+    "hook_pattern": "Don't forget to do this one thing this new year",
+    "structure": [
+      "New-year reminder not to forget something",
+      "Follow prompt",
+      "Product explanation with a disclaimer"
+    ],
+    "visual": "Not available: no frames were provided.",
+    "speaking": "Not available: no speech or video was provided. The caption is in Telugu."
+  },
+  {
+    "at": "2026-12-29T00:59:03+00:00",
+    "permalink": "https://www.instagram.com/reel/Dhe45rBBG6V/",
+    "why": "A fixed yellow quote headline states a big time-bound idea (20 years) from the first frame, while cuts between a young speaker and the Prime Minister give a real exchange to follow. Its 2.8 likes per 1,000 followers is modest, and the public figure likely accounts for much of the reach.",
+    "hook_pattern": "'We have N years to make X real', pinned as a quote headline",
+    "structure": [
+      "Quote headline visible from the start",
+      "Young awardee introduces their practice, medal and ambition",
+      "Reply turns to the national goal and the long time window",
+      "Encouragement and blessing to close"
+    ],
+    "visual": "Black vertical frame with a logo at the top, a yellow serif quote above a horizontal clip, a white serif title below and small Hindi subtitles. The clip alternates between a standing student with a mi",
+    "speaking": "Hindi conversation at about 3 words per second, starting immediately, with few pauses (0.7 per 10 seconds, about 0.64 s each). The tone moves from eager self-introduction to calm encouragement."
+  },
+  {
+    "at": "2026-12-29T00:59:03+00:00",
+    "permalink": "https://www.instagram.com/reel/DhgcWq6MZFp/",
+    "why": "Judged from the caption only: a personal 'new favourite' claim creates curiosity, but 29 likes on 5,610 views suggests the vague framing did not land well.",
+    "hook_pattern": "This just became my favourite X",
+    "structure": [
+      "Personal endorsement of an unnamed feature",
+      "Question asking whether the viewer has tried it",
+      "Follow prompt"
+    ],
+    "visual": "Not available: no frames were provided.",
+    "speaking": "Not available: no speech or video was provided."
+  },
+  {
+    "at": "2026-12-29T00:59:03+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg3p5YIPYoX/",
+    "why": "No reason can be identified: there is no caption, speech or frames, and 10 likes on 2,002 views does not show that it worked.",
+    "hook_pattern": "Unknown",
+    "structure": [],
+    "visual": "Not available: no frames were provided.",
+    "speaking": "Not available: no speech or video was provided."
   }
 ]

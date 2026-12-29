@@ -1,17 +1,5 @@
 {
   "learned": {
-    "numbered_powers_countdown": {
-      "description": "Have the narrator count down three jobs one tool or site handles, with a character stuck on each job and a panel flipping from error to success before the next number.",
-      "from": "https://www.instagram.com/reel/Dhakz1Qsl_r/",
-      "hook_pattern": "'N things [tool] can do for you that you still do by hand'",
-      "added": "2026-12-27T01:00:18+00:00"
-    },
-    "quote_cold_open": {
-      "description": "Start on a tight close-up of a character saying one sharp line with no context, then have the narrator rewind and tell how they got to that line.",
-      "from": "https://www.instagram.com/reel/DhaIZJcxBtx/",
-      "hook_pattern": "Open cold on a defiant quoted line, then reveal who said it and why it matters today",
-      "added": "2026-12-27T01:00:18+00:00"
-    },
     "promise_vs_delivered": {
       "description": "Have the narrator state what a character was promised or hoped for, then show the real result on a panel with a big DONE or FAILED stamp, repeating for two or three tasks.",
       "from": "https://www.instagram.com/reel/DharNOuu8KK/",
@@ -59,6 +47,18 @@
       "from": "https://www.instagram.com/reel/Dhe_wt3hy0L/",
       "hook_pattern": "[Well-known person] recalls [surprising gesture involving another well-known person]",
       "added": "2026-12-28T12:22:04+00:00"
+    },
+    "year_carryover_countdown": {
+      "description": "Have the narrator walk a character through the past year month by month, with each stop showing one file problem on a panel and the tool that fixes it, ending with the character stepping into the new year ready. Keep it to four to six months so it stays short.",
+      "from": "https://www.instagram.com/reel/DhgUqkcsmxl/",
+      "hook_pattern": "N months of X this year that you need to take into next year",
+      "added": "2026-12-29T00:59:03+00:00"
+    },
+    "senior_junior_banter": {
+      "description": "Tell a friendly back-and-forth where a senior asks a student small, playful questions, and one answer reveals a file problem that the narrator then solves on screen. Keep the narrator speaking between the lines of dialogue.",
+      "from": "https://www.instagram.com/reel/DhfGOH2OxkB/",
+      "hook_pattern": "A light-hearted chat between a big name and young achievers",
+      "added": "2026-12-29T00:59:03+00:00"
     }
   }
 }

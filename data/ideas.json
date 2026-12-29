@@ -1,65 +1,5 @@
 [
   {
-    "tool": "pdf_to_excel",
-    "format": "boss_junior",
-    "hook_en": "The boss thinks you typed all those rows. Let them wonder.",
-    "hook_hinglish": "Boss ko lagta hai saari rows tumne type ki. Sochne do.",
-    "angle": "A junior facing a table stuck in a PDF converts it to Excel, checks the rows and hands it over early.",
-    "from": "https://www.instagram.com/reel/DhOyDjnsYgV/",
-    "added": "2026-12-22T10:43:48+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "one_site_many_tools",
-    "hook_en": "Three upload errors, one night, and the form closes at twelve.",
-    "hook_hinglish": "Teen upload errors, ek raat, aur form barah baje band.",
-    "angle": "A character fixes an oversized PDF, then a wrong photo format, then loose pages, using three tools on one site.",
-    "from": "https://www.instagram.com/reel/Dgh_ttghVjG/",
-    "added": "2026-12-22T10:43:48+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "secret_answer",
-    "hook_en": "Your e-Aadhaar asks for a password you already know.",
-    "hook_hinglish": "E-Aadhaar jo password maang raha hai, woh tumhe pehle se pata hai.",
-    "angle": "The narrator reveals the pattern (first four letters of your name in capitals plus birth year), then shows the character unlocking their own file.",
-    "from": "https://www.instagram.com/reel/DhOyDjnsYgV/",
-    "added": "2026-12-22T10:43:48+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "buyer_beware",
-    "hook_en": "Filling a government job form tonight? Check your signature file before you hit submit.",
-    "hook_hinglish": "Aaj raat sarkari form bhar rahe ho? Submit se pehle signature file check kar lo.",
-    "angle": "An aspirant is one click from submitting when the signature is rejected as too big; they check the form's size limit, resize to fit and get the green tick.",
-    "from": "https://www.instagram.com/reel/DhP8HchOaL5/",
-    "added": "2026-12-23T00:57:33+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "comment_from_character",
-    "hook_en": "Rahul commented: 'My photo got rejected again, and the studio is shut.'",
-    "hook_hinglish": "Rahul ka comment: 'Photo phir reject ho gayi, aur studio bhi band hai.'",
-    "angle": "The comment pops up on screen and the narrator follows Rahul as they turn a phone picture into a passport-size photo at home.",
-    "from": "https://www.instagram.com/reel/Dgz52jaPL9z/",
-    "added": "2026-12-23T00:57:33+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "quiet_secret_demo",
-    "hook_en": "Hardly anyone tells freshers this about the 'file too large' error.",
-    "hook_hinglish": "'File too large' error ke baare mein freshers ko koi nahi batata.",
-    "angle": "A fresher's marksheet PDF bounces off a job portal, then goes through three visible steps: upload, set the target size, download.",
-    "from": "https://www.instagram.com/reel/DgXu9apB621/",
-    "added": "2026-12-23T00:57:33+00:00",
-    "used": 0
-  },
-  {
     "tool": "unlock_aadhaar",
     "format": "buyer_beware",
     "hook_en": "Sending your e-Aadhaar for verification? That password can stall you at the counter.",
@@ -797,6 +737,66 @@
     "angle": "One friend's assignment is a pile of phone photos, and the other shows how to turn them into a single PDF in order.",
     "from": "https://www.instagram.com/reel/DheUA3fMzKo/",
     "added": "2026-12-28T12:22:04+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "deadline_checklist",
+    "hook_en": "Before 2027 starts, fix the photo your next form will reject.",
+    "hook_hinglish": "2027 shuru hone se pehle woh photo theek karo jo agla form reject karega.",
+    "angle": "A job seeker spends the last evening of the year building a form-ready folder, and the oversized photo turns from a red error into a green success.",
+    "from": "https://www.instagram.com/reel/Dhfs_elOAme/",
+    "added": "2026-12-29T00:59:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "year_carryover_countdown",
+    "hook_en": "Your year left you twelve loose files. Carry just one into 2027.",
+    "hook_hinglish": "Saal bhar mein baarah bikhri files ban gayi. 2027 mein bas ek leke jao.",
+    "angle": "A student revisits marksheets and certificates collected month by month, then merges them into one PDF on New Year's Eve.",
+    "from": "https://www.instagram.com/reel/DhgUqkcsmxl/",
+    "added": "2026-12-29T00:59:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "quote_cold_open",
+    "hook_en": "\"I had one night left, and my signature was too big.\"",
+    "hook_hinglish": "\"Bas ek raat bachi thi, aur mera signature hi bada nikla.\"",
+    "angle": "The quote stays pinned on top while the narrator rewinds to a student stuck at the upload step, who resizes the signature and submits.",
+    "from": "https://www.instagram.com/reel/Dhe45rBBG6V/",
+    "added": "2026-12-29T00:59:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "senior_junior_banter",
+    "hook_en": "Sir asked my hobby. I said, fighting with PDF size limits.",
+    "hook_hinglish": "Sir ne hobby poochi. Maine bola, PDF size limit se ladna.",
+    "angle": "A playful mock interview turns into a lesson when the senior shows the junior how to compress a marksheet PDF to the size the form asks for.",
+    "from": "https://www.instagram.com/reel/DhfGOH2OxkB/",
+    "added": "2026-12-29T00:59:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "secret_answer",
+    "hook_en": "Your Aadhaar PDF is asking for a password you already know.",
+    "hook_hinglish": "Aadhaar PDF jo password maang raha hai, woh tumhe pehle se pata hai.",
+    "angle": "A character guesses wrong passwords until the narrator explains the pattern (first four letters of the name in capitals plus birth year) and unlocks the file.",
+    "from": "https://www.instagram.com/reel/DhgcWq6MZFp/",
+    "added": "2026-12-29T00:59:03+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "two_friends",
+    "hook_en": "Two friends, same documents. Only one sent a file HR could read in order.",
+    "hook_hinglish": "Do dost, same documents. Par HR ko line se file sirf ek ne bheji.",
+    "angle": "One friend sends six random photos while the other turns them into a single ordered PDF before applying.",
+    "from": "https://www.instagram.com/reel/DhgUqkcsmxl/",
+    "added": "2026-12-29T00:59:03+00:00",
     "used": 0
   }
 ]

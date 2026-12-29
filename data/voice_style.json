@@ -1,12 +1,6 @@
 {
   "samples": [
     {
-      "wps": 2.87,
-      "pause_s": 0.3,
-      "lang": "en",
-      "per_k": 67.5
-    },
-    {
       "wps": 3.02,
       "pause_s": 0.45,
       "lang": "en",
@@ -239,10 +233,16 @@
       "pause_s": 1.0,
       "lang": "hi",
       "per_k": 9.3
+    },
+    {
+      "wps": 2.96,
+      "pause_s": 0.64,
+      "lang": "hi",
+      "per_k": 2.8
     }
   ],
-  "notes": "Only one reel had usable speech, and its transcript is badly garbled: it runs at a relaxed 1.9 words per second, starts at 0.0 s and pauses rarely, about 1 s at a time. Emphasis could not be measured, so for our narrator try starting instantly, keeping an easy conversational pace and saving a one-second pause for just before the reveal.",
-  "updated": "2026-12-28T12:22:04+00:00",
+  "notes": "Only one reel had usable speech, a real conversation rather than a narrated reel: it starts at 0.0 s, runs at about 3 words per second and pauses rarely (0.7 per 10 s, about 0.64 s each). Emphasis could not be judged from the transcript, so for our narration try an instant start, a steady brisk pace and one short pause before the fix, as an experiment rather than a proven pattern.",
+  "updated": "2026-12-29T00:59:03+00:00",
   "words_per_second": 2.67,
-  "pause_s": 0.45
+  "pause_s": 0.46
 }

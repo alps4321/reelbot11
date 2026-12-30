@@ -1,6 +1,6 @@
 # ReelBot report
 
-Updated 2026-12-30T11:00:10+00:00
+Updated 2026-12-30T11:20:16+00:00
 
 Reels made: 151. Posted: 139. Measured: 137.
 
@@ -117,10 +117,10 @@ Reels made: 151. Posted: 139. Measured: 137.
 
 | topic | reels | avg score |
 |---|---|---|
-| compress_pdf_kb | 1 | 1293.0 |
 | pdf_to_word | 1 | 1237.0 |
 | passport_photo | 1 | 971.0 |
 | unlock_pdf | 17 | 853.3 |
+| compress_pdf_kb | 2 | 705.5 |
 | id_card_print | 31 | 604.1 |
 | unlock_aadhaar | 18 | 571.5 |
 | bank_statement_excel | 16 | 247.6 |
@@ -141,8 +141,8 @@ Reels made: 151. Posted: 139. Measured: 137.
 | question | 41 | 517.0 |
 | problem | 19 | 195.5 |
 | bold_claim | 1 | 157.0 |
-| how_to | 2 | 151.0 |
 | number | 1 | 144.0 |
+| how_to | 3 | 140.0 |
 | story_open | 2 | 131.0 |
 | challenge | 1 | 119.0 |
 
@@ -157,7 +157,7 @@ Reels made: 151. Posted: 139. Measured: 137.
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
 | magic_trick | 1 | 119.0 |
-| news | 14 | 112.6 |
+| news | 15 | 113.0 |
 
 ## hinglish: results by pace
 
@@ -165,7 +165,7 @@ Reels made: 151. Posted: 139. Measured: 137.
 |---|---|---|
 | natural | 77 | 522.2 |
 | brisk | 14 | 457.2 |
-| calm | 8 | 376.0 |
+| calm | 9 | 347.3 |
 
 ## hinglish: results by distance
 
@@ -203,9 +203,9 @@ Reels made: 151. Posted: 139. Measured: 137.
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-30 | hinglish | general | news | FREE ABHI, ₹75 BAAD MEIN! |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhkYkdRQE4z/) |
-| 2026-12-30 | hinglish | unlock_aadhaar | secret_answer | AADHAAR NUMBER NAHI! NAAM 4 + SAAL | 250 | 3.7 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhjwSkXJEcu/) |
+| 2026-12-30 | hinglish | unlock_aadhaar | secret_answer | AADHAAR NUMBER NAHI! NAAM 4 + SAAL | 256 | 3.6 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhjwSkXJEcu/) |
 | 2026-12-30 | hinglish | id_card_print | secret_answer | AADHAAR PRINT NAKLI NAHI, VALID HAI | 239 | 5.1 | 5 | 0 | 0 | 2 |  | [open](https://www.instagram.com/reel/Dhjb9rlOpeS/) |
-| 2026-12-29 | hinglish | compress_pdf_kb | news | Aadhaar free update: official date check karo | 155 | 3.1 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dhh0vnzSp1j/) |
+| 2026-12-29 | hinglish | compress_pdf_kb | news | Aadhaar free update: official date check karo | 156 | 3.1 | 1 | 0 | 0 | 0 | 118 | [open](https://www.instagram.com/reel/Dhh0vnzSp1j/) |
 | 2026-12-29 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = SIRF LAST 4 DIGITS | 195 | 6.1 | 1 | 0 | 0 | 0 | 194 | [open](https://www.instagram.com/reel/DhhPVUDBM_G/) |
 | 2026-12-29 | hinglish | bank_statement_excel | secret_answer | DOB NAHI! HDFC PASSWORD = CUSTOMER ID | 146 | 5.8 | 0 | 0 | 0 | 0 | 139 | [open](https://www.instagram.com/reel/Dhg28B3xekP/) |
 | 2026-12-28 | hinglish | resize_photo_kb | news | BIHAR DElEd 2027: DEADLINE BADHI, FORM BHARO | 93 | 1.8 | 0 | 0 | 0 | 0 | 62 | [open](https://www.instagram.com/reel/DhfPcpCoMTu/) |

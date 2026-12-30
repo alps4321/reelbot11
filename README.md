@@ -1,24 +1,24 @@
 # Live reel stats
 
-Updated 30 Dec 2026, 08:49 PM India time (refreshed about every 5 minutes)
+Updated 31 Dec 2026, 02:59 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-30 | Aadhaar email update: app se abhi FREE, 1 January  | 400 | +0 | 6.1 | 2 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/DhkYkdRQE4z/) |
-| 2026-12-30 | Aadhaar PDF password = naam ke pehle 4 letters CAP | 258 | +8 | 3.6 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhjwSkXJEcu/) |
-| 2026-12-30 | Aadhaar ka print out nakli nahi hota. UIDAI ke his | 245 | +12 | 5.0 | 5 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dhjb9rlOpeS/) |
-| 2026-12-29 | Aadhaar free update dates UIDAI ne announce ki hai | 156 | +1 | 3.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dhh0vnzSp1j/) |
-| 2026-12-29 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 197 | +2 | 6.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhhPVUDBM_G/) |
+| 2026-12-30 | Aadhaar email update: app se abhi FREE, 1 January  | 426 | +26 | 6.0 | 2 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/DhkYkdRQE4z/) |
+| 2026-12-30 | Aadhaar PDF password = naam ke pehle 4 letters CAP | 258 | +0 | 3.6 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhjwSkXJEcu/) |
+| 2026-12-30 | Aadhaar ka print out nakli nahi hota. UIDAI ke his | 248 | +3 | 5.0 | 5 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dhjb9rlOpeS/) |
+| 2026-12-29 | Aadhaar free update dates UIDAI ne announce ki hai | 156 | +0 | 3.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dhh0vnzSp1j/) |
+| 2026-12-29 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 197 | +0 | 6.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhhPVUDBM_G/) |
 | 2026-12-29 | HDFC NetBanking/app se download kiya statement? Pa | 146 | +0 | 5.8 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dhg28B3xekP/) |
 | 2026-12-28 | Bihar Board ne Bihar DElEd 2027 ki application dea | 93 | +0 | 1.8 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhfPcpCoMTu/) |
 | 2026-12-28 | e-PAN PDF password = date of birth, DDMMYYYY forma | 270 | +0 | 8.5 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dheme_4s_fp/) |
 | 2026-12-28 | e-Aadhaar bhi utna hi valid hai. Front aur back ek | 303 | +0 | 5.3 | 5 | 0 | 1 | 1 | [open](https://www.instagram.com/reel/DheSJCQJtSZ/) |
 | 2026-12-27 | KVS admission 2027: Class 1 aur Balvatika ke liye  | 200 | +0 | 3.5 | 1 | 0 | 2 | 0 | [open](https://www.instagram.com/reel/DhcqogSocKF/) |
-| 2026-12-27 | Pappu OTP daalta raha, password toh naam + birth y | 1043 | +2 | 5.5 | 9 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
+| 2026-12-27 | Pappu OTP daalta raha, password toh naam + birth y | 1043 | +0 | 5.5 | 9 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
 | 2026-12-27 | Marker se Aadhaar number chhupane wale dost ko tag | 272 | +0 | 5.0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhbtNF_MFKH/) |
 | 2026-12-26 | UIIC Assistant 2026: 400 posts ke liye online appl | 135 | +0 | 1.6 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhaFxgJzaJV/) |
 | 2026-12-26 | HDFC NetBanking/app se download ki statement ka pa | 210 | +0 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhZdKTzPhbl/) |
-| 2026-12-26 | e-PAN PDF password = DOB, DDMMYYYY format mein. Na | 1882 | +1 | 7.0 | 8 | 0 | 2 | 20 | [open](https://www.instagram.com/reel/DhZIwuCPS1q/) |
+| 2026-12-26 | e-PAN PDF password = DOB, DDMMYYYY format mein. Na | 1882 | +0 | 7.0 | 8 | 0 | 2 | 20 | [open](https://www.instagram.com/reel/DhZIwuCPS1q/) |
 | 2026-12-25 | MPPSC State Service Exam 2027 notification out: 36 | 91 | +0 | 1.5 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhXhNKwoO8E/) |
 | 2026-12-25 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 715 | +0 | 5.4 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhW4FkAAysH/) |
 | 2026-12-25 | Print wala e-Aadhaar bhi valid hai. Front-back ek  | 283 | +0 | 6.6 | 0 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhWjXFZR4jt/) |

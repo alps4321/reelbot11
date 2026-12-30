@@ -24,9 +24,9 @@
     "title": "Aadhaar email update",
     "lines": [
      "Abhi: FREE",
-     "1 Jan se: ₹75"
-    ],
-    "example": "31 Dec last free date"
+     "1 Jan se: ₹75",
+     "31 Dec last free date"
+    ]
    }
   },
   {
@@ -43,8 +43,7 @@
      "Aadhaar app se",
      "Email add ya change",
      "31 December 2026 tak"
-    ],
-    "example": "FREE"
+    ]
    }
   },
   {
@@ -60,16 +59,15 @@
     "lines": [
      "Wahi email update",
      "Fee wapas lagegi"
-    ],
-    "example": "₹75"
+    ]
    }
   },
   {
    "kind": "point",
    "screen": "",
    "emphasis": [],
-   "say": "Fine nahi hai, bas free offer khatam.",
-   "voice": "फ़ाइन नहीं है, बस फ़्री ऑफ़र ख़त्म।",
+   "say": "Jurmana nahi hai, bas free offer khatam.",
+   "voice": "जुर्माना नहीं है, बस फ़्री ऑफ़र ख़त्म।",
    "visual": null,
    "phone": {
     "app": "notes",
@@ -77,25 +75,24 @@
     "lines": [
      "Koi fine ki khabar nahi",
      "Sirf free offer khatam"
-    ],
-    "example": "Fine nahi, fee"
+    ]
    }
   },
   {
    "kind": "point",
    "screen": "",
    "emphasis": [],
-   "say": "Fine wale link message se bacho.",
-   "voice": "फ़ाइन वाले लिंक मैसेज से बचो।",
+   "say": "Jurmane wale link message se bacho.",
+   "voice": "जुर्माने वाले लिंक मैसेज से बचो।",
    "visual": null,
    "phone": {
     "app": "notes",
     "title": "Dhyan rakho",
     "lines": [
      "Anjaan link mat kholo",
-     "Sirf official Aadhaar app"
-    ],
-    "example": "OTP kisi ko mat do"
+     "Sirf official Aadhaar app",
+     "OTP kisi ko mat do"
+    ]
    }
   },
   {
@@ -112,9 +109,9 @@
     "title": "Kal last free din",
     "lines": [
      "Email check karo",
-     "Family ko bhejo"
-    ],
-    "example": "ilovedocuments.ai"
+     "Family ko bhejo",
+     "ilovedocuments.ai"
+    ]
    }
   }
  ],

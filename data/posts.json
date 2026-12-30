@@ -41654,7 +41654,7 @@
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 1037,
+      "views": 1038,
       "reach": 838,
       "likes": 9,
       "comments": 0,
@@ -42119,8 +42119,8 @@
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 302,
-      "reach": 259,
+      "views": 303,
+      "reach": 260,
       "likes": 5,
       "comments": 0,
       "shares": 1,
@@ -42540,7 +42540,7 @@
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 1.8,
-      "views_last_hour": 2
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -42786,7 +42786,7 @@
     "slot": "07:30",
     "metrics": {
       "views": 146,
-      "reach": 126,
+      "reach": 127,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -43017,14 +43017,14 @@
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 176,
-      "reach": 135,
-      "likes": 0,
+      "views": 190,
+      "reach": 153,
+      "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 6.3,
-      "views_last_hour": 4
+      "avg_watch_s": 6.0,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -43185,14 +43185,14 @@
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 154,
-      "reach": 139,
+      "views": 155,
+      "reach": 140,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 3.1
+      "avg_watch_s": 3.1,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -43208,5 +43208,208 @@
         "avg_watch_s": 3.1
       }
     ]
+  },
+  {
+    "id": "20261230-005900-hinglish",
+    "created_at": "2026-12-30T01:06:40+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "style": "story3d",
+    "answer": "aadhaar_all_forms_valid",
+    "idea": "This website lets you edit the resume you thought you had lost",
+    "plan_reason": "proven tool (top 5, rotating); proven formula slot; hook style: best so far; format: best so far; pace: best so far; idea from the niche scout",
+    "title": "Aadhaar Print Nakli Nahi",
+    "hook": "AADHAAR PRINT NAKLI NAHI, VALID HAI",
+    "seconds": 12.3,
+    "script": {
+      "title": "Aadhaar Print Nakli Nahi",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "AADHAAR PRINT NAKLI NAHI, VALID HAI",
+          "emphasis": [
+            "VALID"
+          ],
+          "voice": "आधार प्रिंट नकली नहीं, बिल्कुल वैलिड।",
+          "say": "Aadhaar print nakli nahi, bilkul valid.",
+          "label": null,
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": -0.5,
+              "look": "camera"
+            },
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.8,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "LETTER = PVC = e-AADHAAR = mAADHAAR",
+          "emphasis": [
+            "e-AADHAAR"
+          ],
+          "voice": "लेटर, पी वी सी, ई-आधार, एम-आधार... सब बराबर।",
+          "say": "Letter, PVC, e-Aadhaar, mAadhaar sab barabar.",
+          "label": "UIDAI",
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": -0.6,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "LETTER = PVC = e-AADHAAR"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "FRONT ALAG, BACK ALAG? 2 PAGE!",
+          "emphasis": [
+            "2 PAGE"
+          ],
+          "voice": "पप्पू ने दो पेज उड़ा दिए!",
+          "say": "Pappu ne 2 page uda diye!",
+          "label": "PRINT SHOP",
+          "set": "office",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.7,
+              "look": "camera",
+              "float": {
+                "text": "2 PAGES",
+                "color": "#ff5a66"
+              }
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.8,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "ID CARD PRINT: DONO SIDE, 1 A4",
+          "emphasis": [
+            "1 A4"
+          ],
+          "voice": "आई डी कार्ड प्रिंट: दोनों साइड, एक ए-फ़ोर।",
+          "say": "ID Card Print: dono side, ek A4.",
+          "label": null,
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "phone",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "grey",
+              "pose": "point",
+              "x": 1.05,
+              "look": "left",
+              "tie": true,
+              "float": {
+                "text": "Kaise kiya",
+                "color": "#ffffff"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "aadhaar-a4.pdf",
+              "size": "",
+              "message": "Front + Back ready"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव करो: आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save karo: ilovedocuments.ai.",
+          "label": "NEXT FORM",
+          "set": "park",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.2,
+              "look": "camera"
+            },
+            {
+              "color": "purple",
+              "pose": "wave",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Aadhaar ka print out nakli nahi hota. UIDAI ke hisaab se e-Aadhaar bhi utna hi valid hai. Front-back ek A4 pe: ID Card Print, file upload nahi hoti.\nComment karo: aapke ghar ka Pappu kaun hai? Agle form ke liye save kar lo.\nilovedocuments.ai",
+      "hashtags": [
+        "#Aadhaar",
+        "#eAadhaar",
+        "#IDCardPrint",
+        "#FormTips",
+        "#iLoveDocuments"
+      ]
+    },
+    "caption": "Aadhaar ka print out nakli nahi hota. UIDAI ke hisaab se e-Aadhaar bhi utna hi valid hai. Front-back ek A4 pe: ID Card Print, file upload nahi hoti.\nComment karo: aapke ghar ka Pappu kaun hai? Agle form ke liye save kar lo.\nilovedocuments.ai\n\n#Aadhaar #eAadhaar #IDCardPrint #FormTips #iLoveDocuments",
+    "video": "20261230-005900-hinglish.mp4",
+    "media_id": "18067353488575724",
+    "permalink": "https://www.instagram.com/reel/Dhjb9rlOpeS/",
+    "posted_at": "2026-12-30T02:00:11+00:00",
+    "checked": [],
+    "slot": "07:30"
   }
 ]

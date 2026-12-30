@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-30T07:27:03+00:00
+Updated 2026-12-30T11:00:10+00:00
 
-Reels made: 150. Posted: 138. Measured: 137.
+Reels made: 151. Posted: 139. Measured: 137.
 
 ## english: results by topic
 
@@ -202,8 +202,9 @@ Reels made: 150. Posted: 138. Measured: 137.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-30 | hinglish | general | news | FREE ABHI, ₹75 BAAD MEIN! |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhkYkdRQE4z/) |
 | 2026-12-30 | hinglish | unlock_aadhaar | secret_answer | AADHAAR NUMBER NAHI! NAAM 4 + SAAL | 250 | 3.7 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhjwSkXJEcu/) |
-| 2026-12-30 | hinglish | id_card_print | secret_answer | AADHAAR PRINT NAKLI NAHI, VALID HAI | 233 | 5.1 | 5 | 0 | 0 | 2 |  | [open](https://www.instagram.com/reel/Dhjb9rlOpeS/) |
+| 2026-12-30 | hinglish | id_card_print | secret_answer | AADHAAR PRINT NAKLI NAHI, VALID HAI | 239 | 5.1 | 5 | 0 | 0 | 2 |  | [open](https://www.instagram.com/reel/Dhjb9rlOpeS/) |
 | 2026-12-29 | hinglish | compress_pdf_kb | news | Aadhaar free update: official date check karo | 155 | 3.1 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dhh0vnzSp1j/) |
 | 2026-12-29 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = SIRF LAST 4 DIGITS | 195 | 6.1 | 1 | 0 | 0 | 0 | 194 | [open](https://www.instagram.com/reel/DhhPVUDBM_G/) |
 | 2026-12-29 | hinglish | bank_statement_excel | secret_answer | DOB NAHI! HDFC PASSWORD = CUSTOMER ID | 146 | 5.8 | 0 | 0 | 0 | 0 | 139 | [open](https://www.instagram.com/reel/Dhg28B3xekP/) |

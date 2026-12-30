@@ -1,65 +1,5 @@
 [
   {
-    "tool": "merge_pdf",
-    "format": "result_first_showcase",
-    "hook_en": "Seven loose certificates just became one neat file",
-    "hook_hinglish": "Saat bikhre certificates, ab ek hi saaf file",
-    "angle": "Start on the single finished PDF, then rewind to the student drowning in separate certificate files and merge them in order.",
-    "from": "https://www.instagram.com/reel/Dg7zkSJBGUZ/",
-    "added": "2026-12-24T00:57:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "one_step_question",
-    "hook_en": "Your own Aadhaar PDF is asking for a password?",
-    "hook_hinglish": "Apna hi Aadhaar PDF password maang raha hai?",
-    "angle": "A character is stuck at their own locked e-Aadhaar, the narrator explains the password pattern, then they unlock it with that password for the upload.",
-    "from": "https://www.instagram.com/reel/Dgy6SBTR2YS/",
-    "added": "2026-12-24T00:57:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "signature_bg_remover",
-    "format": "mocked_then_proven",
-    "hook_en": "My signature came with half the notebook page attached",
-    "hook_hinglish": "Mere signature ke saath aadha notebook page bhi aa gaya",
-    "angle": "A character is teased for a shadowy, ruled-paper signature photo, then removes the background and gets a clean signature for the form.",
-    "from": "https://www.instagram.com/reel/DhQHfe_xi1e/",
-    "added": "2026-12-24T00:57:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "jpg_to_pdf",
-    "format": "shelf_tour",
-    "hook_en": "One form, three file problems, one site to sort them",
-    "hook_hinglish": "Ek form, teen file problems, aur ek hi site",
-    "angle": "A student walks past doors for photos to PDF, compressing and resizing, opening each as the form throws the next demand.",
-    "from": "https://www.instagram.com/reel/DhTIsGIhcUz/",
-    "added": "2026-12-24T00:57:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "check_it_yourself",
-    "hook_en": "Your own Aadhaar PDF is locked, and the key is something you already know.",
-    "hook_hinglish": "Apna hi Aadhaar PDF locked hai, aur chaabi tumhe pehle se pata hai.",
-    "angle": "A student is about to run to a cyber cafe, then learns the password is the first four letters of their name in capitals plus birth year, and unlocks the file on their phone.",
-    "from": "https://www.instagram.com/reel/DhU3j_5utTA/",
-    "added": "2026-12-24T10:54:17+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "year_scoreboard",
-    "hook_en": "2026 threw a lot of forms at you. One tiny signature nearly won.",
-    "hook_hinglish": "2026 mein kitne forms bhare, par ek chhota sa signature almost jeet gaya tha.",
-    "angle": "A year-end scoreboard of an aspirant's wins, where the last boss is a signature the form rejects until it is resized to 10-20 KB.",
-    "from": "https://www.instagram.com/reel/DhUJU-ctpcO/",
-    "added": "2026-12-24T10:54:17+00:00",
-    "used": 0
-  },
-  {
     "tool": "passport_photo",
     "format": "season_meets_task",
     "hook_en": "Foggy morning, studio shutter down, and your form needs a photo today.",
@@ -797,6 +737,66 @@
     "angle": "Against a deadline clock, a student arranges document photos in order, turns them into one PDF and uploads it.",
     "from": "https://www.instagram.com/reel/DhipaabB1Tp/",
     "added": "2026-12-30T00:59:09+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "mission_test_report",
+    "hook_en": "Mission: get this fat PDF under the upload limit. Countdown starts now.",
+    "hook_hinglish": "Mission: is moti PDF ko upload limit ke andar laana hai. Countdown shuru.",
+    "angle": "A job seeker treats a rejected upload like a rocket launch: set the target size, compress, wait, and the success panel shows the file fits.",
+    "from": "https://www.instagram.com/reel/DhkCk_aRAqz/",
+    "added": "2026-12-30T11:13:05+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "camera_roll_recap",
+    "hook_en": "2027 is almost here and your marksheets are still living in six different files.",
+    "hook_hinglish": "2027 aa gaya, aur tumhari marksheets abhi bhi chhe alag files mein ghoom rahi hain.",
+    "angle": "A student's year pops up as cards around the year counter, and the scattered certificates get merged into one PDF before midnight.",
+    "from": "https://www.instagram.com/reel/DhkJJ9NOKr1/",
+    "added": "2026-12-30T11:13:05+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "wheel_of_form_fate",
+    "hook_en": "Spin the wheel: which upload error will your next form throw at you?",
+    "hook_hinglish": "Wheel ghumao: agla form kaunsa upload error marega?",
+    "angle": "The wheel lands on 'signature too large', and the character resizes it to the 10-20 KB range the form in the story asks for.",
+    "from": "https://www.instagram.com/reel/DhibTp_yiQ7/",
+    "added": "2026-12-30T11:13:05+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "year_report_card",
+    "hook_en": "Your 2026 form-filling report card is out, and your photo failed.",
+    "hook_hinglish": "Tumhara 2026 ka form-filling report card aa gaya, aur photo fail ho gayi.",
+    "angle": "The narrator grades a student's documents one by one; the selfie used as a passport photo gets the red mark and is remade properly.",
+    "from": "https://www.instagram.com/reel/DhkSBinAltm/",
+    "added": "2026-12-30T11:13:05+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "secret_answer",
+    "hook_en": "Your e-Aadhaar is asking for a password you already know.",
+    "hook_hinglish": "Tumhara e-Aadhaar jo password maang raha hai, woh tumhe pehle se pata hai.",
+    "angle": "A panicking applicant learns the password is the first four letters of their name in capitals plus birth year, then unlocks their own file for the upload.",
+    "from": "https://www.instagram.com/reel/DhkSBinAltm/",
+    "added": "2026-12-30T11:13:05+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "stop_doing_it_by_hand",
+    "hook_en": "Still pasting document photos into Word just to make one PDF?",
+    "hook_hinglish": "Abhi bhi ek PDF banane ke liye photos Word mein chipka rahe ho?",
+    "angle": "A character fights jumping images in a document editor, then turns the same photos into a clean PDF in order.",
+    "from": "https://www.instagram.com/reel/DhjNxehsZgv/",
+    "added": "2026-12-30T11:13:05+00:00",
     "used": 0
   }
 ]

@@ -1,17 +1,5 @@
 {
   "learned": {
-    "camera_roll_recap": {
-      "description": "Tell the story by scrolling a character's 3D phone gallery while the narrator explains what each picture reveals about their year of forms, errors and wins, stopping on the one file that nearly cost them.",
-      "from": "https://www.instagram.com/reel/Dhc7lm8BoEY/",
-      "hook_pattern": "POV: you are scrolling [someone's] camera roll",
-      "added": "2026-12-28T00:58:18+00:00"
-    },
-    "generation_shift": {
-      "description": "Have the narrator contrast how an older character handled a form task with how a student does it now, shown side by side in 3D, and end on the student's confidence.",
-      "from": "https://www.instagram.com/reel/DhVVAJux6hd/",
-      "hook_pattern": "[This generation] does not suffer from [the old hang-up]",
-      "added": "2026-12-28T00:58:18+00:00"
-    },
     "dedication_story": {
       "description": "Open with the narrator dedicating the reel to a specific person, such as the friend who fills everyone's forms, then act out the moment that earned it and show the tool helping them.",
       "from": "https://www.instagram.com/reel/DhbHUXxsP6T/",
@@ -59,6 +47,18 @@
       "from": "https://www.instagram.com/reel/DhiTrZ4uJgX/",
       "hook_pattern": "Never make this one mistake with [important thing]",
       "added": "2026-12-30T00:59:09+00:00"
+    },
+    "mission_test_report": {
+      "description": "Narrate a character's file task like a mission test: keep the goal as a headline on screen, show the setup, the launch of the tool and the tense wait, then reveal the result on a success panel.",
+      "from": "https://www.instagram.com/reel/DhkCk_aRAqz/",
+      "hook_pattern": "[Trusted name] successfully tested [upgraded thing]",
+      "added": "2026-12-30T11:13:05+00:00"
+    },
+    "wheel_of_form_fate": {
+      "description": "Have a character spin a carnival wheel of form errors while the narrator reacts to where it stops, then fix that error with our tool before the next spin.",
+      "from": "https://www.instagram.com/reel/DhibTp_yiQ7/",
+      "hook_pattern": "Send this to the [occasion] group chat",
+      "added": "2026-12-30T11:13:05+00:00"
     }
   }
 }

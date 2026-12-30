@@ -241,8 +241,8 @@
       "per_k": 0.5
     }
   ],
-  "notes": "The clearest speakers here run at about 3.25 to 3.45 words per second with short pauses of about 0.3 s and start talking from the very first moment. For emphasis, one repeats the key word ('huge, huge, huge') and the other ends on a single clipped word, so our narrator should stay brisk, pause just before the key number or reveal, and close short.",
-  "updated": "2026-12-30T00:59:09+00:00",
+  "notes": "No speech was captured for any of these reels, so there is no observed evidence about pace, pauses or emphasis. As our own suggestion to test, keep the narrator brisk, pause briefly before the result reveal, and stress the problem word and the final file size.",
+  "updated": "2026-12-30T11:13:05+00:00",
   "words_per_second": 2.67,
   "pause_s": 0.58
 }

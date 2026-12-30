@@ -1,24 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.58,
-      "pause_s": 0.38,
-      "lang": "en",
-      "per_k": 17.3
-    },
-    {
-      "wps": 2.61,
-      "pause_s": 0.48,
-      "lang": "en",
-      "per_k": 2.5
-    },
-    {
-      "wps": 2.14,
-      "pause_s": 0.38,
-      "lang": "hi",
-      "per_k": 4.2
-    },
-    {
       "wps": 2.16,
       "pause_s": 0.67,
       "lang": "hi",
@@ -239,10 +221,28 @@
       "pause_s": 0.38,
       "lang": "hi",
       "per_k": 0.9
+    },
+    {
+      "wps": 3.44,
+      "pause_s": 0.31,
+      "lang": "en",
+      "per_k": 0.4
+    },
+    {
+      "wps": 2.63,
+      "pause_s": 30.0,
+      "lang": "hi",
+      "per_k": 0.9
+    },
+    {
+      "wps": 3.25,
+      "pause_s": 0.31,
+      "lang": "en",
+      "per_k": 0.5
     }
   ],
-  "notes": "Only one reel here has real narration: it speaks at a measured 2.3 words per second, with short pauses of about 0.4 s roughly once every 20 seconds, so this sample is too thin to name best speakers or judge emphasis from audio. For our reels, a sensible starting point to test is a slightly quicker pace, a brief pause right before the twist, and stress on the one word or number also highlighted on ",
-  "updated": "2026-12-29T11:36:56+00:00",
-  "words_per_second": 2.62,
-  "pause_s": 0.47
+  "notes": "The clearest speakers here run at about 3.25 to 3.45 words per second with short pauses of about 0.3 s and start talking from the very first moment. For emphasis, one repeats the key word ('huge, huge, huge') and the other ends on a single clipped word, so our narrator should stay brisk, pause just before the key number or reveal, and close short.",
+  "updated": "2026-12-30T00:59:09+00:00",
+  "words_per_second": 2.67,
+  "pause_s": 0.58
 }

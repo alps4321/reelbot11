@@ -1,76 +1,6 @@
 [
   {
     "tool": "merge_pdf",
-    "format": "numbered_recipe_with_final_check",
-    "hook_en": "Four moves before you send your documents, and most people skip the last one.",
-    "hook_hinglish": "Documents bhejne se pehle chaar kaam, aur last wala sab skip karte hain.",
-    "angle": "A fresher collects marksheets, puts them in order, merges them and then does the final check of opening the PDF to verify every page.",
-    "from": "https://www.instagram.com/reel/DhRhGcIsQF7/",
-    "added": "2026-12-23T10:49:30+00:00",
-    "used": 0
-  },
-  {
-    "tool": "jpg_to_pdf",
-    "format": "result_first_showcase",
-    "hook_en": "This neat PDF was five messy phone photos a moment ago.",
-    "hook_hinglish": "Yeh saaf PDF abhi thodi der pehle paanch tedhi-medhi phone photos thi.",
-    "angle": "Show the finished file first, then rewind to the photos scattered on a student's phone and the single conversion step.",
-    "from": "https://www.instagram.com/reel/Dg7MHEBhpOa/",
-    "added": "2026-12-23T10:49:30+00:00",
-    "used": 0
-  },
-  {
-    "tool": "extract_pages",
-    "format": "boring_but_make_it_fun",
-    "hook_en": "They asked for one page, and you're about to send all forty?",
-    "hook_hinglish": "Unhone ek page maanga, aur tum poore chalis bhejne wale ho?",
-    "angle": "A junior drags a giant PDF like a heavy sack until the narrator has them pull out only the page that was asked for.",
-    "from": "https://www.instagram.com/reel/DhQcQOPMNEz/",
-    "added": "2026-12-23T10:49:30+00:00",
-    "used": 1
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "good_news_for_owners",
-    "hook_en": "Good news if your own Aadhaar PDF keeps asking you for a password.",
-    "hook_hinglish": "Apna hi Aadhaar PDF baar baar password maangta hai? Good news hai.",
-    "angle": "A character who knows their password is tired of typing it for every upload and saves an unlocked copy, with a reminder to keep that copy private.",
-    "from": "https://www.instagram.com/reel/DhPfapxRzUU/",
-    "added": "2026-12-23T10:49:30+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "mocked_then_proven",
-    "hook_en": "Everyone laughed because I checked the file size first",
-    "hook_hinglish": "Sab hase kyunki maine pehle file size check kiya",
-    "angle": "Friends tease a student for checking KB limits, then the portal rejects their uploads on the last evening while the compressed PDF goes through.",
-    "from": "https://www.instagram.com/reel/DhQHfe_xi1e/",
-    "added": "2026-12-24T00:57:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "one_step_question",
-    "hook_en": "Can one resize really stop your signature getting rejected?",
-    "hook_hinglish": "Kya ek resize se signature reject hona band ho sakta hai?",
-    "angle": "A job seeker keeps hitting a signature size error, doubts the fix, then resizes to the 10-20 KB range and sees the upload accepted.",
-    "from": "https://www.instagram.com/reel/Dgy6SBTR2YS/",
-    "added": "2026-12-24T00:57:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "two_kinds_of_people",
-    "hook_en": "Some book a studio for a form photo. Some just use their phone.",
-    "hook_hinglish": "Koi form photo ke liye studio jaata hai, koi bas phone uthata hai",
-    "angle": "Two friends need a passport photo tonight: one finds the studio shut, the other makes one from a phone picture.",
-    "from": "https://www.instagram.com/reel/DhNNq-RxnJa/",
-    "added": "2026-12-24T00:57:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
     "format": "result_first_showcase",
     "hook_en": "Seven loose certificates just became one neat file",
     "hook_hinglish": "Saat bikhre certificates, ab ek hi saaf file",
@@ -797,6 +727,76 @@
     "angle": "A young employee keeps retyping the password for their own statement, then enters it once to save an unlocked copy and keeps that copy somewhere safe.",
     "from": "https://www.instagram.com/reel/DhdHGy9BR9H/",
     "added": "2026-12-29T11:36:56+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "costly_mistake_warning",
+    "hook_en": "Wait. Don't press submit until you've checked this one number.",
+    "hook_hinglish": "Ruko. Submit dabane se pehle yeh ek number check kar lo.",
+    "angle": "A student is about to upload a certificate that is over the form's size limit; the narrator stops them, shows the limit and the file size side by side, and compresses it.",
+    "from": "https://www.instagram.com/reel/DhiTrZ4uJgX/",
+    "added": "2026-12-30T00:59:09+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "costly_mistake_warning",
+    "hook_en": "Your signature looks fine. The form thinks otherwise.",
+    "hook_hinglish": "Signature toh sahi dikh raha hai, par form ko manzoor nahi.",
+    "angle": "A job seeker keeps getting a size error on a signature photo until the narrator spots the KB limit and resizes it to the range the form asks for.",
+    "from": "https://www.instagram.com/reel/DhiTrZ4uJgX/",
+    "added": "2026-12-30T00:59:09+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "year_carryover_countdown",
+    "hook_en": "New year in two days, and your marksheets are still in seven different files?",
+    "hook_hinglish": "Do din mein naya saal, aur marksheets abhi bhi saat alag files mein?",
+    "angle": "Before the year ends, a student clears the document mess by merging scattered marksheets into one ordered PDF for the next application.",
+    "from": "https://www.instagram.com/reel/Dhe8W5oBrAf/",
+    "added": "2026-12-30T00:59:09+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "explainer",
+    "hook_en": "Your Aadhaar PDF is asking for a password you were never told. Or were you?",
+    "hook_hinglish": "Aadhaar PDF password maang raha hai jo kisi ne bataya hi nahi? Ya bataya tha?",
+    "angle": "A character guesses wrong passwords until the narrator explains the pattern (first four letters of the name in capitals plus birth year) and unlocks their own file.",
+    "from": "https://www.instagram.com/reel/DhifoZAMzas/",
+    "added": "2026-12-30T00:59:09+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "generation_shift",
+    "hook_en": "Papa took half a day for a passport photo. Watch how his daughter does it.",
+    "hook_hinglish": "Papa ko passport photo mein aadha din lagta tha. Ab beti ka tareeka dekho.",
+    "angle": "The father's studio trip, queue and waiting are set against the daughter making the photo from a phone picture at home.",
+    "from": "https://www.instagram.com/reel/Dhh-Uy8BV1y/",
+    "added": "2026-12-30T00:59:09+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "stop_doing_it_by_hand",
+    "hook_en": "Still typing your bank statement into Excel, row by row?",
+    "hook_hinglish": "Abhi bhi bank statement Excel mein ek ek row type kar rahe ho?",
+    "angle": "A junior is stuck late typing transactions until the statement is converted into a sheet, leaving only a quick check of the totals.",
+    "from": "https://www.instagram.com/reel/DhiHQI6spk0/",
+    "added": "2026-12-30T00:59:09+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "one_site_reveal",
+    "hook_en": "The form wants one PDF. You have five photos and ten minutes.",
+    "hook_hinglish": "Form ko ek PDF chahiye. Tumhare paas paanch photo aur dus minute.",
+    "angle": "Against a deadline clock, a student arranges document photos in order, turns them into one PDF and uploads it.",
+    "from": "https://www.instagram.com/reel/DhipaabB1Tp/",
+    "added": "2026-12-30T00:59:09+00:00",
     "used": 0
   }
 ]

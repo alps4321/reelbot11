@@ -1,11 +1,5 @@
 {
   "learned": {
-    "one_site_reveal": {
-      "description": "Have the narrator reveal the site as a discovery: a character walks into a 3D room where each example file problem is a station, watch one get solved by a visible control, and finish on a very short verdict.",
-      "from": "https://www.instagram.com/reel/Dhdd0fJhnsA/",
-      "hook_pattern": "Here is a website that does something [surprising]",
-      "added": "2026-12-28T00:58:18+00:00"
-    },
     "camera_roll_recap": {
       "description": "Tell the story by scrolling a character's 3D phone gallery while the narrator explains what each picture reveals about their year of forms, errors and wins, stopping on the one file that nearly cost them.",
       "from": "https://www.instagram.com/reel/Dhc7lm8BoEY/",
@@ -59,6 +53,12 @@
       "from": "https://www.instagram.com/reel/DhdHGy9BR9H/",
       "hook_pattern": "There are so many kinds of [familiar thing] that [physical reaction]",
       "added": "2026-12-29T11:36:56+00:00"
+    },
+    "costly_mistake_warning": {
+      "description": "Open with the narrator stopping a character a second before they submit a file, keep the mistake hidden for one beat, show what it would cost, then rewind and do it correctly.",
+      "from": "https://www.instagram.com/reel/DhiTrZ4uJgX/",
+      "hook_pattern": "Never make this one mistake with [important thing]",
+      "added": "2026-12-30T00:59:09+00:00"
     }
   }
 }

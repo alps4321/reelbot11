@@ -1,82 +1,5 @@
 [
   {
-    "at": "2026-12-24T10:54:17+00:00",
-    "permalink": "https://www.instagram.com/reel/DhTe417M92A/",
-    "why": "The caption frames a list as help the creator wishes they had received on day one, which suits anyone starting something new. The response was weak (0.5 per 1,000 followers), so treat it as a hook to test and not as proof.",
-    "hook_pattern": "The [N] [things] I wish someone had given me on day one",
-    "structure": [
-      "Day-one regret hook",
-      "A numbered list of shortcuts (inferred from the caption)",
-      "Comment keyword offer, which we cannot use"
-    ],
-    "visual": "Not available: no frames for this reel.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
-    "at": "2026-12-24T10:54:17+00:00",
-    "permalink": "https://www.instagram.com/reel/DhTLo8-vnZX/",
-    "why": "This cannot be judged: there is no caption, speech or frames, and engagement was modest at 3.4 per 1,000 followers.",
-    "hook_pattern": "Unknown",
-    "structure": [],
-    "visual": "Not available: no frames for this reel.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
-    "at": "2026-12-24T10:54:17+00:00",
-    "permalink": "https://www.instagram.com/reel/DhSAEnEFWyi/",
-    "why": "Judging by the caption alone, it pairs two things people already love, the Vande Bharat train and Kashmir snow, into one seasonal scene that is pleasant to watch and easy to share.",
-    "hook_pattern": "[Familiar favourite] meets [seasonal setting]",
-    "structure": [
-      "Name the pairing",
-      "Let the seasonal scenery play (inferred)",
-      "Close on the journey as the payoff"
-    ],
-    "visual": "Not available: no frames; the caption describes a train in a snowy Kashmir landscape.",
-    "speaking": "No speech captured."
-  },
-  {
-    "at": "2026-12-24T10:54:17+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg2oINOIh-k/",
-    "why": "The hook promises hidden websites and the screen recording shows many options at once, but the narration stays generic and never solves one concrete problem, which is a likely reason for its very low response.",
-    "hook_pattern": "Underrated [websites] you need to know",
-    "structure": [
-      "Curiosity hook about underrated websites",
-      "'Did you know' line with the money-saving promise",
-      "List of categories to browse",
-      "One-word sign-off"
-    ],
-    "visual": "Off-white paper background, a cartoon fox and bold black and green hook text at the start, then a zooming screen recording of a website directory with one-word captions.",
-    "speaking": "Brisk at about 3 words per second with short pauses of 0.36 s, starting instantly, in an even promotional tone."
-  },
-  {
-    "at": "2026-12-25T00:57:42+00:00",
-    "permalink": "https://www.instagram.com/reel/DhVwg48sAhF/",
-    "why": "Judged from the caption only, as no video or speech was available. It opens on a weekly annoyance office workers recognise and invites them to identify with it, though 105 likes and 3 comments on 16,456 views is a weak response.",
-    "hook_pattern": "Raise your hand if [someone] keeps making you do [repetitive task] every [time period]",
-    "structure": [
-      "Call out a shared, recurring annoyance",
-      "Name who causes it",
-      "Promise shortcuts that make the viewer look good",
-      "Ask for a comment to receive them (we do not copy this)"
-    ],
-    "visual": "Unknown: no video or frames were available.",
-    "speaking": "Unknown: no speech was available."
-  },
-  {
-    "at": "2026-12-25T00:57:42+00:00",
-    "permalink": "https://www.instagram.com/reel/DhVb0y_uzQp/",
-    "why": "Judged from the caption only, as no video or speech was available. It ties a money benefit to a near date (2027) in the viewer's own language, and it has the strongest engagement in this set at 6.3 per 1,000 followers.",
-    "hook_pattern": "Do this if you want your [costs] to drop sharply from [upcoming year]",
-    "structure": [
-      "Name the upcoming date",
-      "Promise a large saving",
-      "Tell the viewer to do one specific thing",
-      "Ask for a follow for more"
-    ],
-    "visual": "Unknown: no video or frames were available.",
-    "speaking": "Unknown: no speech was available. The caption is in Telugu."
-  },
-  {
     "at": "2026-12-25T00:57:42+00:00",
     "permalink": "https://www.instagram.com/reel/DhVN1F6BmhP/",
     "why": "A year-end recap arrives when people are already looking back, and it stacks proud national moments so each cut gives a new reason to keep watching. The large official account and familiar faces likely help, so the format alone may not explain the response.",
@@ -799,5 +722,90 @@
     ],
     "visual": "Cinematic close-ups of red chillies and powder on dark backgrounds, with large yellow and white Hindi captions that appear a few words at a time.",
     "speaking": "Measured Hindi speech at about 2.3 words per second, with short pauses of about 0.4 s used sparingly, in a warm, address-to-the-nation tone."
+  },
+  {
+    "at": "2026-12-30T00:59:09+00:00",
+    "permalink": "https://www.instagram.com/reel/DhifoZAMzas/",
+    "why": "It promises one concrete, surprising result inside a tool people already have ('you can make that in Excel?'). Judged from the caption and numbers only, as no video or speech was available; engagement is modest for the account's size.",
+    "hook_pattern": "How to make [surprising thing] in [tool you already use]",
+    "structure": [
+      "Name the surprising output",
+      "Say it can be made and actually works (scannable)",
+      "Follow prompt for more shortcuts"
+    ],
+    "visual": "Not observed: no frames or video for this reel.",
+    "speaking": "Not observed: no speech available."
+  },
+  {
+    "at": "2026-12-30T00:59:09+00:00",
+    "permalink": "https://www.instagram.com/reel/DhiHQI6spk0/",
+    "why": "Ready-to-use prompts feel immediately useful, and the comment-for-access offer likely explains the high comments relative to likes. Judged from the caption only, and we cannot copy the comment offer.",
+    "hook_pattern": "Here are the [questions/prompts] to start using today to get [busywork] off your plate",
+    "structure": [
+      "Promise things usable today",
+      "Group them by the job they solve",
+      "Give the exact wording",
+      "Offer more for a comment"
+    ],
+    "visual": "Not observed: no frames or video for this reel.",
+    "speaking": "Not observed: no speech available."
+  },
+  {
+    "at": "2026-12-30T00:59:09+00:00",
+    "permalink": "https://www.instagram.com/reel/DhiTrZ4uJgX/",
+    "why": "A warning against one specific mistake creates loss aversion: viewers watch to check they are not about to make it. This is inferred from the Telugu caption ('never make this mistake') and numbers, and it is a labelled ad, so reach may be paid or partly driven by the large following.",
+    "hook_pattern": "Never make this one mistake with [important thing]",
+    "structure": [
+      "Warn against the mistake",
+      "Hold back which mistake it is",
+      "Show the consequence",
+      "Give the correct move"
+    ],
+    "visual": "Not observed: no frames or video for this reel.",
+    "speaking": "Not observed: no speech available."
+  },
+  {
+    "at": "2026-12-30T00:59:09+00:00",
+    "permalink": "https://www.instagram.com/reel/DhipaabB1Tp/",
+    "why": "The curiosity hook and fast screen proof are clear, but it drew 0 likes on 1545 views, so treat it as a weak example. The vague 'everyday tasks' promise gives viewers no particular reason to save it.",
+    "hook_pattern": "The [hidden thing] that [big players] would rather you didn't find",
+    "structure": [
+      "Secrecy hook with emoji title card",
+      "Point to the website",
+      "Say it needs no complicated software",
+      "Three-step use: pick, enter, get",
+      "No login, one-word close"
+    ],
+    "visual": "Off-white paper background with a thinking emoji and a big red, green and white title, then a zoomed browser screen recording of a tools site with one-word captions at the bottom.",
+    "speaking": "Fast at about 3.4 words per second, short 0.3 s pauses about every 2 seconds, confident sales tone, starts instantly and ends on a single clipped word."
+  },
+  {
+    "at": "2026-12-30T00:59:09+00:00",
+    "permalink": "https://www.instagram.com/reel/Dhe8W5oBrAf/",
+    "why": "A first-person memory from a very well-known figure, cut to real moments, carries it, along with a huge account. Engagement is low per follower and the Hindi transcript is too garbled to quote or analyse line by line.",
+    "hook_pattern": "A while ago I got to see [event], and here is what stayed with me",
+    "structure": [
+      "Recall a personal visit",
+      "Describe what was seen",
+      "Say why it was memorable",
+      "Widen to the many venues across the city"
+    ],
+    "visual": "Black frame with a rounded-corner window of event footage (dancers, installations, walkthroughs, a building), a small logo on top and short Hindi captions at the bottom of the window.",
+    "speaking": "Measured, reflective narration at about 2.6 words per second with a warm first-person tone; the pause figures look unreliable."
+  },
+  {
+    "at": "2026-12-30T00:59:09+00:00",
+    "permalink": "https://www.instagram.com/reel/Dhh-Uy8BV1y/",
+    "why": "It opens on a claim of big change that flatters the viewer's identity, then supports it with a relatable travel example. The podcast clip is polished, but engagement is low per follower.",
+    "hook_pattern": "There has been a huge change in how [group] is [seen/does things]",
+    "structure": [
+      "State that a big change happened",
+      "Give a relatable before-and-after moment",
+      "Name the first cause (confidence)",
+      "Add a second cause",
+      "Restate the change"
+    ],
+    "visual": "Podcast close-ups with a mic and brick wall, large serif word captions, a tricolour backdrop, a plane cutaway and a stacked split screen with name labels.",
+    "speaking": "Conversational at about 3.25 words per second, short pauses, with emphasis by repetition ('huge, huge, huge', 'standing up for')."
   }
 ]

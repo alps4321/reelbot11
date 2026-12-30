@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-30T11:20:16+00:00
+Updated 2026-12-30T17:22:31+00:00
 
-Reels made: 151. Posted: 139. Measured: 137.
+Reels made: 151. Posted: 139. Measured: 138.
 
 ## english: results by topic
 
@@ -202,7 +202,7 @@ Reels made: 151. Posted: 139. Measured: 137.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-30 | hinglish | general | news | FREE ABHI, ₹75 BAAD MEIN! |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhkYkdRQE4z/) |
+| 2026-12-30 | hinglish | general | news | FREE ABHI, ₹75 BAAD MEIN! | 416 | 6.1 | 2 | 0 | 1 | 0 |  | [open](https://www.instagram.com/reel/DhkYkdRQE4z/) |
 | 2026-12-30 | hinglish | unlock_aadhaar | secret_answer | AADHAAR NUMBER NAHI! NAAM 4 + SAAL | 256 | 3.6 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhjwSkXJEcu/) |
 | 2026-12-30 | hinglish | id_card_print | secret_answer | AADHAAR PRINT NAKLI NAHI, VALID HAI | 239 | 5.1 | 5 | 0 | 0 | 2 |  | [open](https://www.instagram.com/reel/Dhjb9rlOpeS/) |
 | 2026-12-29 | hinglish | compress_pdf_kb | news | Aadhaar free update: official date check karo | 156 | 3.1 | 1 | 0 | 0 | 0 | 118 | [open](https://www.instagram.com/reel/Dhh0vnzSp1j/) |

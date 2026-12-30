@@ -43884,7 +43884,9 @@
     "posted_at": "2026-12-30T11:00:09+00:00",
     "media_id": "18134397349869267",
     "permalink": "https://www.instagram.com/reel/DhkYkdRQE4z/",
-    "checked": [],
+    "checked": [
+      6
+    ],
     "language": "hinglish",
     "topic": "general",
     "hook_style": "deadline",
@@ -43894,6 +43896,30 @@
     "caption": "Aadhaar email update: app se abhi FREE, 1 January 2027 se ₹75. Koi fine nahi, bas free offer khatam 😅\nAapke ghar ka Pappu kaun hai? Use tag karo!\nDocument kaam ke liye: ilovedocuments.ai\n\n#Aadhaar #AadhaarUpdate #UIDAI #AadhaarApp #iLoveDocuments",
     "queued": true,
     "style": "story3d",
-    "slot": "16:30"
+    "slot": "16:30",
+    "metrics": {
+      "views": 416,
+      "reach": 338,
+      "likes": 2,
+      "comments": 0,
+      "shares": 1,
+      "saved": 0,
+      "total_interactions": 3,
+      "avg_watch_s": 6.1
+    },
+    "history": [
+      {
+        "at": "2026-12-30T17:22:31+00:00",
+        "hours": 6,
+        "views": 416,
+        "reach": 338,
+        "likes": 2,
+        "comments": 0,
+        "shares": 1,
+        "saved": 0,
+        "total_interactions": 3,
+        "avg_watch_s": 6.1
+      }
+    ]
   }
 ]

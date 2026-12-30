@@ -55,12 +55,14 @@ def make_from_script(cfg, path):
     work = OUT / f"{path.stem}-work"
     work.mkdir(parents=True, exist_ok=True)
     audio, speech, starts, total = voice.synthesize(cfg, lang, s["scenes"], work, pace=s.get("pace", "natural"))
-    video = render3d.render(cfg, s, audio, speech, starts, total, OUT / f"{path.stem}.mp4")
+    engine = renderphone if s.get("style") == "phone" else render3d
+    video = engine.render(cfg, s, audio, speech, starts, total, OUT / f"{path.stem}.mp4")
     shutil.rmtree(work, ignore_errors=True)
     item = {"video": f"queue/{video.name}", "language": lang["id"], "topic": s.get("topic", "general"),
             "hook_style": s.get("hook_style", "manual"), "format": s.get("format", "manual"),
             "hook": s["scenes"][0].get("screen", ""), "seconds": round(total, 1), "title": s.get("title", ""),
-            "caption": s["caption"].strip() + "\n\n" + " ".join(s.get("hashtags", []))}
+            "caption": s["caption"].strip() + "\n\n" + " ".join(s.get("hashtags", [])),
+            "style": s.get("style"), "for": s.get("for")}
     (OUT / f"{path.stem}.json").write_text(json.dumps(item, ensure_ascii=False, indent=1))
     print(f"out/{video.name}  {total:.1f}s  (move it and out/{path.stem}.json into queue/ to post it)")
     return video
@@ -97,6 +99,13 @@ def intended_start(started):
     return started
 
 
+def queued_due(item_path, target):
+    """A queued reel may name its slot ("for": "YYYY-MM-DD HH:MM", India time): only that run posts it."""
+    import json
+    wanted = json.loads(item_path.read_text()).get("for")
+    return not wanted or (target is not None and f"{target.astimezone(store.IST):%Y-%m-%d %H:%M}" == wanted)
+
+
 def post_queued(cfg, ig, item_path, go_live_at=None):
     """Post a reel that was made outside the daily generator (queue/<name>.json + its video)."""
     import json
@@ -108,7 +117,8 @@ def post_queued(cfg, ig, item_path, go_live_at=None):
             "permalink": link, "checked": [], "language": item.get("language", "english"),
             "topic": item.get("topic", "general"), "hook_style": item.get("hook_style", "manual"),
             "format": item.get("format", "manual"), "hook": item.get("hook", ""), "seconds": item.get("seconds", 0),
-            "caption": item["caption"], "queued": True}
+            "caption": item["caption"], "queued": True, "style": item.get("style"),
+            "slot": f"{go_live_at:%H:%M}" if go_live_at else None}
     posts = store.posts()
     posts.append(post)
     store.save_posts(posts)
@@ -141,6 +151,7 @@ def run(cfg):
         analyze.report(cfg)
         return
     ready = sorted(queue.glob("*.json")) if queue.exists() else []
+    ready = [p for p in ready if queued_due(p, target)]
     if ready and not dry:                              # a finished reel was dropped in the queue: post it first
         post_queued(cfg, ig, ready[0], target)
         analyze.report(cfg)

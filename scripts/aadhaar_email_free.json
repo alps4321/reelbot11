@@ -1,0 +1,129 @@
+{
+ "language": "hinglish",
+ "style": "phone",
+ "for": "2026-12-30 16:30",
+ "topic": "general",
+ "format": "news",
+ "hook_style": "deadline",
+ "pace": "natural",
+ "title": "Aadhaar email update: free abhi, ₹75 baad mein",
+ "note": "Owner's request, 30 Dec: free now, Rs 75 later. Free email add/change in the Aadhaar app ends 31 Dec 2026; Rs 75 from 1 Jan 2027; no fine found.",
+ "scenes": [
+  {
+   "kind": "hook",
+   "screen": "FREE ABHI, ₹75 BAAD MEIN",
+   "emphasis": [
+    "free",
+    "₹75"
+   ],
+   "say": "Free abhi, 75 rupaye baad mein!",
+   "voice": "फ़्री अभी, पचहत्तर रुपये बाद में!",
+   "visual": null,
+   "phone": {
+    "app": "notes",
+    "title": "Aadhaar email update",
+    "lines": [
+     "Abhi: FREE",
+     "1 Jan se: ₹75"
+    ],
+    "example": "31 Dec last free date"
+   }
+  },
+  {
+   "kind": "point",
+   "screen": "",
+   "emphasis": [],
+   "say": "Aadhaar app se email update, 31 December tak free.",
+   "voice": "आधार ऐप से ईमेल अपडेट, इकत्तीस दिसंबर तक फ़्री।",
+   "visual": null,
+   "phone": {
+    "app": "notes",
+    "title": "Free kab tak?",
+    "lines": [
+     "Aadhaar app se",
+     "Email add ya change",
+     "31 December 2026 tak"
+    ],
+    "example": "FREE"
+   }
+  },
+  {
+   "kind": "point",
+   "screen": "",
+   "emphasis": [],
+   "say": "1 January se 75 rupaye lagenge.",
+   "voice": "एक जनवरी से पचहत्तर रुपये लगेंगे।",
+   "visual": null,
+   "phone": {
+    "app": "notes",
+    "title": "1 Jan 2027 se",
+    "lines": [
+     "Wahi email update",
+     "Fee wapas lagegi"
+    ],
+    "example": "₹75"
+   }
+  },
+  {
+   "kind": "point",
+   "screen": "",
+   "emphasis": [],
+   "say": "Fine nahi hai, bas free offer khatam.",
+   "voice": "फ़ाइन नहीं है, बस फ़्री ऑफ़र ख़त्म।",
+   "visual": null,
+   "phone": {
+    "app": "notes",
+    "title": "Fine lagega?",
+    "lines": [
+     "Koi fine ki khabar nahi",
+     "Sirf free offer khatam"
+    ],
+    "example": "Fine nahi, fee"
+   }
+  },
+  {
+   "kind": "point",
+   "screen": "",
+   "emphasis": [],
+   "say": "Fine wale link message se bacho.",
+   "voice": "फ़ाइन वाले लिंक मैसेज से बचो।",
+   "visual": null,
+   "phone": {
+    "app": "notes",
+    "title": "Dhyan rakho",
+    "lines": [
+     "Anjaan link mat kholo",
+     "Sirf official Aadhaar app"
+    ],
+    "example": "OTP kisi ko mat do"
+   }
+  },
+  {
+   "kind": "cta",
+   "screen": "ilovedocuments.ai",
+   "emphasis": [
+    "ilovedocuments.ai"
+   ],
+   "say": "Family ko bhejo, aaj hi check karo.",
+   "voice": "फ़ैमिली को भेजो, आज ही चेक करो।",
+   "visual": null,
+   "phone": {
+    "app": "notes",
+    "title": "Kal last free din",
+    "lines": [
+     "Email check karo",
+     "Family ko bhejo"
+    ],
+    "example": "ilovedocuments.ai"
+   }
+  }
+ ],
+ "caption": "Aadhaar email update: app se abhi FREE, 1 January 2027 se ₹75. Aakhri free din 31 December.\nIske liye koi fine nahi, sirf free offer khatam ho raha hai. Fine wala link aaye toh mat kholo.\nFamily group mein bhejo. Baaki document kaam ke liye: ilovedocuments.ai",
+ "hashtags": [
+  "#Aadhaar",
+  "#AadhaarUpdate",
+  "#UIDAI",
+  "#AadhaarApp",
+  "#iLoveDocuments"
+ ]
+}

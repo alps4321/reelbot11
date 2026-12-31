@@ -1,92 +1,5 @@
 [
   {
-    "at": "2026-12-25T11:02:22+00:00",
-    "permalink": "https://www.instagram.com/reel/DhXDdrvxMCS/",
-    "why": "A fixed headline says who, what and why today before any sound is needed, and the date makes it timely. The calm single-event footage asks little of the viewer, and the account's size helps a lot.",
-    "hook_pattern": "[Who] does [what] on [today's occasion], pinned on screen throughout",
-    "structure": [
-      "Headline visible from frame one",
-      "Wide establishing shot",
-      "Close shots of the single action",
-      "Return to the wide shot"
-    ],
-    "visual": "Black vertical frame with a permanent yellow and white headline above a horizontal news clip of flowers and a tribute; the layout never changes.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
-    "at": "2026-12-25T11:02:22+00:00",
-    "permalink": "https://www.instagram.com/reel/DhVbcOUPxy4/",
-    "why": "It drew many comments relative to likes (35 to 121), most likely because the caption asks for a keyword comment and claims limited spots. That relies on a follow-up we cannot offer, so don't copy it.",
-    "hook_pattern": "Limited spots in [programme], comment a keyword",
-    "structure": [
-      "Offer",
-      "Scarcity",
-      "Comment request"
-    ],
-    "visual": "Not available: no frames were provided.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
-    "at": "2026-12-25T11:02:22+00:00",
-    "permalink": "https://www.instagram.com/reel/DgnLRXOBtcJ/",
-    "why": "The hook promises an easy fix for a very common annoyance and the screen shows the real site at once. Engagement was almost nil (0.5 per 1,000 followers, no likes or comments), so treat it as a clear demo structure, not a proven winner.",
-    "hook_pattern": "This website makes [annoying task] surprisingly easy",
-    "structure": [
-      "Surprise-ease claim",
-      "Name the task and the 'without [hassle]' benefit",
-      "Two-option walkthrough",
-      "Trust point",
-      "One-word sign-off"
-    ],
-    "visual": "Cream background with a small illustration and large word-by-word hook text, then a browser screen recording with one-word captions and highlighted text.",
-    "speaking": "English, brisk at 3.4 words per second, very short pauses, upbeat and matter-of-fact, ending on a single clipped word."
-  },
-  {
-    "at": "2026-12-25T11:02:22+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgc0Hu7hzI-/",
-    "why": "'Secret' plus 'really useful' opens a curiosity gap, and the swipe-and-save demo gives something to watch. Engagement was almost nil, so the evidence for this hook is weak.",
-    "hook_pattern": "Secret website hiding some really useful [things]",
-    "structure": [
-      "Secrecy claim",
-      "What you find there",
-      "Three quick actions",
-      "Benefit of discovering something new",
-      "One-word sign-off"
-    ],
-    "visual": "Cream background with a mascot and red, green and white hook text, then a dark-theme screen recording of scrolling cards and a star animation, with one-word captions.",
-    "speaking": "English, brisk at 3.4 words per second, many tiny pauses between actions, friendly and even."
-  },
-  {
-    "at": "2026-12-26T00:58:23+00:00",
-    "permalink": "https://www.instagram.com/reel/DhXvPO_DSgd/",
-    "why": "Likely reasons, judged from the caption and numbers only: it asks parents a direct yes/no question about their own child, then gives a clear age range, a free window and a deadline, from an official account with a familiar actor. No video or speech was available.",
-    "hook_pattern": "Has your [person you care about]'s [important document] been updated yet?",
-    "structure": [
-      "Direct yes/no question to the viewer",
-      "If not, act without delay",
-      "Who it applies to and where to go",
-      "A familiar face makes the appeal",
-      "Free until a stated date"
-    ],
-    "visual": "Not available: no frames for this reel. The caption indicates an appeal by actor Gajendra Chauhan.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
-    "at": "2026-12-26T00:58:23+00:00",
-    "permalink": "https://www.instagram.com/reel/DhX4s1kuL3o/",
-    "why": "It opens on a seasonal sound and a trend already in the viewer's feed, then promises exactly four updates and links each to the Christmas theme. Its engagement is low for the account's size (1.0 per 1,000 followers), so borrow the opening and transitions rather than the 100-second length.",
-    "hook_pattern": "If your feed is full of [seasonal trend], here are [N] things to catch before you scroll on",
-    "structure": [
-      "Jingle and a nod to what is in the viewer's feed",
-      "Promise of four updates",
-      "Each update opens with a Christmas-themed bridge, then the facts",
-      "A line aimed directly at students",
-      "Callback to Santa to introduce the last item"
-    ],
-    "visual": "An AI-style kitten in a Christmas sweater opens, followed by a red marquee-light frame with pine, fairy lights, photo cards, short serif captions and a large countdown number.",
-    "speaking": "Steady newsreader delivery at about 2.7 words per second with short 0.3 s pauses and few of them; playful puns mark each change of topic."
-  },
-  {
     "at": "2026-12-26T00:58:23+00:00",
     "permalink": "https://www.instagram.com/reel/DhXujKHOAH4/",
     "why": "Likely reasons, judged from the caption only: pairing bad news with good news opens two curiosity gaps at once on a household item nearly everyone uses. No video or speech was available.",
@@ -802,5 +715,80 @@
     "structure": [],
     "visual": "Not observed: no frames or video were available.",
     "speaking": "Not observed: no speech was available."
+  },
+  {
+    "at": "2026-12-31T00:57:30+00:00",
+    "permalink": "https://www.instagram.com/reel/DhktZqxhHDE/",
+    "why": "A single awe-inducing shot (a train on a very tall arch bridge) needs no explanation, and the headline reframes an ordinary freight run as a 'delivery'. The scale comparison and national pride in the caption give people a reason to like and share it.",
+    "hook_pattern": "Now that's what we call a next-level [everyday thing]",
+    "structure": [
+      "A fixed headline frames the footage as an everyday thing done at huge scale",
+      "The train crosses the bridge in a close view",
+      "The view widens to reveal the full arch and gorge",
+      "A fixed bottom label names what and where"
+    ],
+    "visual": "Black frame, white and yellow serif headline above, real footage in the middle, a two-line location label below. The text stays put while the shot changes from close to wide.",
+    "speaking": "No speech was captured, so pace and tone can't be judged. The on-screen text and footage carry the message."
+  },
+  {
+    "at": "2026-12-31T00:57:30+00:00",
+    "permalink": "https://www.instagram.com/reel/Dhk4rG6S1sL/",
+    "why": "Judging from the caption alone, it warns about losing money on something people consider completely safe (fixed deposits), so viewers feel they must check before they get caught. The video itself was not available.",
+    "hook_pattern": "Don't get caught out like this when you [do a safe, routine thing]",
+    "structure": [
+      "Warn about a trap in a familiar action (from the caption)",
+      "Explain the conditions people miss, such as early withdrawal terms (inferred from the caption)",
+      "Add an educational disclaimer (in the caption)"
+    ],
+    "visual": "No frames available.",
+    "speaking": "No transcript available. The caption is urgent Telugu with emojis."
+  },
+  {
+    "at": "2026-12-31T00:57:30+00:00",
+    "permalink": "https://www.instagram.com/reel/Dhk80VnBfgb/",
+    "why": "It opens on a specific, familiar person (a woman selling vegetables) rather than a policy, which makes an abstract benefit concrete. Its engagement is low (0.8 per 1,000 followers), so borrow the opening and not the long middle.",
+    "hook_pattern": "You know the [familiar person] near you? Without [simple thing], they couldn't [basic win]",
+    "structure": [
+      "Start on a relatable person with no intro",
+      "Name what changed their situation",
+      "Show that the benefit reaches them directly",
+      "Widen to other problems being solved",
+      "Close on visible results"
+    ],
+    "visual": "Podcast clips cut with street and portrait footage, small word-by-word captions, one large keyword ('bank account') with an icon, and name cards for the speakers.",
+    "speaking": "Conversational and brisk at 3.3 words per second, speech from the first instant, short pauses of about half a second roughly every six seconds, warm and explanatory tone."
+  },
+  {
+    "at": "2026-12-31T00:57:30+00:00",
+    "permalink": "https://www.instagram.com/reel/DhlW_W6s3uT/",
+    "why": "The caption promises one visible, automatic result in a tool people already use. Engagement is weak (0.5 per 1,000 followers), and without the video the reason can't be pinned down.",
+    "hook_pattern": "Automatically [get a result] into your [tool you already use]",
+    "structure": [
+      "State the automatic outcome (caption)",
+      "Ask viewers to follow for daily tips (caption)"
+    ],
+    "visual": "No frames available.",
+    "speaking": "No transcript available."
+  },
+  {
+    "at": "2026-12-31T00:57:30+00:00",
+    "permalink": "https://www.instagram.com/reel/DhkxsSksrUI/",
+    "why": "It invites viewers to try a small hidden feature in an everyday app. Engagement is weak (0.6 per 1,000 followers), and the video was not available.",
+    "hook_pattern": "Have you tried this in [familiar app]?",
+    "structure": [
+      "Ask a curiosity question (caption)",
+      "Show the feature (assumed, video not available)"
+    ],
+    "visual": "No frames available.",
+    "speaking": "No transcript available."
+  },
+  {
+    "at": "2026-12-31T00:57:30+00:00",
+    "permalink": "https://www.instagram.com/reel/Dhk3qGThX-E/",
+    "why": "There is not enough to judge: no caption, video or transcript was available, and engagement is modest at 1.6 per 1,000 followers.",
+    "hook_pattern": "Unknown",
+    "structure": [],
+    "visual": "No frames available.",
+    "speaking": "No transcript available."
   }
 ]

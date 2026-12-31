@@ -1,65 +1,5 @@
 [
   {
-    "tool": "passport_photo",
-    "format": "season_meets_task",
-    "hook_en": "Foggy morning, studio shutter down, and your form needs a photo today.",
-    "hook_hinglish": "Bahar kohra, studio band, aur form ko photo aaj hi chahiye.",
-    "angle": "Wrapped in a blanket, a job seeker finds the photo studio shut and makes a passport photo at home from a phone picture against a plain wall.",
-    "from": "https://www.instagram.com/reel/DhSAEnEFWyi/",
-    "added": "2026-12-24T10:54:17+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "check_it_yourself",
-    "hook_en": "Before you blame the website for your failed upload, check this one number.",
-    "hook_hinglish": "Upload fail hua? Website ko kosne se pehle ye ek number check karo.",
-    "angle": "A character keeps retrying an upload until the narrator points out the file size against the form's limit, then compresses the PDF to fit.",
-    "from": "https://www.instagram.com/reel/DhU3j_5utTA/",
-    "added": "2026-12-24T10:54:17+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "boss_junior",
-    "hook_en": "Day one at work, and your boss wants seven files as one.",
-    "hook_hinglish": "Office ka pehla din, aur boss ko saat files ek mein chahiye.",
-    "angle": "A new joiner starts copy-pasting pages by hand until a senior shows how to merge the PDFs in the right order.",
-    "from": "https://www.instagram.com/reel/DhTe417M92A/",
-    "added": "2026-12-24T10:54:17+00:00",
-    "used": 0
-  },
-  {
-    "tool": "jpg_to_pdf",
-    "format": "shelf_tour",
-    "hook_en": "Your marksheets are sitting in your gallery, and the form only takes PDF.",
-    "hook_hinglish": "Marksheet gallery mein padi hai, aur form bolta hai sirf PDF.",
-    "angle": "A character walks past a shelf of tools, each named with the problem it solves, and picks JPG to PDF to turn marksheet photos into one file.",
-    "from": "https://www.instagram.com/reel/Dg2oINOIh-k/",
-    "added": "2026-12-24T10:54:17+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "year_scoreboard",
-    "hook_en": "2026 final score: Upload Errors 7, Me 0.",
-    "hook_hinglish": "2026 ka final score: Upload Error 7, main 0.",
-    "angle": "A student replays the year's rejected form uploads as a scoreboard, then wins the first one of 2027 by resizing the photo to the 20-50 KB the form asks for.",
-    "from": "https://www.instagram.com/reel/DhVN1F6BmhP/",
-    "added": "2026-12-25T00:57:42+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "new_year_switch",
-    "hook_en": "Going into 2027? Stop paying someone just to make your PDF smaller.",
-    "hook_hinglish": "2027 aa raha hai, PDF chhota karwane ke paise dena band karo.",
-    "angle": "A job seeker heading to a paid counter with an oversized certificate is stopped by a friend, who compresses it free on the phone.",
-    "from": "https://www.instagram.com/reel/DhVb0y_uzQp/",
-    "added": "2026-12-25T00:57:42+00:00",
-    "used": 0
-  },
-  {
     "tool": "merge_pdf",
     "format": "raise_hand_rollcall",
     "hook_en": "Hands up if HR wants \"one single PDF\" and you have six files.",
@@ -797,6 +737,66 @@
     "angle": "A character fights jumping images in a document editor, then turns the same photos into a clean PDF in order.",
     "from": "https://www.instagram.com/reel/DhjNxehsZgv/",
     "added": "2026-12-30T11:13:05+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "scale_reveal_journey",
+    "hook_en": "This marksheet has one giant gap to cross: the upload limit.",
+    "hook_hinglish": "Is marksheet ko ek badi khaai paar karni hai: upload limit.",
+    "angle": "A heavy PDF stalls on a sky-high bridge to the form portal, sheds its extra KB with Compress PDF and rolls across.",
+    "from": "https://www.instagram.com/reel/DhktZqxhHDE/",
+    "added": "2026-12-31T00:57:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "costly_mistake_warning",
+    "hook_en": "Your signature looks perfect. The form may still throw it out.",
+    "hook_hinglish": "Signature ekdum sahi dikh raha hai. Form phir bhi reject kar sakta hai.",
+    "angle": "A student is about to upload an oversized signature photo; the narrator freezes the moment, checks the KB limit and fixes it to fit 10-20 KB.",
+    "from": "https://www.instagram.com/reel/Dhk4rG6S1sL/",
+    "added": "2026-12-31T00:57:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "one_person_one_fix",
+    "hook_en": "Know that cousin who visits the photo shop before every single form?",
+    "hook_hinglish": "Woh cousin pata hai jo har form se pehle photo shop bhaagta hai?",
+    "angle": "Late at night the shop is shut, so the cousin makes a passport-size photo from a phone picture and finishes the form at home.",
+    "from": "https://www.instagram.com/reel/Dhk80VnBfgb/",
+    "added": "2026-12-31T00:57:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "junior_surprises_senior",
+    "hook_en": "Ever seen your Aadhaar PDF open without typing the password each time?",
+    "hook_hinglish": "Kabhi Aadhaar PDF bina baar baar password daale khulte dekha hai?",
+    "angle": "A senior keeps retyping the password until a junior, using the senior's own known password once, saves an unlocked copy and advises keeping it private.",
+    "from": "https://www.instagram.com/reel/DhkxsSksrUI/",
+    "added": "2026-12-31T00:57:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "stop_doing_it_by_hand",
+    "hook_en": "Still typing your bank statement into Excel, row by row?",
+    "hook_hinglish": "Abhi bhi bank statement Excel mein ek ek row type kar rahe ho?",
+    "angle": "A new hire buried under statement rows converts the PDF into a sheet and then only has to check the entries.",
+    "from": "https://www.instagram.com/reel/DhlW_W6s3uT/",
+    "added": "2026-12-31T00:57:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "one_person_one_fix",
+    "hook_en": "Five certificates, one upload button. Meet Priya's problem.",
+    "hook_hinglish": "Paanch certificate, upload button sirf ek. Yeh hai Priya ki problem.",
+    "angle": "A job seeker juggles separate files at a portal that takes only one, then merges them in the right order.",
+    "from": "https://www.instagram.com/reel/Dhk80VnBfgb/",
+    "added": "2026-12-31T00:57:30+00:00",
     "used": 0
   }
 ]

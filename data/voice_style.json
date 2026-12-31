@@ -1,12 +1,6 @@
 {
   "samples": [
     {
-      "wps": 2.16,
-      "pause_s": 0.67,
-      "lang": "hi",
-      "per_k": 2.7
-    },
-    {
       "wps": 2.81,
       "pause_s": 0.62,
       "lang": "en",
@@ -239,10 +233,16 @@
       "pause_s": 0.31,
       "lang": "en",
       "per_k": 0.5
+    },
+    {
+      "wps": 3.3,
+      "pause_s": 0.54,
+      "lang": "en",
+      "per_k": 0.8
     }
   ],
-  "notes": "No speech was captured for any of these reels, so there is no observed evidence about pace, pauses or emphasis. As our own suggestion to test, keep the narrator brisk, pause briefly before the result reveal, and stress the problem word and the final file size.",
-  "updated": "2026-12-30T11:13:05+00:00",
-  "words_per_second": 2.67,
-  "pause_s": 0.58
+  "notes": "Only one reel had usable speech: it starts instantly, runs at a brisk 3.3 words per second and takes short half-second pauses about 1.6 times every ten seconds, in a warm conversational tone. For our narrator, keep that pace and add a clear pause before the fix and emphasis on the limit or result; that last part is our recommendation, since the transcript doesn't show emphasis.",
+  "updated": "2026-12-31T00:57:30+00:00",
+  "words_per_second": 2.76,
+  "pause_s": 0.54
 }

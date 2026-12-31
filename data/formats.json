@@ -1,17 +1,5 @@
 {
   "learned": {
-    "dedication_story": {
-      "description": "Open with the narrator dedicating the reel to a specific person, such as the friend who fills everyone's forms, then act out the moment that earned it and show the tool helping them.",
-      "from": "https://www.instagram.com/reel/DhbHUXxsP6T/",
-      "hook_pattern": "For the [people] you wish you could [keep close]",
-      "added": "2026-12-28T00:58:18+00:00"
-    },
-    "junior_surprises_senior": {
-      "description": "Open mid-conversation with a senior character admitting a small everyday problem, then let a junior character surprise them by knowing exactly what to do, and end on the senior's pleased reaction.",
-      "from": "https://www.instagram.com/reel/Dhe_wt3hy0L/",
-      "hook_pattern": "[Well-known person] recalls [surprising gesture involving another well-known person]",
-      "added": "2026-12-28T12:22:04+00:00"
-    },
     "year_carryover_countdown": {
       "description": "Have the narrator walk a character through the past year month by month, with each stop showing one file problem on a panel and the tool that fixes it, ending with the character stepping into the new year ready. Keep it to four to six months so it stays short.",
       "from": "https://www.instagram.com/reel/DhgUqkcsmxl/",
@@ -59,6 +47,18 @@
       "from": "https://www.instagram.com/reel/DhibTp_yiQ7/",
       "hook_pattern": "Send this to the [occasion] group chat",
       "added": "2026-12-30T11:13:05+00:00"
+    },
+    "scale_reveal_journey": {
+      "description": "Narrate one file as a parcel on an epic trip: open close on the file crossing a huge low-poly bridge toward a form portal, then pull back to reveal how big the gap is and how the right tool gets it across.",
+      "from": "https://www.instagram.com/reel/DhktZqxhHDE/",
+      "hook_pattern": "Now that's what we call a next-level [everyday thing]",
+      "added": "2026-12-31T00:57:30+00:00"
+    },
+    "one_person_one_fix": {
+      "description": "Open on one specific character doing their daily work, name the single file problem blocking them, and narrate how one tool gets the result straight into their hands.",
+      "from": "https://www.instagram.com/reel/Dhk80VnBfgb/",
+      "hook_pattern": "You know the [familiar person] near you? Without [simple thing], they couldn't [basic win]",
+      "added": "2026-12-31T00:57:30+00:00"
     }
   }
 }

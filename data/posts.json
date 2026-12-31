@@ -31928,14 +31928,14 @@
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 1619,
+      "views": 1620,
       "reach": 1273,
       "likes": 7,
       "comments": 0,
       "shares": 0,
-      "saved": 8,
-      "avg_watch_s": 9.4,
-      "views_last_hour": 0
+      "saved": 7,
+      "avg_watch_s": 9.3,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -40313,8 +40313,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 1,
-      "avg_watch_s": 1.5
+      "avg_watch_s": 1.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -40641,8 +40641,8 @@
       "comments": 0,
       "shares": 2,
       "saved": 20,
-      "total_interactions": 30,
-      "avg_watch_s": 7.0
+      "avg_watch_s": 7.0,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -40966,8 +40966,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 5.4
+      "avg_watch_s": 5.4,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -41792,14 +41792,14 @@
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 1041,
+      "views": 1043,
       "reach": 838,
       "likes": 9,
       "comments": 0,
       "shares": 0,
       "saved": 3,
       "avg_watch_s": 5.5,
-      "views_last_hour": 3
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -41987,8 +41987,8 @@
       "comments": 0,
       "shares": 2,
       "saved": 0,
-      "total_interactions": 3,
-      "avg_watch_s": 3.5
+      "avg_watch_s": 3.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -42289,8 +42289,8 @@
       "comments": 0,
       "shares": 1,
       "saved": 1,
-      "total_interactions": 7,
-      "avg_watch_s": 5.3
+      "avg_watch_s": 5.3,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -42566,8 +42566,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 2,
-      "avg_watch_s": 8.5
+      "avg_watch_s": 8.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -42753,8 +42753,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 1.8
+      "avg_watch_s": 1.8,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -43019,8 +43019,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 0,
-      "avg_watch_s": 5.8
+      "avg_watch_s": 5.8,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -43277,8 +43277,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 6.1
+      "avg_watch_s": 6.1,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -43469,8 +43469,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 3.1
+      "avg_watch_s": 3.1,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -43711,8 +43711,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 2,
-      "total_interactions": 7,
-      "avg_watch_s": 5.1
+      "avg_watch_s": 5.1,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -43976,8 +43976,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 2,
-      "avg_watch_s": 3.6
+      "avg_watch_s": 3.6,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -44026,14 +44026,14 @@
     "style": "story3d",
     "slot": "16:30",
     "metrics": {
-      "views": 416,
-      "reach": 338,
+      "views": 438,
+      "reach": 361,
       "likes": 2,
       "comments": 0,
       "shares": 1,
       "saved": 0,
-      "total_interactions": 3,
-      "avg_watch_s": 6.1
+      "avg_watch_s": 6.0,
+      "views_last_hour": 12
     },
     "history": [
       {
@@ -44304,8 +44304,33 @@
     "media_id": "18072493460514952",
     "permalink": "https://www.instagram.com/reel/DhmA1P-Irdo/",
     "posted_at": "2026-12-31T02:00:10+00:00",
-    "checked": [],
-    "slot": "07:30"
+    "checked": [
+      6
+    ],
+    "slot": "07:30",
+    "metrics": {
+      "views": 231,
+      "reach": 183,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "avg_watch_s": 6.8,
+      "views_last_hour": 0
+    },
+    "history": [
+      {
+        "at": "2026-12-31T08:52:33+00:00",
+        "hours": 6,
+        "views": 231,
+        "reach": 183,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "avg_watch_s": 6.8
+      }
+    ]
   },
   {
     "id": "20261231-040220-hinglish",
@@ -44557,6 +44582,140 @@
     "permalink": "https://www.instagram.com/reel/DhmVlC6wNYr/",
     "posted_at": "2026-12-31T05:00:12+00:00",
     "checked": [],
-    "slot": "10:30"
+    "slot": "10:30",
+    "metrics": {
+      "views": 162,
+      "reach": 129,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "avg_watch_s": 6.1,
+      "views_last_hour": 0
+    }
+  },
+  {
+    "id": "20261231-095905-hinglish",
+    "created_at": "2026-12-31T10:01:30+00:00",
+    "language": "hinglish",
+    "topic": "bank_statement_excel",
+    "hook_style": "number",
+    "format": "news",
+    "pace": "natural",
+    "distance": null,
+    "style": "phone",
+    "answer": null,
+    "idea": "Missed your ITR? Belated return last date is December 31",
+    "plan_reason": "testing a less-tried tool; hook style: explore; format: new test; pace: best so far; news from Moneycontrol.com: Missed ITR deadline? December 31 is the last date for belated returns; know what you can do next",
+    "title": "ITR miss ho gaya? Belated return 31 December tak",
+    "hook": "ITR MISS? BELATED RETURN: 31 DECEMBER",
+    "seconds": 12.1,
+    "script": {
+      "title": "ITR miss ho gaya? Belated return 31 December tak",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "ITR MISS? BELATED RETURN: 31 DECEMBER",
+          "emphasis": [
+            "31 DECEMBER"
+          ],
+          "voice": "आई टी आर मिस? लास्ट डेट इकतीस दिसंबर।",
+          "say": "ITR miss? Last date 31 December.",
+          "phone": {
+            "app": "news",
+            "source": "Moneycontrol.com",
+            "headline": "Missed ITR deadline? December 31 is the last date for belated returns; know what you can do next",
+            "when": "6 h ago"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "पोर्टल पे बिलेटेड रिटर्न भरो।",
+          "say": "Portal pe belated return bharo.",
+          "phone": {
+            "app": "notes",
+            "title": "ITR deadline miss hui?",
+            "lines": [
+              "Income tax portal pe belated return file",
+              "Last date: 31 December"
+            ],
+            "example": "Belated return: 31 Decembe"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "टिप: बैंक इंटरेस्ट चेक करना है?",
+          "say": "Tip: bank interest check karna hai?",
+          "phone": {
+            "app": "files",
+            "files": [
+              {
+                "name": "bank-statement.pdf",
+                "size": "420 KB"
+              }
+            ],
+            "pick": 0
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "स्टेटमेंट पी डी एफ से एक्सेल बनाओ।",
+          "say": "Statement PDF se Excel banao.",
+          "phone": {
+            "app": "site",
+            "tool": "Bank Statement Converter",
+            "action": "Convert to Excel",
+            "file": "bank-statement.pdf",
+            "from": "PDF",
+            "to": "Excel",
+            "out_file": "bank-statement.xlsx"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव करो, आज ही भरो।",
+          "say": "Save karo, aaj hi bharo.",
+          "phone": {
+            "app": "notes",
+            "title": "Save for later",
+            "lines": [
+              "Belated return: 31 December tak",
+              "Tip: statement PDF se Excel sheet"
+            ],
+            "example": "ilovedocuments.ai"
+          },
+          "visual": null
+        }
+      ],
+      "caption": "ITR miss ho gaya? Belated return ki last date 31 December hai. Source: Moneycontrol.com\nComment mein batao: return file ho gaya? YES ya NO\nStatement PDF se Excel: ilovedocuments.ai",
+      "hashtags": [
+        "#ITR",
+        "#BelatedReturn",
+        "#IncomeTax",
+        "#BankStatement",
+        "#iLoveDocuments"
+      ]
+    },
+    "caption": "ITR miss ho gaya? Belated return ki last date 31 December hai. Source: Moneycontrol.com\nComment mein batao: return file ho gaya? YES ya NO\nStatement PDF se Excel: ilovedocuments.ai\n\n#ITR #BelatedReturn #IncomeTax #BankStatement #iLoveDocuments",
+    "video": "20261231-095905-hinglish.mp4",
+    "media_id": "18670216993043273",
+    "permalink": "https://www.instagram.com/reel/Dhm-Xt2vkF9/",
+    "posted_at": "2026-12-31T11:00:11+00:00",
+    "checked": [],
+    "slot": "16:30"
   }
 ]

@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2026-12-31T07:30:35+00:00
+Updated 2026-12-31T11:00:11+00:00
 
-Reels made: 153. Posted: 141. Measured: 138.
+Reels made: 154. Posted: 142. Measured: 140.
 
 ## english: results by topic
 
@@ -178,33 +178,34 @@ Reels made: 153. Posted: 141. Measured: 138.
 
 **Keep**
 
-- Lead with Aadhaar or e-PAN document confusion. The top 10 reels are all about these, either a PDF password or whether a printout or masked copy is what people think it is. The same topics also have many weak posts, so the topic alone does not guarantee reach.
-- Open on one specific doubt or wrong belief in plain Hinglish, then reveal the answer: 'Aadhaar PDF ka password kya hota hai?', 'e-PAN password PAN number nahi hota', 'Aadhaar printout nakli nahi hota'. Neither question nor contrarian hooks have clearly won.
-- Use the secret_answer format for these document doubts. All of the top 14 use it, but so do most of the weak reels, so the format is not proven to be the cause.
-- Aim for about 17-23s as a working default. Most of the top reels with a recorded length fall in or near this range, at roughly 8-10s average watch. Weak reels also use these lengths, so length alone is not a proven driver.
-- Give people a reason to save or share, such as a password rule they will need again. 'Aadhaar PDF ka password kya hota hai? 🔐' had 24 saves and 18 shares, and another Aadhaar password reel had 20 saves and 12 shares.
+- Use Aadhaar or e-PAN document questions in secret_answer format. All of the top 14 reels are this combination (unlock_aadhaar, unlock_pdf or id_card_print). Many weak reels use it too, so it does not guarantee reach.
+- Open on one specific doubt or misconception the viewer may have, such as 'Aadhaar printout nakli nahi hota' or 'e-PAN PDF ka password kya hai?'. Both contrarian and question hooks reach the top, and neither is proven better.
+- Aim for about 13–23s as a working range. Most of the leading reels with a recorded length fall in it, though many weak reels do too.
+- Judge a reel by watch time as well as score. Most of the top 14 average 8–10s watched, while many of the weakest average under 4s.
+- Keep tracking saves and shares on password and print-validity reels. Several leaders drew 11–24 saves, and two Aadhaar password reels drew 12 and 18 shares. Higher reach may explain part of the save count.
 
 **Avoid**
 
-- News, deadline and recruitment reels (exam forms, job posts, schemes, update dates). This is the clearest pattern: every news-format reel scored 271 or less, and average watch was only 0.4-5.4s.
-- All-caps announcement hooks built on an organisation name, post count or date, such as 'MPPSC: 361 POSTS...' or 'CUET PG 2027: 11 JAN TAK APPLY'. These are among the lowest scorers, at 1.4-1.5s watch.
-- More HDFC statement password variants. All but one scored 311 or less. The exception, 'HDFC PDF password account number nahi!', reached 1029, so the topic is weak but not dead.
-- Definition or how-to openers about Masked Aadhaar, such as 'Masked Aadhaar kya hota hai?' or 'download kaise karte hain?'. These scored 93-170, mostly with 3-6s watch.
-- Relying on reposting a winning hook. Near-identical hooks vary widely ('Aadhaar PDF ka password kya hota hai?' ranges from 99 to 2286), so wording alone does not explain reach. Post time, post age and repeat fatigue are not in this data and remain untested.
+- News-style hooks about exam forms, admissions, recruitment, schemes or deadlines. None of the news reels scored above 271, and many averaged under 4s watched.
+- Hooks that lead with an organisation, exam name and date or post count (e.g. 'MPPSC: 361 POSTS...', 'CUET PG 2027: 11 JAN TAK APPLY'). These are among the lowest scores, with about 1.4–2.3s watched.
+- Expecting HDFC statement password reels to match Aadhaar or e-PAN ones. Only one passed 320 (score 1029), and most scored under 320.
+- Compressed formula text as the whole hook (e.g. 'PASSWORD = NAAM ke 4 LETTERS + YEAR', 'Aadhaar PDF password: SURE1990'). Many of these averaged about 5–6s watched, although a few e-PAN DOB versions did well.
+- Reposting a winning hook and counting on the same result. 'Aadhaar PDF ka password kya hota hai?' and its close variants range from 2286 down to 99, so the wording alone does not explain performance.
 
 **Next Tests**
 
-- Question vs contrarian on e-PAN password: make 3 pairs with the same visuals, a length of about 20s and the same posting slot on different days. For example, 'e-PAN PDF ka password kya hai?' vs 'e-PAN password PAN number nahi hota'. Compare reach, average watch and saves at the same post age, such as 72 hours.
-- Try the password-doubt structure on 3 new documents, such as Form 16, the EPF passbook or a credit report. Verify each password or access rule from an official source first. Keep it at 17-22s and see whether any beats 1000 score, which would show the pattern carries beyond Aadhaar and e-PAN.
-- Turn 3 form-deadline ideas into problem-and-answer reels with no exam name or date in the hook, for example 'Form photo upload nahi ho raha? Size aise kam karo' in about 20s. Compare watch time and reach with the news versions to see whether the news framing or the resize topic is the weak part.
+- Contrarian vs question hook on the same e-PAN password answer, with the same visuals, a length of about 18s and the same posting slot. Run at least 5 pairs and compare average watch time, reach and saves.
+- The same Aadhaar printout validity script at about 13s and about 22s, at least 4 pairs in matched time slots. This separates the effect of length from topic and hook.
+- Take the secret_answer structure to other document problems (file too large for a form, editing a PDF), opening on a misconception instead of an exam or news headline. Post 5 and compare them with the news reels and with the Aadhaar/e-PAN median. Current evidence on these topics is too thin to judge.
 
 ## Reels
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-31 | hinglish | bank_statement_excel | secret_answer | HDFC STATEMENT PASSWORD = CUSTOMER ID |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhmVlC6wNYr/) |
-| 2026-12-31 | hinglish | unlock_pdf | secret_answer | PAN NUMBER NAHI! e-PAN PASSWORD = DOB |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhmA1P-Irdo/) |
-| 2026-12-30 | hinglish | general | news | FREE ABHI, ₹75 BAAD MEIN! | 416 | 6.1 | 2 | 0 | 1 | 0 |  | [open](https://www.instagram.com/reel/DhkYkdRQE4z/) |
+| 2026-12-31 | hinglish | bank_statement_excel | news | ITR MISS? BELATED RETURN: 31 DECEMBER |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dhm-Xt2vkF9/) |
+| 2026-12-31 | hinglish | bank_statement_excel | secret_answer | HDFC STATEMENT PASSWORD = CUSTOMER ID | 162 | 6.1 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhmVlC6wNYr/) |
+| 2026-12-31 | hinglish | unlock_pdf | secret_answer | PAN NUMBER NAHI! e-PAN PASSWORD = DOB | 231 | 6.8 | 1 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DhmA1P-Irdo/) |
+| 2026-12-30 | hinglish | general | news | FREE ABHI, ₹75 BAAD MEIN! | 438 | 6.0 | 2 | 0 | 1 | 0 |  | [open](https://www.instagram.com/reel/DhkYkdRQE4z/) |
 | 2026-12-30 | hinglish | unlock_aadhaar | secret_answer | AADHAAR NUMBER NAHI! NAAM 4 + SAAL | 259 | 3.6 | 2 | 0 | 0 | 0 | 203 | [open](https://www.instagram.com/reel/DhjwSkXJEcu/) |
 | 2026-12-30 | hinglish | id_card_print | secret_answer | AADHAAR PRINT NAKLI NAHI, VALID HAI | 250 | 5.1 | 5 | 0 | 0 | 2 | 245 | [open](https://www.instagram.com/reel/Dhjb9rlOpeS/) |
 | 2026-12-29 | hinglish | compress_pdf_kb | news | Aadhaar free update: official date check karo | 156 | 3.1 | 1 | 0 | 0 | 0 | 118 | [open](https://www.instagram.com/reel/Dhh0vnzSp1j/) |
@@ -214,7 +215,7 @@ Reels made: 153. Posted: 141. Measured: 138.
 | 2026-12-28 | hinglish | unlock_pdf | secret_answer | e-PAN PASSWORD? DOB: DDMMYYYY | 270 | 8.5 | 2 | 0 | 0 | 0 | 307 | [open](https://www.instagram.com/reel/Dheme_4s_fp/) |
 | 2026-12-28 | hinglish | id_card_print | secret_answer | PVC ZAROORI NAHI! e-AADHAAR VALID | 303 | 5.3 | 5 | 0 | 1 | 1 | 299 | [open](https://www.instagram.com/reel/DheSJCQJtSZ/) |
 | 2026-12-27 | hinglish | jpg_to_pdf | news | 4 JAN SE PEHLE KVS DOCUMENTS CHECK KARO | 200 | 3.5 | 1 | 0 | 2 | 0 | 177 | [open](https://www.instagram.com/reel/DhcqogSocKF/) |
-| 2026-12-27 | hinglish | unlock_aadhaar | secret_answer | Aadhaar Password? SURESH, 1990 = SURE1990 | 1041 | 5.5 | 9 | 0 | 0 | 3 | 1036 | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
+| 2026-12-27 | hinglish | unlock_aadhaar | secret_answer | Aadhaar Password? SURESH, 1990 = SURE1990 | 1043 | 5.5 | 9 | 0 | 0 | 3 | 1036 | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
 | 2026-12-27 | hinglish | id_card_print | secret_answer | MARKER NAHI! MASKED AADHAAR: XXXX-XXXX-1234 | 272 | 5.0 | 0 | 0 | 0 | 0 | 253 | [open](https://www.instagram.com/reel/DhbtNF_MFKH/) |
 | 2026-12-26 | hinglish | resize_photo_kb | news | UIIC ASSISTANT: 400 POSTS, ONLINE APPLY SHURU | 135 | 1.6 | 0 | 0 | 0 | 0 | 85 | [open](https://www.instagram.com/reel/DhaFxgJzaJV/) |
 | 2026-12-26 | hinglish | bank_statement_excel | secret_answer | HDFC statement locked? Customer ID daalo | 210 | 5.4 | 1 | 0 | 0 | 0 | 191 | [open](https://www.instagram.com/reel/DhZdKTzPhbl/) |
@@ -250,7 +251,7 @@ Reels made: 153. Posted: 141. Measured: 138.
 | 2026-12-16 | hinglish | resize_photo_kb | news | CUET PG 2027: NTA ke 5 instructions |  |  |  |  |  |  |  | dry run |
 | 2026-12-16 | hinglish | resize_photo_kb | news | GUJCET 2027 ka form shuru! | 179 | 5.4 | 3 | 0 | 0 | 0 | 132 | [open](https://www.instagram.com/reel/DhAWgKNp9G1/) |
 | 2026-12-16 | hinglish | bank_statement_excel | secret_answer | HDFC statement ka password kya hai? | 188 | 7.2 | 2 | 0 | 0 | 1 | 161 | [open](https://www.instagram.com/reel/Dg_tuUuAVDZ/) |
-| 2026-12-16 | hinglish | unlock_pdf | secret_answer | e-PAN password naam nahi hota! | 1619 | 9.4 | 7 | 0 | 0 | 8 | 1597 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
+| 2026-12-16 | hinglish | unlock_pdf | secret_answer | e-PAN password naam nahi hota! | 1620 | 9.3 | 7 | 0 | 0 | 7 | 1597 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
 | 2026-12-15 | hinglish | resize_photo_kb | news | CUET PG form se pehle ye kar lo | 165 | 5.1 | 1 | 0 | 0 | 0 | 117 | [open](https://www.instagram.com/reel/Dg9yCeFJ7Hu/) |
 | 2026-12-15 | hinglish | unlock_aadhaar | secret_answer | Aadhaar PDF ka password kya hota hai? | 326 | 5.5 | 3 | 0 | 1 | 2 | 255 | [open](https://www.instagram.com/reel/Dg9Ip8hBIu9/) |
 | 2026-12-15 | hinglish | id_card_print | secret_answer | Aadhaar printout kam valid nahi hota! | 286 | 7.5 | 0 | 0 | 0 | 0 | 272 | [open](https://www.instagram.com/reel/Dg8zonFKwX-/) |

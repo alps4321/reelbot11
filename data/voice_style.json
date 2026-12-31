@@ -241,8 +241,8 @@
       "per_k": 0.8
     }
   ],
-  "notes": "Only one reel had usable speech: it starts instantly, runs at a brisk 3.3 words per second and takes short half-second pauses about 1.6 times every ten seconds, in a warm conversational tone. For our narrator, keep that pace and add a clear pause before the fix and emphasis on the limit or result; that last part is our recommendation, since the transcript doesn't show emphasis.",
-  "updated": "2026-12-31T00:57:30+00:00",
+  "notes": "No speech was available for any of these reels, so their pace, pauses and emphasis cannot be judged. As our own suggestion rather than an observed pattern: open with a quick question, pause briefly before the fix, and stress the problem word and the site name.",
+  "updated": "2026-12-31T11:30:43+00:00",
   "words_per_second": 2.76,
   "pause_s": 0.54
 }

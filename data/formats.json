@@ -1,11 +1,5 @@
 {
   "learned": {
-    "year_carryover_countdown": {
-      "description": "Have the narrator walk a character through the past year month by month, with each stop showing one file problem on a panel and the tool that fixes it, ending with the character stepping into the new year ready. Keep it to four to six months so it stays short.",
-      "from": "https://www.instagram.com/reel/DhgUqkcsmxl/",
-      "hook_pattern": "N months of X this year that you need to take into next year",
-      "added": "2026-12-29T00:59:03+00:00"
-    },
     "senior_junior_banter": {
       "description": "Tell a friendly back-and-forth where a senior asks a student small, playful questions, and one answer reveals a file problem that the narrator then solves on screen. Keep the narrator speaking between the lines of dialogue.",
       "from": "https://www.instagram.com/reel/DhfGOH2OxkB/",
@@ -59,6 +53,12 @@
       "from": "https://www.instagram.com/reel/Dhk80VnBfgb/",
       "hook_pattern": "You know the [familiar person] near you? Without [simple thing], they couldn't [basic win]",
       "added": "2026-12-31T00:57:30+00:00"
+    },
+    "map_pin_tour": {
+      "description": "Move the camera across a low-poly map where each pin is a character in a different city stuck on one file problem, and have the narrator fix each in one short beat before flying to the next.",
+      "from": "https://www.instagram.com/reel/DhmW7ISRyGB/",
+      "hook_pattern": "Wake up, [friendly nickname]! [Year]'s [topic] highlights just dropped",
+      "added": "2026-12-31T11:30:43+00:00"
     }
   }
 }

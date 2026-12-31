@@ -1,58 +1,5 @@
 [
   {
-    "at": "2026-12-26T00:58:23+00:00",
-    "permalink": "https://www.instagram.com/reel/DhXujKHOAH4/",
-    "why": "Likely reasons, judged from the caption only: pairing bad news with good news opens two curiosity gaps at once on a household item nearly everyone uses. No video or speech was available.",
-    "hook_pattern": "One bad news and one good news for [people who use X]",
-    "structure": [
-      "Name the audience",
-      "Promise a bad news and a good news",
-      "Deliver the change to new connections",
-      "Ask viewers to follow for more"
-    ],
-    "visual": "Not available: no frames for this reel.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
-    "at": "2026-12-26T00:58:23+00:00",
-    "permalink": "https://www.instagram.com/reel/DhYRAUmMWRE/",
-    "why": "The caption frames a dull spreadsheet function as a surprise transformation that is easy to picture. Engagement is weak (0.8 per 1,000 followers) and no video was available, so treat the pattern as untested.",
-    "hook_pattern": "Plot twist: your [thing] is now [its flipped form]",
-    "structure": [
-      "Surprise statement of the before and after",
-      "Name the function that does it",
-      "Invite a follow for more tips"
-    ],
-    "visual": "Not available: no frames for this reel.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
-    "at": "2026-12-26T00:58:23+00:00",
-    "permalink": "https://www.instagram.com/reel/DhNq4_dBmUH/",
-    "why": "There is no evidence to explain it: the caption is empty, no video or speech was available, and engagement is low (94 likes on 6,814 views).",
-    "hook_pattern": "Unknown: no caption, speech or frames",
-    "structure": [
-      "Not available"
-    ],
-    "visual": "Not available: no frames for this reel.",
-    "speaking": "Not available: no speech captured."
-  },
-  {
-    "at": "2026-12-26T00:58:23+00:00",
-    "permalink": "https://www.instagram.com/reel/DhYG10FhnRg/",
-    "why": "It names a useful site in the first second and shows it working on screen in about 13 seconds. It had 0 likes on 1,626 views when captured, so it is a model for clarity and brevity, not proven performance.",
-    "hook_pattern": "A website that lets you [do familiar thing] differently",
-    "structure": [
-      "Name the website's promise at once",
-      "Tell the viewer what they can do there",
-      "Choose or search",
-      "Interact and see the result",
-      "One-word close"
-    ],
-    "visual": "A cream background with a cat reading a paper beside large animated captions, then browser screen recordings of a 3D lab library and an interactive experiment, with one-word captions below.",
-    "speaking": "Quick, about 3.3 words per second, with frequent short pauses and a friendly tutorial tone that ends on a clipped 'Simple'."
-  },
-  {
     "at": "2026-12-26T10:35:20+00:00",
     "permalink": "https://www.instagram.com/reel/DhZ7GiHxGCL/",
     "why": "The caption offers good news to everyone who uses UPI, so a huge audience feels it affects their money, and it has the highest engagement rate in this set. This reading is from the caption and numbers only, as no speech or frames were available, and the creator's large following also helps reach.",
@@ -790,5 +737,62 @@
     "structure": [],
     "visual": "No frames available.",
     "speaking": "No transcript available."
+  },
+  {
+    "at": "2026-12-31T11:30:43+00:00",
+    "permalink": "https://www.instagram.com/reel/DhmUet6GdNR/",
+    "why": "Judged from the caption only, as no video or speech was available: it frames the year as a recap of named milestones, which suits year-end timing. Response was modest (1.7 per 1,000 followers), so treat it as a weak signal.",
+    "hook_pattern": "[Topic] [year]: a year of [win], [win] and [moving forward]",
+    "structure": [
+      "Name the topic and the year",
+      "Sum up the year in three short parallel phrases",
+      "List the named launches and changes",
+      "Close on progress"
+    ],
+    "visual": "Not observed: no frames or video available for this reel.",
+    "speaking": "Not observed: no speech available. The caption uses a repeated 'A year of...' rhythm."
+  },
+  {
+    "at": "2026-12-31T11:30:43+00:00",
+    "permalink": "https://www.instagram.com/reel/DhmBf8VMUSF/",
+    "why": "Judged from the caption only: it promises a concrete payoff (5+ hours saved a week) on a tool people already use. The high share of comments (94 against 245 likes) is probably driven by the comment-a-word offer, which we should not copy.",
+    "hook_pattern": "Save [number]+ hours a week on [task you already do] with these [skills]",
+    "structure": [
+      "Name the familiar tool or task",
+      "Promise a measurable time saving",
+      "Show the specific skills that deliver it",
+      "Ask for an action"
+    ],
+    "visual": "Not observed: no frames or video available for this reel.",
+    "speaking": "Not observed: no speech available."
+  },
+  {
+    "at": "2026-12-31T11:30:43+00:00",
+    "permalink": "https://www.instagram.com/reel/DhmiQZKOhp2/",
+    "why": "The caption ties a hard date (Jan 1st) to rule changes that touch everyone's money, then adds a worried reaction, so viewers feel they must check before the date. It is the strongest performer here (586,812 views, 18.1 per 1,000 followers), though the video itself was not available.",
+    "hook_pattern": "New [everyday thing] rules from [date]! How will you manage if [worry]?",
+    "structure": [
+      "State the date and what is changing",
+      "React with the viewer's worry",
+      "Explain what it means for them (inferred from the caption)",
+      "Ask them to follow for more updates"
+    ],
+    "visual": "Not observed: no frames or video available for this reel.",
+    "speaking": "Not observed: no speech available. The caption is casual Telugu mixed with English, in a surprised, questioning tone."
+  },
+  {
+    "at": "2026-12-31T11:30:43+00:00",
+    "permalink": "https://www.instagram.com/reel/DhmW7ISRyGB/",
+    "why": "A slangy 'wake up' opener on plain black contrasts with a government account and leads into a fast year-end list, where each map pin gives a new place and a new win. Engagement was low for the account size (0.6 per 1,000 followers), so borrow the structure without expecting it to carry a reel.",
+    "hook_pattern": "Wake up, [friendly nickname]! [Year]'s [topic] highlights just dropped",
+    "structure": [
+      "Short playful wake-up line on a black screen",
+      "Title card naming the year and topic",
+      "Fly to a map pin showing a photo, place and one-line label",
+      "Repeat for each item with a route line leading to the next",
+      "Sum up the collective progress"
+    ],
+    "visual": "White text on black, then a title over aerial forest and train footage, then a satellite-style map with coloured route lines and rounded photo cards labelled with state and project.",
+    "speaking": "Not observed: no speech available. The on-screen text is short and punchy, one idea per card."
   }
 ]

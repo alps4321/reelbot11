@@ -1,65 +1,5 @@
 [
   {
-    "tool": "merge_pdf",
-    "format": "raise_hand_rollcall",
-    "hook_en": "Hands up if HR wants \"one single PDF\" and you have six files.",
-    "hook_hinglish": "Haath uthao agar HR ko \"ek hi PDF\" chahiye aur tumhare paas chhe files hain.",
-    "angle": "A fresher juggles six floating documents before a joining deadline, then merges them in order into one file.",
-    "from": "https://www.instagram.com/reel/DhVwg48sAhF/",
-    "added": "2026-12-25T00:57:42+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "hidden_site_reveal",
-    "hook_en": "How did your hostel senior fix that signature before the chai even arrived?",
-    "hook_hinglish": "Hostel wale senior ne chai aane se pehle signature kaise fix kar diya?",
-    "angle": "A junior struggles with a signature upload while the senior calmly shows the site that resizes it to 10-20 KB.",
-    "from": "https://www.instagram.com/reel/Dgxf6lvIUPE/",
-    "added": "2026-12-25T00:57:42+00:00",
-    "used": 0
-  },
-  {
-    "tool": "bank_statement_excel",
-    "format": "three_verb_demo",
-    "hook_en": "Your bank statement is a PDF, but your boss wants rows. Three moves.",
-    "hook_hinglish": "Bank statement PDF mein hai, boss ko Excel chahiye. Bas teen step.",
-    "angle": "A junior about to type every transaction by hand uploads, converts and downloads a spreadsheet, then checks the totals before sending it.",
-    "from": "https://www.instagram.com/reel/DgskwUeBmt8/",
-    "added": "2026-12-25T00:57:42+00:00",
-    "used": 0
-  },
-  {
-    "tool": "jpg_to_pdf",
-    "format": "three_verb_demo",
-    "hook_en": "Five marksheet photos in, one neat PDF out.",
-    "hook_hinglish": "Marksheet ki paanch photo daalo, ek saaf PDF nikalo.",
-    "angle": "A student with scattered marksheet photos picks, arranges and converts them into a single file for an application.",
-    "from": "https://www.instagram.com/reel/DgskwUeBmt8/",
-    "added": "2026-12-25T00:57:42+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "pinned_headline_story",
-    "hook_en": "Your photo is fine. Its size is what the form hates.",
-    "hook_hinglish": "Photo bilkul theek hai, form ko bas uska size pasand nahi.",
-    "angle": "Under a pinned 'Photo must be 20-50 KB' headline, a student's upload keeps bouncing until the photo is resized and goes green.",
-    "from": "https://www.instagram.com/reel/DhXDdrvxMCS/",
-    "added": "2026-12-25T11:02:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "hidden_site_reveal",
-    "hook_en": "One tiny signature can stall your whole form.",
-    "hook_hinglish": "Ek chhota sa signature poora form atka sakta hai.",
-    "angle": "A job seeker has filled every field, but the signature file is too big, and the site brings it into the 10-20 KB range.",
-    "from": "https://www.instagram.com/reel/DgnLRXOBtcJ/",
-    "added": "2026-12-25T11:02:22+00:00",
-    "used": 0
-  },
-  {
     "tool": "compress_pdf_kb",
     "format": "festive_wish_lesson",
     "hook_en": "Merry Christmas! Gift your stuck friend a smaller PDF.",
@@ -797,6 +737,66 @@
     "angle": "A job seeker juggles separate files at a portal that takes only one, then merges them in the right order.",
     "from": "https://www.instagram.com/reel/Dhk80VnBfgb/",
     "added": "2026-12-31T00:57:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "deadline_story",
+    "hook_en": "New year, new form, and your PDF is still too big to upload?",
+    "hook_hinglish": "Naya saal, naya form, aur PDF abhi bhi upload ke liye bahut badi?",
+    "angle": "The calendar flips to January, a student's application bounces on file size, and they compress the PDF to the portal's limit before the window closes.",
+    "from": "https://www.instagram.com/reel/DhmiQZKOhp2/",
+    "added": "2026-12-31T11:30:43+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "year_report_card",
+    "hook_en": "Your 2026 form report card: marks full, signature upload failed.",
+    "hook_hinglish": "2026 ka form report card: marks full, par signature upload fail.",
+    "angle": "A teacher character grades an aspirant's year of applications, finds the red stamp on an oversized signature, and shows the resize to 10-20 KB as the fix for next year.",
+    "from": "https://www.instagram.com/reel/DhmUet6GdNR/",
+    "added": "2026-12-31T11:30:43+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "stop_doing_it_by_hand",
+    "hook_en": "Still typing your bank statement into Excel, one line at a time?",
+    "hook_hinglish": "Abhi bhi bank statement ek-ek line karke Excel mein type kar rahe ho?",
+    "angle": "A new employee is buried in statement rows while the office clock spins, then converts the statement to a spreadsheet and only has to check it.",
+    "from": "https://www.instagram.com/reel/DhmBf8VMUSF/",
+    "added": "2026-12-31T11:30:43+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "explainer",
+    "hook_en": "Downloaded your Aadhaar, and now it wants a password?",
+    "hook_hinglish": "Aadhaar download kar liya, ab yeh password maang raha hai?",
+    "angle": "A job seeker is stuck at a locked e-Aadhaar; the narrator explains the password pattern (first four letters of the name in capitals plus birth year) and shows saving an unlocked copy of their own file.",
+    "from": "https://www.instagram.com/reel/DhmUet6GdNR/",
+    "added": "2026-12-31T11:30:43+00:00",
+    "used": 0
+  },
+  {
+    "tool": "passport_photo",
+    "format": "map_pin_tour",
+    "hook_en": "Three cities, three forms, one problem: the photo got rejected.",
+    "hook_hinglish": "Teen sheher, teen form, ek hi problem: photo reject ho gayi.",
+    "angle": "The camera hops between pins where one applicant has a messy background, one a wrong crop and one a wrong print size, and each gets a clean passport photo.",
+    "from": "https://www.instagram.com/reel/DhmW7ISRyGB/",
+    "added": "2026-12-31T11:30:43+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "year_carryover_countdown",
+    "hook_en": "Don't carry twelve messy files into 2027.",
+    "hook_hinglish": "Yeh baarah bikhri files 2027 mein mat le jao.",
+    "angle": "As the countdown to midnight runs, a student gathers scattered marksheets and certificates and merges them into one ready application PDF.",
+    "from": "https://www.instagram.com/reel/DhmUet6GdNR/",
+    "added": "2026-12-31T11:30:43+00:00",
     "used": 0
   }
 ]

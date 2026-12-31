@@ -1,12 +1,12 @@
 # Live reel stats
 
-Updated 31 Dec 2026, 02:59 AM India time (refreshed about every 5 minutes)
+Updated 31 Dec 2026, 07:23 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-30 | Aadhaar email update: app se abhi FREE, 1 January  | 426 | +26 | 6.0 | 2 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/DhkYkdRQE4z/) |
+| 2026-12-30 | Aadhaar email update: app se abhi FREE, 1 January  | 426 | +0 | 6.0 | 2 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/DhkYkdRQE4z/) |
 | 2026-12-30 | Aadhaar PDF password = naam ke pehle 4 letters CAP | 258 | +0 | 3.6 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhjwSkXJEcu/) |
-| 2026-12-30 | Aadhaar ka print out nakli nahi hota. UIDAI ke his | 248 | +3 | 5.0 | 5 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dhjb9rlOpeS/) |
+| 2026-12-30 | Aadhaar ka print out nakli nahi hota. UIDAI ke his | 250 | +2 | 5.0 | 5 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dhjb9rlOpeS/) |
 | 2026-12-29 | Aadhaar free update dates UIDAI ne announce ki hai | 156 | +0 | 3.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dhh0vnzSp1j/) |
 | 2026-12-29 | Masked Aadhaar mein sirf last 4 digits dikhte hain | 197 | +0 | 6.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhhPVUDBM_G/) |
 | 2026-12-29 | HDFC NetBanking/app se download kiya statement? Pa | 146 | +0 | 5.8 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dhg28B3xekP/) |

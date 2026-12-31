@@ -1,25 +1,25 @@
 {
   "hinglish": {
-    "measured": 104,
-    "updated": "2026-12-31T00:58:49+00:00",
+    "measured": 105,
+    "updated": "2026-12-31T04:02:03+00:00",
     "keep": [
-      "Answer one specific confusion about an Aadhaar or e-PAN document (PDF password, print validity, masked Aadhaar). The 14 highest-scoring reels all do this, though many weak reels use these topics too, so the topic alone does not guarantee reach.",
-      "Use the secret_answer format with a plain question or a 'X nahi hota' correction in the hook. The top 14 split between these two styles, so neither is proven better.",
-      "Make it useful enough to save for later. The e-PAN and Aadhaar password reels include several of the higher save counts (17-24 saves on five of the top 11).",
-      "Aim to hold about 8-10s of average watch time. 13 of the top 14 reached 8s or more (the exception was 7.0s).",
-      "Keep evergreen explainers around 13-23s as a working range. Most leading reels with a recorded length fall there, but weak reels do too, so length is not proven to drive results."
+      "Lead with Aadhaar or e-PAN document confusion. The top 10 reels are all about these, either a PDF password or whether a printout or masked copy is what people think it is. The same topics also have many weak posts, so the topic alone does not guarantee reach.",
+      "Open on one specific doubt or wrong belief in plain Hinglish, then reveal the answer: 'Aadhaar PDF ka password kya hota hai?', 'e-PAN password PAN number nahi hota', 'Aadhaar printout nakli nahi hota'. Neither question nor contrarian hooks have clearly won.",
+      "Use the secret_answer format for these document doubts. All of the top 14 use it, but so do most of the weak reels, so the format is not proven to be the cause.",
+      "Aim for about 17-23s as a working default. Most of the top reels with a recorded length fall in or near this range, at roughly 8-10s average watch. Weak reels also use these lengths, so length alone is not a proven driver.",
+      "Give people a reason to save or share, such as a password rule they will need again. 'Aadhaar PDF ka password kya hota hai? 🔐' had 24 saves and 18 shares, and another Aadhaar password reel had 20 saves and 12 shares."
     ],
     "avoid": [
-      "News, deadline, recruitment and admission reels. All 15 in the news format scored 271 or lower, and most averaged under 4s watched.",
-      "Exam, job and scheme announcements that lead into photo resizing (CUET, IGNOU, MPPSC, UIIC, Bihar DElEd). These include most of the very weakest reels, at 1.4-2.3s average watch.",
-      "HDFC statement password reels as a regular series. All but one scored 311 or lower. The exception (1029) shows the topic can occasionally travel.",
-      "Reusing the same hook many times. 'Aadhaar PDF ka password kya hota hai?' variants mostly scored 99-300 after or alongside stronger versions. Post dates are missing, so repetition fatigue is a suspicion, not a finding.",
-      "Long generic how-to or tool hooks outside the Aadhaar and e-PAN confusions (photos to PDF, PDF table to Excel). These few reels scored under 100 with about 3.5s watched. The sample is too small to rule out the topics."
+      "News, deadline and recruitment reels (exam forms, job posts, schemes, update dates). This is the clearest pattern: every news-format reel scored 271 or less, and average watch was only 0.4-5.4s.",
+      "All-caps announcement hooks built on an organisation name, post count or date, such as 'MPPSC: 361 POSTS...' or 'CUET PG 2027: 11 JAN TAK APPLY'. These are among the lowest scorers, at 1.4-1.5s watch.",
+      "More HDFC statement password variants. All but one scored 311 or less. The exception, 'HDFC PDF password account number nahi!', reached 1029, so the topic is weak but not dead.",
+      "Definition or how-to openers about Masked Aadhaar, such as 'Masked Aadhaar kya hota hai?' or 'download kaise karte hain?'. These scored 93-170, mostly with 3-6s watch.",
+      "Relying on reposting a winning hook. Near-identical hooks vary widely ('Aadhaar PDF ka password kya hota hai?' ranges from 99 to 2286), so wording alone does not explain reach. Post time, post age and repeat fatigue are not in this data and remain untested."
     ],
     "next_tests": [
-      "Hook style A/B: make 4 pairs on Aadhaar or e-PAN topics with identical body and length, one hook as a question and one as a 'nahi hota' correction. Post them in the same time slot on different days and compare reach and average watch time. Identical hooks have scored both 2006 and 299, so one pair proves nothing.",
-      "Answer timing: make 4 pairs where one version shows the password formula in the first frame and the other reveals it after about 5s with a worked example. Keep length the same and compare watch time as a share of length, plus saves.",
-      "New document, same pattern: post 3-4 password or validity reels on documents not yet covered, such as Form 16 or a mutual fund CAS statement (verify each password rule first). Compare them with the Aadhaar and e-PAN median to see whether the pattern carries beyond those two."
+      "Question vs contrarian on e-PAN password: make 3 pairs with the same visuals, a length of about 20s and the same posting slot on different days. For example, 'e-PAN PDF ka password kya hai?' vs 'e-PAN password PAN number nahi hota'. Compare reach, average watch and saves at the same post age, such as 72 hours.",
+      "Try the password-doubt structure on 3 new documents, such as Form 16, the EPF passbook or a credit report. Verify each password or access rule from an official source first. Keep it at 17-22s and see whether any beats 1000 score, which would show the pattern carries beyond Aadhaar and e-PAN.",
+      "Turn 3 form-deadline ideas into problem-and-answer reels with no exam name or date in the hook, for example 'Form photo upload nahi ho raha? Size aise kam karo' in about 20s. Compare watch time and reach with the news versions to see whether the news framing or the resize topic is the weak part."
     ]
   },
   "english": {

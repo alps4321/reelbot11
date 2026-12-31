@@ -1,6 +1,6 @@
 # ReelBot report
 
-Updated 2026-12-31T11:00:11+00:00
+Updated 2026-12-31T11:39:12+00:00
 
 Reels made: 154. Posted: 142. Measured: 140.
 
@@ -120,14 +120,14 @@ Reels made: 154. Posted: 142. Measured: 140.
 | pdf_to_word | 1 | 1237.0 |
 | passport_photo | 1 | 971.0 |
 | unlock_pdf | 17 | 853.3 |
-| compress_pdf_kb | 2 | 705.5 |
+| compress_pdf_kb | 2 | 705.0 |
 | id_card_print | 32 | 592.9 |
 | unlock_aadhaar | 19 | 552.1 |
+| general | 2 | 254.0 |
 | bank_statement_excel | 16 | 247.5 |
 | resize_image_kb | 2 | 212.5 |
 | pdf_to_jpg | 1 | 157.0 |
 | resize_photo_kb | 9 | 131.3 |
-| general | 1 | 119.0 |
 | image_to_pdf | 2 | 96.5 |
 | jpg_to_pdf | 2 | 90.0 |
 | pdf_to_excel | 1 | 85.0 |
@@ -139,10 +139,11 @@ Reels made: 154. Posted: 142. Measured: 140.
 | contrarian | 35 | 753.5 |
 | manual | 2 | 648.0 |
 | question | 42 | 509.6 |
+| deadline | 1 | 389.0 |
 | problem | 19 | 195.5 |
 | bold_claim | 1 | 157.0 |
 | number | 1 | 144.0 |
-| how_to | 3 | 140.0 |
+| how_to | 3 | 139.7 |
 | story_open | 2 | 131.0 |
 | challenge | 1 | 119.0 |
 
@@ -156,8 +157,8 @@ Reels made: 154. Posted: 142. Measured: 140.
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
+| news | 16 | 130.2 |
 | magic_trick | 1 | 119.0 |
-| news | 15 | 113.0 |
 
 ## hinglish: results by pace
 
@@ -165,7 +166,7 @@ Reels made: 154. Posted: 142. Measured: 140.
 |---|---|---|
 | natural | 78 | 518.7 |
 | brisk | 15 | 440.3 |
-| calm | 9 | 347.3 |
+| calm | 9 | 347.2 |
 
 ## hinglish: results by distance
 
@@ -205,10 +206,10 @@ Reels made: 154. Posted: 142. Measured: 140.
 | 2026-12-31 | hinglish | bank_statement_excel | news | ITR MISS? BELATED RETURN: 31 DECEMBER |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dhm-Xt2vkF9/) |
 | 2026-12-31 | hinglish | bank_statement_excel | secret_answer | HDFC STATEMENT PASSWORD = CUSTOMER ID | 162 | 6.1 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhmVlC6wNYr/) |
 | 2026-12-31 | hinglish | unlock_pdf | secret_answer | PAN NUMBER NAHI! e-PAN PASSWORD = DOB | 231 | 6.8 | 1 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/DhmA1P-Irdo/) |
-| 2026-12-30 | hinglish | general | news | FREE ABHI, ₹75 BAAD MEIN! | 438 | 6.0 | 2 | 0 | 1 | 0 |  | [open](https://www.instagram.com/reel/DhkYkdRQE4z/) |
+| 2026-12-30 | hinglish | general | news | FREE ABHI, ₹75 BAAD MEIN! | 441 | 6.0 | 2 | 0 | 1 | 0 | 389 | [open](https://www.instagram.com/reel/DhkYkdRQE4z/) |
 | 2026-12-30 | hinglish | unlock_aadhaar | secret_answer | AADHAAR NUMBER NAHI! NAAM 4 + SAAL | 259 | 3.6 | 2 | 0 | 0 | 0 | 203 | [open](https://www.instagram.com/reel/DhjwSkXJEcu/) |
 | 2026-12-30 | hinglish | id_card_print | secret_answer | AADHAAR PRINT NAKLI NAHI, VALID HAI | 250 | 5.1 | 5 | 0 | 0 | 2 | 245 | [open](https://www.instagram.com/reel/Dhjb9rlOpeS/) |
-| 2026-12-29 | hinglish | compress_pdf_kb | news | Aadhaar free update: official date check karo | 156 | 3.1 | 1 | 0 | 0 | 0 | 118 | [open](https://www.instagram.com/reel/Dhh0vnzSp1j/) |
+| 2026-12-29 | hinglish | compress_pdf_kb | news | Aadhaar free update: official date check karo | 156 | 3.1 | 1 | 0 | 0 | 0 | 117 | [open](https://www.instagram.com/reel/Dhh0vnzSp1j/) |
 | 2026-12-29 | hinglish | id_card_print | secret_answer | MASKED AADHAAR = SIRF LAST 4 DIGITS | 197 | 6.1 | 1 | 0 | 0 | 0 | 196 | [open](https://www.instagram.com/reel/DhhPVUDBM_G/) |
 | 2026-12-29 | hinglish | bank_statement_excel | secret_answer | DOB NAHI! HDFC PASSWORD = CUSTOMER ID | 146 | 5.8 | 0 | 0 | 0 | 0 | 138 | [open](https://www.instagram.com/reel/Dhg28B3xekP/) |
 | 2026-12-28 | hinglish | resize_photo_kb | news | BIHAR DElEd 2027: DEADLINE BADHI, FORM BHARO | 93 | 1.8 | 0 | 0 | 0 | 0 | 62 | [open](https://www.instagram.com/reel/DhfPcpCoMTu/) |

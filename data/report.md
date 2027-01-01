@@ -1,6 +1,6 @@
 # ReelBot report
 
-Updated 2027-01-01T05:00:11+00:00
+Updated 2027-01-01T07:44:35+00:00
 
 Reels made: 156. Posted: 144. Measured: 142.
 
@@ -124,7 +124,7 @@ Reels made: 156. Posted: 144. Measured: 142.
 | id_card_print | 32 | 592.9 |
 | unlock_aadhaar | 19 | 552.1 |
 | general | 2 | 254.0 |
-| bank_statement_excel | 16 | 247.5 |
+| bank_statement_excel | 17 | 242.1 |
 | resize_image_kb | 2 | 212.5 |
 | pdf_to_jpg | 1 | 157.0 |
 | resize_photo_kb | 9 | 131.3 |
@@ -138,7 +138,7 @@ Reels made: 156. Posted: 144. Measured: 142.
 |---|---|---|
 | contrarian | 36 | 739.5 |
 | manual | 2 | 648.0 |
-| question | 42 | 509.6 |
+| question | 43 | 501.4 |
 | deadline | 1 | 389.0 |
 | problem | 19 | 195.5 |
 | bold_claim | 1 | 157.0 |
@@ -153,7 +153,7 @@ Reels made: 156. Posted: 144. Measured: 142.
 |---|---|---|
 | what_if | 1 | 1293.0 |
 | manual | 2 | 648.0 |
-| secret_answer | 85 | 576.8 |
+| secret_answer | 86 | 571.9 |
 | discovery | 1 | 348.0 |
 | did_you_know | 1 | 200.0 |
 | myth_buster | 1 | 157.0 |
@@ -164,7 +164,7 @@ Reels made: 156. Posted: 144. Measured: 142.
 
 | pace | reels | avg score |
 |---|---|---|
-| natural | 79 | 515.3 |
+| natural | 80 | 510.8 |
 | brisk | 15 | 440.3 |
 | calm | 9 | 347.2 |
 
@@ -172,7 +172,7 @@ Reels made: 156. Posted: 144. Measured: 142.
 
 | distance | reels | avg score |
 |---|---|---|
-| near | 84 | 543.6 |
+| near | 85 | 539.1 |
 | far | 2 | 274.0 |
 
 ## hinglish: what the bot has learned
@@ -206,7 +206,7 @@ Reels made: 156. Posted: 144. Measured: 142.
 | 2027-01-01 | hinglish | unlock_aadhaar | secret_answer | AADHAAR PDF PASSWORD = NAAM 4 + BIRTH YEAR |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dho6X8iODC0/) |
 | 2027-01-01 | hinglish | id_card_print | secret_answer | POORA NUMBER NAHI! XXXX-XXXX 1234 BHEJO | 205 | 6.0 | 4 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/Dholi2-lhNz/) |
 | 2026-12-31 | hinglish | bank_statement_excel | news | ITR MISS? BELATED RETURN: 31 DECEMBER | 90 | 2.6 | 1 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dhm-Xt2vkF9/) |
-| 2026-12-31 | hinglish | bank_statement_excel | secret_answer | HDFC STATEMENT PASSWORD = CUSTOMER ID | 166 | 6.0 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhmVlC6wNYr/) |
+| 2026-12-31 | hinglish | bank_statement_excel | secret_answer | HDFC STATEMENT PASSWORD = CUSTOMER ID | 167 | 5.9 | 2 | 0 | 0 | 0 | 156 | [open](https://www.instagram.com/reel/DhmVlC6wNYr/) |
 | 2026-12-31 | hinglish | unlock_pdf | secret_answer | PAN NUMBER NAHI! e-PAN PASSWORD = DOB | 237 | 6.7 | 1 | 0 | 0 | 1 | 250 | [open](https://www.instagram.com/reel/DhmA1P-Irdo/) |
 | 2026-12-30 | hinglish | general | news | FREE ABHI, ₹75 BAAD MEIN! | 441 | 6.0 | 2 | 0 | 1 | 0 | 389 | [open](https://www.instagram.com/reel/DhkYkdRQE4z/) |
 | 2026-12-30 | hinglish | unlock_aadhaar | secret_answer | AADHAAR NUMBER NAHI! NAAM 4 + SAAL | 259 | 3.6 | 2 | 0 | 0 | 0 | 203 | [open](https://www.instagram.com/reel/DhjwSkXJEcu/) |

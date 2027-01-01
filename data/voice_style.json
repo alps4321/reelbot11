@@ -1,12 +1,6 @@
 {
   "samples": [
     {
-      "wps": 3.38,
-      "pause_s": 0.44,
-      "lang": "en",
-      "per_k": 31.5
-    },
-    {
       "wps": 2.39,
       "pause_s": 0.87,
       "lang": "en",
@@ -239,10 +233,16 @@
       "pause_s": 0.5,
       "lang": "en",
       "per_k": 0.4
+    },
+    {
+      "wps": 2.28,
+      "pause_s": 0.0,
+      "lang": "hi",
+      "per_k": 0.1
     }
   ],
-  "notes": "Only one reel had usable speech: it starts at 0.0 s, holds a brisk 2.76 words per second and takes short 0.5 s pauses about 1.5 times per 10 seconds, in a confident, formal tone. For our narration, start instantly and keep that pace; placing a pause before the reveal and stressing the key number is our suggestion, as emphasis could not be judged from the transcript.",
-  "updated": "2027-01-01T00:57:32+00:00",
-  "words_per_second": 2.77,
-  "pause_s": 0.47
+  "notes": "Only one reel had usable speech data, a short and garbled Hindi clip at about 2.3 words per second with no measurable pauses, so there is no reliable best-speaker pattern here; Reels 1 and 2 had no speech or video and are left out. As our own suggestion to test, keep that pace, pause briefly before the error or file-size number, and stress it.",
+  "updated": "2027-01-01T11:59:38+00:00",
+  "words_per_second": 2.67,
+  "pause_s": 0.51
 }

@@ -1,65 +1,5 @@
 [
   {
-    "tool": "resize_signature_kb",
-    "format": "deadline_story",
-    "hook_en": "Is your signature file actually ready for that form?",
-    "hook_hinglish": "Form ke liye tumhari signature file sach mein ready hai?",
-    "angle": "A job seeker's signature is rejected for size on the last evening; they check the form's limit, resize to 10-20 KB and get the success tick.",
-    "from": "https://www.instagram.com/reel/DhXvPO_DSgd/",
-    "added": "2026-12-26T00:58:23+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "new_year_switch",
-    "hook_en": "New year, new forms. Still using that cropped wedding photo?",
-    "hook_hinglish": "Naya saal, naye forms. Abhi bhi shaadi wali cropped photo chalaoge?",
-    "angle": "A character scrolls the gallery for a usable photo, finds only party shots, then turns a clear selfie against a plain wall into a passport-size photo, checking the form's photo rules.",
-    "from": "https://www.instagram.com/reel/DhX4s1kuL3o/",
-    "added": "2026-12-26T00:58:23+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "season_meets_task",
-    "hook_en": "Santa carries one sack. Why are you sending six files?",
-    "hook_hinglish": "Santa ek hi bori laata hai, tum chhe files kyun bhej rahe ho?",
-    "angle": "During holiday cheer, a student juggles separate marksheets like loose gifts, then packs them in order into one PDF.",
-    "from": "https://www.instagram.com/reel/DhX4s1kuL3o/",
-    "added": "2026-12-26T00:58:23+00:00",
-    "used": 0
-  },
-  {
-    "tool": "jpg_to_pdf",
-    "format": "plot_twist_flip",
-    "hook_en": "Plot twist: those five crooked photos are now one neat file.",
-    "hook_hinglish": "Plot twist: woh paanch tedhi photos ab ek saaf file hain.",
-    "angle": "Show the finished PDF first, then rewind to a student with scattered certificate photos and narrate how they were put in order and converted.",
-    "from": "https://www.instagram.com/reel/DhYRAUmMWRE/",
-    "added": "2026-12-26T00:58:23+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "hidden_site_reveal",
-    "hook_en": "There's a free site for the moment your PDF is too big.",
-    "hook_hinglish": "PDF size zyada bata raha hai? Uske liye ek free site hai.",
-    "angle": "A character stares at a 'file too large' error, a friend points to the site, and three quick beats take the file under the form's limit.",
-    "from": "https://www.instagram.com/reel/DhYG10FhnRg/",
-    "added": "2026-12-26T00:58:23+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "dramatic_habit_callout",
-    "hook_en": "Some people fill a form. You direct a thriller called 'Photo Too Large'.",
-    "hook_hinglish": "Log form bharte hain. Aap 'Photo Too Large' naam ki thriller banate ho.",
-    "angle": "A student fights a photo size error at midnight like a movie climax, then resizes it to the 20-50 KB the form asks for and it uploads.",
-    "from": "https://www.instagram.com/reel/DhC6e4QxmKn/",
-    "added": "2026-12-26T10:35:20+00:00",
-    "used": 0
-  },
-  {
     "tool": "compress_pdf_kb",
     "format": "pinned_headline_story",
     "hook_en": "If you're applying for jobs in the new year, check this before you hit upload.",
@@ -797,6 +737,66 @@
     "angle": "A new intern starts typing a long statement by hand as the deadline nears, and a senior shows them how to convert it and then check the rows.",
     "from": "https://www.instagram.com/reel/DhoAMRUM8Wc/",
     "added": "2027-01-01T00:57:32+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "mic_check_roundup",
+    "hook_en": "We asked three applicants what stopped their form. One answer was just a number.",
+    "hook_hinglish": "Teen applicants se poocha form kahan atka. Ek ka jawab sirf ek number tha.",
+    "angle": "A reporter interviews three characters in a queue; the one who keeps muttering a file size gets their PDF compressed under the form's limit.",
+    "from": "https://www.instagram.com/reel/Dhptr9ShDgA/",
+    "added": "2027-01-01T11:59:38+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "proud_but_puzzling",
+    "hook_en": "Best signature of his life. The form still said no.",
+    "hook_hinglish": "Life ka sabse best signature kiya. Form ne phir bhi mana kar diya.",
+    "angle": "A student admires a perfect signature until the size error appears, then brings the file into the required 10-20 KB range.",
+    "from": "https://www.instagram.com/reel/Dhptr9ShDgA/",
+    "added": "2027-01-01T11:59:38+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "deadline_story",
+    "hook_en": "New year, new form, same old photo error.",
+    "hook_hinglish": "Naya saal, naya form, wahi purana photo error.",
+    "angle": "A job seeker's first application of 2027 is stuck on a photo size error as the deadline clock runs, until the photo is resized to the 20-50 KB the form asks for.",
+    "from": "https://www.instagram.com/reel/Dhptr9ShDgA/",
+    "added": "2027-01-01T11:59:38+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "secret_answer",
+    "hook_en": "Your own Aadhaar PDF is asking you for a password. You already know it.",
+    "hook_hinglish": "Apna hi Aadhaar PDF password maang raha hai. Jawab tumhe pehle se pata hai.",
+    "angle": "A character guesses random passwords, learns it is the first four letters of their name in capitals plus birth year, then unlocks the file for upload.",
+    "from": "https://www.instagram.com/reel/Dhptr9ShDgA/",
+    "added": "2027-01-01T11:59:38+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "mic_check_roundup",
+    "hook_en": "How many files are you carrying for one upload slot?",
+    "hook_hinglish": "Ek upload slot ke liye kitni files leke ghoom rahe ho?",
+    "angle": "The reporter stops characters holding bigger and bigger stacks of marksheets, then merges the last stack into one PDF.",
+    "from": "https://www.instagram.com/reel/Dhptr9ShDgA/",
+    "added": "2027-01-01T11:59:38+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "costly_mistake_warning",
+    "hook_en": "The form wants a PDF. Your marksheet is still sitting in the gallery.",
+    "hook_hinglish": "Form ko PDF chahiye, aur tumhari marksheet abhi gallery mein padi hai.",
+    "angle": "A student nearly uploads loose phone photos to a PDF-only field, then turns them into one PDF in page order.",
+    "from": "https://www.instagram.com/reel/Dhptr9ShDgA/",
+    "added": "2027-01-01T11:59:38+00:00",
     "used": 0
   }
 ]

@@ -1,19 +1,6 @@
 [
   {
     "at": "2026-12-27T01:00:18+00:00",
-    "permalink": "https://www.instagram.com/reel/DhavgBTMOxG/",
-    "why": "The caption teases that one small change makes a big difference, which invites viewers to watch for what changes. Its engagement is modest and no video was available, so this is a weak signal.",
-    "hook_pattern": "'One small [change] makes all the difference'",
-    "structure": [
-      "Tease a small change",
-      "Show the difference it makes",
-      "Follow prompt"
-    ],
-    "visual": "Not available (no video or frames).",
-    "speaking": "Not available (no speech)."
-  },
-  {
-    "at": "2026-12-27T01:00:18+00:00",
     "permalink": "https://www.instagram.com/reel/DhaIZJcxBtx/",
     "why": "It opens on a close-up mid-speech with a punchy quoted line in large captions, timed to Veer Baal Diwas, so emotion and relevance arrive together. The very large account and the national occasion probably account for much of the reach.",
     "hook_pattern": "Open cold on a defiant quoted line, then reveal who said it and why it matters today",
@@ -782,5 +769,20 @@
     "structure": [],
     "visual": "Not observable: no video or frames available.",
     "speaking": "Not observable: no speech available."
+  },
+  {
+    "at": "2027-01-01T11:59:38+00:00",
+    "permalink": "https://www.instagram.com/reel/Dhptr9ShDgA/",
+    "why": "This is weak evidence of what works: engagement is only 0.1 per 1,000 followers. Its usable strengths are real faces answering into a mic and one big caption per milestone, but the opening hashtag title gives a viewer no personal reason to stay.",
+    "hook_pattern": "'The [year] report card is in': a time-stamped verdict, followed by a quick roundup of highlights",
+    "structure": [
+      "Opening frame: an interviewer holds a mic to a person under a hashtag title",
+      "A second person answers close to camera under another hashtag",
+      "A milestone answer appears with the fact in large layered text over a matching backdrop",
+      "Archive sports footage with a headline caption illustrates the next milestone",
+      "The caption closes by asking which milestone made viewers proudest"
+    ],
+    "visual": "Vertical street interviews with cut-out speakers and red or white outlines, a branded mic, a corner logo, black backgrounds, large red and cream captions, and letterboxed archive footage. One of the s",
+    "speaking": "The transcript covers only 5.3 seconds of Hindi at about 2.3 words per second with no measurable pauses, starting almost immediately. It is too garbled to judge tone or emphasis reliably."
   }
 ]

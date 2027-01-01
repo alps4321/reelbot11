@@ -1,11 +1,5 @@
 {
   "learned": {
-    "proud_but_puzzling": {
-      "description": "Have the narrator open with something the character is good at, reveal the odd thing they still get stuck on, then act out the fix.",
-      "from": "https://www.instagram.com/reel/DhdHGy9BR9H/",
-      "hook_pattern": "There are so many kinds of [familiar thing] that [physical reaction]",
-      "added": "2026-12-29T11:36:56+00:00"
-    },
     "costly_mistake_warning": {
       "description": "Open with the narrator stopping a character a second before they submit a file, keep the mistake hidden for one beat, show what it would cost, then rewind and do it correctly.",
       "from": "https://www.instagram.com/reel/DhiTrZ4uJgX/",
@@ -59,6 +53,12 @@
       "from": "https://www.instagram.com/reel/DhnVqbHh0vZ/",
       "hook_pattern": "Can [group or change] unlock a bigger [outcome]?",
       "added": "2027-01-01T00:57:32+00:00"
+    },
+    "mic_check_roundup": {
+      "description": "Have the narrator play a roving reporter who holds a mic to three 3D characters, each giving a one-line form or file problem, with a big caption and file panel for each. Open on the most painful answer, then show one of our tools fixing it and end on the success panel.",
+      "from": "https://www.instagram.com/reel/Dhptr9ShDgA/",
+      "hook_pattern": "'The [year] report card is in': a time-stamped verdict, followed by a quick roundup of highlights",
+      "added": "2027-01-01T11:59:38+00:00"
     }
   }
 }

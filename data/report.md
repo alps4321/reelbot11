@@ -1,8 +1,8 @@
 # ReelBot report
 
-Updated 2027-01-01T11:54:55+00:00
+Updated 2027-01-01T17:48:36+00:00
 
-Reels made: 157. Posted: 145. Measured: 143.
+Reels made: 157. Posted: 145. Measured: 144.
 
 ## english: results by topic
 
@@ -203,7 +203,7 @@ Reels made: 157. Posted: 145. Measured: 143.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2027-01-01 | hinglish | jpg_to_pdf | news | UP RTE 2027-28: Apply shuru, documents ready rakho |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/Dhpi2McQ2e-/) |
+| 2027-01-01 | hinglish | jpg_to_pdf | news | UP RTE 2027-28: Apply shuru, documents ready rakho | 78 | 1.7 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/Dhpi2McQ2e-/) |
 | 2027-01-01 | hinglish | unlock_aadhaar | secret_answer | AADHAAR PDF PASSWORD = NAAM 4 + BIRTH YEAR | 190 | 7.4 | 2 | 0 | 0 | 1 |  | [open](https://www.instagram.com/reel/Dho6X8iODC0/) |
 | 2027-01-01 | hinglish | id_card_print | secret_answer | POORA NUMBER NAHI! XXXX-XXXX 1234 BHEJO | 240 | 6.0 | 4 | 0 | 0 | 2 |  | [open](https://www.instagram.com/reel/Dholi2-lhNz/) |
 | 2026-12-31 | hinglish | bank_statement_excel | news | ITR MISS? BELATED RETURN: 31 DECEMBER | 92 | 2.6 | 1 | 0 | 0 | 0 | 67 | [open](https://www.instagram.com/reel/Dhm-Xt2vkF9/) |

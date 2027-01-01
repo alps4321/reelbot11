@@ -45636,7 +45636,33 @@
     "media_id": "18065461505592255",
     "permalink": "https://www.instagram.com/reel/Dhpi2McQ2e-/",
     "posted_at": "2027-01-01T11:00:10+00:00",
-    "checked": [],
-    "slot": "16:30"
+    "checked": [
+      6
+    ],
+    "slot": "16:30",
+    "metrics": {
+      "views": 78,
+      "reach": 71,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "avg_watch_s": 1.7
+    },
+    "history": [
+      {
+        "at": "2027-01-01T17:48:35+00:00",
+        "hours": 6,
+        "views": 78,
+        "reach": 71,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 1.7
+      }
+    ]
   }
 ]

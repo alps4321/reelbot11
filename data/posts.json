@@ -39828,7 +39828,8 @@
       24,
       48,
       72,
-      120
+      120,
+      168
     ],
     "slot": "07:30",
     "metrics": {
@@ -39899,6 +39900,17 @@
         "shares": 0,
         "saved": 1,
         "total_interactions": 1,
+        "avg_watch_s": 6.6
+      },
+      {
+        "at": "2026-12-31T22:28:45+00:00",
+        "hours": 168,
+        "views": 283,
+        "reach": 215,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
         "avg_watch_s": 6.6
       }
     ]
@@ -41503,7 +41515,8 @@
       6,
       24,
       48,
-      72
+      72,
+      120
     ],
     "slot": "07:30",
     "metrics": {
@@ -41561,6 +41574,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 0,
+        "avg_watch_s": 5.0
+      },
+      {
+        "at": "2027-01-01T03:06:39+00:00",
+        "hours": 120,
+        "views": 272,
+        "reach": 237,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 5.0
       }
     ]
@@ -42592,7 +42616,7 @@
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 8.5,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -43047,7 +43071,8 @@
     "checked": [
       6,
       24,
-      48
+      48,
+      72
     ],
     "slot": "07:30",
     "metrics": {
@@ -43094,6 +43119,17 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 0,
+        "avg_watch_s": 5.8
+      },
+      {
+        "at": "2027-01-01T03:06:35+00:00",
+        "hours": 72,
+        "views": 146,
+        "reach": 127,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
         "avg_watch_s": 5.8
       }
     ]
@@ -43752,7 +43788,8 @@
     "posted_at": "2026-12-30T02:00:11+00:00",
     "checked": [
       6,
-      24
+      24,
+      48
     ],
     "slot": "07:30",
     "metrics": {
@@ -43788,6 +43825,17 @@
         "shares": 0,
         "saved": 2,
         "total_interactions": 7,
+        "avg_watch_s": 5.1
+      },
+      {
+        "at": "2027-01-01T03:06:33+00:00",
+        "hours": 48,
+        "views": 250,
+        "reach": 211,
+        "likes": 5,
+        "comments": 0,
+        "shares": 0,
+        "saved": 2,
         "avg_watch_s": 5.1
       }
     ]
@@ -44085,7 +44133,7 @@
       "shares": 1,
       "saved": 0,
       "avg_watch_s": 6.0,
-      "views_last_hour": 3
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -44369,18 +44417,19 @@
     "permalink": "https://www.instagram.com/reel/DhmA1P-Irdo/",
     "posted_at": "2026-12-31T02:00:10+00:00",
     "checked": [
-      6
+      6,
+      24
     ],
     "slot": "07:30",
     "metrics": {
-      "views": 236,
-      "reach": 188,
+      "views": 237,
+      "reach": 190,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "avg_watch_s": 6.7,
-      "views_last_hour": 5
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -44393,6 +44442,17 @@
         "shares": 0,
         "saved": 1,
         "avg_watch_s": 6.8
+      },
+      {
+        "at": "2027-01-01T03:06:31+00:00",
+        "hours": 24,
+        "views": 237,
+        "reach": 190,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "avg_watch_s": 6.7
       }
     ]
   },
@@ -44650,14 +44710,14 @@
     ],
     "slot": "10:30",
     "metrics": {
-      "views": 163,
-      "reach": 131,
+      "views": 166,
+      "reach": 133,
       "likes": 2,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 6.0,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -44800,14 +44860,14 @@
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 78,
-      "reach": 68,
+      "views": 90,
+      "reach": 77,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "avg_watch_s": 2.3,
-      "views_last_hour": 0
+      "avg_watch_s": 2.6,
+      "views_last_hour": 3
     },
     "history": [
       {
@@ -45027,6 +45087,254 @@
     "permalink": "https://www.instagram.com/reel/Dholi2-lhNz/",
     "posted_at": "2027-01-01T02:00:11+00:00",
     "checked": [],
-    "slot": "07:30"
+    "slot": "07:30",
+    "metrics": {
+      "views": 205,
+      "reach": 181,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "avg_watch_s": 6.0,
+      "views_last_hour": 0
+    }
+  },
+  {
+    "id": "20270101-035925-hinglish",
+    "created_at": "2027-01-01T04:04:48+00:00",
+    "language": "hinglish",
+    "topic": "unlock_aadhaar",
+    "hook_style": "question",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "style": "story3d",
+    "answer": "aadhaar_password",
+    "idea": "",
+    "plan_reason": "winner day: unlock_pdf has the best average score; proven formula slot; hook style: best so far; format: best so far; pace: best so far",
+    "title": "Pappu vs Aadhaar PDF Password",
+    "hook": "AADHAAR PDF PASSWORD = NAAM 4 + BIRTH YEAR",
+    "seconds": 13.8,
+    "script": {
+      "title": "Pappu vs Aadhaar PDF Password",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "AADHAAR PDF PASSWORD = NAAM 4 + BIRTH YEAR",
+          "emphasis": [
+            "NAAM 4",
+            "BIRTH YEAR"
+          ],
+          "voice": "आधार पासवर्ड? नाम के चार, बर्थ ईयर।",
+          "say": "Aadhaar password? Naam ke 4, birth year.",
+          "label": "11:58 PM",
+          "set": "night",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": -0.5,
+              "look": "camera",
+              "float": {
+                "text": "LOCKED!",
+                "color": "#ff5a66"
+              }
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "NAAM KE 4 + YYYY"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "SURESH KUMAR, 1990 = SURE1990",
+          "emphasis": [
+            "SURE1990"
+          ],
+          "voice": "सुरेश, उन्नीस सौ नब्बे? एस यू आर ई उन्नीस सौ नब्बे।",
+          "say": "Suresh, 1990? Likho SURE1990.",
+          "label": "EXAMPLE",
+          "set": "bedroom",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": -0.8,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "SURESH KUMAR, 1990 → SUR"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "AADHAAR NUMBER DAALA? GALAT!",
+          "emphasis": [
+            "GALAT"
+          ],
+          "voice": "पप्पू ने आधार नंबर ठोक दिया!",
+          "say": "Pappu ne Aadhaar number thok diya!",
+          "label": "PAPPU STYLE",
+          "set": "night",
+          "camera": "low",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "type",
+              "x": -0.6,
+              "look": "right",
+              "float": {
+                "text": "FULL POWER",
+                "color": "#ffb020"
+              }
+            },
+            {
+              "color": "grey",
+              "pose": "yell",
+              "x": 0.9,
+              "look": "left",
+              "tie": true
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "error",
+              "file": "eAadhaar.pdf",
+              "size": "1.1 MB",
+              "message": "Wrong password"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "PEHLE 4 LETTERS, CAPITAL MEIN",
+          "emphasis": [
+            "CAPITAL"
+          ],
+          "voice": "भैया... कैपिटल में लिखो!",
+          "say": "Bhaiya CAPITAL mein likho!",
+          "label": null,
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 1.05,
+              "look": "left"
+            },
+            {
+              "color": "orange",
+              "pose": "sad",
+              "x": 0.2,
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "eAadhaar.pdf",
+              "size": "1.1 MB",
+              "message": "PDF opened"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "UNLOCK AADHAAR PDF: DEVICE PE HI",
+          "emphasis": [
+            "UNLOCK"
+          ],
+          "voice": "आई लव डॉक्यूमेंट्स डॉट ए आई पे पासवर्ड हटाओ।",
+          "say": "ilovedocuments.ai pe password hatao.",
+          "label": "SHORTCUT",
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": -0.7,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "eAadhaar.pdf",
+              "size": "1.1 MB",
+              "message": "Password removed"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो, अंकल!",
+          "say": "Save kar lo, Uncle!",
+          "label": "NEXT MORNING",
+          "set": "office",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "phone",
+              "x": 0.2,
+              "look": "camera",
+              "tie": true,
+              "float": {
+                "text": "Kaise kiya",
+                "color": "#4a90e2"
+              }
+            },
+            {
+              "color": "orange",
+              "pose": "wave",
+              "x": 1.05,
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Aadhaar PDF password: naam ke pehle 4 letters CAPITAL mein + birth year. Save kar lo 📌\nAapke ghar ka Pappu kaun hai? Comment mein tag karo 😂\nilovedocuments.ai",
+      "hashtags": [
+        "#aadhaar",
+        "#eaadhaar",
+        "#aadhaarpdf",
+        "#pdftools",
+        "#sarkariform"
+      ]
+    },
+    "caption": "Aadhaar PDF password: naam ke pehle 4 letters CAPITAL mein + birth year. Save kar lo 📌\nAapke ghar ka Pappu kaun hai? Comment mein tag karo 😂\nilovedocuments.ai\n\n#aadhaar #eaadhaar #aadhaarpdf #pdftools #sarkariform",
+    "video": "20270101-035925-hinglish.mp4",
+    "media_id": "18063970271662918",
+    "permalink": "https://www.instagram.com/reel/Dho6X8iODC0/",
+    "posted_at": "2027-01-01T05:00:10+00:00",
+    "checked": [],
+    "slot": "10:30"
   }
 ]

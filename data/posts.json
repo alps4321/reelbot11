@@ -31935,7 +31935,7 @@
       "shares": 0,
       "saved": 7,
       "avg_watch_s": 9.3,
-      "views_last_hour": 1
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -41860,8 +41860,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 3,
-      "total_interactions": 12,
-      "avg_watch_s": 5.5
+      "avg_watch_s": 5.5,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -43377,8 +43377,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 1,
-      "avg_watch_s": 6.1
+      "avg_watch_s": 6.1,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -44114,8 +44114,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 2,
-      "avg_watch_s": 3.6
+      "avg_watch_s": 3.6,
+      "views_last_hour": 0
     },
     "history": [
       {
@@ -44768,8 +44768,8 @@
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 2,
-      "avg_watch_s": 5.9
+      "avg_watch_s": 5.9,
+      "views_last_hour": 1
     },
     "history": [
       {
@@ -44924,14 +44924,14 @@
     ],
     "slot": "16:30",
     "metrics": {
-      "views": 90,
-      "reach": 77,
+      "views": 92,
+      "reach": 80,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "avg_watch_s": 2.6,
-      "views_last_hour": 3
+      "views_last_hour": 2
     },
     "history": [
       {
@@ -45150,18 +45150,33 @@
     "media_id": "18121405442167599",
     "permalink": "https://www.instagram.com/reel/Dholi2-lhNz/",
     "posted_at": "2027-01-01T02:00:11+00:00",
-    "checked": [],
+    "checked": [
+      6
+    ],
     "slot": "07:30",
     "metrics": {
-      "views": 205,
-      "reach": 181,
+      "views": 239,
+      "reach": 209,
       "likes": 4,
       "comments": 0,
       "shares": 0,
-      "saved": 1,
+      "saved": 2,
       "avg_watch_s": 6.0,
-      "views_last_hour": 0
-    }
+      "views_last_hour": 34
+    },
+    "history": [
+      {
+        "at": "2027-01-01T09:56:27+00:00",
+        "hours": 6,
+        "views": 239,
+        "reach": 209,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 2,
+        "avg_watch_s": 6.0
+      }
+    ]
   },
   {
     "id": "20270101-035925-hinglish",
@@ -45399,6 +45414,149 @@
     "permalink": "https://www.instagram.com/reel/Dho6X8iODC0/",
     "posted_at": "2027-01-01T05:00:10+00:00",
     "checked": [],
-    "slot": "10:30"
+    "slot": "10:30",
+    "metrics": {
+      "views": 190,
+      "reach": 149,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "avg_watch_s": 7.4,
+      "views_last_hour": 0
+    }
+  },
+  {
+    "id": "20270101-095850-hinglish",
+    "created_at": "2027-01-01T10:02:16+00:00",
+    "language": "hinglish",
+    "topic": "jpg_to_pdf",
+    "hook_style": "number",
+    "format": "news",
+    "pace": "natural",
+    "distance": null,
+    "style": "phone",
+    "answer": null,
+    "idea": "Online applications for UP RTE Admission 2027-28 have begun",
+    "plan_reason": "winner day: unlock_pdf has the best average score; hook style: explore; format: new test; pace: best so far; news from Jagran Josh: UP RTE Admission 2027-28: Apply Online Begins; Check Application Date, Eligibility, Documents List & More",
+    "title": "UP RTE 2027-28: Online Apply Shuru",
+    "hook": "UP RTE 2027-28: Apply shuru, documents ready rakho",
+    "seconds": 12.3,
+    "script": {
+      "title": "UP RTE 2027-28: Online Apply Shuru",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "UP RTE 2027-28: Apply shuru, documents ready rakho",
+          "emphasis": [
+            "2027-28",
+            "Apply shuru"
+          ],
+          "voice": "यू पी आर टी ई ट्वेंटी सेवन ट्वेंटी एट, अप्लाई शुरू।",
+          "say": "UP RTE 2027-28 apply shuru.",
+          "phone": {
+            "app": "news",
+            "source": "Jagran Josh",
+            "headline": "UP RTE Admission 2027-28: Apply Online Begins; Check Application Date, Eligibility, Documents List & More",
+            "when": "1 h ago"
+          },
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "पोर्टल पर डेट, एलिजिबिलिटी, डॉक्यूमेंट्स देखो।",
+          "say": "Portal par date, eligibility, documents dekho.",
+          "phone": {
+            "app": "notes",
+            "title": "Official portal check karo",
+            "lines": [
+              "Last date aur eligibility",
+              "Documents list, phir documents ready"
+            ],
+            "example": "Apni list: 3 items (sample"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "अलग टिप... फ़ोटोज़ की एक पी डी एफ़ रखो।",
+          "say": "Alag tip photos ki ek PDF rakho.",
+          "phone": {
+            "app": "files",
+            "files": [
+              {
+                "name": "document-photo-1.jpg",
+                "size": "1.8 MB"
+              },
+              {
+                "name": "document-photo-2.jpg",
+                "size": "2.1 MB"
+              },
+              {
+                "name": "document-photo-3.jpg",
+                "size": "1.6 MB"
+              }
+            ],
+            "pick": 0
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "voice": "जे पी जी टू पी डी एफ़ से बनाओ।",
+          "say": "JPG to PDF se banao.",
+          "phone": {
+            "app": "site",
+            "tool": "JPG to PDF",
+            "action": "Convert to PDF",
+            "file": "document-photo-1.jpg",
+            "from": "3 photos",
+            "to": "1 PDF",
+            "out_file": "my-documents.pdf"
+          },
+          "screen": "",
+          "emphasis": [],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "बाद के लिए सेव करो।",
+          "say": "Baad ke liye save karo.",
+          "phone": {
+            "app": "notes",
+            "title": "Save karke rakho",
+            "lines": [
+              "Record ke liye: JPG to PDF",
+              "Upload format portal par confirm karo"
+            ],
+            "example": "ilovedocuments.ai"
+          },
+          "visual": null
+        }
+      ],
+      "caption": "Jagran Josh ke mutabik UP RTE Admission 2027-28 ke online application shuru ho gaye hain. Official portal par last date, eligibility aur documents list check karein; upload format bhi wahin confirm karein.\nDocuments list check kar li? Comment mein HAAN ya ABHI NAHI likho.\nPhotos se PDF: ilovedocuments.ai",
+      "hashtags": [
+        "#UPRTE",
+        "#RTEAdmission",
+        "#UPParents",
+        "#JPGtoPDF",
+        "#iLoveDocuments"
+      ]
+    },
+    "caption": "Jagran Josh ke mutabik UP RTE Admission 2027-28 ke online application shuru ho gaye hain. Official portal par last date, eligibility aur documents list check karein; upload format bhi wahin confirm karein.\nDocuments list check kar li? Comment mein HAAN ya ABHI NAHI likho.\nPhotos se PDF: ilovedocuments.ai\n\n#UPRTE #RTEAdmission #UPParents #JPGtoPDF #iLoveDocuments",
+    "video": "20270101-095850-hinglish.mp4",
+    "media_id": "18065461505592255",
+    "permalink": "https://www.instagram.com/reel/Dhpi2McQ2e-/",
+    "posted_at": "2027-01-01T11:00:10+00:00",
+    "checked": [],
+    "slot": "16:30"
   }
 ]

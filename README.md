@@ -1,11 +1,11 @@
 # Live reel stats
 
-Updated 01 Jan 2027, 03:27 PM India time (refreshed about every 5 minutes)
+Updated 01 Jan 2027, 04:26 PM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
 | 2027-01-01 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 190 | +0 | 7.4 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dho6X8iODC0/) |
-| 2027-01-01 | Share karne ke liye masked Aadhaar safer hai: sirf | 239 | +34 | 6.0 | 4 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dholi2-lhNz/) |
+| 2027-01-01 | Share karne ke liye masked Aadhaar safer hai: sirf | 240 | +35 | 6.0 | 4 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dholi2-lhNz/) |
 | 2026-12-31 | ITR miss ho gaya? Belated return ki last date 31 D | 92 | +2 | 2.6 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dhm-Xt2vkF9/) |
 | 2026-12-31 | HDFC NetBanking/app wale statement ka password = n | 167 | +1 | 5.9 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhmVlC6wNYr/) |
 | 2026-12-31 | e-PAN ka password PAN number nahi, DOB hai (DDMMYY | 237 | +0 | 6.7 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhmA1P-Irdo/) |

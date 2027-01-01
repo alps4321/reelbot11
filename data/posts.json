@@ -44822,5 +44822,211 @@
         "avg_watch_s": 2.3
       }
     ]
+  },
+  {
+    "id": "20270101-005852-hinglish",
+    "created_at": "2027-01-01T01:06:34+00:00",
+    "language": "hinglish",
+    "topic": "id_card_print",
+    "hook_style": "contrarian",
+    "format": "secret_answer",
+    "pace": "natural",
+    "distance": "near",
+    "style": "story3d",
+    "answer": "masked_aadhaar",
+    "idea": "You know your bank PDF's password, so why type it every single time?",
+    "plan_reason": "winner day: unlock_pdf has the best average score; proven formula slot; hook style: best so far; format: best so far; pace: best so far; idea from the niche scout",
+    "title": "Pappu Ka Marker Wala Masked Aadhaar",
+    "hook": "POORA NUMBER NAHI! XXXX-XXXX 1234 BHEJO",
+    "seconds": 12.4,
+    "script": {
+      "title": "Pappu Ka Marker Wala Masked Aadhaar",
+      "scenes": [
+        {
+          "kind": "hook",
+          "screen": "POORA NUMBER NAHI! XXXX-XXXX 1234 BHEJO",
+          "emphasis": [
+            "NAHI",
+            "XXXX-XXXX"
+          ],
+          "voice": "पूरा नंबर नहीं, मास्क्ड आधार भेजो!",
+          "say": "Poora number nahi, masked Aadhaar bhejo!",
+          "label": "11:58 AM",
+          "set": "office",
+          "camera": "push_in",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "phone",
+              "x": -0.6,
+              "look": "right"
+            },
+            {
+              "color": "purple",
+              "pose": "yell",
+              "x": 0.7,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "XXXX-XXXX 1234"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "FIRST 8 HIDDEN, LAST 4 VISIBLE",
+          "emphasis": [
+            "LAST 4"
+          ],
+          "voice": "सिर्फ़ लास्ट 4 डिजिट दिखते।",
+          "say": "Sirf last 4 digits dikhte.",
+          "label": null,
+          "set": "office",
+          "camera": "close",
+          "actors": [
+            {
+              "color": "purple",
+              "pose": "point",
+              "x": -0.5,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "text",
+              "text": "XXXX-XXXX 1234"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "e-AADHAAR DOWNLOAD: MASKED CHUNO",
+          "emphasis": [
+            "MASKED"
+          ],
+          "voice": "मार्कर नहीं! डाउनलोड में मास्क्ड चुनो।",
+          "say": "Marker nahi! Download mein masked chuno.",
+          "label": "PAPPU KA JUGAAD",
+          "set": "bedroom",
+          "camera": "high",
+          "actors": [
+            {
+              "color": "orange",
+              "pose": "panic",
+              "x": 0.2,
+              "look": "camera",
+              "float": {
+                "text": "GHIS GHIS!",
+                "color": "#ff5a66"
+              }
+            },
+            {
+              "color": "purple",
+              "pose": "talk",
+              "x": 1.05,
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "type": "panel",
+              "show": "success",
+              "file": "masked-aadhaar.pdf",
+              "size": "",
+              "message": "Masked copy"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "point",
+          "screen": "ID CARD PRINT: FRONT + BACK, EK A4",
+          "emphasis": [
+            "EK A4"
+          ],
+          "voice": "फ्रंट-बैक एक ए4 पे, आई डी कार्ड प्रिंट।",
+          "say": "Front-back ek A4 pe, ID Card Print.",
+          "label": null,
+          "set": "office",
+          "camera": "orbit",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "point",
+              "x": -0.7,
+              "look": "right",
+              "tie": true
+            },
+            {
+              "color": "orange",
+              "pose": "cheer",
+              "x": 0.7,
+              "look": "camera"
+            }
+          ],
+          "props": [
+            {
+              "type": "paper"
+            }
+          ],
+          "visual": null
+        },
+        {
+          "kind": "cta",
+          "screen": "Free. No sign-up. No watermark.",
+          "emphasis": [
+            "Free"
+          ],
+          "voice": "सेव कर लो, आई लव डॉक्यूमेंट्स डॉट ए आई।",
+          "say": "Save kar lo, ilovedocuments.ai.",
+          "label": "UNCLE, CHUPKE SE",
+          "set": "sunset",
+          "camera": "wide",
+          "actors": [
+            {
+              "color": "grey",
+              "pose": "phone",
+              "x": 0.2,
+              "look": "right",
+              "tie": true,
+              "float": {
+                "text": "Kaise kiya",
+                "color": "#ffd24a"
+              }
+            },
+            {
+              "color": "purple",
+              "pose": "wave",
+              "x": 1.05,
+              "look": "camera"
+            }
+          ],
+          "props": [],
+          "visual": null
+        }
+      ],
+      "caption": "Share karne ke liye masked Aadhaar safer hai: sirf last 4 digits dikhte hain. Save kar lo!\nAap Pappu wala marker jugaad karte ya Chinki wala tareeka? Comment karo 😄\nilovedocuments.ai",
+      "hashtags": [
+        "#MaskedAadhaar",
+        "#Aadhaar",
+        "#PDFTips",
+        "#IDCardPrint",
+        "#iLoveDocuments"
+      ]
+    },
+    "caption": "Share karne ke liye masked Aadhaar safer hai: sirf last 4 digits dikhte hain. Save kar lo!\nAap Pappu wala marker jugaad karte ya Chinki wala tareeka? Comment karo 😄\nilovedocuments.ai\n\n#MaskedAadhaar #Aadhaar #PDFTips #IDCardPrint #iLoveDocuments",
+    "video": "20270101-005852-hinglish.mp4",
+    "media_id": "18121405442167599",
+    "permalink": "https://www.instagram.com/reel/Dholi2-lhNz/",
+    "posted_at": "2027-01-01T02:00:11+00:00",
+    "checked": [],
+    "slot": "07:30"
   }
 ]

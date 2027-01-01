@@ -1,89 +1,5 @@
 [
   {
-    "at": "2026-12-26T10:35:20+00:00",
-    "permalink": "https://www.instagram.com/reel/DhZ7GiHxGCL/",
-    "why": "The caption offers good news to everyone who uses UPI, so a huge audience feels it affects their money, and it has the highest engagement rate in this set. This reading is from the caption and numbers only, as no speech or frames were available, and the creator's large following also helps reach.",
-    "hook_pattern": "Good news for everyone who uses [daily thing]",
-    "structure": [
-      "Name the affected group",
-      "Label it as good news",
-      "Ask viewers to follow for more updates"
-    ],
-    "visual": "Not available: no frames were provided.",
-    "speaking": "Not available: no speech was captured."
-  },
-  {
-    "at": "2026-12-26T10:35:20+00:00",
-    "permalink": "https://www.instagram.com/reel/DhYITB6RmXp/",
-    "why": "Real women speaking to a mic give first-hand proof, and two-line captions turn their answers into a simple 'dream to result' promise. Engagement is weak (0.4 per 1,000 followers), so borrow the structure with caution.",
-    "hook_pattern": "Before, [group] couldn't [big thing]; now they can",
-    "structure": [
-      "Contrast how things were before",
-      "A person states a big goal",
-      "Say support is now available",
-      "More people confirm the change",
-      "Captions sum up each point"
-    ],
-    "visual": "Handheld vox-pop interviews at an expo, a press mic in frame, thin white framing lines, a logo in the top corner, and large yellow and white two-line captions.",
-    "speaking": "Hindi mixed with English at 2.8 words per second, with few pauses (0.7 per 10 s, up to 1.5 s); earnest, conversational interview tone."
-  },
-  {
-    "at": "2026-12-26T10:35:20+00:00",
-    "permalink": "https://www.instagram.com/reel/DgSjnlMhzf3/",
-    "why": "It opens on a 'secret website' curiosity gap from the first second and then shows the real site while naming three concrete actions. Engagement is very low (0 likes on 1,540 views), so this is a pattern to test, not a proven winner.",
-    "hook_pattern": "Secret website you need to know for [task]",
-    "structure": [
-      "Secret-website hook",
-      "Say what you can find there",
-      "Show browsing by category",
-      "List the actions to take",
-      "One-word closer"
-    ],
-    "visual": "Cream background, a shushing emoji above a bold headline with one green word, then dark-mode screen recordings with one-word captions underneath.",
-    "speaking": "Brisk at 3.2 words per second with short, frequent pauses (4.4 per 10 s); flat explainer tone ending on a clipped one-word sign-off."
-  },
-  {
-    "at": "2026-12-26T10:35:20+00:00",
-    "permalink": "https://www.instagram.com/reel/DhBCZQGIwIa/",
-    "why": "The hook challenges the viewer to underrate the site, then answers with a relatable pain: hopping between many sites for small file tasks. Engagement is very low (8 likes on 1,006 views).",
-    "hook_pattern": "This [thing] is way more useful than you think",
-    "structure": [
-      "Underrated-site hook",
-      "Pain of visiting many sites",
-      "Choose a tool",
-      "Use it in the browser with no login",
-      "One-word closer"
-    ],
-    "visual": "Cream background, a skull-in-a-hat mascot above a bold headline with a green keyword, zooming screen recordings of a tool list and upload box, and one-word captions.",
-    "speaking": "Fast at 3.55 words per second with half-second pauses (3.7 per 10 s); plain, even delivery and a one-word finish."
-  },
-  {
-    "at": "2026-12-26T10:35:20+00:00",
-    "permalink": "https://www.instagram.com/reel/DhC6e4QxmKn/",
-    "why": "The caption calls out a specific self-image (people who over-direct every presentation), so those viewers feel seen and join in, with 49 comments. Only the caption and numbers were available.",
-    "hook_pattern": "For those of us who treat every [ordinary task] like [dramatic event]",
-    "structure": [
-      "Call out a relatable habit",
-      "Exaggerate it",
-      "Introduce the product as made for that person"
-    ],
-    "visual": "Not available: no frames were provided.",
-    "speaking": "Not available: no speech was captured."
-  },
-  {
-    "at": "2026-12-27T01:00:18+00:00",
-    "permalink": "https://www.instagram.com/reel/Dhakz1Qsl_r/",
-    "why": "The caption packs many concrete jobs into one numbered list, each a pain an office worker recognises. This is judged from the caption only, since no video or speech was available, and the 99 comments may reflect a comment prompt that the cut-off caption does not show.",
-    "hook_pattern": "'N things [tool] can do for you that you still do by hand'",
-    "structure": [
-      "Numbered list of jobs",
-      "Each item is a verb plus a pain",
-      "Items move from simple fixes to bigger analysis"
-    ],
-    "visual": "Not available (no video or frames).",
-    "speaking": "Not available (no speech)."
-  },
-  {
     "at": "2026-12-27T01:00:18+00:00",
     "permalink": "https://www.instagram.com/reel/DhavgBTMOxG/",
     "why": "The caption teases that one small change makes a big difference, which invites viewers to watch for what changes. Its engagement is modest and no video was available, so this is a weak signal.",
@@ -794,5 +710,77 @@
     ],
     "visual": "White text on black, then a title over aerial forest and train footage, then a satellite-style map with coloured route lines and rounded photo cards labelled with state and project.",
     "speaking": "Not observed: no speech available. The on-screen text is short and punchy, one idea per card."
+  },
+  {
+    "at": "2027-01-01T00:57:32+00:00",
+    "permalink": "https://www.instagram.com/reel/DhnQKoDOSCO/",
+    "why": "Judging from the caption only, a warning against something the audience wants to do, tied to the current year and with the reason withheld, creates a strong curiosity gap. At 8.5 engagement per 1,000 followers it is far ahead of the rest, though the video was unavailable, so the cause can't be confi",
+    "hook_pattern": "Don't do [thing you're excited about] in [year]. Here's why",
+    "structure": [
+      "Caption hook: a warning with the year in it",
+      "The reason is held back as an open question",
+      "Follow prompt",
+      "Event date, venue and ticket details, which suggests the hook leads into a promotion"
+    ],
+    "visual": "Not observable: no video or frames available.",
+    "speaking": "Not observable: no speech available. The caption is in Telugu mixed with English words."
+  },
+  {
+    "at": "2027-01-01T00:57:32+00:00",
+    "permalink": "https://www.instagram.com/reel/DhoAMRUM8Wc/",
+    "why": "The caption attacks a painful way of working and gives copyable prompts that are worth saving. Comments are high relative to likes (35 to 61), probably because of the comment-a-word request, while overall engagement stays low at 0.6 per 1,000.",
+    "hook_pattern": "Stop doing [task] the hard way",
+    "structure": [
+      "Call out the hard way",
+      "Comment request (we do not copy this)",
+      "Numbered steps, each with a ready-to-use prompt"
+    ],
+    "visual": "Not observable: no video or frames available.",
+    "speaking": "Not observable: no speech available."
+  },
+  {
+    "at": "2027-01-01T00:57:32+00:00",
+    "permalink": "https://www.instagram.com/reel/DhnWdD3s__G/",
+    "why": "Judging from the caption, it teaches one small, named feature that saves time, so the payoff is clear at once. Reach and engagement were modest (0.4 per 1,000), so treat it as a weak signal.",
+    "hook_pattern": "[Feature name]: let it do the work in seconds",
+    "structure": [
+      "Name one feature",
+      "Promise time saved",
+      "Follow prompt for more tips"
+    ],
+    "visual": "Not observable: no video or frames available.",
+    "speaking": "Not observable: no speech available."
+  },
+  {
+    "at": "2027-01-01T00:57:32+00:00",
+    "permalink": "https://www.instagram.com/reel/DhnVqbHh0vZ/",
+    "why": "It starts speaking immediately, names a very well-known figure in the first seconds and ends on a large, simple number (half the population, half of GDP). Engagement is low at 0.4 per 1,000, so its views likely owe much to the account's size.",
+    "hook_pattern": "Can [group or change] unlock a bigger [outcome]?",
+    "structure": [
+      "Opening claim naming a prominent leader",
+      "Examples as proof: a forum address, a summit, a reservation law",
+      "Population statistic",
+      "Payoff linking it to GDP"
+    ],
+    "visual": "Podcast clip with a split screen of guest and host and name labels, cut with event footage, short phrase captions at the bottom and a logo in the top corner.",
+    "speaking": "Steady, fairly brisk 2.76 words per second with about 1.5 half-second pauses every 10 seconds; formal, confident interview tone with no delayed start."
+  },
+  {
+    "at": "2027-01-01T00:57:32+00:00",
+    "permalink": "https://www.instagram.com/reel/DhkSaaLtswh/",
+    "why": "Cannot be assessed: there is no caption, speech or video, and engagement is low at 0.5 per 1,000.",
+    "hook_pattern": "Not observable",
+    "structure": [],
+    "visual": "Not observable: no video or frames available.",
+    "speaking": "Not observable: no speech available."
+  },
+  {
+    "at": "2027-01-01T00:57:32+00:00",
+    "permalink": "https://www.instagram.com/reel/DhhiAFPhLrw/",
+    "why": "Cannot be assessed: there is no caption, speech or video, and engagement is low at 0.5 per 1,000.",
+    "hook_pattern": "Not observable",
+    "structure": [],
+    "visual": "Not observable: no video or frames available.",
+    "speaking": "Not observable: no speech available."
   }
 ]

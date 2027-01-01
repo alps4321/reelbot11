@@ -1,23 +1,5 @@
 {
   "learned": {
-    "senior_junior_banter": {
-      "description": "Tell a friendly back-and-forth where a senior asks a student small, playful questions, and one answer reveals a file problem that the narrator then solves on screen. Keep the narrator speaking between the lines of dialogue.",
-      "from": "https://www.instagram.com/reel/DhfGOH2OxkB/",
-      "hook_pattern": "A light-hearted chat between a big name and young achievers",
-      "added": "2026-12-29T00:59:03+00:00"
-    },
-    "stop_doing_it_by_hand": {
-      "description": "Open on a character struggling through a slow manual chore while the narrator tells them to stop, then replay the same chore done in a few clear steps with the time saved on a panel.",
-      "from": "https://www.instagram.com/reel/DhgxQ1is4Rm/",
-      "hook_pattern": "Stop doing [boring task] by hand",
-      "added": "2026-12-29T11:36:56+00:00"
-    },
-    "year_report_card": {
-      "description": "Have one character ask how their year of paperwork went, then have the narrator walk them through a new scene for each task, each with one highlighted result on a panel, ending on the biggest win.",
-      "from": "https://www.instagram.com/reel/DhhtpFyuzA0/",
-      "hook_pattern": "Bro, how has [big topic] been doing this year?",
-      "added": "2026-12-29T11:36:56+00:00"
-    },
     "proud_but_puzzling": {
       "description": "Have the narrator open with something the character is good at, reveal the odd thing they still get stuck on, then act out the fix.",
       "from": "https://www.instagram.com/reel/DhdHGy9BR9H/",
@@ -59,6 +41,24 @@
       "from": "https://www.instagram.com/reel/DhmW7ISRyGB/",
       "hook_pattern": "Wake up, [friendly nickname]! [Year]'s [topic] highlights just dropped",
       "added": "2026-12-31T11:30:43+00:00"
+    },
+    "dont_do_this_yet": {
+      "description": "Open with the narrator warning a character not to do an everyday task yet, hold back the reason while they are about to hit submit, then reveal the file problem and fix it with one tool.",
+      "from": "https://www.instagram.com/reel/DhnQKoDOSCO/",
+      "hook_pattern": "Don't do [thing you're excited about] in [year]. Here's why",
+      "added": "2027-01-01T00:57:32+00:00"
+    },
+    "one_trick_demo": {
+      "description": "Tell a tiny story around exactly one tool: the narrator names the trick, a character uses it once, and a panel shows the before and after.",
+      "from": "https://www.instagram.com/reel/DhnWdD3s__G/",
+      "hook_pattern": "[Feature name]: let it do the work in seconds",
+      "added": "2027-01-01T00:57:32+00:00"
+    },
+    "claim_proof_number": {
+      "description": "Have the narrator open with a bold claim about a character's file problem, show two or three quick proofs in panels, and close on one big number such as the size before and after.",
+      "from": "https://www.instagram.com/reel/DhnVqbHh0vZ/",
+      "hook_pattern": "Can [group or change] unlock a bigger [outcome]?",
+      "added": "2027-01-01T00:57:32+00:00"
     }
   }
 }

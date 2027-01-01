@@ -1,12 +1,6 @@
 {
   "samples": [
     {
-      "wps": 2.81,
-      "pause_s": 0.62,
-      "lang": "en",
-      "per_k": 1.8
-    },
-    {
       "wps": 3.38,
       "pause_s": 0.44,
       "lang": "en",
@@ -239,10 +233,16 @@
       "pause_s": 0.54,
       "lang": "en",
       "per_k": 0.8
+    },
+    {
+      "wps": 2.76,
+      "pause_s": 0.5,
+      "lang": "en",
+      "per_k": 0.4
     }
   ],
-  "notes": "No speech was available for any of these reels, so their pace, pauses and emphasis cannot be judged. As our own suggestion rather than an observed pattern: open with a quick question, pause briefly before the fix, and stress the problem word and the site name.",
-  "updated": "2026-12-31T11:30:43+00:00",
-  "words_per_second": 2.76,
-  "pause_s": 0.54
+  "notes": "Only one reel had usable speech: it starts at 0.0 s, holds a brisk 2.76 words per second and takes short 0.5 s pauses about 1.5 times per 10 seconds, in a confident, formal tone. For our narration, start instantly and keep that pace; placing a pause before the reveal and stressing the key number is our suggestion, as emphasis could not be judged from the transcript.",
+  "updated": "2027-01-01T00:57:32+00:00",
+  "words_per_second": 2.77,
+  "pause_s": 0.47
 }

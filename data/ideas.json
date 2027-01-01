@@ -1,65 +1,5 @@
 [
   {
-    "tool": "compress_pdf_kb",
-    "format": "festive_wish_lesson",
-    "hook_en": "Merry Christmas! Gift your stuck friend a smaller PDF.",
-    "hook_hinglish": "Merry Christmas! Atke hue dost ko ek chhoti PDF gift karo.",
-    "angle": "One friend is missing the party over a 'file too large' error, and the other compresses the PDF as a Christmas gift.",
-    "from": "https://www.instagram.com/reel/DhW09jKu7p6/",
-    "added": "2026-12-25T11:02:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "secret_answer",
-    "hook_en": "Your Aadhaar PDF is asking for a password you already know.",
-    "hook_hinglish": "Aadhaar PDF jo password maang rahi hai, woh tumhe pehle se pata hai.",
-    "angle": "A character guesses wrong, learns it is the first four letters of the name in capitals plus birth year, then saves an unlocked copy of their own Aadhaar.",
-    "from": "https://www.instagram.com/reel/DhWw4wZlv2W/",
-    "added": "2026-12-25T11:02:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "three_verb_demo",
-    "hook_en": "Five marksheets, one upload box. Now what?",
-    "hook_hinglish": "Paanch marksheet, upload box sirf ek. Ab kya?",
-    "angle": "A student adds the files, arranges them in order and downloads one combined PDF.",
-    "from": "https://www.instagram.com/reel/Dgc0Hu7hzI-/",
-    "added": "2026-12-25T11:02:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "jpg_to_pdf",
-    "format": "season_meets_task",
-    "hook_en": "Holiday mode on, and the form suddenly wants a PDF.",
-    "hook_hinglish": "Chhutti ka mood on tha, aur form ne PDF maang li.",
-    "angle": "A student at a Christmas gathering has only phone photos of certificates, turns them into one PDF and gets back to the cake.",
-    "from": "https://www.instagram.com/reel/DhWw4wZlv2W/",
-    "added": "2026-12-25T11:02:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "passport_photo",
-    "format": "deadline_story",
-    "hook_en": "Studio shut for the holiday, form still open. Photo?",
-    "hook_hinglish": "Holiday pe studio band, form khula hai. Photo kahan se?",
-    "angle": "A job seeker finds the photo studio closed and makes a passport-size photo from a phone picture before submitting.",
-    "from": "https://www.instagram.com/reel/DhVbcOUPxy4/",
-    "added": "2026-12-25T11:02:22+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "bad_news_good_news",
-    "hook_en": "Your e-Aadhaar is downloaded. So why won't it open?",
-    "hook_hinglish": "e-Aadhaar download ho gaya, par khul kyun nahi raha?",
-    "angle": "A student hits a password box minutes before submitting; the narrator explains the password (first four letters of the name in capitals plus birth year), then shows the student using it to save an unlocked copy.",
-    "from": "https://www.instagram.com/reel/DhXujKHOAH4/",
-    "added": "2026-12-26T00:58:23+00:00",
-    "used": 0
-  },
-  {
     "tool": "resize_signature_kb",
     "format": "deadline_story",
     "hook_en": "Is your signature file actually ready for that form?",
@@ -797,6 +737,66 @@
     "angle": "As the countdown to midnight runs, a student gathers scattered marksheets and certificates and merges them into one ready application PDF.",
     "from": "https://www.instagram.com/reel/DhmUet6GdNR/",
     "added": "2026-12-31T11:30:43+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "dont_do_this_yet",
+    "hook_en": "Don't submit your first form of 2027 until you check this one number",
+    "hook_hinglish": "2027 ka pehla form submit mat karna, pehle yeh ek number check karo",
+    "angle": "A student is about to hit submit when the narrator stops them: the form asks for a 20-50 KB photo and theirs is far bigger, so they resize it and it goes through.",
+    "from": "https://www.instagram.com/reel/DhnQKoDOSCO/",
+    "added": "2027-01-01T00:57:32+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "costly_mistake_warning",
+    "hook_en": "Your signature can be perfect and your form can still reject it",
+    "hook_hinglish": "Signature ekdum sahi hai, phir bhi form reject kar sakta hai",
+    "angle": "A job seeker keeps re-signing on paper, until they learn the problem is the file size and bring it into the 10-20 KB range the form asks for.",
+    "from": "https://www.instagram.com/reel/DhnQKoDOSCO/",
+    "added": "2027-01-01T00:57:32+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "stop_doing_it_by_hand",
+    "hook_en": "Still sending your marksheets as five separate files?",
+    "hook_hinglish": "Abhi bhi marksheets paanch alag files mein bhej rahe ho?",
+    "angle": "A fresher juggles five attachments for one upload slot, then merges them in order into a single PDF.",
+    "from": "https://www.instagram.com/reel/DhoAMRUM8Wc/",
+    "added": "2027-01-01T00:57:32+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "claim_proof_number",
+    "hook_en": "One number can block your whole application",
+    "hook_hinglish": "Ek number tumhari poori application rok sakta hai",
+    "angle": "An upload fails three times, the panel reveals the PDF is over the form's limit, and compressing it ends on a big before-and-after size.",
+    "from": "https://www.instagram.com/reel/DhnVqbHh0vZ/",
+    "added": "2027-01-01T00:57:32+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "one_trick_demo",
+    "hook_en": "Your Aadhaar PDF asks for a password you never made",
+    "hook_hinglish": "Aadhaar PDF woh password maang raha hai jo tumne banaya hi nahi",
+    "angle": "A student is stuck at the password box, learns it is the first four letters of the name in capitals plus birth year, and unlocks their own file for an upload.",
+    "from": "https://www.instagram.com/reel/DhnWdD3s__G/",
+    "added": "2027-01-01T00:57:32+00:00",
+    "used": 0
+  },
+  {
+    "tool": "bank_statement_excel",
+    "format": "boss_junior",
+    "hook_en": "Please don't type that bank statement into Excel row by row",
+    "hook_hinglish": "Bank statement ko Excel mein ek-ek row type mat karo yaar",
+    "angle": "A new intern starts typing a long statement by hand as the deadline nears, and a senior shows them how to convert it and then check the rows.",
+    "from": "https://www.instagram.com/reel/DhoAMRUM8Wc/",
+    "added": "2027-01-01T00:57:32+00:00",
     "used": 0
   }
 ]

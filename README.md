@@ -1,12 +1,13 @@
 # Live reel stats
 
-Updated 01 Jan 2027, 03:58 AM India time (refreshed about every 5 minutes)
+Updated 01 Jan 2027, 08:36 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-31 | ITR miss ho gaya? Belated return ki last date 31 D | 87 | +9 | 2.7 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dhm-Xt2vkF9/) |
-| 2026-12-31 | HDFC NetBanking/app wale statement ka password = n | 166 | +3 | 6.0 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhmVlC6wNYr/) |
-| 2026-12-31 | e-PAN ka password PAN number nahi, DOB hai (DDMMYY | 237 | +1 | 6.7 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhmA1P-Irdo/) |
+| 2027-01-01 | Share karne ke liye masked Aadhaar safer hai: sirf | 205 | +0 | 6.0 | 4 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dholi2-lhNz/) |
+| 2026-12-31 | ITR miss ho gaya? Belated return ki last date 31 D | 90 | +3 | 2.6 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dhm-Xt2vkF9/) |
+| 2026-12-31 | HDFC NetBanking/app wale statement ka password = n | 166 | +0 | 6.0 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhmVlC6wNYr/) |
+| 2026-12-31 | e-PAN ka password PAN number nahi, DOB hai (DDMMYY | 237 | +0 | 6.7 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhmA1P-Irdo/) |
 | 2026-12-30 | Aadhaar email update: app se abhi FREE, 1 January  | 441 | +0 | 6.0 | 2 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/DhkYkdRQE4z/) |
 | 2026-12-30 | Aadhaar PDF password = naam ke pehle 4 letters CAP | 259 | +0 | 3.6 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhjwSkXJEcu/) |
 | 2026-12-30 | Aadhaar ka print out nakli nahi hota. UIDAI ke his | 250 | +0 | 5.1 | 5 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dhjb9rlOpeS/) |
@@ -53,4 +54,3 @@ Updated 01 Jan 2027, 03:58 AM India time (refreshed about every 5 minutes)
 | 2026-12-16 | HDFC NetBanking/app statement ka password = numeri | 188 | +0 | 7.2 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dg_tuUuAVDZ/) |
 | 2026-12-16 | e-PAN ka password = DOB in DDMMYYYY. 15 Aug 1990 - | 1620 | +1 | 9.3 | 7 | 0 | 0 | 7 | [open](https://www.instagram.com/reel/Dg_Y0X-Tnll/) |
 | 2026-12-15 | NTA ne CUET PG 2027 candidates ke liye advisory ni | 165 | +0 | 5.1 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg9yCeFJ7Hu/) |
-| 2026-12-15 | Aadhaar PDF ka password: naam ke pehle 4 letters C | 326 | +0 | 5.5 | 3 | 0 | 1 | 2 | [open](https://www.instagram.com/reel/Dg9Ip8hBIu9/) |

@@ -1,25 +1,23 @@
 {
   "hinglish": {
-    "measured": 109,
-    "updated": "2027-01-01T09:58:12+00:00",
+    "measured": 110,
+    "updated": "2027-01-02T00:58:13+00:00",
     "keep": [
-      "Lead with Aadhaar or e-PAN confusions (PDF password, printout validity, masked Aadhaar): the top 14 reels are all in these topics. Many weak reels use them too, so the topic alone does not guarantee reach.",
-      "Use a question or myth-correcting hook that names the document in plain words, e.g. 'Aadhaar printout nakli nahi hota' or 'e-PAN PDF ka password kya hai?'. Both styles reach the top, and neither is shown to beat the other.",
-      "Give one specific answer the viewer may need again, in the secret_answer format. Several top reels got 17–24 saves, though this format also has many weak reels.",
-      "Aim to hold viewers for 8 seconds or more: most of the top 14 average 8–10s (range 7.0–10.2). This is a link with reach, not proof of cause.",
-      "Make most videos about 13–23s, where most of the leaders with a recorded length sit. Length alone does not separate winners from losers."
+      "Use evergreen document pain points: e-PAN password, Aadhaar PDF password, and Aadhaar print or masking doubts. The top 14 reels are all on these, though many weak reels are too, so the topic alone does not guarantee reach.",
+      "Give one concrete answer to one doubt (secret_answer). All of the top 14 use it, but it is also common among weak reels and other formats have few posts, so its advantage is unproven.",
+      "Open with a short, specific question or myth correction naming the document, such as 'Aadhaar printout nakli nahi hota' or 'e-PAN PDF ka password kya hai?'. Both styles appear at the top, and neither is a proven winner.",
+      "Hold viewers for about 7 seconds or more. The top 14 average 7.0–10.2s watched. This goes with high reach but is not proven to cause it."
     ],
     "avoid": [
-      "News or deadline reels about exams, jobs, admissions and schemes: every news-format reel scored 389 or less, and many held viewers for under 4s.",
-      "Hooks built as an announcement with dates or post counts, such as 'UIIC ASSISTANT: 400 POSTS' or 'CUET PG 2027: 11 JAN TAK APPLY' (about 1–2s average watch).",
-      "HDFC statement password reels in their current form: all but one scored 311 or less. The one at 1029 shows the topic can occasionally travel.",
-      "Putting the full answer or formula in the hook (e.g. 'SURE1990', 'PASSWORD = CUSTOMER ID'): these often held only 5–6s and got few saves. There are exceptions, such as 'NAAM NAHI! e-PAN PASSWORD = DOB' at 2101.",
-      "Generic tool how-tos such as image to one PDF or PDF table to Excel: the few tried scored under 100 with about 3.5s watch. The sample is too small to rule them out."
+      "News, deadline, job and exam-form announcements (KVS, IGNOU, MPPSC, UIIC, CUET, Bihar DElEd, Kamal Yojana). Most score under 200, and many are watched for only 0.4–3.5s.",
+      "Hooks that lead with a scheme, organisation, post count or date instead of the viewer's own problem, such as 'UIIC ASSISTANT: 400 POSTS' or 'CUET PG 2027: 11 JAN TAK APPLY'.",
+      "Relying on more HDFC statement password variants. Apart from one at 1029, they all score about 311 or lower, so changing the wording has not lifted them.",
+      "Treating a winning hook as repeatable by itself. Near-identical e-PAN question hooks range from 184 to 2056, so something not captured here, possibly timing or distribution, matters."
     ],
     "next_tests": [
-      "Hook reveal test: make 4 pairs of Aadhaar and e-PAN password reels with identical body, length and posting slot, changing only the hook (question with answer withheld vs answer shown in the first frame). Compare average watch, saves per reach and reach at 72 hours.",
-      "Repeatability test: repost the 'Aadhaar printout nakli nahi hota' script 3 times on different days and times with no other change. Identical hooks have ranged widely (e-PAN question: 299 to 2006), so this measures how much is distribution luck before crediting any wording.",
-      "New-topic test: make 5 secret_answer reels on other everyday document confusions (e.g. PAN–Aadhaar link status, DigiLocker copy validity, another bank's statement password), with a 15–20s length. Judge them on median reach and average watch against the Aadhaar and e-PAN reels."
+      "Post 6 reels in pairs on e-PAN and Aadhaar doubts: question hook against myth-correction hook, with the same answer, visuals, 17–22s length and time slot on comparable days. Compare views, average watch and saves at 72 hours.",
+      "Post 4 compress-PDF or PDF-to-Word reels built around a specific failure, such as a form rejecting an oversized file. The best single posts here scored 1293 and 1237, which is too few to call either topic a winner.",
+      "Take 3 document-task news items and open each with the viewer's problem ('Form mein photo reject ho rahi hai?'), putting the exam name and deadline later. Check whether average watch rises above the 1.4–3.5s seen on many news reels."
     ]
   },
   "english": {

@@ -1,6 +1,6 @@
 # ReelBot report
 
-Updated 2027-01-02T11:02:55+00:00
+Updated 2027-01-02T16:41:53+00:00
 
 Reels made: 160. Posted: 148. Measured: 146.
 
@@ -203,6 +203,7 @@ Reels made: 160. Posted: 148. Measured: 146.
 
 | date | lang | topic | format | hook | views | watch s | likes | comments | shares | saves | score | link |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2027-01-02 | hinglish | resize_photo_kb | news | UP POLICE SI 2027: TIME SE APPLY KARO |  |  |  |  |  |  |  | [open](https://www.instagram.com/reel/DhsIeSBvjUF/) |
 | 2027-01-02 | hinglish | unlock_pdf | secret_answer | BIRTH DATE HI e-PAN PASSWORD HAI | 274 | 8.2 | 2 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhrfI9KpMnD/) |
 | 2027-01-02 | hinglish | id_card_print | secret_answer | PVC ZAROORI NAHI! e-AADHAAR PRINTOUT VALID | 169 | 5.3 | 0 | 0 | 0 | 0 |  | [open](https://www.instagram.com/reel/DhrKOLrxz-Q/) |
 | 2027-01-01 | hinglish | jpg_to_pdf | news | UP RTE 2027-28: Apply shuru, documents ready rakho | 94 | 1.8 | 0 | 0 | 0 | 0 | 61 | [open](https://www.instagram.com/reel/Dhpi2McQ2e-/) |

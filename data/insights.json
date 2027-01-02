@@ -1,72 +1,5 @@
 [
   {
-    "at": "2026-12-27T01:00:18+00:00",
-    "permalink": "https://www.instagram.com/reel/DhaIZJcxBtx/",
-    "why": "It opens on a close-up mid-speech with a punchy quoted line in large captions, timed to Veer Baal Diwas, so emotion and relevance arrive together. The very large account and the national occasion probably account for much of the reach.",
-    "hook_pattern": "Open cold on a defiant quoted line, then reveal who said it and why it matters today",
-    "structure": [
-      "Quoted line as cold open",
-      "Tight close-up with word-by-word captions",
-      "Cut to a respectful gesture",
-      "Illustrated reveal of the people in the story",
-      "Call for every child to know the story"
-    ],
-    "visual": "Tight speaker close-ups on a pale background, large white and yellow Hindi captions in the lower third, then ceremony footage and a painted illustration.",
-    "speaking": "Slow and solemn at about 1.8 words per second, with short, infrequent pauses; the first words come at 7.3 s."
-  },
-  {
-    "at": "2026-12-27T01:00:18+00:00",
-    "permalink": "https://www.instagram.com/reel/DharNOuu8KK/",
-    "why": "A cinematic opening about broken promises sets up a contradiction, then each promise is shown with a clear 'DELIVERED' stamp. The repeated card layout makes proof easy to scan and builds anticipation for the next item.",
-    "hook_pattern": "'Everyone promises [X]. Here is what actually got done.'",
-    "structure": [
-      "Cinematic line about empty promises",
-      "Text card that flips the expectation",
-      "Title card naming the payoff",
-      "The promise, shown as a quote",
-      "'DELIVERED' stamp with supporting proof",
-      "Repeat for the next promise"
-    ],
-    "visual": "Dark film-like clip, then bold yellow and white text on a grid, then a split card with the promise on top, a stamp in the middle and a written summary below.",
-    "speaking": "Measured, speech-style delivery at about 1.9 words per second with long pauses of about 1.8 s; speech starts at 12 s, after the visual setup."
-  },
-  {
-    "at": "2026-12-27T01:00:18+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgw2jwKxkX2/",
-    "why": "There is not enough to tell: there is no caption, speech or video, and engagement is low.",
-    "hook_pattern": "Not available",
-    "structure": [],
-    "visual": "Not available.",
-    "speaking": "Not available."
-  },
-  {
-    "at": "2026-12-27T01:00:18+00:00",
-    "permalink": "https://www.instagram.com/reel/DgcfQiApQug/",
-    "why": "The caption links a good deed to a money benefit, a useful surprise, but the reel got only 100 views, so it is not proof the pattern works.",
-    "hook_pattern": "'[Something you already do] can also save you [money or time]'",
-    "structure": [
-      "Surprising benefit",
-      "Rule that grants it",
-      "Checklist of conditions"
-    ],
-    "visual": "Not available (no video or frames).",
-    "speaking": "Not available (no speech)."
-  },
-  {
-    "at": "2026-12-27T10:42:49+00:00",
-    "permalink": "https://www.instagram.com/reel/DhcYb5luEa5/",
-    "why": "A fixed date plus a small, countable list creates loss fear that is easy to act on and worth saving or sharing; it has by far the highest engagement here (17.3 per 1,000 followers). No video or speech was available, so this is read from the caption and numbers only.",
-    "hook_pattern": "Don't forget to do these N things before [date]",
-    "structure": [
-      "Name the deadline",
-      "Say there are exactly 3 tasks",
-      "Likely one beat per task (the hashtags suggest Aadhaar, Gmail and banks)",
-      "Ask viewers to follow for more useful reels (from the caption)"
-    ],
-    "visual": "Not available: no video or frames for this reel.",
-    "speaking": "Not available: no speech captured. The caption is in Telugu, direct and urgent."
-  },
-  {
     "at": "2026-12-27T10:42:49+00:00",
     "permalink": "https://www.instagram.com/reel/DhXfYJrRRzf/",
     "why": "The relatable 'me trying to explain' opener leads into a question that stays on screen while the pictures change, so viewers keep watching to see the next moment. Engagement is modest (1.0 per 1,000 followers).",
@@ -784,5 +717,63 @@
     ],
     "visual": "Vertical street interviews with cut-out speakers and red or white outlines, a branded mic, a corner logo, black backgrounds, large red and cream captions, and letterboxed archive footage. One of the s",
     "speaking": "The transcript covers only 5.3 seconds of Hindi at about 2.3 words per second with no measurable pauses, starting almost immediately. It is too garbled to judge tone or emphasis reliably."
+  },
+  {
+    "at": "2027-01-02T01:01:35+00:00",
+    "permalink": "https://www.instagram.com/reel/DhqFRTJhYJH/",
+    "why": "Newborn cheetah cubs are instantly watchable, and a fixed headline plus a fixed fact line explain the whole story even on mute. It is also timely New Year good news with one concrete number, and the publisher's large following probably helps.",
+    "hook_pattern": "Looks like [new year or moment] started on a [playful pun] at [place]!",
+    "structure": [
+      "Playful headline tying the news to the New Year, on screen from the first frame",
+      "Footage of the mother and cubs holds attention with no scene change in the sampled frames",
+      "Fixed lower caption gives the fact and the updated total",
+      "Closer view of the mother and cubs near the end"
+    ],
+    "visual": "Black vertical canvas, yellow serif headline above real wildlife footage, white two-line fact caption below, small logo at top right.",
+    "speaking": "No narration evident. The transcript reads like a French song used as audio (possibly mis-transcribed), so its pace and pauses say nothing about speaking technique."
+  },
+  {
+    "at": "2027-01-02T01:01:35+00:00",
+    "permalink": "https://www.instagram.com/reel/Dhp-d_jhxQY/",
+    "why": "It packages several national updates as the 'opening scene' of the new year, with fast collage transitions and one-word captions. Engagement is far lower than the cheetah reel's, and the first transcribed word comes at 26 s, so treat it as a weaker model.",
+    "hook_pattern": "If this is the opening scene of [year], [excited reaction]",
+    "structure": [
+      "Cold open on a seated speaker gesturing",
+      "Collage montage with large title lettering",
+      "One update after another with single-word captions",
+      "A question about the past year appears on screen in a sampled frame"
+    ],
+    "visual": "Neon blue and purple frame, torn-paper collage, archival and landscape footage, small centred one-word serif captions.",
+    "speaking": "Hindi at about 2.3 words/s with few but long pauses (about 1.2 s). The transcript is too garbled to judge tone or emphasis."
+  },
+  {
+    "at": "2027-01-02T01:01:35+00:00",
+    "permalink": "https://www.instagram.com/reel/Dhq7_rls2bH/",
+    "why": "Only the caption was available: it frames a small Excel trick as a space-saving win. With 37 likes on 5850 views, there is no strong evidence that it works.",
+    "hook_pattern": "Your [files] just [did something fun] to save [resource]",
+    "structure": [
+      "Caption names the payoff: fit more into less space",
+      "Caption asks viewers to follow for more tips"
+    ],
+    "visual": "Not available.",
+    "speaking": "Not available."
+  },
+  {
+    "at": "2027-01-02T01:01:35+00:00",
+    "permalink": "https://www.instagram.com/reel/DhhpmypgXtG/",
+    "why": "No evidence that it works: 3 likes on 148 views, with no caption, speech or video to study.",
+    "hook_pattern": "Not available",
+    "structure": [],
+    "visual": "Not available.",
+    "speaking": "Not available."
+  },
+  {
+    "at": "2027-01-02T01:01:35+00:00",
+    "permalink": "https://www.instagram.com/reel/DhhFyo6hl_d/",
+    "why": "No evidence that it works: 4 likes on 197 views, with no caption, speech or video to study.",
+    "hook_pattern": "Not available",
+    "structure": [],
+    "visual": "Not available.",
+    "speaking": "Not available."
   }
 ]

@@ -1,18 +1,6 @@
 {
   "samples": [
     {
-      "wps": 2.39,
-      "pause_s": 0.87,
-      "lang": "en",
-      "per_k": 2.9
-    },
-    {
-      "wps": 3.14,
-      "pause_s": 0.47,
-      "lang": "en",
-      "per_k": 3.7
-    },
-    {
       "wps": 2.47,
       "pause_s": 0.39,
       "lang": "en",
@@ -239,10 +227,22 @@
       "pause_s": 0.0,
       "lang": "hi",
       "per_k": 0.1
+    },
+    {
+      "wps": 2.95,
+      "pause_s": 0.84,
+      "lang": "fr",
+      "per_k": 14.5
+    },
+    {
+      "wps": 2.33,
+      "pause_s": 1.18,
+      "lang": "hi",
+      "per_k": 1.7
     }
   ],
-  "notes": "Only one reel had usable speech data, a short and garbled Hindi clip at about 2.3 words per second with no measurable pauses, so there is no reliable best-speaker pattern here; Reels 1 and 2 had no speech or video and are left out. As our own suggestion to test, keep that pace, pause briefly before the error or file-size number, and stress it.",
-  "updated": "2027-01-01T11:59:38+00:00",
+  "notes": "These samples show no usable speaking technique: one appears to be a song, one transcript is garbled, and three have no speech data. As our own starting point to test, not something learned from these reels, begin speaking within the first half second, keep about 2.5 to 3 words per second, and pause briefly before the file size or success reveal.",
+  "updated": "2027-01-02T01:01:35+00:00",
   "words_per_second": 2.67,
-  "pause_s": 0.51
+  "pause_s": 0.56
 }

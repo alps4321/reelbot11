@@ -1,65 +1,5 @@
 [
   {
-    "tool": "compress_pdf_kb",
-    "format": "pinned_headline_story",
-    "hook_en": "If you're applying for jobs in the new year, check this before you hit upload.",
-    "hook_hinglish": "Naye saal mein job apply karne wale ho? Upload dabane se pehle yeh check karo.",
-    "angle": "A job seeker's resume and certificates are rejected for size; they check the portal's limit, compress the PDF to fit, and submit.",
-    "from": "https://www.instagram.com/reel/DhZ7GiHxGCL/",
-    "added": "2026-12-26T10:35:20+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_signature_kb",
-    "format": "raise_hand_rollcall",
-    "hook_en": "Raise your hand if your own signature has ever been rejected.",
-    "hook_hinglish": "Haath uthao agar tumhara apna signature kabhi reject hua hai.",
-    "angle": "Three applicants show a huge, a sideways and a blurry signature file; the narrator fixes the size problem for the first and shows what the others need to redo.",
-    "from": "https://www.instagram.com/reel/DhYITB6RmXp/",
-    "added": "2026-12-26T10:35:20+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "three_verb_demo",
-    "hook_en": "Six marksheets, one upload button. Guess who wins.",
-    "hook_hinglish": "Chhe marksheets, ek upload button. Socho kaun jeetega.",
-    "angle": "A character juggling six files adds them, arranges them and merges them into one PDF just before submitting.",
-    "from": "https://www.instagram.com/reel/DhBCZQGIwIa/",
-    "added": "2026-12-26T10:35:20+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "hidden_site_reveal",
-    "hook_en": "Your Aadhaar PDF keeps asking for a password? Here's the quiet fix.",
-    "hook_hinglish": "Aadhaar PDF baar baar password maang raha hai? Yeh raha chupchaap wala fix.",
-    "angle": "A character uses their own Aadhaar password once, saves an unlocked copy for their form, and is reminded to keep that copy private.",
-    "from": "https://www.instagram.com/reel/DgSjnlMhzf3/",
-    "added": "2026-12-26T10:35:20+00:00",
-    "used": 0
-  },
-  {
-    "tool": "bank_statement_excel",
-    "format": "dramatic_habit_callout",
-    "hook_en": "Typing your bank statement into Excel line by line? Such dedication. Such waste.",
-    "hook_hinglish": "Bank statement Excel mein ek-ek line type kar rahe ho? Kya mehnat hai, aur kitni bekaar.",
-    "angle": "A junior treats data entry like an epic battle until the statement is converted to Excel, then checks the totals and goes home.",
-    "from": "https://www.instagram.com/reel/DhC6e4QxmKn/",
-    "added": "2026-12-26T10:35:20+00:00",
-    "used": 0
-  },
-  {
-    "tool": "compress_pdf_kb",
-    "format": "promise_vs_delivered",
-    "hook_en": "New year promise: no form of mine gets rejected for file size.",
-    "hook_hinglish": "New year ka promise: is baar koi form file size pe reject nahi hoga.",
-    "angle": "A student writes resolutions on a wall; a too-heavy marksheet PDF threatens the first one on day one, until it is compressed under the limit and stamped DONE.",
-    "from": "https://www.instagram.com/reel/DharNOuu8KK/",
-    "added": "2026-12-27T01:00:18+00:00",
-    "used": 0
-  },
-  {
     "tool": "resize_signature_kb",
     "format": "quote_cold_open",
     "hook_en": "\"My own signature just rejected me.\"",
@@ -797,6 +737,66 @@
     "angle": "A student nearly uploads loose phone photos to a PDF-only field, then turns them into one PDF in page order.",
     "from": "https://www.instagram.com/reel/Dhptr9ShDgA/",
     "added": "2027-01-01T11:59:38+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "deadline_story",
+    "hook_en": "New year, new form, and your photo is already too big.",
+    "hook_hinglish": "Naya saal, naya form, aur photo abhi se size mein badi.",
+    "angle": "A student's first application of 2027 rejects the photo; they resize it into the 20-50 KB range before the portal timer runs out.",
+    "from": "https://www.instagram.com/reel/DhqFRTJhYJH/",
+    "added": "2027-01-02T01:01:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "one_trick_demo",
+    "hook_en": "Your marksheet PDF needs a New Year diet.",
+    "hook_hinglish": "Tumhari marksheet PDF ko New Year diet chahiye.",
+    "angle": "A chubby 3D PDF cannot squeeze through the upload door until compression slims it under the limit, with a size panel before and after.",
+    "from": "https://www.instagram.com/reel/Dhq7_rls2bH/",
+    "added": "2027-01-02T01:01:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "costly_mistake_warning",
+    "hook_en": "One tiny signature can stall your whole application.",
+    "hook_hinglish": "Ek chhota sa signature poora application atka sakta hai.",
+    "angle": "A job seeker fills in everything correctly, hits a signature size error, and fixes it to 10-20 KB.",
+    "from": "https://www.instagram.com/reel/Dhq7_rls2bH/",
+    "added": "2027-01-02T01:01:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "wheel_of_form_fate",
+    "hook_en": "Opening scene of your 2027 job hunt: five files, one upload box.",
+    "hook_hinglish": "2027 job hunt ka pehla scene: paanch files, upload box sirf ek.",
+    "angle": "Loose certificates crowd around a single upload slot, then line up in order and enter as one PDF.",
+    "from": "https://www.instagram.com/reel/Dhp-d_jhxQY/",
+    "added": "2027-01-02T01:01:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "jpg_to_pdf",
+    "format": "two_friends",
+    "hook_en": "The portal asked for a PDF. Your friend sent seven photos.",
+    "hook_hinglish": "Portal ne PDF maangi, aur dost ne saat photos bhej di.",
+    "angle": "One friend panics over scattered document photos while the other turns them into a single PDF.",
+    "from": "https://www.instagram.com/reel/Dhp-d_jhxQY/",
+    "added": "2027-01-02T01:01:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "secret_answer",
+    "hook_en": "Your own Aadhaar PDF is asking you for a secret.",
+    "hook_hinglish": "Tumhari apni Aadhaar PDF tumse secret pooch rahi hai.",
+    "angle": "A character is stuck at their Aadhaar PDF's password, learns it is the first four letters of the name in capitals plus the birth year, and saves an unlocked copy for their own upload.",
+    "from": "https://www.instagram.com/reel/DhqFRTJhYJH/",
+    "added": "2027-01-02T01:01:35+00:00",
     "used": 0
   }
 ]

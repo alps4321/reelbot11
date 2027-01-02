@@ -1,65 +1,5 @@
 [
   {
-    "tool": "resize_signature_kb",
-    "format": "quote_cold_open",
-    "hook_en": "\"My own signature just rejected me.\"",
-    "hook_hinglish": "\"Mere apne signature ne mujhe reject kar diya.\"",
-    "angle": "Cold open on a shocked job seeker, then rewind to the portal refusing a signature image that is over 20 KB, and fix it to the 10-20 KB range.",
-    "from": "https://www.instagram.com/reel/DhaIZJcxBtx/",
-    "added": "2026-12-27T01:00:18+00:00",
-    "used": 0
-  },
-  {
-    "tool": "resize_photo_kb",
-    "format": "plot_twist_flip",
-    "hook_en": "Same face, same form. Only one number changed.",
-    "hook_hinglish": "Wahi chehra, wahi form. Bas ek number badla.",
-    "angle": "A photo upload fails again and again while the character blames the camera and the haircut; the real problem is the KB size, and resizing to 20-50 KB flips the result.",
-    "from": "https://www.instagram.com/reel/DhavgBTMOxG/",
-    "added": "2026-12-27T01:00:18+00:00",
-    "used": 0
-  },
-  {
-    "tool": "merge_pdf",
-    "format": "numbered_powers_countdown",
-    "hook_en": "Three file disasters waiting for you in 2027. Number one is five marksheets and one upload box.",
-    "hook_hinglish": "2027 mein teen file wali musibat aane wali hain. Number one: paanch marksheet, upload box sirf ek.",
-    "angle": "A countdown where merging five marksheets solves the first disaster, with the file order checked on screen before upload.",
-    "from": "https://www.instagram.com/reel/Dhakz1Qsl_r/",
-    "added": "2026-12-27T01:00:18+00:00",
-    "used": 0
-  },
-  {
-    "tool": "unlock_aadhaar",
-    "format": "quote_cold_open",
-    "hook_en": "\"It's my Aadhaar. Why is it asking me for a password?\"",
-    "hook_hinglish": "\"Aadhaar mera hai, toh password kyun maang raha hai?\"",
-    "angle": "A character panics at the locked PDF, the narrator explains the password pattern from their own details, and they save an unlocked copy for the form, keeping it private.",
-    "from": "https://www.instagram.com/reel/DhaIZJcxBtx/",
-    "added": "2026-12-27T01:00:18+00:00",
-    "used": 0
-  },
-  {
-    "tool": "bank_statement_excel",
-    "format": "numbered_powers_countdown",
-    "hook_en": "Still typing your bank statement into Excel line by line?",
-    "hook_hinglish": "Abhi bhi bank statement Excel mein ek-ek line type kar rahe ho?",
-    "angle": "A junior at year-end faces pages of transactions; converting the statement gives rows they can sort, total and check against the original.",
-    "from": "https://www.instagram.com/reel/Dhakz1Qsl_r/",
-    "added": "2026-12-27T01:00:18+00:00",
-    "used": 0
-  },
-  {
-    "tool": "pdf_to_word",
-    "format": "plot_twist_flip",
-    "hook_en": "One wrong digit in your resume, and only the PDF survived.",
-    "hook_hinglish": "Resume mein ek digit galat, aur bacha hai sirf PDF.",
-    "angle": "A job seeker starts retyping the whole resume at midnight, then converts it to Word, fixes the phone number and checks the layout before sending.",
-    "from": "https://www.instagram.com/reel/DhavgBTMOxG/",
-    "added": "2026-12-27T01:00:18+00:00",
-    "used": 1
-  },
-  {
     "tool": "unlock_aadhaar",
     "format": "deadline_checklist",
     "hook_en": "Three file chores to finish before 2026 runs out",
@@ -797,6 +737,66 @@
     "angle": "A character is stuck at their Aadhaar PDF's password, learns it is the first four letters of the name in capitals plus the birth year, and saves an unlocked copy for their own upload.",
     "from": "https://www.instagram.com/reel/DhqFRTJhYJH/",
     "added": "2027-01-02T01:01:35+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_photo_kb",
+    "format": "decode_the_code",
+    "hook_en": "Your form says '20 to 50 KB'. Do you know what it is really asking?",
+    "hook_hinglish": "Form bolta hai '20 se 50 KB'. Pata hai woh actually kya maang raha hai?",
+    "angle": "An applicant's photo keeps bouncing while the narrator decodes KB, the minimum and maximum, and why a sharp phone photo is too heavy, then resizes it into range.",
+    "from": "https://www.instagram.com/reel/Dhrn8nKu8ub/",
+    "added": "2027-01-02T10:50:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "unlock_aadhaar",
+    "format": "decode_the_code",
+    "hook_en": "Your Aadhaar PDF is locked, and the password is hiding in your own details.",
+    "hook_hinglish": "Aadhaar PDF locked hai? Password aapki apni details mein chhupa hai.",
+    "angle": "A student stares at the password box while the narrator builds it piece by piece (first four letters of the name in capitals plus birth year) using a made-up example, then unlocks the file.",
+    "from": "https://www.instagram.com/reel/Dhrn8nKu8ub/",
+    "added": "2027-01-02T10:50:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "compress_pdf_kb",
+    "format": "claim_proof_number",
+    "hook_en": "One number can stop your application: the file size.",
+    "hook_hinglish": "Ek number aapki application rok sakta hai: file size.",
+    "angle": "A giant size meter stays pinned as a candidate's heavy marksheet PDF is rejected, compressed under the form's limit, checked for readability and accepted.",
+    "from": "https://www.instagram.com/reel/Dhr2u2WNqqX/",
+    "added": "2027-01-02T10:50:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "merge_pdf",
+    "format": "claim_proof_number",
+    "hook_en": "First job, first joining day, and HR wants all your documents in one file.",
+    "hook_hinglish": "Pehli job, joining ka din, aur HR ko saare documents ek hi file mein chahiye.",
+    "angle": "A new hire juggles separate ID, marksheet and certificate PDFs while a counter drops to one as they are merged in the right order.",
+    "from": "https://www.instagram.com/reel/Dhr2u2WNqqX/",
+    "added": "2027-01-02T10:50:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "resize_signature_kb",
+    "format": "scale_reveal_journey",
+    "hook_en": "You cleared the syllabus. Don't get stuck on your own signature.",
+    "hook_hinglish": "Syllabus clear kar liya, ab apne hi signature pe mat atakna.",
+    "angle": "The view pulls out from one aspirant to a huge queue at the upload screen, then returns as the signature is resized to 10-20 KB and goes through.",
+    "from": "https://www.instagram.com/reel/Dhr9ZTlxBfQ/",
+    "added": "2027-01-02T10:50:30+00:00",
+    "used": 0
+  },
+  {
+    "tool": "id_card_print",
+    "format": "one_person_one_fix",
+    "hook_en": "Front on one page, back on another? Your ID copy deserves better.",
+    "hook_hinglish": "Front ek page pe, back doosre pe? ID ki copy aise nahi banate.",
+    "angle": "A job seeker about to waste two printouts on one ID places both sides on a single page and walks into verification ready.",
+    "from": "https://www.instagram.com/reel/Dhr9ZTlxBfQ/",
+    "added": "2027-01-02T10:50:30+00:00",
     "used": 0
   }
 ]

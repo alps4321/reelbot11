@@ -1,15 +1,15 @@
 # Live reel stats
 
-Updated 02 Jan 2027, 12:16 AM India time (refreshed about every 5 minutes)
+Updated 02 Jan 2027, 05:47 AM India time (refreshed about every 5 minutes)
 
 | posted | hook | views | views last hour | avg watch s | likes | comments | shares | saves | link |
 |---|---|---|---|---|---|---|---|---|---|
-| 2027-01-01 | Jagran Josh ke mutabik UP RTE Admission 2027-28 ke | 82 | +0 | 1.7 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dhpi2McQ2e-/) |
+| 2027-01-01 | Jagran Josh ke mutabik UP RTE Admission 2027-28 ke | 84 | +2 | 1.7 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dhpi2McQ2e-/) |
 | 2027-01-01 | Aadhaar PDF password: naam ke pehle 4 letters CAPI | 190 | +0 | 7.4 | 2 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/Dho6X8iODC0/) |
-| 2027-01-01 | Share karne ke liye masked Aadhaar safer hai: sirf | 243 | +3 | 5.9 | 4 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dholi2-lhNz/) |
-| 2026-12-31 | ITR miss ho gaya? Belated return ki last date 31 D | 94 | +2 | 2.8 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dhm-Xt2vkF9/) |
+| 2027-01-01 | Share karne ke liye masked Aadhaar safer hai: sirf | 247 | +4 | 5.9 | 4 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dholi2-lhNz/) |
+| 2026-12-31 | ITR miss ho gaya? Belated return ki last date 31 D | 94 | +0 | 2.8 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dhm-Xt2vkF9/) |
 | 2026-12-31 | HDFC NetBanking/app wale statement ka password = n | 167 | +0 | 5.9 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhmVlC6wNYr/) |
-| 2026-12-31 | e-PAN ka password PAN number nahi, DOB hai (DDMMYY | 238 | +1 | 6.7 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhmA1P-Irdo/) |
+| 2026-12-31 | e-PAN ka password PAN number nahi, DOB hai (DDMMYY | 238 | +0 | 6.7 | 1 | 0 | 0 | 1 | [open](https://www.instagram.com/reel/DhmA1P-Irdo/) |
 | 2026-12-30 | Aadhaar email update: app se abhi FREE, 1 January  | 441 | +0 | 6.0 | 2 | 0 | 1 | 0 | [open](https://www.instagram.com/reel/DhkYkdRQE4z/) |
 | 2026-12-30 | Aadhaar PDF password = naam ke pehle 4 letters CAP | 259 | +0 | 3.6 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhjwSkXJEcu/) |
 | 2026-12-30 | Aadhaar ka print out nakli nahi hota. UIDAI ke his | 250 | +0 | 5.1 | 5 | 0 | 0 | 2 | [open](https://www.instagram.com/reel/Dhjb9rlOpeS/) |
@@ -20,7 +20,7 @@ Updated 02 Jan 2027, 12:16 AM India time (refreshed about every 5 minutes)
 | 2026-12-28 | e-PAN PDF password = date of birth, DDMMYYYY forma | 271 | +0 | 8.5 | 2 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dheme_4s_fp/) |
 | 2026-12-28 | e-Aadhaar bhi utna hi valid hai. Front aur back ek | 303 | +0 | 5.3 | 5 | 0 | 1 | 1 | [open](https://www.instagram.com/reel/DheSJCQJtSZ/) |
 | 2026-12-27 | KVS admission 2027: Class 1 aur Balvatika ke liye  | 200 | +0 | 3.5 | 1 | 0 | 2 | 0 | [open](https://www.instagram.com/reel/DhcqogSocKF/) |
-| 2026-12-27 | Pappu OTP daalta raha, password toh naam + birth y | 1046 | +3 | 5.5 | 9 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
+| 2026-12-27 | Pappu OTP daalta raha, password toh naam + birth y | 1046 | +0 | 5.5 | 9 | 0 | 0 | 3 | [open](https://www.instagram.com/reel/DhcCD2IxodB/) |
 | 2026-12-27 | Marker se Aadhaar number chhupane wale dost ko tag | 272 | +0 | 5.0 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhbtNF_MFKH/) |
 | 2026-12-26 | UIIC Assistant 2026: 400 posts ke liye online appl | 135 | +0 | 1.6 | 0 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhaFxgJzaJV/) |
 | 2026-12-26 | HDFC NetBanking/app se download ki statement ka pa | 210 | +0 | 5.4 | 1 | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhZdKTzPhbl/) |
